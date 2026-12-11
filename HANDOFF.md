@@ -29,3 +29,10 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 2026-12-11 Gemini の仕上げ（`brand/icon-light.jpg`・`icon-dark.jpg`・`icon-mono.jpg`）を SVG になぞった: `brand/mark.svg`（記号だけ）・`mark-dark.svg`・`icon.svg`（白地の正方形）・`icon-dark.svg`。元の絵と重ねて差がほぼ無いのを確かめた。画面では `web/src/Mark.jsx`（色は CSS の --b1〜--b3）を上のロゴと初回の分野選びに使い、`favicon.svg` はビルドで `brand/mark.svg` から出す。画面を送るときは `favicon.svg` も送る
 - 古い GitHub Pages 版には T.OF... の名残（`webapp-kit/`、`icons/`、`main.js`・`sw.js`・`tools/fetch.py` の名前や注意書き）がある。消すかはオーナー次第
 
+## 再開の手順（2026-12-11 夕方、会話が長くなったので新しいセッションへ）
+- いま途中の作業は無い。成果物・GitHub とも最新（成果物 1796975622-97aa、main は push 済み）
+- 次にオーナーがやること: `brand/GEMINI.md` のプロンプトで Gemini に絵を頼む（おすすめは 1 の分野アイコン 30 個、次に 2 の共有用サムネイル）。できた絵が届いたら `brand/` に置き、画面に組み込む（アイコンは `artifact/img/` か `artifact/icons/` に置いて index.json の accounts から指す形を考える。サムネイルは index.html の先頭 8KB に `<link rel="artifact-thumbnail" href="thumb.png">`）
+- オーナーにまだ見てもらっていないこと: claude.ai 上の成果物での動き（初回の分野選び、別の端末でフォローが残るか＝db、「Claudeで要約して投稿」＝sample）
+- 画面を直したら: `cd web && npm run build` → 手元のサーバー `paper-feed-artifact`（8791）でスマホ幅を確認 → publish_files で `index.html`・`assets/app.js`・`assets/app.css`・`favicon.svg` → commit・push（`feed/DAILY.md` の下の節）
+- 返答は日本語のタメ口（オーナーの決まり）
+
