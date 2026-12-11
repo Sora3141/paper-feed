@@ -200,7 +200,7 @@ function Search() {
   const q = query.trim().toLowerCase();
   let out;
   if (!q) {
-    out = [['jaist', 'JAIST'], ['world', 'すべての分野'], ['past', '以前の分野（今は新しく取っていない）']].map(([g, t]) => (
+    out = [['jaist', 'JAIST'], ['world', 'すべての分野']].map(([g, t]) => (
       <div key={g}>
         <h2 className="sec">{t}</h2>
         <div className="grid">
@@ -460,7 +460,7 @@ export default function App() {
   const loadDay = useCallback(async (d) => {
     if (loadedRef.current.has(d)) return true;
     try {
-      const j = await fetch('data/days/' + d + '.json').then((r) => r.json());
+      const j = await fetch('data/days/' + d + '.json', { cache: 'no-cache' }).then((r) => r.json());
       loadedRef.current.add(d);
       const add = (j.posts || []).map((p) => ({ ...p, _day: d, image: p.image && /^img\/[\w.-]+$/.test(p.image) ? p.image : null }));
       setPosts((old) => [...old, ...add]);
@@ -521,7 +521,8 @@ export default function App() {
     }
     (async () => {
       try {
-        const idx = await fetch('data/index.json').then((r) => r.json());
+        // データは毎朝同じ名前で差し替えるので、古いキャッシュを使わず確かめる
+        const idx = await fetch('data/index.json', { cache: 'no-cache' }).then((r) => r.json());
         if (dead) return;
         setAccounts(idx.accounts); setDays(idx.days || []);
         if (idx.updated) setUpd(idx.updated.slice(5, 16).replace('-', '/').replace('T', ' '));

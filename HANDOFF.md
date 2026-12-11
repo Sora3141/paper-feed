@@ -10,7 +10,7 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 成果物の制約: 外のサイトへの fetch と外の画像は使えない。スクリプトは cdnjs・unpkg・jsdelivr などからだけ。自分のファイルは相対パスで読める。Service Worker・Web Share・window.open は使えない
 - 取り込み: `feed/ingest.py collect` → Claude が `feed/SUMMARIZE.md` の手順で採点・要約 → `feed/ingest.py build` → publish_files（patch）。手順は `feed/DAILY.md`
 - 毎朝 7 時の予定の仕事 `paper-feed-daily`（`~/.claude/scheduled-tasks/paper-feed-daily/SKILL.md`）が上をやる
-- 成果物の今の版: 1796974601-d7c7（2026-12-11、見た目と使い勝手を見直し、fold の外れを直した）
+- 成果物の今の版: 1796974898-57cf（2026-12-11、さがすから「以前の分野」の欄を消した＝オーナーの依頼。データは cache: no-cache で読む）
 - 論文は幅広く: arXiv 11 大分類 ×2、OpenAlex 16 分野 ×3、JAIST 5、Europe PMC 6（いま 503 で止まっている）、J-STAGE。旧「自分の研究の近く」の 4 アカウントは group `past`（新しくは取らない）
 - 古い GitHub Pages 版（`index.html`・`main.js`・`data/` と GitHub Actions、https://sora3141.github.io/paper-feed/ ）は別物で、まだ毎朝動いている。止めるかはオーナー次第
 
