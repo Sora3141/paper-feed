@@ -32,36 +32,56 @@
 </head>
 <body>
   <main class="app">
-    <header class="bar">
-      <h1 class="bar__title">PAPER FEED</h1>
-      <div class="bar__actions">
-        <button class="pill" id="soundBtn" aria-pressed="true">音あり</button>
-        <button class="pill" data-wak="install" hidden>アプリにする</button>
-        <button class="pill" data-wak="share">共有</button>
+    <header class="top" id="top">
+      <div class="top__row">
+        <h1 class="logo">PAPER FEED</h1>
+        <div class="top__actions">
+          <button class="pill" data-wak="install" hidden>アプリにする</button>
+          <button class="pill" data-wak="share">共有</button>
+        </div>
+      </div>
+      <div class="seg" id="seg" role="tablist">
+        <button class="seg__btn" role="tab" data-feed="all">おすすめ</button>
+        <button class="seg__btn" role="tab" data-feed="following">フォロー中</button>
       </div>
     </header>
 
-    <nav class="tabs" role="tablist">
-      <button class="tab" role="tab" data-tab="following">フォロー中</button>
-      <button class="tab" role="tab" data-tab="all">すべて</button>
-      <button class="tab" role="tab" data-tab="saved">あとで読む</button>
-      <button class="tab" role="tab" data-tab="accounts">分野</button>
-    </nav>
-
-    <section class="feed" id="feed" aria-live="polite"></section>
+    <div class="stories" id="stories" aria-label="今日の論文"></div>
+    <section class="view" id="view" aria-live="polite"></section>
 
     <footer class="credit">
-      <span id="updated"></span>
-      <a href="/">T.OF...</a> ・ <a href="https://t-of.github.io/contact/">問い合わせ</a> ・ <span class="ver">v1</span>
+      <span id="updated"></span><a href="/">T.OF...</a> ・ <a href="https://t-of.github.io/contact/">問い合わせ</a> ・ <span class="ver">v2</span>
     </footer>
   </main>
 
+  <nav class="dock" id="dock" aria-label="メニュー">
+    <button class="dock__btn" data-view="home" aria-label="ホーム">
+      <svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>ホーム</span></button>
+    <button class="dock__btn" data-view="search" aria-label="さがす">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>さがす</span></button>
+    <button class="dock__btn" data-view="saved" aria-label="保存">
+      <svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg><span>保存</span></button>
+    <button class="dock__btn" data-view="me" aria-label="自分">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.5-4 4.5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span>自分</span></button>
+  </nav>
+
   <div class="sheet" id="profile" hidden>
-    <div class="sheet__inner">
-      <button class="pill sheet__close" id="profileClose">← 戻る</button>
-      <div id="profileBody"></div>
-    </div>
+    <div class="sheet__bar"><button class="icon-btn" id="profileClose" aria-label="戻る">←</button><b id="profileTitle"></b></div>
+    <div class="sheet__inner" id="profileBody"></div>
   </div>
+
+  <div class="story" id="story" hidden>
+    <div class="story__bars" id="storyBars"></div>
+    <div class="story__head">
+      <span id="storyWho"></span>
+      <button class="icon-btn story__close" id="storyClose" aria-label="閉じる">×</button>
+    </div>
+    <div class="story__body" id="storyBody"></div>
+    <button class="story__nav story__nav--prev" id="storyPrev" aria-label="前へ"></button>
+    <button class="story__nav story__nav--next" id="storyNext" aria-label="次へ"></button>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
 
   <script src="./webapp-kit/webapp-kit.js"></script>
   <script src="./main.js"></script>
