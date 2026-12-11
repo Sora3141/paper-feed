@@ -10,7 +10,7 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 成果物の制約: 外のサイトへの fetch と外の画像は使えない。スクリプトは cdnjs・unpkg・jsdelivr などからだけ。自分のファイルは相対パスで読める。Service Worker・Web Share・window.open は使えない
 - 取り込み: `feed/ingest.py collect` → Claude が `feed/SUMMARIZE.md` の手順で採点・要約 → `feed/ingest.py build` → publish_files（patch）。手順は `feed/DAILY.md`
 - 毎朝 7 時の予定の仕事 `paper-feed-daily`（`~/.claude/scheduled-tasks/paper-feed-daily/SKILL.md`）が上をやる
-- 成果物の今の版: 1796974530-a1a8（2026-12-11、見た目と使い勝手を見直した）
+- 成果物の今の版: 1796974601-d7c7（2026-12-11、見た目と使い勝手を見直し、fold の外れを直した）
 - 論文は幅広く: arXiv 11 大分類 ×2、OpenAlex 16 分野 ×3、JAIST 5、Europe PMC 6（いま 503 で止まっている）、J-STAGE。旧「自分の研究の近く」の 4 アカウントは group `past`（新しくは取らない）
 - 古い GitHub Pages 版（`index.html`・`main.js`・`data/` と GitHub Actions、https://sora3141.github.io/paper-feed/ ）は別物で、まだ毎朝動いている。止めるかはオーナー次第
 
@@ -24,6 +24,5 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 2026-12-11 フロントを React に作り直した（オーナー「フロントにフレームワークのreactを使用して」）。機能・見た目・db/user/sample の使い方・localStorage のキーは前と同じ。手元でスマホ幅の表示と操作（二回押しいいね、ストーリー、プロフィール、フォロー、さがす、保存、ダーク）を確かめた。claude.ai 上の成果物での確認（db・user・sample がつながるか）はまだオーナーに見てもらっていない
 - 2026-12-11 フォントと見た目・使い勝手を見直した。英数字は Inter（Google Fonts）、日本語はヒラギノ（無ければ Noto Sans JP）、見出しは詰め組み。投稿に論文カードと「AI要約」の印、保存タブに「保存／いいね」、初回の分野選び（prefs.onboarded）、下まで来たら前の日を自動で読む、タブごとの位置の記憶、ストーリーの左右タップ・払う操作、プロフィール中も下のタブを出す。下のタブはアイコンだけ。`app.js` と `app.css` は読み込む URL に中身のハッシュ（?v=）を付けて、古いキャッシュを読まないようにした
 
-## 気づいたこと（未対応）
-- `fold`（折る・並べる）のアカウントに、折り紙と関係ない論文（例: 動画の試着の AI）が入っている。取り込みの検索語が広すぎるらしい（`feed/accounts.json`・`feed/ingest.py`）
+- 2026-12-11 `fold`（折る・並べる）に折り紙と関係ない論文が 5 件入っていた。最初の取り込みの検索語（`abs:unfolding`・`abs:tiling` など意味の広い英単語）のせい。今は `fold` は group `past` で新しく取らないので再発しない。12-11 の 5 件は arXiv の主分類で本来のアカウント（ax-cond・ax-stat・ax-cs）へ移した。もし `fold` をまた取るなら、ことば検索でなく `cat:cs.CG` と語の AND にするなど絞ること
 
