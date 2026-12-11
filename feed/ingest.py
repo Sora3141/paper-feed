@@ -320,6 +320,12 @@ def build():
         p.setdefault('score', 0)
     DAYS.mkdir(parents=True, exist_ok=True)
     day = d['date']
+    # 同じ日に 2 回目を回したときは、朝の分を消さずに足す
+    f = DAYS / f'{day}.json'
+    if f.exists():
+        have = json.loads(f.read_text(encoding='utf-8')).get('posts', [])
+        ids = {p['id'] for p in posts}
+        posts = [p for p in have if p['id'] not in ids] + posts
     (DAYS / f'{day}.json').write_text(json.dumps({'v': 1, 'date': day, 'posts': posts}, ensure_ascii=False, indent=1), encoding='utf-8')
     days = sorted((f.stem for f in DAYS.glob('*.json')), reverse=True)
     accounts = json.loads((HERE / 'accounts.json').read_text(encoding='utf-8'))
