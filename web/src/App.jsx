@@ -196,7 +196,7 @@ function Home() {
 }
 
 function Search() {
-  const { query, setQuery, accounts, posts, shown, postsOf, sumOf, prefs, openProf } = useApp();
+  const { query, setQuery, accounts, posts, shown, postsOf, sumOf, prefs, openProf, live } = useApp();
   const q = query.trim().toLowerCase();
   let out;
   if (!q) {
@@ -214,8 +214,8 @@ function Search() {
       </div>
     ));
   } else {
-    const accs = accounts.filter((a) => (a.name + a.handle + a.bio).toLowerCase().includes(q));
-    const hits = posts.filter((p) => { const m = sumOf(p) || {}; return [m.q, m.summary, p.title, p.title_en, p.abstract, p.venue].join(' ').toLowerCase().includes(q); }).slice(0, 60);
+    const accs = accounts.filter((a) => a.group !== 'past' && (a.name + a.handle + a.bio).toLowerCase().includes(q));
+    const hits = posts.filter(live).filter((p) => { const m = sumOf(p) || {}; return [m.q, m.summary, p.title, p.title_en, p.abstract, p.venue].join(' ').toLowerCase().includes(q); }).slice(0, 60);
     out = accs.length + hits.length
       ? <>{accs.map((a) => <AcctRow key={a.handle} a={a} />)}{hits.map((p) => <Card key={p.id} p={p} />)}</>
       : <Hint>見つからなかった。読み込んだ日の中だけをさがしている。</Hint>;
@@ -448,8 +448,10 @@ export default function App() {
   }, [crowd, names]);
   const postsOf = useCallback((h) => posts.filter((p) => p.account === h), [posts]);
   const shown = useCallback((list) => list.filter((p) => sumOf(p)), [sumOf]);
+  // 以前の分野（group past）は、もう新しく取らないので出さない（2026-12-11 オーナー）。保存・いいねからは見られる
+  const live = useCallback((p) => { const a = by.get(p.account); return !!a && a.group !== 'past'; }, [by]);
   // タイムラインとストーリーには面白さの点が 2 以上のものだけ流す（1 はプロフィールでだけ見える）
-  const feedable = useCallback((list) => shown(list).filter((p) => !(p.score >= 1 && p.score < 2)), [shown]);
+  const feedable = useCallback((list) => shown(list).filter((p) => live(p) && !(p.score >= 1 && p.score < 2)), [shown, live]);
 
   const unseen = useCallback((h) => feedable(postsOf(h)).some((p) => !prefs.seen.includes(p.id)), [feedable, postsOf, prefs.seen]);
   const storyAccs = useMemo(() => {
@@ -538,7 +540,7 @@ export default function App() {
     accounts, by, days, loaded, posts, prefs, feed, query, setQuery, myName, db: conn.db, sample: conn.sample, upd, savedTab, setSavedTab,
     openSaved: (k) => { setSavedTab(k); pickView('saved'); },
     openPick: () => setPickOpen(true),
-    sumOf, postsOf, shown, feedable, unseen, storyAccs, loadDay, toast, crowdSummarize,
+    sumOf, postsOf, shown, feedable, live, unseen, storyAccs, loadDay, toast, crowdSummarize,
     openProf: (h) => { if (by.has(h)) setProf(h); },
     openStory: (h) => {
       const list = storyAccs.map((a) => a.handle);
