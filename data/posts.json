@@ -1,0 +1,561 @@
+{
+ "v": 1,
+ "updated": "2026-12-11T12:55:36+0900",
+ "posts": [
+  {
+   "id": "arxiv:2612.16664",
+   "title": "Removable matchings in cubic graphs",
+   "abstract": "A matching $M$ in a graph $G$ is $k$-removable if $G-M$ is $k$-connected. For each $k\\in\\{1,2\\}$, we prove that every $k$-connected cubic graph of order $n$ has a $k$-removable matching of size at least $\\ceil{\\frac{n+2}{3}}$ avoiding any prescribed edge. The bound is attained at every even order $n\\ge4$ for both values of $k$. For $k=1$ and $n\\ge10$, it follows that every prescribed edge belongs to a spanning tree with at most $\\floor{\\frac{n+2}{6}}$ leaves. The result for $k=2$ is equivalent to the existence of a $2$-edge-connected spanning subgraph containing the prescribed edge and having at most $\\floor{\\frac{7n-4}{6}}$ edges.",
+   "authors": [
+    "Hojin Chu",
+    "Shinya Fujita"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16664",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "3正則グラフから辺をどれだけ抜ける？",
+   "summary": "3正則グラフで、つながりを保ったまま抜ける辺の集合(マッチング)は、指定した辺を避けて(n+2)/3本以上取れると証明。この下限は偶数のnでちょうど達成される。"
+  },
+  {
+   "id": "arxiv:2612.16653",
+   "title": "On the degree of the class-counting polynomial of a graph",
+   "abstract": "A graphical group $G(R)$ is determined by two pieces of data: a graph $G$ and a commutative ring $R$. The class-counting polynomial of $G$ is the univariate polynomial which, when evaluated at a prime power $q$, enumerates the conjugacy classes of the graphical group $G(\\mathbf{F}_q)$ over the finite field $\\mathbf{F}_q$. Up to a simple shift, the degree of this polynomial is given by an invariant $η(G)$. It was previously unknown whether the latter is related to known graph invariants in the literature. In this note, we show that $η(G)$ is in fact a truncated version of the so-called scattering number of $G$. As a consequence, we conclude that computing the degree of the class-counting polynomial of a graph is NP-hard. We also study the behaviour of $η(G)$ under natural graph-theoretic operations.",
+   "authors": [
+    "Angela Carnevale",
+    "Lucrezia Prosperi",
+    "Tobias Rossmann"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16653",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "グラフ群の共役類の数は何で決まる？",
+   "summary": "グラフと有限体から作る群の共役類の個数を数える多項式の次数が、グラフの散乱数を切り詰めたものと一致すると示した。この次数の計算はNP困難になる。"
+  },
+  {
+   "id": "arxiv:2612.16583",
+   "title": "Hamiltonicity of 2-tough chordal graphs",
+   "abstract": "In 2002, Bauer, Broersma and Schmeichel asked whether every $2$-tough chordal graph is hamiltonian. We answer their question by proving that every $2$-tough chordal graph of order at least three is hamiltonian-connected, which also confirms Huang's conjecture. As a consequence, we prove that every $2$-tough graph of order at least three is fractionally hamiltonian, settling a conjecture posed by Scheinerman and Ullman in 1997.",
+   "authors": [
+    "Na Chen",
+    "Yurui Tang"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16583",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "2タフな弦グラフは必ず一筆で回れる？",
+   "summary": "2002年からの問いに答え、2タフな弦グラフ(位数3以上)はハミルトン連結だと証明。ここから、2タフなグラフは分数的ハミルトンという予想も解決した。"
+  },
+  {
+   "id": "arxiv:2612.16669",
+   "title": "Optimal Bounds for Differentially Private All-Pairs Shortest Paths",
+   "abstract": "For an $n$-vertex graph $G=(V,E,w)$, we consider the problem of privately releasing a synthetic graph $\\tilde G=(V,E,\\tilde w)$ under the $\\ell_1$ neighboring relationship on the vector $w$ of non-negative weights, such that the shortest paths in $\\tilde G$ are approximate shortest paths in $G$ within some additive error. This problem was introduced by Sealfon [PODS 2016] who showed that there exists an $\\varepsilon$-differentially private algorithm for the problem with error $O(n\\log(n)/\\varepsilon)$ and provided a worst-case lower bound which, after a simple rescaling, implies $Ω(n/\\varepsilon)$ expected maximum error for any $\\varepsilon$-differentially private algorithm. We show that the private algorithm which draws independent $Z_e\\sim \\operatorname{Lap}(1/\\varepsilon)$ for each $e\\in E$ and defines \\[\\tilde w(e)=\\max(1/\\varepsilon,w(e)+Z_e),\\] yields a synthetic graph that, with probability $1-\\exp(-Ω(n))$, has maximum error $O(n/\\varepsilon)$, thus matching Sealfon's lower bound within constant factors.",
+   "authors": [
+    "Anders Aamand",
+    "Rasmus Pagh",
+    "Lukas Retschmeier"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16669",
+   "account": "cs.DS",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "image": null,
+   "q": "プライバシーを守って最短経路は測れる？",
+   "summary": "辺の重みにラプラス雑音を足すだけの単純な方法で、最短経路の誤差がO(n/ε)に収まると示した。既知の下限と定数倍で一致し、最適になる。"
+  },
+  {
+   "id": "arxiv:2612.16638",
+   "title": "Tight Adjacency Labeling for Bounded-Degree Graphs",
+   "abstract": "We show that the family $\\mathcal{G}_D$ of $n$-vertex graphs of maximum degree at most $D$ admits adjacency labeling schemes matching the information-theoretic lower bound up to $O(\\log n)$ bits for every $D$. This reduces the $O(\\sqrt{D\\log D}\\log(n/D))$-bit overhead of Abrahamsen, Alstrup, Holm, Knudsen and Stöckel (ICALP 2017) to $O(\\log n)$ bits across all growing degrees. We prove via Janson's version of Suen's correlation inequality that an Erdős-Rényi random graph $G(N,D/n)$ is induced-universal for $\\mathcal{G}_D$ with high probability. For graphs whose large induced subgraphs have at most $2^n$ automorphisms, the overhead drops to $O(1)$ bits, while a disjoint union of $(D+1)$-cliques forces an $Ω(D)$ factor in $G(N,D/n)$. Finally, antipodal pairing on $\\mathbb{Z}_n$ and deterministic discrepancy minimization embed $\\mathcal{G}_D$ into the explicit cyclic universal graph of Abrahamsen et al. with $O(\\sqrt{n}\\log(n/D))$ bits of overhead in polynomial time.",
+   "authors": [
+    "Noy Rotbart"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16638",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "次数の小さいグラフはどこまで短く表せる？",
+   "summary": "最大次数がD以下のグラフの隣接ラベルを、情報理論の下限にO(log n)ビット差まで迫る長さで作れると示した。従来の上乗せ分を大きく減らしている。"
+  },
+  {
+   "id": "arxiv:2612.16418",
+   "title": "Improved Approximation Algorithms for Two Spanning Tree Problems",
+   "abstract": "We present deterministic approximation algorithms for two spanning tree problems on connected undirected graphs, improving upon the previous $1/2$-approximation for both. For Maximum Weight Internal Spanning Tree with nonnegative vertex weights, we obtain a $7/10$-approximation algorithm. For Maximum Leaf Spanning Tree, we obtain a $(2/3+ε)$-approximation algorithm. For the first problem, we optimize a concave function of the fractional degrees and use a maximum-entropy rounding scheme on a sparse support with the same degrees. For the second, we round a fractional cover by small rooted trees via a random ordering of the trees followed by cycle repair. To exceed the local $2/3$ bound, we compare additional trees obtained from high-degree vertices, short cycles, and a large-girth leaf bound. Both rounding schemes are derandomized by the method of conditional expectations.",
+   "authors": [
+    "Zhenrui Zhang",
+    "An Zhang"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16418",
+   "account": "cs.DS",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "全域木の近似はどこまで良くなる？",
+   "summary": "最大内部全域木で7/10近似、最大葉全域木で(2/3+ε)近似の決定的アルゴリズムを示した。どちらも従来の1/2近似を上回る。"
+  },
+  {
+   "id": "arxiv:2612.16657",
+   "title": "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming",
+   "abstract": "Concept unlearning in text-to-image diffusion models requires identifying where to intervene and how to modify the model while preserving non-target capabilities. Existing approaches encode these decisions in human-designed editing algorithms. We investigate whether large language models (LLMs) can autonomously discover such interventions through weight-space programming. We introduce UnWSP, a gradient-free framework in which an Editor constructs executable weight-editing programs and a Tester provides behavioral feedback from generated images. Across object, artistic-style, and NSFW concept unlearning on Stable Diffusion v1.4, feedback-guided exploration improves the harmonic mean of erasure and retention over a no-feedback variant, from 27.5 to 81.8 for objects and from 20.0 to 79.1 for NSFW concepts. Analysis reveals recurring interventions in token embeddings and cross-attention projections, lexical suppression shortcuts, and a negative association between edit size and retention. These findings suggest that autonomous programming can discover effective interventions, but that empirical feedback, semantic evaluation, and exploration of alternative hypotheses are important for reliable concept unlearning.",
+   "authors": [
+    "Ashutosh Ranjan",
+    "Vivek Srivastava",
+    "Shirish Karande",
+    "Murari Mandal"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16657",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "image": "https://arxiv.org/html/2612.16657v1/figures/unlearning_teaser.png",
+   "q": "AIは画像モデルの概念消去を自力で設計できる？",
+   "summary": "大規模言語モデルに重みを書き換えるプログラムを作らせ、生成画像の結果で改良する手法を提案。物体の概念消去のスコアが27.5から81.8に上がった。"
+  },
+  {
+   "id": "arxiv:2612.16644",
+   "title": "Implicit Orthogonal Routing in LoRA Merging",
+   "abstract": "Low-Rank Adaptation (LoRA) makes it cheap to fine-tune a language model for many separate tasks, but serving all those adapters requires storing every adapter and routing each request. Merging them into one static LoRA removes this overhead, yet existing mergers lose accuracy as more tasks are added. We analyze this interference and show how activation-space Gram merging resolves it by using input directions that every solo adapter ignores as implicit linear filters, while keeping its update inside their shared output space. From this analysis, we introduce SLR-Merge, a gradient-free method that calibrates on prompts and short self-generated answers and compresses directly in that output space into one LoRA of any target rank. Across three language models and twelve tasks, SLR-Merge achieves state-of-the-art performance for static single-LoRA merging and outperforms data-free dynamic routing, while closely approaching separate per-task adapters at a fraction of their storage.",
+   "authors": [
+    "Gal Aharoni",
+    "Lior Wolf"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16644",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "LoRAを混ぜても精度を落とさない方法は？",
+   "summary": "複数のLoRA(軽量な追加学習)を1つに統合する手法SLR-Mergeを提案。3つのモデル・12タスクで、静的な統合手法の中で最高性能を示した。"
+  },
+  {
+   "id": "arxiv:2612.16613",
+   "title": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+   "abstract": "While reconstruction-based methods dominate time series anomaly detection, their reliance on deterministic reconstruction often couples spectral-anchor regularities and irregular temporal fluctuations within the same reconstruction model, failing to sufficiently account for their distinct structural properties and dynamic behaviors.To address this, we propose SAFE (Spectral-Anchor guided Flow matching Enhancement), a plug-and-play enhancement framework for time series anomaly detection. SAFE reuses the original detector to reconstruct spectral anchors and extract dominant spectral semantics as conditional guidance.Built upon this guidance, a lightweight spectral-dynamics generation branch models spectral dynamics over frequency-enhanced temporal representations, while spectral fluctuation masking adaptively defines observation and regeneration regions. This design yields complementary anomaly evidence: the spectral-anchor branch captures deviations from spectral-anchor regularities, while the generation pathway evaluates the distributional compatibility of spectral dynamics that may be weakly exposed by deterministic reconstruction alone. Extensive experiments on TSB-AD univariate and multivariate benchmarks show that SAFE consistently improves diverse reconstruction-based backbones and achieves competitive or state-of-the-art results, demonstrating its effectiveness as a plug-and-play enhancement framework for time series anomaly detection.",
+   "authors": [
+    "Yuxuan Li",
+    "Shengnan Tang",
+    "Chao Li"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16613",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "時系列の異常検知に周波数の目印は効く？",
+   "summary": "既存の検知器に周波数の特徴を条件として加え、流れの生成モデルで補う枠組みSAFEを提案。ベンチマークで様々な検知器の性能が一貫して向上した。"
+  },
+  {
+   "id": "arxiv:2612.16636",
+   "title": "Media Bias Across (European) Online News: A Large-Scale Automated Analysis",
+   "abstract": "How biased is the European online media landscape? Inspired by Ye and Skiena (2019), we assess media bias across news outlets, moving beyond the analysis of individual documents or news portals. We seeded a focused Web crawl with more than 1,600 European news URLs and collected portal snapshots from 64 prominent English- and German- language news outlets over several weeks. After content extraction and quality filtering, we applied a multilingual XLM-RoBERTa model to detect biased sentences, estimate their strength, and classify them into fine-grained news bias types. Bias scores, type profiles, and covered topics varied substantially across outlets. Privately owned tabloids and explicitly political publications were prominent among the highest-scoring outlets, whereas several established public-service outlets appeared among the lowest-scoring ones. At the aggregate level, however, public media did not differ significantly from other outlets in the full-article corpus, while their portal scores were lower. Topics associated with political parties and elections exhibited particularly high bias scores. Word Choice, Unsubstantiated Claims, and Opinionated Bias were among the most frequent fine-grained news bias types. To our knowledge, this is the first large-scale automated study to jointly examine sentence-level bias across European online news articles and the content prominently presented on news portals.",
+   "authors": [
+    "Tim Menzner",
+    "Jochen L. Leidner"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16636",
+   "account": "cs.CL",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.16636v1/fig/sample_filtered.png",
+   "q": "ヨーロッパのニュースはどれほど偏っている？",
+   "summary": "英語・独語の64媒体の記事を自動で分析し、偏りの強さは媒体で大きく違うと示した。政党や選挙の話題は偏りの得点が特に高かった。"
+  },
+  {
+   "id": "arxiv:2612.16573",
+   "title": "HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering",
+   "abstract": "Multi-hop question answering (MHQA) requires a sequence of dependent retrieval and reasoning decisions. However, an intermediate execution may correctly answer its query using retrieved evidence yet still fail to advance the overall reasoning toward answering the original question. To address this execution gap, we propose HopAlign, a test-time execution optimization framework that aligns intermediate executions with question-derived structure in MHQA. Each execution comprises a reasoning intent, an executable query, retrieved evidence, and an intermediate answer. Based on the information resolved so far, HopAlign activates an unresolved structural requirement derived from the input question. At each hop, it ranks retrieval-grounded candidates with a history-aware reward model. It then combines the highest- and lowest-scoring executions as a contrastive pair with the active requirement to diagnose what the highest-scoring execution fails to establish. The resulting textual feedback guides revision before reasoning advances to the next hop. Experiments across three MHQA benchmarks and two LLM backbones demonstrate consistent gains in final-answer performance. Execution-level analyses further show higher joint query-evidence-answer validity and a lower execution-gap rate.",
+   "authors": [
+    "Wentao Deng",
+    "Zhenyun Deng",
+    "Shiyin Deng",
+    "Haoqiu Zeng"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16573",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "多段推論の途中の答えは本当に前進している？",
+   "summary": "途中の答えが正しくても質問の解決に貢献しない問題に対し、質問の構造に沿って途中の実行を修正する手法HopAlignを提案。3つのベンチマークで精度が向上した。"
+  },
+  {
+   "id": "arxiv:2612.16525",
+   "title": "M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration",
+   "abstract": "Multilingual instruction tuning teaches large language models (LLMs) to follow requests in different languages. Because expert curation is costly, existing methods synthesize instruction data by machine-translating examples or generating new ones with an LLM. However, synthesis poses two quality challenges. (1) Each instruction must make sense in the target language, and its answer must be correct and appropriate to the local context. (2) A dataset must cover a broad range of tasks and domains, yet generation can repeat the same task across languages. A single LLM can struggle to simultaneously inspect individual answers and tracking what the dataset still needs, while in a fixed data cleaning pipeline, findings from later stages cannot guide another edit or a new round of task generation. To address these challenges, we propose M-Claw, a four-agent framework that follows the workflow of language experts to synthesize high-quality multilingual instruction data from seed instructions. For sample-level quality, a Quality Controller flags defects, including localization errors, and an Optimizer revises the generated draft for reinspection. For dataset-level coverage, a Planner identifies missing tasks in each language and a Generalizer writes new examples. The four-roles collaborate with each other with feedback loops. In a blind evaluation by ten language experts, M-Claw's mean data quality score was up to 8.0% higher than those of representative human-curated and LLM-synthesized instruction datasets. The resulting dataset of 27,000 examples in nine languages achieves a domain comprehensiveness score of 89.79%, compared with 58.30% for direct generation. Furthermore, the model trained on M-Claw data achieves the best overall scores for multilingual instruction following, dialogue and cultural understanding.",
+   "authors": [
+    "Yilun Liu",
+    "Lingqi Miao",
+    "Shimin Tao",
+    "Li Zhang"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16525",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "多言語の学習データを複数AIで磨けるか？",
+   "summary": "4役割のAIが協力して多言語の指示データを作る枠組みM-Clawを提案。言語の専門家10人の盲検評価で、品質の平均点が最大8.0%高かった。"
+  },
+  {
+   "id": "arxiv:2612.16453",
+   "title": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
+   "abstract": "Descript is an authoring environment for building reusable palettes of image-based marks and composing them into anchored glyphs that represent multidimensional data. Authors extract and refine these marks from hand-crafted material, such as sketches, paintings, and illustrations, and reuse them as editable, data-bound components, entering and revisiting this workflow through four authoring paths: material-, palette-, data-, or design-first. We report a formative study with five designers combining a guided task and an open-ended activity, alongside a gallery of their creations. Participants appropriated these authoring paths to support their design strategies, adapting visual vocabularies to express personal interpretations of their data, while encountering challenges in material preparation, composition, and scaling to larger datasets. We discuss implications for supporting flexible authoring, reuse across tools and projects, and the provenance of reused visual material.",
+   "authors": [
+    "Theo Jaunet",
+    "Romain Vuillemot"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16453",
+   "account": "cs.HC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "手描きの絵をデータ表現の部品にできる？",
+   "summary": "スケッチや絵画から切り出した画像をデータに結びつけた部品として再利用できる作図環境Descriptを提案。デザイナー5人の予備調査で、自分なりの表現に使えた。"
+  },
+  {
+   "id": "arxiv:2612.16152",
+   "title": "Designing participatory AI for pregnancy information seeking across personal networks and social media",
+   "abstract": "Pregnancy involves ongoing, stage-specific information needs that existing models of health information seeking do not fully represent, and the information ecosystem pregnant people navigate continues to evolve as new sources such as generative AI emerge. To understand how pregnant people in the United States navigate this landscape, we interviewed 14 participants who were pregnant or had been pregnant within the previous six months. Participants valued offloading the cognitive effort of information seeking, receiving personalized information, and being directed to sources they could verify themselves. They drew on partners, family, and peers with relevant professional or lived expertise, used AI for immediate and tailored responses, and turned to TikTok as an accessible starting point for discovering experiences and topics. Building on these findings, we present two design scenarios: an AI-mediated system that coordinates a pregnant person's trusted social network and synthesizes contributions with attribution and explicit conflict, and a participatory evidence synthesis approach that situates social media health claims within a broader evidence landscape and escalates contested questions to institutional experts.",
+   "authors": [
+    "Nastaran Jadidi",
+    "Megan Genetti",
+    "Vineet Pandey"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16152",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "妊婦は情報をどこから集めている？",
+   "summary": "妊娠中・直後の14人への聞き取りで、パートナーや友人、生成AI、TikTokなどを使い分けていると分かった。これをもとに2つの設計案を示した。"
+  },
+  {
+   "id": "arxiv:2612.16150",
+   "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
+   "abstract": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three recurring human actions in delegated work: specifying a goal, monitoring progress, and evaluating output. We refer to this pattern as the Specify-Monitor-Evaluate (S-M-E) cycle. When users coordinate multiple concurrent agents, the cycle creates an intermittent rhythm of attention, with high involvement at the beginning and end of a task and lighter monitoring during autonomous execution. The interaction problem is therefore not only how to control an agent, but how to support repeated specification, monitoring, and evaluation without drawing users away from ongoing physical activity. We argue that optical see-through smart glasses are a promising platform for this problem because they combine persistent availability with situated presentation in the physical world. We identify three research challenges for heads-up agentic interaction: low-friction specification, glanceable but information-rich monitoring, and precise correction.",
+   "authors": [
+    "Shengdong Zhao",
+    "Hai-Ning Liang",
+    "Haiming Liu",
+    "Nuwan Janaka"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16150",
+   "account": "cs.HC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "スマートグラスはAIエージェント向きか？",
+   "summary": "AIに任せる作業では、指示・見守り・評価を繰り返す。この負担を歩きながらでも減らせるとして、スマートグラスの可能性と3つの研究課題を論じた。"
+  },
+  {
+   "id": "arxiv:2612.16598",
+   "title": "Cooperative optical probing of magnetic polymorphism in A-type layered antiferromagnets",
+   "abstract": "Layered antiferromagnets provide a unique platform for exploring magnetic polymorphism arising from the layer degree of freedom, where increasing layer number leads to a rapidly expanding landscape of layer-dependent magnetic configurations. Identifying these magnetic polymorphs is essential for understanding the microscopic origin of magnetic switching, symmetry breaking, and emergent functionalities in layered magnets. Here, we show that cooperative optical probing by combining the magneto-optical Kerr effect (MOKE) and second-harmonic generation (SHG) enables the detection of magnetic polymorphism in A-type layered antiferromagnets. Through effective-model analysis and first-principles calculations, we demonstrate that MOKE selectively probes the net magnetization, whereas SHG provides complementary information on layer-dependent magnetic configurations due to its sensitivity on symmetry. Applying this approach to few-layer CrSBr, we show that distinct magnetic polymorphs exhibit unique optical fingerprints and can be identified by combining of these two optical responses. Our work establishes an order-parameter-selective optical strategy for decoding layer-dependent magnetic states in van der Waals antiferromagnets.",
+   "authors": [
+    "Hang Zhou",
+    "Jie Hou",
+    "Zi-Hao Feng",
+    "Peng Li"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16598",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "2種類の光で層状磁石の並びを見分けられる？",
+   "summary": "磁気光学カー効果と第二高調波発生を組み合わせ、層状反強磁性体の磁気配置を判別できると示した。CrSBrの数層で、配置ごとに固有の光学的特徴が出た。"
+  },
+  {
+   "id": "arxiv:2612.16514",
+   "title": "Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices",
+   "abstract": "Neuromorphic devices with the ability to mimic synaptic plasticity and associative learning of the human brain offer promising opportunities for design and fabrication of artificial intelligence-based hardware system. In this work, Ag/VO$_2$/Si devices are investigated for resistive switching and neuromorphic applications where VO$_2$ thin-films were grown using sol-gel route. The device exhibits bipolar analog resistive switching under consecutive voltage sweeps with SET and RESET transitions occurring under negative and positive bias, respectively. The switching characteristics remain reproducible over 200 cycles while retention measurements demonstrate stable high- and low-resistance states for 3000 s. Analysis of the conduction mechanism indicates a transition from ohmic to trap-controlled space-charge-limited conduction in the high-resistance state whereas the low-resistance state exhibits space-charge-limited and near-ohmic conduction regimes. Furthermore, the device emulates most of the important synaptic functionalities e.g. long-term potentiation and depression and paired-pulse facilitation (PPF). The PPF response exhibits a gradual decrease with increasing interpulse interval and follows a single exponential relaxation behaviour with a characteristic time constant of 173.34 ms . The device is also able to demonstrates Pavlovian associative conditioning property where repeated pairing of electrical stimuli enhances the response of the previously neutral stimulus. These results highlight the potential of the sol-gel-grown VO$_2$ thin-film as the active layer in Ag/VO$_2$/Si device to mimic different properties signal conduction in neurons in human brain in a single device platform offering prospects for neuromorphic computing systems.",
+   "authors": [
+    "Koushik Mondal",
+    "Pawan Kumar Ojha",
+    "Dip Manna",
+    "Subhajit Karmakar"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16514",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "酸化バナジウムの素子は脳の学習を真似できる？",
+   "summary": "ゾルゲル法のVO2薄膜素子で、200回の繰り返しで再現する抵抗スイッチングを確認。シナプス応答や、パブロフ型の連合学習も再現した。"
+  },
+  {
+   "id": "arxiv:2612.16484",
+   "title": "Symmetry-driven Multipiezo Effect with Five Coexisting Responses in Janus Cr2XYO Altermagnets",
+   "abstract": "First-principles calculations show that Janus Cr2XYO (X/Y = S, Se, Te) monolayers, which are thermally, dynamically, and mechanically stable and retain the Neel antiferromagnetic order together with the nonrelativistic spin splitting, combine five responses, namely piezovalley, piezomagnetism, piezoelectricity, piezomagneto-optics, and piezo-Hall, all governed by a single uniaxial strain. The C4zT symmetry of the P4'm'm magnetic space group keeps the X and Y valleys degenerate, and the uniaxial strain removes this symmetry and produces a valley polarization of up to 272 meV in Cr2STeO. With hole doping, the same strain saturates the net magnetization at 0.02 uB per unit cell in Cr2SeTeO, the saturation efficiency being governed by the valence-band spin splitting (767 meV) rather than by the valley polarization alone. Janus formation breaks the out-of-plane mirror and spatial-inversion symmetries, yielding an intrinsic out-of-plane polarization with e31 = 90.26 pC/m and d31 = 0.81 pm/V in Cr2STeO. Most importantly, the diagonal mirror and C4zT forbid both the magneto-optical and anomalous Hall channels at zero strain; uniaxial strain lowers the magnetic group to Pm'm'2 and opens both channels, with polar Kerr rotations of 44.9-63.6 mdeg and anomalous Hall conductivities of 151-302 S cm-1. Because all five responses originate from the same symmetry breaking, they are programmable along a single strain path.",
+   "authors": [
+    "Kai Cheng",
+    "Liuzhen He",
+    "Sandong Guo",
+    "Yan Su"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16484",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "1つのひずみで5つの性質を操れる？",
+   "summary": "第一原理計算で、Janus型Cr2XYOに一方向のひずみを加えると5種類の応答をまとめて操れると示した。Cr2STeOではバレー分極が最大272meVに達した。"
+  },
+  {
+   "id": "arxiv:2612.16348",
+   "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
+   "abstract": "Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We propose a claim-specific audit that pairs each hypothesis with a measured object, metric, control, and failure mode. The assays measure exact-zero structural sparsity, degree heterogeneity, weighted reciprocity, spectral scale, intrinsic timescales, same-input visual alignment, and correlations between in-degree and timescale. We audit dense language models, visual Transformers, Transformer-equivalent Hopfield retrieval, independently trained static-memory Hopfield models, Brain Dragon Hatchling (BDH), and FORCE and topology-constrained recurrent networks, using biological references from C. elegans, mouse V1, MICrONS, and Allen Mouse resources. Dense weights fail basic anatomical tests. On shared visual stimuli, models show above-random representational alignment with mouse V1 and weak linear prediction of neural responses. Sparse recurrent baselines have sparser wiring, while their in-degree-timescale correlations remain weak or negative. BDH shows a learned positive correlation between effective in-degree and timescale across seeds and on held-out text, supported by permutation and random-initialization controls. Across language and vision, we analyze the retrieval matrix and retrieved content separately. HopfieldLM correlations vary across seeds, whereas ViTH consistently shows positive routing correlations and negative retrieved-content correlations. The audit makes biological plausibility claims testable at the level of individual measurements.",
+   "authors": [
+    "Yosuke Miyanishi",
+    "Toshihiro Ota",
+    "Keita Mitani"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16348",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "AIの『脳に似ている』は本当に確かめられる？",
+   "summary": "生物らしさの主張ごとに測る対象や対照を決める検査法を提案し、各種モデルに適用した。密な重みは解剖学的な検査に通らなかった。"
+  },
+  {
+   "id": "arxiv:2612.16610",
+   "title": "Debris Tracing, Evolution, and Target Flux Assessment for Multiple LEO Satellite Fragmentations Considering Secondary Separation",
+   "abstract": "In recent years, the surge in large low Earth orbit (LEO) commercial communication constellations has led to more frequent breakup events. Focusing on the sequential appearance of cataloged debris from the YAOGAN 50 02 satellite between late August and mid-September 2026, this study develops an integrated analytical framework covering debris attribution, debris cloud generation and evolution, and flux assessment. Specifically, the concepts of momentum weighted and kinetic energy weighted encounter intensities are introduced into the flux assessment. The primary objective is to address the attribution of successive breakup events for a single primary satellite across multiple epochs, while accounting for the secondary separation of debris. The attribution analysis identifies nine candidate separation events, three of which involve secondary separation; therefore, this effect must be explicitly considered during the debris attribution process.",
+   "authors": [
+    "Yuxuan Guo",
+    "Yikang Yang",
+    "Yu Jiang",
+    "Xiaotao Guo"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16610",
+   "account": "astro-ph.EP",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "衛星の破片は何度の分裂から来た？",
+   "summary": "衛星YAOGAN 50 02の破片を対象に、分裂事象の特定と破片の広がり、衝突の危険度を評価する枠組みを作った。9つの候補のうち3つは二次分離を含んだ。"
+  },
+  {
+   "id": "arxiv:2612.16517",
+   "title": "Modeling scattered and thermal emission light curves of exoplanets with Saturn-like rings: Implications for direct-imaging detection",
+   "abstract": "Despite the ubiquity of planetary rings in the Solar System, robust detections of exoplanetary rings (exorings) remain elusive. Direct-imaging facilities, such as the recently launched Nancy Grace Roman Space Telescope (Roman), the Habitable Worlds Observatory (HWO), and future mid-infrared space missions like the Large Interferometer For Exoplanets (LIFE), offer an opportunity to discover and characterize exorings across optical to thermal infrared wavelengths. We develop a semi-analytical framework that models, within a common geometry, both the scattered light and thermal emission light curves of exoplanets with Saturn-like rings. The scattered light model treats the ring particles as Lambert spheres and includes their mutual shadowing, while the infrared thermal emission model accounts for radiative heating from both the host star and the planet. We find that the ring contribution to the total flux is larger in thermal emission than in scattered light for mature, temperate giant planets with rocky ring particles in most cases. Using the modeled light curves, we evaluate two diagnostics to infer the presence of exorings: the asymmetry between the two quadrature phases, and a $χ^2$ test against the best-fit ringless model with ten observational epochs. For broadly distributed spin axes, the detection probabilities depend only weakly on orbital inclination, except for full-orbit sampling in scattered light, for which they increase toward edge-on orbits. When spin--orbit alignment is favored, they decrease toward edge-on orbits because of the smaller projected ring area, except for full-orbit sampling in scattered light, for which the decrease is compensated by the stronger scattering by the ring particles at the small phase angles reached only in inclined orbits. These models aid in interpreting direct-imaging observations and assessing the detectability of exorings.",
+   "authors": [
+    "Toshi Suganuma",
+    "Yuka Fuji",
+    "Taichi Uyama"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16517",
+   "account": "astro-ph.EP",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "系外惑星の環は光の変化から見つかる？",
+   "summary": "環をもつ系外惑星の散乱光と熱放射の光度曲線を計算するモデルを作った。成熟した温暖な巨大惑星では、環の寄与は多くの場合、熱放射のほうが大きかった。"
+  },
+  {
+   "id": "arxiv:2612.16500",
+   "title": "Origin of Venus' Clouds Investigated with a Cloud Microphysics Model",
+   "abstract": "The cloud formation process is key to understanding various atmospheric processes on Venus, including radiative transfer, atmospheric dynamics, and chemistry. However, the evolution of these clouds---from nm-scale nuclei to the massive cloud deck composed of $μ$m-sized particles---remains poorly understood. Here, we construct a one-dimensional cloud microphysics model to simulate nucleation processes by incorporating three primary nuclei sources: S$_8$ vapor, sulfuric acid vapor, and meteoric smoke particles. Unlike existing models that typically rely on predefined nucleation rates, our framework calculates these rates using homogeneous nucleation theory. The simulation results show that sufficient nuclei form through homogeneous nucleation to reproduce the observed cloud structure. We found that $\\sim$90% of the simulated clouds can be traced back to the homogeneous nucleation of sulfur allotrope particles and the subsequent heterogeneous nucleation that produces sulfuric acid aqueous solution droplets with sulfur core. The lower haze particles contribute to the remaining $\\sim$10% of cloud formation, and the homogeneous nucleation of sulfuric acid makes a minimal contribution. Without the sulfur allotrope, the total cloud opacity decreases by $\\sim$40%, and the simulated cloud structure greatly deviates from the observations, suggesting its primary importance in cloud formation. Furthermore, our results suggest that sulfur allotrope particles can form in the cloud layer, which may provide an explanation for the crystalline particles observed by the Pioneer Venus Large Probe. To better understand cloud formation, we strongly recommend measurements of physical properties of S$_8$, such as its saturation vapor pressure and the contact angle of liquid sulfuric acid on solid S$_8$.",
+   "authors": [
+    "Hiroki Karyu",
+    "Takeshi Kuroda",
+    "Anni Määttänen",
+    "Arnaud Mahieux"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16500",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.16500v1/Fig_1.png",
+   "q": "金星の雲は何を核にしてできる？",
+   "summary": "核形成を計算する雲の1次元モデルで、雲の約90%は硫黄の粒子が核になると示した。硫黄がないと雲の不透明度は約40%下がり、観測とも合わなくなる。"
+  },
+  {
+   "id": "openalex:W7249507718",
+   "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
+   "abstract": "Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive learning framework for cancer drug response prediction that integrates drug molecular structures with multi-omics profiles of cancer cell lines. GCB-MCDRP incorporates gene expression, somatic mutation, DNA methylation, and pathway activity information to characterize heterogeneous cellular states. Drug molecules are represented as molecular graphs, and Chebyshev graph convolution is employed to learn topology-aware drug representations. Graph contrastive learning is further introduced to improve the consistency and robustness of drug representations under graph perturbations. The resulting drug and multi-omics cell-line representations are integrated through a bilinear interaction module to model drug–cell associations for IC 50 prediction. Experiments on benchmark datasets show that GCB-MCDRP consistently outperforms representative deep learning and graph-based models across multiple evaluation metrics. Case studies and interpretability analyses further identify molecular features and pathways associated with the predicted drug response patterns.",
+   "authors": [
+    "BingWei Zhou",
+    "Hao Zhang",
+    "Xingmingyue Chen",
+    "Xiting Cai"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1371/journal.pcbi.1015009",
+   "account": "jaist",
+   "q": "分子とオミクスでがん薬の効きを予測できる？",
+   "summary": "薬の分子構造と細胞の複数のオミクス情報を組み合わせ、薬の効き(IC50)を予測するGCB-MCDRPを提案。既存の手法を複数の指標で上回った。"
+  },
+  {
+   "id": "openalex:W7249809082",
+   "title": "Preferential Adsorption of Trisodium Citrate at Step Edges of NaCl(001) under Various Humidities Observed by Frequency Modulation Atomic Force Microscopy",
+   "abstract": "Under ambient conditions, sodium chloride (NaCl) surfaces are covered with a thin adsorbed water layer whose thickness depends on relative humidity (RH). In such thin water layers, step evolution can occur on a longer timescale than in bulk solution, enabling nanoscale observation of adsorption processes on highly soluble crystal surfaces. Frequency modulation atomic force microscopy (FM-AFM) was used to investigate adsorption behavior of trisodium citrate (TSC) on NaCl(001) surfaces under varying RHs, providing nanoscale insight into the additive-induced crystal habit modification of NaCl. At a low RH (∼17%), TSC formed initial clusters along step edges, interpreted as TSC-rich clusters under low hydration conditions. Molecular dynamics (MD) simulations suggest that citrate clustering is mediated by Na+ bridges. As RH increased, the clusters transformed into laterally extended water-containing islands that expanded toward lower terraces until complete surface coverage was achieved. The observed lateral expansion is consistent with enhanced mobility and redistribution of TSC-derived species under more hydrated conditions. During RH cycling, the islands did not revert to the initial morphology, indicating persistent hydration-induced reorganization over the experimental timescale. Persistent adsorption at step edges suggests that these sites stabilize both TSC clusters and extensive water-containing islands.",
+   "authors": [
+    "Voni Fulitasari",
+    "Ryoto Tanigawa",
+    "Yuki Araki",
+    "Hiroki Nada"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1021/acs.cgd.6c00715",
+   "account": "jaist",
+   "q": "塩の表面でクエン酸はどこに付く？",
+   "summary": "原子間力顕微鏡で、NaCl表面のクエン酸三ナトリウムが段差の縁にまず集まるのを観察した。湿度が上がると、水を含む島状に広がった。"
+  },
+  {
+   "id": "arxiv:2612.15690",
+   "title": "Approximating Minimum Spanning Trees of Unit Grid Segments",
+   "abstract": "We study a natural generalization of the classical Euclidean minimum spanning tree problem on points to line segments, known in the literature as the minimum spanning tree with neighborhoods. We consider pairwise-disjoint, axis-parallel unit segments with integer endpoints. We choose one point per segment and minimize the weight of the Euclidean minimum spanning tree on the chosen points. The continuous version allows any point on each segment. The discrete version allows only endpoints of the line segments to be chosen. Deciding whether the minimum is $n-1$ is NP-complete for both versions. The discrete problem admits no fully polynomial-time approximation scheme unless $\\mathrm{P}=\\mathrm{NP}$. We give deterministic efficient polynomial-time approximation schemes for minimizing this weight over endpoint selections. For the continuous version, where choices are not restricted to segment endpoints, our endpoint solution increases the optimal Euclidean MST weight by at most a factor of $\\sqrt2$, yielding a $(\\sqrt2+\\varepsilon)$-approximation. Under the $L_1$ metric, the optimal costs of the two versions are equal.",
+   "authors": [
+    "Arijit Bishnu",
+    "Jatin Kumar Dey",
+    "Rahul Gangopadhyay",
+    "Subhas C. Nandy"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15690",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "線分から点を選ぶ最小全域木は近似できる？",
+   "summary": "単位線分から1点ずつ選ぶ最小全域木で、端点を選ぶ版に効率的な近似スキームを示した。連続版でも(√2+ε)近似が得られる。"
+  },
+  {
+   "id": "arxiv:2612.15227",
+   "title": "Optimal Tournament Dilation and Sparse Oriented Spanners",
+   "abstract": "Designing sparse networks with one-way links requires choosing directions that allow short round trips between every pair of vertices. Oriented spanners capture this problem in metric spaces, with edge weights given by the metric and at most one directed edge between any two points. Their oriented dilation is the maximum, over all pairs, of the ratio between the minimum weight of a directed closed walk through the pair and the minimum weight of a triangle containing it. We give a deterministic polynomial-time construction of a tournament with oriented dilation at most $3/2$ for every finite metric space. This improves the previous upper bound of $5/3$ and matches the known lower bound, which already holds for a four-point metric space of constant doubling dimension. Thus, our construction achieves the optimal dilation guarantee for general metric spaces. Our tournament construction also yields sparse oriented spanners in general metric spaces and in metrics of bounded doubling dimension.",
+   "authors": [
+    "Arnold Filtser",
+    "Alon Spector"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15227",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "一方通行の網で往復を短くできる？",
+   "summary": "任意の距離空間で、往復の遠回りが3/2倍以下になる向き付けを多項式時間で作れると示した。従来の5/3から改善し、既知の下限と一致して最適になる。"
+  },
+  {
+   "id": "arxiv:2612.15139",
+   "title": "Superlinear Strong Epsilon-Nets for Three-Dimensional Euclidean Balls and Axis-Parallel Ellipses",
+   "abstract": "For a finite point set, a strong epsilon-net is a subset that meets every range containing at least an epsilon fraction of the points. Let F(epsilon) denote the worst-case minimum size of such a net for bounded open Euclidean balls in three dimensions. We prove that the lower limit of epsilon times F(epsilon) divided by ln(ln(1/epsilon)) is at least one as epsilon tends to zero. This improves the linear lower bound recorded in the Handbook of Discrete and Computational Geometry. Whether the net size can grow on the order of (1/epsilon) log(1/epsilon) in the worst case remains open. The construction uses planar points indexed by digit strings. On this sample, an axis-parallel ellipse can select a prescribed digit prefix and an interval of vertical ranks. A single lift to a saddle surface realizes all these ellipse traces by bounded open balls. A probabilistic choice of digits gives the lower bound, and a choice of sample size extends it to every sufficiently small real epsilon. The same leading constant holds for planar axis-parallel ellipses and rectangles. For the dual problem, a separate construction gives matching upper and lower bounds of order (1/epsilon) log(1/epsilon). We also give bounds for heavy boundary traces of empty balls, rich facets of convex 4-polytopes, and ellipses of bounded aspect ratio, together with exact finite hitting numbers. On some ten-point sets, seven points are necessary to hit every ball containing at least three of the points. Lean 4 proofs accompany the primal and dual lower bounds, the four-dimensional facet bound, and the finite hitting-number certificates.",
+   "authors": [
+    "Xu Cao",
+    "Wenxuan Xiao",
+    "Wenrui Zhao"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15139",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "球を捉える最小の点集合はどれだけ増える？",
+   "summary": "3次元の球に対する強εネットの大きさに、従来の線形を超える下限を示した。楕円や長方形でも同じ係数が成り立つ。"
+  },
+  {
+   "id": "arxiv:2612.15354",
+   "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+   "abstract": "Features obtained from electroencephalography (EEG) need to be reliable within participants and to discriminate between participants to qualify as clinically relevant predictors of neurodevelopmental outcomes. Little is currently known about how reliability differs between commonly used experimental paradigms, such as visual evoked potentials, auditory oddball tasks, or face perception tasks. Moreover, it is unknown whether amplitude-related features obtained from classical event-related potentials (ERPs) are outperformed in terms of reliability by features derived from resting-state recordings, including power spectra, microstate analyses, or canonical time-series characteristics (catch22). To close these research gaps, we analyzed EEG data sets of over one thousand participants from the Healthy Brain and Child Development (HBCD) cohort, with a focus on the first year of life. Specifically, we scrutinized split-half reliability, long-term stability, and discriminability of the different electrophysiological markers. Our results suggest that simple power-spectral features derived from a resting-state experiment outperformed classical ERPs and microstate features in terms of reliability, long-term stability, and discriminability, followed by catch22-derived features. However, long-term stability was low across features, indicating that stable electrophysiological traits have not yet formed in early life or are not identifiable in such short experimental sessions. Lastly, features closely related to data quality were among the most reliable features. Our work advocates for a reliability-based feature selection approach, offering a decision framework for selecting EEG measures to predict later typical and clinical outcomes.",
+   "authors": [
+    "Roman Kessler",
+    "Michael A Skeide"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15354",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null,
+   "q": "赤ちゃんのEEG指標はどれが安定している？",
+   "summary": "HBCDコホートの千人超のEEGを調べ、安静時のパワースペクトルが最も信頼できた。ただ、どの指標も長期の安定性は低かった。"
+  },
+  {
+   "id": "arxiv:2612.15847",
+   "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+   "abstract": "The optimal growth model with quasi-geometric discounting, as a dynamic game, has resisted reliable computation for a quarter century. We solve it with two ingredients, the best-response gradient and the spectral bias of neural networks. The equilibrium condition, a generalized Euler equation, contains the future self's marginal propensity to invest, the term that reflects the game between the selves. In minimizing the residual of this equation, the best-response gradient takes this term as given, as the current self does. It recovers the closed-form solution where one exists. Ordinary and Chebyshev polynomials and splines oscillate, while neural networks do not, due to their spectral bias. We show the same results hold in another dynamic game, the great fish war.",
+   "authors": [
+    "Mahdi Ebrahimi Kahou",
+    "Lilia Maliar"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15847",
+   "account": "econ.GN",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "未来の自分を微分しない学習で均衡は解ける？",
+   "summary": "準幾何割引の成長モデルを、最良応答勾配とニューラルネットで解く方法を示した。閉形式解がある場合はそれを再現し、漁業ゲームでも同様に成り立った。"
+  },
+  {
+   "id": "arxiv:2612.15824",
+   "title": "Scheduling long-haul battery-electric trucks: conditions for efficient operation",
+   "abstract": "Charging requirements can extend route durations and affect the operational viability of battery-electric trucks in long-haul freight transport. This paper investigates the conditions under which battery-electric trucks can complete multi-day long-distance routes with durations close to those of diesel trucks. We jointly optimize charging, mandatory breaks, and daily rests along prescribed routes. The problem is formulated as a resource-constrained shortest path problem and solved using an exact labeling algorithm that jointly models battery dynamics and driver regulations. We develop a set of benchmark instances representing different route structures, informed by interviews with freight operators. We evaluate our approach on these instances under scenarios with different vehicle characteristics and charging conditions. At the base settings, representing current vehicle technology and planned charging infrastructure, the mean increase in route duration relative to diesel is 1.46%. When charging during daily rests is not possible, this penalty increases to 5.56%. Partial charging provides modest but consistent time savings over full charging. A driver-inspired heuristic produces feasible schedules for all instances, but route durations are on average 4.66% longer than those computed by the labeling algorithm. Sensitivity analyses show that higher energy consumption, lower charging power, and wider station spacing can substantially increase time penalties. The results demonstrate that long-distance electric trucking can approach diesel route durations, but maintaining this performance requires careful planning and alignment between vehicle capabilities, charging opportunities, and driver schedules.",
+   "authors": [
+    "Steffen J. S. Bakker",
+    "Mostafa Mohammadi",
+    "Magnus Stålhane",
+    "Johan Stafseng"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15824",
+   "account": "econ.GN",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null,
+   "q": "電動トラックは長距離でもディーゼル並みに走れる？",
+   "summary": "充電・休憩・休息を同時に最適化して調べた。基本設定でのディーゼルとの所要時間の差は平均1.46%で、日中の休息に充電できないと5.56%に増えた。"
+  },
+  {
+   "id": "arxiv:2612.15702",
+   "title": "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance",
+   "abstract": "We discuss three obstacles that forbid deriving economically justified forecasts of portfolio variance and risks and thus bar optimal portfolio selection. 1. We show that Markowitz's variance describes the portfolios traded at the exchange only in the approximation of constant volumes of consecutive trades. We derive the market-based variance that accounts for random volumes of consecutive trades. 2. We show that the measure of risks that actual future returns and variances may deviate from their current forecasts depends on the predictions of up to 4th statistical moments of values and volumes of successive trades with portfolio securities. 3. We explain that the assessments of these market risks depend on corresponding forecasts of up to the 4th statistical moments of macroeconomic variables, which are almost absent. That essentially limits the econometric basis and theoretical economic rationale of the predictions of portfolio variance and market risks. Without econometrically and economically justified forecasts of market risks, optimal portfolio selection becomes more of an investment artwork of empirical anticipations and AI methods.",
+   "authors": [
+    "Victor Olkhov"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15702",
+   "account": "econ.GN",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "image": null,
+   "q": "ポートフォリオの分散予測はなぜ当てにならない？",
+   "summary": "マーコウィッツの分散は売買量が一定という近似でしか成り立たないと指摘し、売買量の変動を含む分散を導いた。リスク予測には4次モーメントまでの予測が要るが、ほぼ無いと論じた。"
+  },
+  {
+   "id": "openalex:W7248841744",
+   "title": "Gaussian-KAN LDLC Decoding with Reliability-Guided Chase Post-Processing",
+   "abstract": "Low-Density Lattice Codes (LDLCs) can approach the capacity of unconstrained AWGN channels with belief-propagation (BP) decoding on a sparse lattice matrix. Practical LDLC decoding still has two main problems. First, the number of Gaussian-mixture components grows exponentially during variable-node updates. This growth leads to high computational and memory costs. Second, the final decision usually maps the Gaussian beliefs to integers by using only their estimated means. This operation drops the uncertainty contained in the final variances and can leave unreliable integer decisions uncorrected. We propose a two-stage LDLC decoding framework to address these problems. The first stage is GKAN-LDLC. It uses a compact Gaussian-KAN module to approximate the nonlinear variable-node update from information-domain features. The model predicts the outgoing Gaussian parameters without explicitly listing all Gaussian-mixture combinations during decoding. The second stage is a reliability-guided K/C Chase post-processor. It maps the final Gaussian means and variances to the integer domain and ranks the integer coordinates by reliability. It then tests sparse ±1 changes among the K least reliable coordinates, with at most C changes in each candidate. The decoder selects the valid lattice point closest to the received vector. Simulation results show that GKAN-LDLC closely follows the SER performance of three/two Gaussian LDLC decoding while reducing the variable-node cost for the important case of d=7. the K/C Chase post-processor provides VNR gains of approximately 0.71, 0.52, 0.25, 0.05, and 0.08 dB for (8,3), (100,3), (100,5), (1000,7), and (10000,7), respectively, at an SER of 10−3.",
+   "authors": [
+    "Yuanting Mu",
+    "Brian M. Kurkoski"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.3390/e28121354",
+   "account": "jaist",
+   "q": "格子符号の復号をAIで軽くできる？",
+   "summary": "格子符号の復号で、ガウス混合の増加をKANという小さなモデルで近似する方法と、信頼度の低い箇所を直す後処理を提案。誤り率は従来の復号に近いまま、計算量を減らした。"
+  },
+  {
+   "id": "arxiv:2612.13658",
+   "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+   "abstract": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
+   "authors": [
+    "Stephen Kiilu",
+    "Kimberly L. Ray",
+    "Austin J. Leigh",
+    "Franco Pestilli"
+   ],
+   "date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.13658",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null,
+   "q": "白質路の論文を言語モデルで自動整理できる？",
+   "summary": "白質路の用語を統一した語彙を用意し、言語モデルで論文から情報を抜き出す枠組みを作った。5つのうち4つのモデルで、抽出のF1が最大18%向上した。"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+[
+ {"handle": "jaist", "name": "JAIST新着", "mark": "J", "color": "#e0a526", "source": "openalex", "query": "I177738480", "bio": "JAISTの先生・学生が関わった新しい論文。隣の研究室は何をしている？"},
+ {"handle": "math.CO", "name": "組合せ論", "mark": "組", "color": "#ff7a90", "source": "arxiv", "query": "math.CO", "bio": "数え上げ、グラフ、パズルの数学。"},
+ {"handle": "cs.CG", "name": "計算幾何", "mark": "幾", "color": "#5cc8ff", "source": "arxiv", "query": "cs.CG", "bio": "図形と計算。展開図、折り紙、配置の問題。"},
+ {"handle": "cs.DS", "name": "アルゴリズム", "mark": "算", "color": "#7ee08a", "source": "arxiv", "query": "cs.DS", "bio": "速く解く方法と、速く解けない証拠。"},
+ {"handle": "cs.LG", "name": "機械学習", "mark": "学", "color": "#b28cff", "source": "arxiv", "query": "cs.LG", "bio": "データから学ぶ仕組み。"},
+ {"handle": "cs.CL", "name": "言語処理", "mark": "言", "color": "#ffb35c", "source": "arxiv", "query": "cs.CL", "bio": "ことばを扱うAI。"},
+ {"handle": "cs.HC", "name": "人とコンピュータ", "mark": "人", "color": "#ff9de2", "source": "arxiv", "query": "cs.HC", "bio": "使いやすさ、道具、人の行動。"},
+ {"handle": "cond-mat.mtrl-sci", "name": "材料科学", "mark": "材", "color": "#9fd0c4", "source": "arxiv", "query": "cond-mat.mtrl-sci", "bio": "新しい物質と、その性質。"},
+ {"handle": "q-bio.NC", "name": "脳と神経", "mark": "脳", "color": "#ff8a5c", "source": "arxiv", "query": "q-bio.NC", "bio": "脳はどう計算しているか。"},
+ {"handle": "astro-ph.EP", "name": "惑星科学", "mark": "星", "color": "#8fb4ff", "source": "arxiv", "query": "astro-ph.EP", "bio": "太陽系の外と内の惑星。"},
+ {"handle": "econ.GN", "name": "経済学", "mark": "経", "color": "#d7d36b", "source": "arxiv", "query": "econ.GN", "bio": "お金と人の選択。"}
+]
