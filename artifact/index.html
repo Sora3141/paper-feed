@@ -5,11 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PAPER FEED</title>
 <meta name="claude:search" content="論文をSNSのタイムラインのように読むページ。分野がアカウントになって、毎朝新しい論文を一行の問いと短い要約で投稿する。ストーリー、フォロー、いいね、あとで読むがあり、SNS風の見た目で、ライトとダークを選べる。自分の分野の外の論文にも気軽に触れられる。">
-<script>try{var p=JSON.parse(localStorage.getItem('paper-feed.prefs')||'null');if(p&&p.mode==='dark')document.documentElement.dataset.mode='dark'}catch(e){}</script>
-  <link rel="stylesheet" href="./assets/app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<script>try{var p=JSON.parse(localStorage.getItem('paper-feed.prefs')||'null');if(p&&(p.mode==='dark'||(p.mode==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)))document.documentElement.dataset.mode='dark'}catch(e){}</script>
+  <link rel="stylesheet" href="./assets/app.css?v=d58f9e1f">
 </head>
 <body>
 <div id="root"><main class="app"><p class="hint">読み込み中…</p></main></div>
-<script defer src="./assets/app.js"></script>
+<script defer src="./assets/app.js?v=9beb5fe7"></script>
 </body>
 </html>

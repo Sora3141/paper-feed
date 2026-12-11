@@ -10,15 +10,20 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 成果物の制約: 外のサイトへの fetch と外の画像は使えない。スクリプトは cdnjs・unpkg・jsdelivr などからだけ。自分のファイルは相対パスで読める。Service Worker・Web Share・window.open は使えない
 - 取り込み: `feed/ingest.py collect` → Claude が `feed/SUMMARIZE.md` の手順で採点・要約 → `feed/ingest.py build` → publish_files（patch）。手順は `feed/DAILY.md`
 - 毎朝 7 時の予定の仕事 `paper-feed-daily`（`~/.claude/scheduled-tasks/paper-feed-daily/SKILL.md`）が上をやる
-- 成果物の今の版: 1796967243-639a（2026-12-11、React 版にした）
+- 成果物の今の版: 1796974530-a1a8（2026-12-11、見た目と使い勝手を見直した）
 - 論文は幅広く: arXiv 11 大分類 ×2、OpenAlex 16 分野 ×3、JAIST 5、Europe PMC 6（いま 503 で止まっている）、J-STAGE。旧「自分の研究の近く」の 4 アカウントは group `past`（新しくは取らない）
 - 古い GitHub Pages 版（`index.html`・`main.js`・`data/` と GitHub Actions、https://sora3141.github.io/paper-feed/ ）は別物で、まだ毎朝動いている。止めるかはオーナー次第
 
 ## オーナーの決めたこと
 - タイムラインは要約済みで面白さ 2 点以上だけ。並びは点の高い順に、同じ分野が続かないよう混ぜ、JAIST は 6 件に 1 件ほど
 - 「別の世界」タブ = フォローしていない分野だけ
-- 表示はライト（既定）とダークを「自分」の設定で選べる（`html[data-mode]`、prefs.mode）
-- 見た目は SNS の定番の作り（下のタブ、ストーリー、二回押しでいいね、プロフィール）。特定の SNS のロゴ・色は真似ない
+- 表示はライト（既定）・ダーク・端末に合わせるを「自分」の設定で選べる（`html[data-mode]`、prefs.mode は light / dark / auto）
+- 見た目は SNS の定番の作り。2026-12-11 オーナー「有名SNSパクってもいい」→ 投稿は Threads（名前の行の下に全幅の本文）、ストーリーは Instagram、タブは X に寄せた。ロゴやブランド名はまねない
 
 ## 済んだこと
 - 2026-12-11 フロントを React に作り直した（オーナー「フロントにフレームワークのreactを使用して」）。機能・見た目・db/user/sample の使い方・localStorage のキーは前と同じ。手元でスマホ幅の表示と操作（二回押しいいね、ストーリー、プロフィール、フォロー、さがす、保存、ダーク）を確かめた。claude.ai 上の成果物での確認（db・user・sample がつながるか）はまだオーナーに見てもらっていない
+- 2026-12-11 フォントと見た目・使い勝手を見直した。英数字は Inter（Google Fonts）、日本語はヒラギノ（無ければ Noto Sans JP）、見出しは詰め組み。投稿に論文カードと「AI要約」の印、保存タブに「保存／いいね」、初回の分野選び（prefs.onboarded）、下まで来たら前の日を自動で読む、タブごとの位置の記憶、ストーリーの左右タップ・払う操作、プロフィール中も下のタブを出す。下のタブはアイコンだけ。`app.js` と `app.css` は読み込む URL に中身のハッシュ（?v=）を付けて、古いキャッシュを読まないようにした
+
+## 気づいたこと（未対応）
+- `fold`（折る・並べる）のアカウントに、折り紙と関係ない論文（例: 動画の試着の AI）が入っている。取り込みの検索語が広すぎるらしい（`feed/accounts.json`・`feed/ingest.py`）
+

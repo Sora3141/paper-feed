@@ -1,6 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+
+const h8 = (t) => createHash('sha256').update(t).digest('hex').slice(0, 8);
 
 // ビルド結果は ../artifact に出す（data/ と img/ は消さない）。
 // 成果物の枠は出どころの無い sandbox なので、module ではなく普通の script（iife）で読む。
@@ -14,11 +17,15 @@ export default defineConfig({
       generateBundle() { this.emitFile({ type: 'asset', fileName: 'assets/app.css', source: readFileSync('src/style.css', 'utf8') }); },
       transformIndexHtml: {
         order: 'post',
-        handler: (html) => html
-          .replace(/<script type="module" crossorigin src="([^"]+)"><\/script>\s*/, '')
-          .replace('</body>', '<script defer src="./assets/app.js"></script>\n</body>')
-          .replace(/ crossorigin/g, '')
-          .replace('</head>', '<link rel="stylesheet" href="./assets/app.css">\n</head>'),
+        // ファイル名は固定のまま、中身のハッシュを ?v= に付けて古いキャッシュを読まないようにする
+        handler: (html, ctx) => {
+          const js = ctx.bundle && ctx.bundle['assets/app.js'];
+          const v = h8(js ? js.code : String(Date.now())), c = h8(readFileSync('src/style.css', 'utf8'));
+          return html
+            .replace(/<script type="module" crossorigin src="([^"]+)"><\/script>\s*/, '')
+            .replace('</body>', `<script defer src="./assets/app.js?v=${v}"></script>\n</body>`)
+            .replace('</head>', `<link rel="stylesheet" href="./assets/app.css?v=${c}">\n</head>`);
+        },
       },
     },
   ],
