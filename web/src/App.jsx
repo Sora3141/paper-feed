@@ -575,7 +575,7 @@ export default function App() {
     <Ctx.Provider value={api}>
       <main className="app">
         <header className={'top' + (hideTop ? ' hide' : '')}>
-          <div className="row"><h1 className="logo">PAPER FEED<i>.</i></h1></div>
+          <div className="row"><h1 className="logo">PAPER FEED</h1></div>
           {view === 'home' && (
             <div className="seg" role="tablist">
               {[['all', 'おすすめ'], ['following', 'フォロー中'], ['world', '別の世界']].map(([k, t]) => (

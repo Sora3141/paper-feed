@@ -1,11 +1,11 @@
 /* VOICE: 通学中に親指で流す、軽いけれど中身は本物の論文
    IDEA: 分野がアカウントになったSNSのタイムライン（Threads の投稿、Instagram のストーリー、X のタブ）
    PICTURE: ストーリーの丸い列と、問い＋要約＋論文カードの投稿
-   COLOUR and TYPE: 白の地（ダークでは夜の濃紺）、分野ごとの色、しるしは黄。英数字は Inter、日本語はヒラギノ（無ければ Noto Sans JP）。見出しは詰め組み（palt）
+   COLOUR and TYPE: 白の地（ダークでは緑がかった黒）、分野ごとの色、しるしはロゴ 01 の青緑（濃 #0e4d52・中 #249b95・明 #30d4bc、文字 #0e3b3e）。英数字は Inter、日本語はヒラギノ（無ければ Noto Sans JP）。見出しは詰め組み（palt）
    LAYOUT: 600pxの一列、下にアイコンだけのタブ、上におすすめ／フォロー中／別の世界 */
 /* 表示はライト（既定）・ダーク・端末に合わせる。html の data-mode に light か dark を入れる */
-:root{color-scheme:light;--bg:#fff;--bg2:#f2f3f5;--fg:#0f1419;--sub:#2b3037;--muted:#6b727c;--accent:#f2b705;--ink:#8f6400;--like:#e0245e;--link:#1a6ed8;--line:rgba(0,0,0,.09);--glass:rgba(255,255,255,.9);--hover:rgba(0,0,0,.05);--pillb:rgba(0,0,0,.16);--pillbg:rgba(0,0,0,.03);--cover:linear-gradient(120deg,#e9edf3,#f7efd9 60%,#f3dfae);--skel:#eceef1;--dock:52px;--top:84px}
-html[data-mode=dark]{color-scheme:dark;--bg:#0f1115;--bg2:#1a1d24;--fg:#eceef3;--sub:#d3d6dd;--muted:#8d939e;--accent:#ffd35c;--ink:#ffd35c;--like:#ff6b81;--link:#7cc4ff;--line:rgba(255,255,255,.09);--glass:rgba(15,17,21,.9);--hover:rgba(255,255,255,.07);--pillb:rgba(255,255,255,.2);--pillbg:rgba(255,255,255,.05);--cover:linear-gradient(120deg,#2a2f3a,#3a3220 60%,#4a3b1a);--skel:#1c1f26}
+:root{color-scheme:light;--bg:#fff;--bg2:#eff4f4;--fg:#0f1a1c;--sub:#28353a;--muted:#66747a;--accent:#249b95;--ink:#0e6b68;--brand:#0e3b3e;--b1:#0e4d52;--b2:#249b95;--b3:#30d4bc;--like:#e0245e;--link:#1a6ed8;--line:rgba(0,0,0,.09);--glass:rgba(255,255,255,.9);--hover:rgba(0,0,0,.05);--pillb:rgba(0,0,0,.16);--pillbg:rgba(0,0,0,.03);--cover:linear-gradient(120deg,#e3f3f1,#bfe9e1 60%,#8fdccd);--skel:#e8eeee;--dock:52px;--top:84px}
+html[data-mode=dark]{color-scheme:dark;--bg:#0b1213;--bg2:#15201f;--fg:#e8f0ef;--sub:#ccd8d7;--muted:#8a9a9b;--accent:#30d4bc;--ink:#30d4bc;--brand:#e8f0ef;--like:#ff6b81;--link:#7cc4ff;--line:rgba(255,255,255,.09);--glass:rgba(11,18,19,.9);--hover:rgba(255,255,255,.07);--pillb:rgba(255,255,255,.2);--pillbg:rgba(255,255,255,.05);--cover:linear-gradient(120deg,#10282a,#0e4d52 60%,#1a7a73);--skel:#17231f}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg)}
 body{margin:0;color:var(--fg);font:16px/1.6 "Inter","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -22,7 +22,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .top{position:sticky;top:0;z-index:10;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top);transition:transform .25s}
 .top.hide{transform:translateY(-100%)}
 .row{display:flex;align-items:center;justify-content:center;height:40px;padding:0 16px}
-.logo{margin:0;font-size:18px;font-weight:800;letter-spacing:-.02em}
+.logo{margin:0;font-size:18px;font-weight:800;letter-spacing:-.01em;color:var(--brand)}
 .logo i{font-style:normal;color:var(--accent)}
 .seg{display:flex}
 .seg button{flex:1;height:44px;border:0;background:none;color:var(--muted);font-size:15px;font-weight:500;cursor:pointer;position:relative}
@@ -35,7 +35,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .stories::-webkit-scrollbar{display:none}
 .chip{flex:none;width:74px;border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
 .ring{padding:1.5px;margin:1.5px;border-radius:50%;background:var(--pillb)}
-.chip.new .ring{padding:3px;margin:0;background:linear-gradient(45deg,#f9c80e,#f86624 45%,#ea3546 72%,#a03fd1)}
+.chip.new .ring{padding:3px;margin:0;background:linear-gradient(45deg,var(--b3),var(--b2) 50%,var(--b1))}
 .ring .av{border:3px solid var(--bg)}
 .chip>span:last-child{font-size:12px;color:var(--fg);max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chip:not(.new)>span:last-child{color:var(--muted)}
@@ -109,7 +109,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .tabs2{display:flex;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
 .me{padding:0 16px 8px;border-bottom:1px solid var(--line)}
 .cover{height:110px;margin:0 -16px;background:var(--cover)}
-.me .av{margin-top:-42px;background:var(--accent)}
+.me .av{margin-top:-42px;background:var(--b3)}
 .stats{display:flex;gap:6px;margin:8px -10px}
 .stat{display:flex;align-items:baseline;gap:5px;font-size:13px;color:var(--muted);border:0;background:none;padding:0 10px;min-height:44px;border-radius:10px;cursor:pointer}
 .stat:hover{background:var(--hover)}.stat b{font-size:17px;color:var(--fg);font-variant-numeric:tabular-nums}
