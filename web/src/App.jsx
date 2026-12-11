@@ -15,7 +15,9 @@ function ago(d) {
   return n <= 0 ? '今日' : n === 1 ? '昨日' : n < 30 ? n + '日前' : d;
 }
 const dayLabel = (d) => { const [, m, dd] = d.split('-'); return `${+m}月${+dd}日に届いた論文`; };
-const Av = ({ acc, size }) => <span className={'av' + (size ? ' ' + size : '')} style={{ background: acc ? acc.color : '#555' }} aria-hidden="true">{acc ? acc.mark : '?'}</span>;
+// 分野のアイコンは Gemini の絵から切り出した av/<handle>.webp（以前の分野 past には無いので一字のまま）
+const hasPic = (acc) => acc && acc.group && acc.group !== 'past';
+const Av = ({ acc, size }) => <span className={'av' + (size ? ' ' + size : '')} style={{ background: acc ? acc.color : '#555' }} aria-hidden="true">{hasPic(acc) ? <img src={`./av/${acc.handle}.webp`} alt="" draggable="false" /> : acc ? acc.mark : '?'}</span>;
 const Hint = ({ children }) => <p className="hint">{children}</p>;
 
 // 一日の中の並び: 面白さの点の高い順に、同じ分野が続かないように混ぜる。JAIST はおよそ 6 件に 1 件
@@ -148,7 +150,7 @@ function PickGrid() {
         const on = prefs.follows.includes(a.handle);
         return (
           <button key={a.handle} className={'tile' + (on ? ' on' : '')} style={{ '--c': a.color }} aria-pressed={on} onClick={() => toggleFollow(a.handle)}>
-            <span className="m">{a.mark}</span><b>{a.name}</b><span className="s jp">{a.bio}</span>
+            <Av acc={a} size="tl" /><b>{a.name}</b><span className="s jp">{a.bio}</span>
             {on && <span className="f">✓ フォロー中</span>}
           </button>
         );
@@ -208,7 +210,7 @@ function Search() {
         <div className="grid">
           {accounts.filter((a) => a.group === g).map((a) => (
             <button key={a.handle} className="tile" style={{ '--c': a.color }} onClick={() => openProf(a.handle)}>
-              <span className="m">{a.mark}</span><b>{a.name}</b><span className="s">{shown(postsOf(a.handle)).length} 件の投稿</span>
+              <Av acc={a} size="tl" /><b>{a.name}</b><span className="s">{shown(postsOf(a.handle)).length} 件の投稿</span>
               {prefs.follows.includes(a.handle) && <span className="f">フォロー中</span>}
             </button>
           ))}

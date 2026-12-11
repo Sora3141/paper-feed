@@ -30,8 +30,9 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 古い GitHub Pages 版には T.OF... の名残（`webapp-kit/`、`icons/`、`main.js`・`sw.js`・`tools/fetch.py` の名前や注意書き）がある。消すかはオーナー次第
 
 ## 再開の手順（2026-12-11 夕方、会話が長くなったので新しいセッションへ）
-- いま途中の作業は無い。成果物・GitHub とも最新（成果物 1796975622-97aa、main は push 済み）
-- 次にオーナーがやること: `brand/GEMINI.md` のプロンプトで Gemini に絵を頼む（おすすめは 1 の分野アイコン 30 個、次に 2 の共有用サムネイル）。できた絵が届いたら `brand/` に置き、画面に組み込む（アイコンは `artifact/img/` か `artifact/icons/` に置いて index.json の accounts から指す形を考える。サムネイルは index.html の先頭 8KB に `<link rel="artifact-thumbnail" href="thumb.png">`）
+- いま途中の作業は無い。成果物・GitHub とも最新（成果物 1796976558-0b87、main は push 済み）
+- 2026-12-11 夜: Gemini の分野アイコン 30 個（`brand/field-icons-sheet.jpg`）を切り出して `artifact/av/<handle>.webp` に置き、アバターと分野のタイルに出した（以前の分野 past は一字のまま）。分野の色（`feed/accounts.json` の color）もアイコンの背景色に合わせた。共有用サムネイルは `brand/thumb-source.jpg` → `artifact/thumb.png`（`web/index.html` に artifact-thumbnail）。成果物は 1796976558-0b87
+- 次に頼める絵: `brand/GEMINI.md` の 3（プロフィールの帯）と 4（空のときの絵）。アイコンを差し替えるときは同じ並びのシートを `brand/field-icons-sheet.jpg` に置き、切り出しをやり直す（6×5、中心 x=225+310i、y=225/488/750/1013/1278、半径 97、176px の丸）
 - オーナーにまだ見てもらっていないこと: claude.ai 上の成果物での動き（初回の分野選び、別の端末でフォローが残るか＝db、「Claudeで要約して投稿」＝sample）
 - 画面を直したら: `cd web && npm run build` → 手元のサーバー `paper-feed-artifact`（8791）でスマホ幅を確認 → publish_files で `index.html`・`assets/app.js`・`assets/app.css`・`favicon.svg` → commit・push（`feed/DAILY.md` の下の節）
 - 返答は日本語のタメ口（オーナーの決まり）
