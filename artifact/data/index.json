@@ -1,0 +1,209 @@
+{
+ "v": 1,
+ "updated": "2026-12-11T14:18+09:00",
+ "days": [
+  "2026-12-11"
+ ],
+ "accounts": [
+  {
+   "handle": "cs.CG",
+   "name": "計算幾何",
+   "mark": "幾",
+   "color": "#5cc8ff",
+   "group": "near",
+   "bio": "図形と計算。展開図、折り紙、配置の問題。"
+  },
+  {
+   "handle": "math.CO",
+   "name": "組合せ論",
+   "mark": "組",
+   "color": "#ff7a90",
+   "group": "near",
+   "bio": "数え上げ、グラフ、パズルの数学。"
+  },
+  {
+   "handle": "cs.DM",
+   "name": "離散数学",
+   "mark": "離",
+   "color": "#7ee08a",
+   "group": "near",
+   "bio": "とびとびのものの数学。グラフ、組合せ、計算量。"
+  },
+  {
+   "handle": "fold",
+   "name": "折る・並べる",
+   "mark": "折",
+   "color": "#ffd35c",
+   "group": "near",
+   "bio": "折り紙、展開図、ポリオミノ、タイル張りの新着（arXiv をことばで検索）。"
+  },
+  {
+   "handle": "jaist",
+   "name": "JAIST新着",
+   "mark": "J",
+   "color": "#e0a526",
+   "group": "jaist",
+   "bio": "JAISTの人が関わった新しい論文。隣の研究室は何をしている？"
+  },
+  {
+   "handle": "agri",
+   "name": "農学と生き物",
+   "mark": "農",
+   "color": "#9fd36b",
+   "group": "world",
+   "field": 11,
+   "bio": "作物、動物、生態系。"
+  },
+  {
+   "handle": "humanities",
+   "name": "人文学",
+   "mark": "文",
+   "color": "#e3b48a",
+   "group": "world",
+   "field": 12,
+   "bio": "歴史、哲学、文学、芸術。"
+  },
+  {
+   "handle": "genes",
+   "name": "生化学と遺伝",
+   "mark": "遺",
+   "color": "#7fd6c2",
+   "group": "world",
+   "field": 13,
+   "bio": "細胞と遺伝子の仕組み。"
+  },
+  {
+   "handle": "business",
+   "name": "経営",
+   "mark": "営",
+   "color": "#c8b6ff",
+   "group": "world",
+   "field": 14,
+   "bio": "会社、組織、会計。"
+  },
+  {
+   "handle": "chem",
+   "name": "化学",
+   "mark": "化",
+   "color": "#6bc6ff",
+   "group": "world",
+   "field": 16,
+   "bio": "分子と反応。"
+  },
+  {
+   "handle": "earth",
+   "name": "地球と惑星",
+   "mark": "地",
+   "color": "#8fb4ff",
+   "group": "world",
+   "field": 19,
+   "bio": "地震、気候、海、惑星。"
+  },
+  {
+   "handle": "econ",
+   "name": "経済学",
+   "mark": "経",
+   "color": "#d7d36b",
+   "group": "world",
+   "field": 20,
+   "bio": "お金と人の選択。"
+  },
+  {
+   "handle": "energy",
+   "name": "エネルギー",
+   "mark": "電",
+   "color": "#ffb35c",
+   "group": "world",
+   "field": 21,
+   "bio": "電池、発電、省エネ。"
+  },
+  {
+   "handle": "env",
+   "name": "環境",
+   "mark": "環",
+   "color": "#6fd08c",
+   "group": "world",
+   "field": 23,
+   "bio": "汚染、生態、温暖化。"
+  },
+  {
+   "handle": "microbes",
+   "name": "免疫と微生物",
+   "mark": "菌",
+   "color": "#ff9de2",
+   "group": "world",
+   "field": 24,
+   "bio": "ウイルス、細菌、からだの守り。"
+  },
+  {
+   "handle": "medicine",
+   "name": "医学",
+   "mark": "医",
+   "color": "#ff8a8a",
+   "group": "world",
+   "field": 27,
+   "bio": "病気と治療。"
+  },
+  {
+   "handle": "neuro",
+   "name": "脳と神経",
+   "mark": "脳",
+   "color": "#ff8a5c",
+   "group": "world",
+   "field": 28,
+   "bio": "脳はどう働いているか。"
+  },
+  {
+   "handle": "physics",
+   "name": "物理と天文",
+   "mark": "星",
+   "color": "#a7b8ff",
+   "group": "world",
+   "field": 31,
+   "bio": "宇宙から素粒子まで。"
+  },
+  {
+   "handle": "psych",
+   "name": "心理学",
+   "mark": "心",
+   "color": "#f2a7c8",
+   "group": "world",
+   "field": 32,
+   "bio": "こころと行動。"
+  },
+  {
+   "handle": "society",
+   "name": "社会科学",
+   "mark": "社",
+   "color": "#b9c48a",
+   "group": "world",
+   "field": 33,
+   "bio": "社会、教育、法、ことば。"
+  },
+  {
+   "handle": "vet",
+   "name": "獣医学",
+   "mark": "獣",
+   "color": "#d9a066",
+   "group": "world",
+   "field": 34,
+   "bio": "動物の病気と健康。"
+  },
+  {
+   "handle": "epmc",
+   "name": "生命科学の新着",
+   "mark": "命",
+   "color": "#ff6f91",
+   "group": "world",
+   "bio": "Europe PMC の医学・生物の新しい論文。"
+  },
+  {
+   "handle": "jstage",
+   "name": "日本の学会誌",
+   "mark": "和",
+   "color": "#e8e1c8",
+   "group": "world",
+   "bio": "J-STAGE の日本の学会誌から。日本語で読める研究も。"
+  }
+ ]
+}

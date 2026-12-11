@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PAPER FEED</title>
+<meta name="claude:search" content="論文をSNSのタイムラインのように読むページ。分野がアカウントになって、毎朝新しい論文を一行の問いと短い要約で投稿する。ストーリー、フォロー、いいね、あとで読むがあり、暗い画面のSNS風の見た目。自分の分野の外の論文にも気軽に触れられる。">
+<style>
+/* VOICE: 通学中に親指で流す、軽いけれど中身は本物の論文
+   IDEA: 分野がアカウントになったSNSのタイムライン
+   PICTURE: ストーリーの丸い列と、問い＋要約の投稿カード
+   COLOUR and TYPE: 夜の濃紺の地、分野ごとの色、しるしは黄。システムの日本語ゴシック
+   LAYOUT: 600pxの一列、下にタブ、上におすすめとフォロー中 */
+:root{color-scheme:dark;--bg:#0f1115;--bg2:#181b22;--fg:#eceef3;--sub:#c9ccd4;--muted:#8b919c;--accent:#ffd35c;--like:#ff6b81;--link:#7cc4ff;--line:rgba(255,255,255,.08);--dock:58px}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+body.lock{overflow:hidden}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+a{color:var(--link)}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.app{max-width:600px;margin:0 auto;min-height:100dvh;border-inline:1px solid var(--line);padding:0 env(safe-area-inset-right) calc(var(--dock) + max(8px,env(safe-area-inset-bottom))) env(safe-area-inset-left)}
+.top{position:sticky;top:0;z-index:10;background:rgba(15,17,21,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:max(8px,env(safe-area-inset-top));transition:transform .25s}
+.top.hide{transform:translateY(-100%)}
+.row{display:flex;align-items:center;justify-content:space-between;padding:0 14px 4px}
+.logo{margin:0;font-size:19px;font-weight:900;letter-spacing:.04em}
+.upd{font-size:12px;color:var(--muted)}
+.seg{display:flex}
+.seg button{flex:1;min-height:46px;border:0;background:none;color:var(--muted);font-size:15px;cursor:pointer;position:relative}
+.seg button.on{color:var(--fg);font-weight:700}
+.seg button.on::after{content:"";position:absolute;left:50%;bottom:0;width:56px;height:4px;transform:translateX(-50%);border-radius:4px;background:var(--accent)}
+.stories{display:flex;gap:14px;overflow-x:auto;padding:12px 14px 10px;border-bottom:1px solid var(--line);scrollbar-width:none}
+.stories::-webkit-scrollbar{display:none}
+.chip{flex:none;width:68px;border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px}
+.ring{padding:2.5px;border-radius:50%;background:rgba(255,255,255,.18)}
+.chip.new .ring{background:conic-gradient(var(--accent),#ff9d5c,var(--accent))}
+.ring .av{border:3px solid var(--bg)}
+.chip span:last-child{font-size:11px;color:var(--sub);max-width:68px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#14161b;font-weight:800;font-size:17px;user-select:none}
+.av.sm{width:32px;height:32px;font-size:14px}.av.st{width:60px;height:60px;font-size:24px}.av.big{width:80px;height:80px;font-size:32px;border:4px solid var(--bg)}
+.day{position:sticky;top:0;margin:0;padding:8px 16px;font-size:13px;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+.post{display:flex;gap:10px;padding:12px 14px 2px;border-bottom:1px solid var(--line)}
+.side{border:0;background:none;padding:0;cursor:pointer;align-self:flex-start}
+.main{flex:1}
+.head{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.name{border:0;background:none;padding:0;font-weight:700;font-size:15px;cursor:pointer}
+.handle{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.body{position:relative;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.q{font-weight:700;font-size:16.5px;line-height:1.5;margin:3px 0;overflow-wrap:anywhere}
+.txt{font-size:15.5px;line-height:1.75;margin:0;color:var(--sub);overflow-wrap:anywhere}
+.raw{font-size:13.5px;color:var(--muted)}
+.fig{margin:10px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.fig img{display:block;width:100%;max-height:360px;object-fit:contain}
+.fig figcaption{background:var(--bg2);color:var(--muted);font-size:11.5px;padding:4px 10px}
+.meta{margin-top:6px;font-size:13px;color:var(--muted)}
+.meta summary{cursor:pointer;min-height:32px;display:flex;align-items:center}
+.meta p{margin:2px 0 4px;overflow-wrap:anywhere}.meta .t{color:var(--fg)}
+.acts{display:flex;align-items:center;justify-content:space-between;max-width:420px;margin-left:-10px}
+.act{min-width:44px;min-height:44px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;font-size:13px;text-decoration:none}
+.act:hover{background:rgba(255,255,255,.06)}
+.act.like.on{color:var(--like)}.act.like.on svg{fill:currentColor}
+.act.keep.on{color:var(--accent)}.act.keep.on svg{fill:currentColor}
+.act.go{color:var(--link)}
+.pop{position:absolute;left:50%;top:50%;pointer-events:none;color:var(--like);transform:translate(-50%,-50%) scale(0);animation:pop .7s ease-out forwards}
+.pop svg{width:84px;height:84px;fill:currentColor;stroke:none;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))}
+@keyframes pop{0%{transform:translate(-50%,-50%) scale(0);opacity:0}25%{transform:translate(-50%,-50%) scale(1.15);opacity:1}45%{transform:translate(-50%,-50%) scale(.95)}100%{transform:translate(-50%,-60%) scale(1);opacity:0}}
+.hint{color:var(--muted);font-size:14px;line-height:1.7;margin:18px 16px}
+.end{text-align:center;color:var(--muted);font-size:13px;margin:24px 16px 10px}
+.more{display:block;margin:6px auto 20px}
+.pill{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);border-radius:999px;padding:6px 16px;min-height:40px;font-size:14px;cursor:pointer;color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.pill.solid{background:var(--fg);color:var(--bg);border-color:transparent;font-weight:700}
+.pill:disabled{opacity:.5;cursor:default}
+.sec{font-size:18px;margin:18px 16px 6px}
+.acct{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.who{flex:1;display:flex;align-items:center;gap:10px;min-height:44px;border:0;background:none;padding:0;text-align:left;cursor:pointer}
+.who span.n{display:flex;flex-direction:column}
+.bio{font-size:13px;color:var(--sub);margin-top:2px}
+.follow{flex:none;min-height:36px;padding:0 16px;border-radius:999px;cursor:pointer;border:1px solid transparent;background:var(--fg);color:var(--bg);font-weight:700;font-size:14px}
+.follow.on{background:none;color:var(--fg);border-color:rgba(255,255,255,.3)}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(10px,env(safe-area-inset-top)) 14px 10px}
+.search input{width:100%;min-height:44px;border-radius:999px;border:1px solid transparent;background:var(--bg2);color:var(--fg);padding:0 18px;font-size:16px;outline:none}
+.search input:focus{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:4px 14px 10px}
+.tile{position:relative;text-align:left;border:0;border-radius:16px;padding:14px;min-height:100px;cursor:pointer;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 30%,var(--bg2)),var(--bg2));display:flex;flex-direction:column;gap:2px}
+.tile .m{font-size:26px;font-weight:900;color:var(--c)}
+.tile .s{font-size:12px;color:var(--muted)}
+.tile .f{position:absolute;right:10px;top:10px;font-size:11px;color:var(--accent)}
+.me{padding:0 16px 8px;border-bottom:1px solid var(--line)}
+.cover{height:110px;margin:0 -16px;background:linear-gradient(120deg,#2a2f3a,#3a3220 60%,#4a3b1a)}
+.me .av{margin-top:-40px;background:var(--accent)}
+.stats{display:flex;gap:18px;margin:8px 0}
+.stat{display:flex;flex-direction:column;font-size:12px;color:var(--muted)}.stat b{font-size:18px;color:var(--fg)}
+.note{font-size:12.5px;color:var(--muted);line-height:1.7;margin:12px 16px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;justify-content:center;background:rgba(15,17,21,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:0 env(safe-area-inset-right) max(6px,env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+.dock button{flex:1;max-width:150px;height:var(--dock);border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--muted);font-size:10.5px}
+.dock svg{width:25px;height:25px}
+.dock button.on{color:var(--fg)}.dock button.on svg{fill:currentColor;stroke-width:1.2}
+.dock button[data-v=search].on svg{fill:none;stroke-width:2.6}
+.sheet{position:fixed;inset:0;z-index:20;overflow-y:auto;background:var(--bg)}
+.bar{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:14px;padding:max(6px,env(safe-area-inset-top)) 12px 6px;background:rgba(15,17,21,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.inner{max-width:600px;margin:0 auto;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+.ib{width:44px;height:44px;border:0;border-radius:50%;background:none;font-size:22px;cursor:pointer}
+.ib:hover{background:rgba(255,255,255,.08)}
+.pcover{height:120px;opacity:.55}
+.prow{display:flex;align-items:flex-end;justify-content:space-between;padding:0 16px;margin-top:-40px}
+.pname{margin:8px 16px 0;font-size:21px;line-height:1.3}
+.inner>.handle{display:block;margin:0 16px}
+.pbio{color:var(--sub);font-size:15px;line-height:1.6;margin:10px 16px 4px}
+.psrc{margin:2px 16px 0;padding-bottom:12px;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line)}
+.story{position:fixed;inset:0;z-index:30;background:#050608;display:flex;flex-direction:column;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));user-select:none;-webkit-user-select:none}
+.bars{display:flex;gap:4px;max-width:520px;width:100%;margin:0 auto}
+.bars span{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.25)}.bars span.d{background:#fff}
+.shead{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;max-width:520px;width:100%;margin:8px auto 0}
+.swho{display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;cursor:pointer;min-height:44px}
+.sbody{position:relative;z-index:2;flex:1;max-width:520px;width:100%;margin:10px auto 0;overflow-y:auto;border-radius:22px;padding:26px 22px;background:linear-gradient(165deg,color-mix(in srgb,var(--c) 45%,#101217),#101217 70%);display:flex;flex-direction:column;justify-content:center;gap:16px;pointer-events:none}
+.sbody .sacts{pointer-events:auto;display:flex;gap:8px;flex-wrap:wrap}
+.sq{font-size:25px;font-weight:800;line-height:1.45;margin:0;overflow-wrap:anywhere}
+.st{font-size:16px;line-height:1.8;color:#e2e5ec;margin:0;overflow-wrap:anywhere}
+.simg{width:100%;max-height:32dvh;object-fit:contain;background:#fff;border-radius:12px}
+.snav{position:absolute;top:90px;bottom:90px;z-index:1;border:0;background:none;cursor:pointer}
+.snav.p{left:0;width:34%}.snav.n{right:0;width:66%}
+.toast{position:fixed;left:50%;bottom:calc(var(--dock) + max(16px,env(safe-area-inset-bottom)));z-index:40;transform:translateX(-50%);background:var(--accent);color:#14161b;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.post{animation:in .25s ease-out}}
+@media (prefers-reduced-motion:reduce){.top{transition:none}.pop{animation-duration:.01s}}
+@keyframes in{from{opacity:0;transform:translateY(4px)}}
+</style>
+</head>
+<body>
+<main class="app">
+  <header class="top" id="top">
+    <div class="row"><h1 class="logo">PAPER FEED</h1><span class="upd" id="upd"></span></div>
+    <div class="seg" id="seg" role="tablist">
+      <button role="tab" data-f="all">おすすめ</button>
+      <button role="tab" data-f="following">フォロー中</button>
+      <button role="tab" data-f="world">別の世界</button>
+    </div>
+  </header>
+  <div class="stories" id="stories" aria-label="今日の論文"></div>
+  <section id="view" aria-live="polite"><p class="hint">読み込み中…</p></section>
+</main>
+
+<nav class="dock" aria-label="メニュー">
+  <button data-v="home" aria-label="ホーム"><svg class="i" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>ホーム</span></button>
+  <button data-v="search" aria-label="さがす"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>さがす</span></button>
+  <button data-v="saved" aria-label="保存"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg><span>保存</span></button>
+  <button data-v="me" aria-label="自分"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.5-4 4.5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span>自分</span></button>
+</nav>
+
+<div class="sheet" id="prof" hidden>
+  <div class="bar"><button class="ib" id="profBack" aria-label="戻る">←</button><b id="profTitle"></b></div>
+  <div class="inner" id="profBody"></div>
+</div>
+
+<div class="story" id="story" hidden>
+  <div class="bars" id="sBars"></div>
+  <div class="shead"><span id="sWho"></span><button class="ib" id="sClose" aria-label="閉じる" style="font-size:30px">×</button></div>
+  <div class="sbody" id="sBody"></div>
+  <button class="snav p" id="sPrev" aria-label="前へ"></button>
+  <button class="snav n" id="sNext" aria-label="次へ"></button>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const NSV = 'http://www.w3.org/2000/svg';
+const ICON = { heart: 'M12 20s-7-4.4-8.6-9A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8.6 4C19 15.6 12 20 12 20z', keep: 'M6 3.5h12v17l-6-4.5-6 4.5z', copy: 'M9 9h10v11H9zM5 15V4h10', link: 'M14 4h6v6M20 4l-9 9M18 13.5V20H4V6h6.5' };
+const icon = (n) => { const s = document.createElementNS(NSV, 'svg'); s.setAttribute('class', 'i'); s.setAttribute('viewBox', '0 0 24 24'); const p = document.createElementNS(NSV, 'path'); p.setAttribute('d', ICON[n]); s.append(p); return s; };
+const safeId = (id) => id.replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 140);
+const httpsOnly = (u) => (typeof u === 'string' && u.startsWith('https://')) ? u : null;
+
+const S = {
+  accounts: [], by: new Map(), days: [], loaded: [], posts: [], crowd: new Map(),
+  view: 'home', feed: 'all', query: '',
+  prefs: { v: 1, follows: [], liked: [], saved: {}, seen: [] },
+  db: null, uid: null, sample: null, user: null, names: {}, myName: '',
+};
+const follows = () => new Set(S.prefs.follows);
+
+// ---- 自分の記録（db に本人だけの文書。使えなければ端末内） ----
+function loadLocal() { try { const v = JSON.parse(localStorage.getItem('paper-feed.prefs') || 'null'); if (v && v.v === 1) S.prefs = v; } catch {} }
+let saveTimer = 0;
+function savePrefs() {
+  try { localStorage.setItem('paper-feed.prefs', JSON.stringify(S.prefs)); } catch {}
+  if (!S.db || !S.uid) return;
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => { S.db.doc('data/users/' + S.uid + '/prefs').set(S.prefs).catch(() => {}); }, 600);
+}
+
+let tt = 0;
+function toast(t) { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(tt); tt = setTimeout(() => { e.hidden = true; }, 1700); }
+
+function ago(d) {
+  if (!d) return '';
+  if (/^\d{4}$/.test(d)) return d + '年';
+  const n = Math.floor((Date.now() - new Date(d + 'T00:00:00+09:00')) / 864e5);
+  return n <= 0 ? '今日' : n === 1 ? '昨日' : n < 30 ? n + '日前' : d;
+}
+const dayLabel = (d) => { const [, m, dd] = d.split('-'); return `${+m}月${+dd}日に届いた論文`; };
+function av(acc, size) { const a = el('span', 'av' + (size ? ' ' + size : ''), acc ? acc.mark : '?'); a.style.background = acc ? acc.color : '#555'; a.setAttribute('aria-hidden', 'true'); return a; }
+
+// 要約: 取り込みのときの要約か、誰かが足した要約
+function sumOf(p) {
+  if (p.summary) return { q: p.q, summary: p.summary, by: null };
+  const c = S.crowd.get(safeId(p.id));
+  return c ? { q: c.q, summary: c.summary, by: (c.by && S.names[c.by]) || 'だれか' } : null;
+}
+const postsOf = (h) => S.posts.filter((p) => p.account === h);
+const shown = (list) => list.filter((p) => sumOf(p));
+// タイムラインとストーリーには面白さの点が 2 以上のものだけ流す（1 はプロフィールでだけ見える）
+const feedable = (list) => shown(list).filter((p) => !(p.score >= 1 && p.score < 2));
+
+function followBtn(acc) {
+  const b = el('button', 'follow');
+  const paint = () => { const on = follows().has(acc.handle); b.textContent = on ? 'フォロー中' : 'フォロー'; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); };
+  paint();
+  b.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const f = follows(); if (f.has(acc.handle)) f.delete(acc.handle); else f.add(acc.handle);
+    S.prefs.follows = [...f]; savePrefs(); paint(); renderStories();
+  });
+  return b;
+}
+
+function heartPop(host) { const h = el('span', 'pop'); h.append(icon('heart')); host.append(h); setTimeout(() => h.remove(), 700); }
+function setLike(p, on) { const s = new Set(S.prefs.liked); if (on) s.add(p.id); else s.delete(p.id); S.prefs.liked = [...s]; savePrefs(); }
+function setKeep(p, on) {
+  if (on) { const m = sumOf(p) || {}; S.prefs.saved[p.id] = { id: p.id, account: p.account, title: p.title, q: m.q || '', summary: m.summary || '', url: p.url, date: p.date, authors: p.authors || [], at: Date.now() }; }
+  else delete S.prefs.saved[p.id];
+  savePrefs();
+}
+
+async function crowdSummarize(p, btn) {
+  if (!S.sample) { toast('この画面ではClaudeを呼べない'); return; }
+  btn.disabled = true; btn.textContent = '要約しています…';
+  const prompt = `次の論文を、分野外の大学院生が通学中にスマホで読む「高度な雑学」として紹介する。\nJSONだけを返す: {"q":"一行の問い（30字以内、疑問形）","summary":"何が分かったか・何をしたかを2〜3文、120字以内。専門用語は一言で言い換える"}\n誇張しない。概要に書いていないことは書かない。\n\n題: ${p.title}\n概要: ${(p.abstract || '').slice(0, 2500)}`;
+  try {
+    const r = await S.sample.json(prompt, { modelTier: 'quick' });
+    const q = String(r.q || '').slice(0, 60), summary = String(r.summary || '').slice(0, 260);
+    if (!q || !summary) throw new Error('empty');
+    const doc = { id: p.id, q, summary, at: Date.now(), by: S.uid || null };
+    S.crowd.set(safeId(p.id), doc);
+    if (S.db) await S.db.doc('summaries/' + safeId(p.id)).set(doc).catch(() => toast('保存できなかった（この画面だけに出る）'));
+    toast('要約して投稿した'); rerender();
+  } catch (e) {
+    btn.disabled = false; btn.textContent = 'Claudeで要約して投稿';
+    toast(e && e.code === 'rate_limited' ? '少し待ってからもう一度' : e && e.code === 'not_granted' ? 'Claudeの利用が許可されていない' : '要約できなかった');
+  }
+}
+
+function card(p) {
+  const acc = S.by.get(p.account);
+  const m = sumOf(p);
+  const c = el('article', 'post');
+  const side = el('button', 'side'); side.setAttribute('aria-label', (acc ? acc.name : p.account) + ' のページ'); side.append(av(acc)); side.addEventListener('click', () => openProf(p.account));
+  const main = el('div', 'main');
+  const head = el('div', 'head');
+  const nm = el('button', 'name', acc ? acc.name : p.account); nm.addEventListener('click', () => openProf(p.account));
+  head.append(nm, el('span', 'handle', `@${p.account} ・ ${ago(p.date)}`));
+  main.append(head);
+  const body = el('div', 'body');
+  if (m) body.append(el('p', 'q', m.q), el('p', 'txt', m.summary));
+  else {
+    body.append(el('p', 'q', p.title), el('p', 'txt raw', (p.tldr || p.abstract || '').slice(0, 240) + '…'));
+    const b = el('button', 'pill', 'Claudeで要約して投稿'); b.style.margin = '8px 0 2px';
+    b.addEventListener('click', (e) => { e.stopPropagation(); crowdSummarize(p, b); });
+    if (S.sample) body.append(b);
+  }
+  if (p.image) {
+    const f = el('figure', 'fig'); const img = el('img'); img.src = p.image; img.alt = `「${p.title}」の図1`; img.loading = 'lazy';
+    img.addEventListener('error', () => f.remove());
+    f.append(img, el('figcaption', null, `図: arXiv より（${/by-sa/.test(p.license) ? 'CC BY-SA' : /zero/.test(p.license) ? 'CC0' : 'CC BY'}）`)); body.append(f);
+  }
+  main.append(body);
+  const meta = el('details', 'meta'); meta.append(el('summary', null, '論文の情報'));
+  meta.append(el('p', 't', p.title));
+  if (p.authors && p.authors.length) meta.append(el('p', null, p.authors.join(', ') + (p.authors.length >= 4 ? ' ほか' : '')));
+  meta.append(el('p', null, [p.venue, p.source, p.cites ? `被引用 ${p.cites}` : ''].filter(Boolean).join(' ・ ')));
+  if (m && m.by) meta.append(el('p', null, `要約: ${m.by}のClaude`));
+  main.append(meta);
+  const acts = el('div', 'acts');
+  const like = el('button', 'act like'); like.setAttribute('aria-label', 'おもしろい'); like.append(icon('heart'));
+  const pl = () => { const on = S.prefs.liked.includes(p.id); like.classList.toggle('on', on); like.setAttribute('aria-pressed', String(on)); };
+  like.addEventListener('click', () => { const on = !S.prefs.liked.includes(p.id); setLike(p, on); pl(); if (on) heartPop(body); });
+  const keep = el('button', 'act keep'); keep.setAttribute('aria-label', 'あとで読む'); keep.append(icon('keep'));
+  const pk = () => { const on = !!S.prefs.saved[p.id]; keep.classList.toggle('on', on); keep.setAttribute('aria-pressed', String(on)); };
+  keep.addEventListener('click', () => { const on = !S.prefs.saved[p.id]; setKeep(p, on); pk(); toast(on ? 'あとで読むに入れた' : '保存から外した'); if (S.view === 'saved') rerender(); });
+  const cp = el('button', 'act'); cp.setAttribute('aria-label', 'リンクをコピー'); cp.append(icon('copy'));
+  cp.addEventListener('click', async () => { try { await navigator.clipboard.writeText(`${m ? m.q + '\n' : ''}${p.title}\n${p.url}`); toast('リンクをコピーした'); } catch { toast('コピーできなかった'); } });
+  const href = httpsOnly(p.url);
+  const go = el(href ? 'a' : 'span', 'act go'); if (href) { go.href = href; go.target = '_blank'; go.rel = 'noopener'; }
+  go.append(el('span', null, '論文'), icon('link'));
+  pl(); pk(); acts.append(like, keep, cp, go); main.append(acts);
+  let last = 0;
+  body.addEventListener('click', () => { const t = Date.now(); if (t - last < 320) { if (!S.prefs.liked.includes(p.id)) { setLike(p, true); pl(); } heartPop(body); last = 0; } else last = t; });
+  c.append(side, main);
+  return c;
+}
+
+function acctRow(a) {
+  const r = el('div', 'acct'); const w = el('button', 'who'); w.append(av(a));
+  const n = el('span', 'n'); n.append(el('b', null, a.name), el('span', 'handle', '@' + a.handle), el('span', 'bio', a.bio)); w.append(n);
+  w.addEventListener('click', () => openProf(a.handle)); r.append(w, followBtn(a)); return r;
+}
+const hint = (t) => el('p', 'hint', t);
+
+// 一日の中の並び: 遠い分野を半分、近くを 3 割、JAIST を 2 割くらいの順で混ぜる。各組の中は面白さの点の高い順
+const PATTERN = ['world', 'near', 'world', 'jaist', 'world', 'near', 'world', 'near', 'jaist', 'world'];
+function mixDay(list) {
+  const g = { world: [], near: [], jaist: [] };
+  list.forEach((p) => (g[(S.by.get(p.account) || {}).group] || g.world).push(p));
+  Object.values(g).forEach((a) => a.sort((x, y) => (y.score || 0) - (x.score || 0)));
+  const out = []; let i = 0;
+  while (g.world.length + g.near.length + g.jaist.length) {
+    const k = PATTERN[i++ % PATTERN.length];
+    const src = g[k].length ? g[k] : g.world.length ? g.world : g.near.length ? g.near : g.jaist;
+    out.push(src.shift());
+  }
+  return out;
+}
+
+// ---- ストーリー ----
+const unseen = (h) => feedable(postsOf(h)).some((p) => !S.prefs.seen.includes(p.id));
+function storyAccs() { const f = follows(); return S.accounts.filter((a) => feedable(postsOf(a.handle)).length).sort((a, b) => (unseen(b.handle) - unseen(a.handle)) || (f.has(b.handle) - f.has(a.handle))); }
+function renderStories() {
+  const box = $('#stories'); box.replaceChildren(); box.hidden = S.view !== 'home'; if (box.hidden) return;
+  storyAccs().forEach((a) => {
+    const b = el('button', 'chip' + (unseen(a.handle) ? ' new' : '')); b.setAttribute('aria-label', a.name + ' の論文');
+    const r = el('span', 'ring'); r.append(av(a, 'st')); b.append(r, el('span', null, a.name));
+    b.addEventListener('click', () => openStory(a.handle)); box.append(b);
+  });
+}
+const ST = { list: [], a: 0, i: 0 };
+function openStory(h) { ST.list = storyAccs().map((a) => a.handle); ST.a = Math.max(0, ST.list.indexOf(h)); const ps = feedable(postsOf(h)); ST.i = Math.max(0, ps.findIndex((p) => !S.prefs.seen.includes(p.id))); $('#story').hidden = false; document.body.classList.add('lock'); showStory(); }
+function closeStory() { $('#story').hidden = true; document.body.classList.remove('lock'); renderStories(); }
+function showStory() {
+  const h = ST.list[ST.a], acc = S.by.get(h), ps = feedable(postsOf(h)), p = ps[ST.i], m = sumOf(p);
+  if (!S.prefs.seen.includes(p.id)) { S.prefs.seen = [...S.prefs.seen.slice(-1500), p.id]; savePrefs(); }
+  const bars = $('#sBars'); bars.replaceChildren(); ps.forEach((_, k) => bars.append(el('span', k <= ST.i ? 'd' : '')));
+  const who = $('#sWho'); who.replaceChildren(); const w = el('button', 'swho'); w.append(av(acc, 'sm'), el('b', null, acc.name), el('span', 'handle', ago(p.date)));
+  w.addEventListener('click', () => { closeStory(); openProf(h); }); who.append(w);
+  const b = $('#sBody'); b.replaceChildren(); b.style.setProperty('--c', acc.color);
+  b.append(el('p', 'sq', m.q));
+  if (p.image) { const i = el('img', 'simg'); i.src = p.image; i.alt = `「${p.title}」の図1`; i.addEventListener('error', () => i.remove()); b.append(i); }
+  b.append(el('p', 'st', m.summary));
+  const row = el('div', 'sacts');
+  const k = el('button', 'pill', S.prefs.saved[p.id] ? '保存ずみ' : 'あとで読む');
+  k.addEventListener('click', (e) => { e.stopPropagation(); const on = !S.prefs.saved[p.id]; setKeep(p, on); k.textContent = on ? '保存ずみ' : 'あとで読む'; });
+  row.append(k);
+  const href = httpsOnly(p.url); if (href) { const g = el('a', 'pill solid', '論文を読む ↗'); g.href = href; g.target = '_blank'; g.rel = 'noopener'; row.append(g); }
+  b.append(row);
+}
+function step(d) {
+  const n = feedable(postsOf(ST.list[ST.a])).length; ST.i += d;
+  if (ST.i >= n) { ST.a++; ST.i = 0; if (ST.a >= ST.list.length) { closeStory(); toast('ストーリーはここまで'); return; } }
+  else if (ST.i < 0) { if (ST.a === 0) { ST.i = 0; return; } ST.a--; ST.i = feedable(postsOf(ST.list[ST.a])).length - 1; }
+  showStory();
+}
+$('#sNext').addEventListener('click', () => step(1)); $('#sPrev').addEventListener('click', () => step(-1)); $('#sClose').addEventListener('click', closeStory);
+document.addEventListener('keydown', (e) => { if ($('#story').hidden) return; if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'Escape') closeStory(); });
+
+// ---- 画面 ----
+function vHome(v) {
+  const f = follows();
+  if (S.feed === 'following' && !f.size) { v.append(hint('まだ何もフォローしていない。気になる分野をフォローすると、ここに流れる。')); S.accounts.forEach((a) => v.append(acctRow(a))); return; }
+  let any = false;
+  S.loaded.forEach((day) => {
+    let list = feedable(S.posts.filter((p) => p._day === day));
+    if (S.feed === 'following') list = list.filter((p) => f.has(p.account));
+    if (S.feed === 'world') list = list.filter((p) => (S.by.get(p.account) || {}).group === 'world');
+    if (!list.length) return;
+    any = true;
+    v.append(el('h2', 'day', dayLabel(day)));
+    mixDay(list).forEach((p) => v.append(card(p)));
+  });
+  if (!any) v.append(hint('まだ投稿がない。'));
+  const rest = S.days.filter((d) => !S.loaded.includes(d));
+  if (rest.length) { const b = el('button', 'pill more', '前の日の論文を読む'); b.addEventListener('click', async () => { b.disabled = true; await loadDay(rest[0]); rerender(); }); v.append(b); }
+  else v.append(el('p', 'end', 'ここまで。また明日の朝に新しい論文が届く。'));
+}
+function vSearch(v) {
+  const box = el('div', 'search'); const inp = el('input'); inp.type = 'search'; inp.placeholder = '論文や分野をさがす'; inp.value = S.query; inp.setAttribute('aria-label', '論文や分野をさがす'); box.append(inp); v.append(box);
+  const out = el('div'); v.append(out);
+  const paint = () => {
+    out.replaceChildren(); const q = S.query.trim().toLowerCase();
+    if (!q) {
+      [['near', '自分の研究の近く'], ['jaist', 'JAIST'], ['world', '別の世界']].forEach(([g, t]) => {
+        out.append(el('h2', 'sec', t)); const grid = el('div', 'grid');
+        S.accounts.filter((a) => a.group === g).forEach((a) => {
+          const tl = el('button', 'tile'); tl.style.setProperty('--c', a.color);
+          tl.append(el('span', 'm', a.mark), el('b', null, a.name), el('span', 's', `${shown(postsOf(a.handle)).length} 件の投稿`));
+          if (follows().has(a.handle)) tl.append(el('span', 'f', 'フォロー中'));
+          tl.addEventListener('click', () => openProf(a.handle)); grid.append(tl);
+        });
+        out.append(grid);
+      });
+      return;
+    }
+    S.accounts.filter((a) => (a.name + a.handle + a.bio).toLowerCase().includes(q)).forEach((a) => out.append(acctRow(a)));
+    const hits = S.posts.filter((p) => { const m = sumOf(p) || {}; return [m.q, m.summary, p.title, p.title_en, p.abstract, p.venue].join(' ').toLowerCase().includes(q); });
+    hits.slice(0, 60).forEach((p) => out.append(card(p)));
+    if (!out.children.length) out.append(hint('見つからなかった。読み込んだ日の中だけをさがしている。'));
+  };
+  inp.addEventListener('input', () => { S.query = inp.value; paint(); });
+  paint();
+}
+function vSaved(v) {
+  v.append(el('h2', 'sec', 'あとで読む'));
+  const list = Object.values(S.prefs.saved).sort((a, b) => (b.at || 0) - (a.at || 0));
+  if (!list.length) { v.append(hint('しおりを押した投稿がここにたまる。')); return; }
+  list.forEach((s) => { const full = S.posts.find((p) => p.id === s.id); v.append(card(full || { ...s, summary: s.summary, q: s.q })); });
+}
+function vMe(v) {
+  const me = el('div', 'me'); me.append(el('div', 'cover'), el('span', 'av big', '自'), el('h2', 'pname', S.myName || 'あなた'));
+  const st = el('div', 'stats');
+  [[S.prefs.follows.length, 'フォロー中の分野'], [S.prefs.liked.length, 'おもしろい'], [Object.keys(S.prefs.saved).length, 'あとで読む']].forEach(([n, l]) => { const s = el('div', 'stat'); s.append(el('b', null, String(n)), el('span', null, l)); st.append(s); });
+  me.append(st); v.append(me);
+  v.append(el('p', 'note', S.db ? 'フォロー・おもしろい・保存は、あなただけが見られる場所に保存している。別の端末で開いても同じ。' : 'サインインしていないので、フォロー・おもしろい・保存はこのブラウザにだけ残る。'));
+  v.append(el('p', 'note', '要約はClaudeが論文の概要から作ったもの。言い過ぎや間違いがありうるので、気になったら「論文」から原文を読んでほしい。論文は arXiv・OpenAlex・Europe PMC・J-STAGE・Semantic Scholar から毎朝集めている。'));
+  v.append(el('h2', 'sec', 'フォロー中'));
+  const fl = S.accounts.filter((a) => follows().has(a.handle)); if (!fl.length) v.append(hint('まだ何もフォローしていない。'));
+  fl.forEach((a) => v.append(acctRow(a)));
+}
+function rerender() {
+  document.querySelectorAll('.dock button').forEach((b) => { const on = b.dataset.v === S.view; b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  $('#seg').hidden = S.view !== 'home';
+  document.querySelectorAll('#seg button').forEach((b) => { const on = b.dataset.f === S.feed; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
+  renderStories();
+  const v = $('#view'); v.replaceChildren();
+  ({ home: vHome, search: vSearch, saved: vSaved, me: vMe })[S.view](v);
+}
+document.querySelectorAll('.dock button').forEach((b) => b.addEventListener('click', () => { if (S.view === b.dataset.v) { scrollTo({ top: 0, behavior: 'smooth' }); return; } S.view = b.dataset.v; rerender(); scrollTo(0, 0); }));
+document.querySelectorAll('#seg button').forEach((b) => b.addEventListener('click', () => { S.feed = b.dataset.f; rerender(); scrollTo(0, 0); }));
+let lastY = 0;
+addEventListener('scroll', () => { const y = scrollY; $('#top').classList.toggle('hide', y > lastY && y > 120); lastY = y; }, { passive: true });
+
+// ---- プロフィール ----
+function openProf(h) {
+  const a = S.by.get(h); if (!a) return;
+  $('#profTitle').textContent = a.name;
+  const b = $('#profBody'); b.replaceChildren();
+  const cv = el('div', 'pcover'); cv.style.background = a.color;
+  const row = el('div', 'prow'); row.append(av(a, 'big'), followBtn(a));
+  const ps = postsOf(h);
+  b.append(cv, row, el('h2', 'pname', a.name), el('span', 'handle', '@' + a.handle), el('p', 'pbio', a.bio),
+    el('p', 'psrc', `${shown(ps).length} 件の投稿 ・ 要約待ち ${ps.length - shown(ps).length} 件`));
+  [...ps].sort((x, y) => (sumOf(y) ? 1 : 0) - (sumOf(x) ? 1 : 0) || (y._day > x._day ? 1 : -1)).forEach((p) => b.append(card(p)));
+  if (!ps.length) b.append(el('p', 'end', '読み込んだ日にはまだ投稿がない。'));
+  $('#prof').hidden = false; $('#prof').scrollTop = 0; document.body.classList.add('lock');
+}
+$('#profBack').addEventListener('click', () => { $('#prof').hidden = true; document.body.classList.remove('lock'); rerender(); });
+
+// ---- 読み込み ----
+async function loadDay(d) {
+  if (S.loaded.includes(d)) return;
+  try {
+    const j = await fetch('data/days/' + d + '.json').then((r) => r.json());
+    (j.posts || []).forEach((p) => { if (S.by.has(p.account)) { p._day = d; p.image = p.image && /^img\/[\w.-]+$/.test(p.image) ? p.image : null; S.posts.push(p); } });
+    S.loaded.push(d); S.loaded.sort().reverse();
+  } catch { toast(d + ' を読み込めなかった'); }
+}
+async function connect() {
+  try {
+    const [db, user, sample] = await Promise.all([claude.use('db'), claude.use('user'), claude.use('sample')]);
+    S.sample = sample;
+    S.user = user;
+    if (user) { try { S.uid = await user.id(); const me = await user.me(); S.myName = (me && me.name) || ''; if (S.uid) S.names[S.uid] = S.myName || 'あなた'; } catch {} }
+    if (db) {
+      S.db = db;
+      db.collection('summaries').onSnapshot(async (snap) => {
+        snap.docs.forEach((d) => { const x = d.data(); if (x && x.q && x.summary) S.crowd.set(d.id, x); });
+        const ids = [...new Set([...S.crowd.values()].map((x) => x.by).filter(Boolean))];
+        if (user && ids.length) { try { const ps = await user.profiles(ids); ids.forEach((i) => { if (ps[i] && ps[i].name) S.names[i] = ps[i].name; }); } catch {} }
+        rerender();
+      }, () => {});
+      if (S.uid) {
+        const snap = await db.doc('data/users/' + S.uid + '/prefs').get();
+        if (snap.exists && snap.data().v === 1) S.prefs = { ...snap.data(), saved: { ...snap.data().saved } };
+        else if (!snap.metadata || snap.metadata.fromCache === false) savePrefs();
+      }
+    }
+    rerender();
+  } catch { /* つながらなくても読める */ }
+}
+async function start() {
+  loadLocal();
+  try {
+    const idx = await fetch('data/index.json').then((r) => r.json());
+    S.accounts = idx.accounts; S.by = new Map(idx.accounts.map((a) => [a.handle, a])); S.days = idx.days || [];
+    if (idx.updated) $('#upd').textContent = '更新 ' + idx.updated.slice(5, 16).replace('-', '/').replace('T', ' ');
+    for (const d of S.days.slice(0, 2)) await loadDay(d);
+  } catch { $('#view').replaceChildren(hint('投稿を読み込めなかった。')); return; }
+  rerender();
+  if (window.claude && claude.use) connect();
+}
+start();
+}
+</script>
+</body>
+</html>

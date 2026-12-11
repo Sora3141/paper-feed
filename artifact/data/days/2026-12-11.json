@@ -1,0 +1,875 @@
+{
+ "v": 1,
+ "date": "2026-12-11",
+ "posts": [
+  {
+   "id": "arxiv:2612.15690",
+   "title": "Approximating Minimum Spanning Trees of Unit Grid Segments",
+   "abstract": "We study a natural generalization of the classical Euclidean minimum spanning tree problem on points to line segments, known in the literature as the minimum spanning tree with neighborhoods. We consider pairwise-disjoint, axis-parallel unit segments with integer endpoints. We choose one point per segment and minimize the weight of the Euclidean minimum spanning tree on the chosen points. The continuous version allows any point on each segment. The discrete version allows only endpoints of the line segments to be chosen. Deciding whether the minimum is $n-1$ is NP-complete for both versions. The discrete problem admits no fully polynomial-time approximation scheme unless $\\mathrm{P}=\\mathrm{NP}$. We give deterministic efficient polynomial-time approximation schemes for minimizing this weight over endpoint selections. For the continuous version, where choices are not restricted to segment endpoints, our endpoint solution increases the optimal Euclidean MST weight by at most a factor of $\\sqrt2$, yielding a $(\\sqrt2+\\varepsilon)$-approximation. Under the $L_1$ metric, the optimal costs of the two versions are equal.",
+   "authors": [
+    "Arijit Bishnu",
+    "Jatin Kumar Dey",
+    "Rahul Gangopadhyay",
+    "Subhas C. Nandy"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15690",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "線分から1点ずつ選ぶ最短の木は近似できる?",
+   "summary": "単位線分の端点を選んで点を結ぶ最短の木を作る問題で、精度をいくらでも上げられる近似法を示した。端点だけ選ぶ解は自由に選ぶ最適解の高々√2倍で、L1距離なら両者は一致する。"
+  },
+  {
+   "id": "arxiv:2612.15227",
+   "title": "Optimal Tournament Dilation and Sparse Oriented Spanners",
+   "abstract": "Designing sparse networks with one-way links requires choosing directions that allow short round trips between every pair of vertices. Oriented spanners capture this problem in metric spaces, with edge weights given by the metric and at most one directed edge between any two points. Their oriented dilation is the maximum, over all pairs, of the ratio between the minimum weight of a directed closed walk through the pair and the minimum weight of a triangle containing it. We give a deterministic polynomial-time construction of a tournament with oriented dilation at most $3/2$ for every finite metric space. This improves the previous upper bound of $5/3$ and matches the known lower bound, which already holds for a four-point metric space of constant doubling dimension. Thus, our construction achieves the optimal dilation guarantee for general metric spaces. Our tournament construction also yields sparse oriented spanners in general metric spaces and in metrics of bounded doubling dimension.",
+   "authors": [
+    "Arnold Filtser",
+    "Alon Spector"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15227",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.CG",
+   "tldr": "This work gives a deterministic polynomial-time construction of a tournament with oriented dilation at most $3/2$ for every finite metric space, which achieves the optimal dilation guarantee for general metric spaces.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "一方通行の道網で往復はどこまで短くできる?",
+   "summary": "一方通行だけの疎な道網で、どの2点も最短の三角形の1.5倍以内で往復できる向きの付け方を、多項式時間で作れると示した。以前の5/3倍を改善し、既知の下限と一致する。"
+  },
+  {
+   "id": "arxiv:2612.15139",
+   "title": "Superlinear Strong Epsilon-Nets for Three-Dimensional Euclidean Balls and Axis-Parallel Ellipses",
+   "abstract": "For a finite point set, a strong epsilon-net is a subset that meets every range containing at least an epsilon fraction of the points. Let F(epsilon) denote the worst-case minimum size of such a net for bounded open Euclidean balls in three dimensions. We prove that the lower limit of epsilon times F(epsilon) divided by ln(ln(1/epsilon)) is at least one as epsilon tends to zero. This improves the linear lower bound recorded in the Handbook of Discrete and Computational Geometry. Whether the net size can grow on the order of (1/epsilon) log(1/epsilon) in the worst case remains open. The construction uses planar points indexed by digit strings. On this sample, an axis-parallel ellipse can select a prescribed digit prefix and an interval of vertical ranks. A single lift to a saddle surface realizes all these ellipse traces by bounded open balls. A probabilistic choice of digits gives the lower bound, and a choice of sample size extends it to every sufficiently small real epsilon. The same leading constant holds for planar axis-parallel ellipses and rectangles. For the dual problem, a separate construction gives matching upper and lower bounds of order (1/epsilon) log(1/epsilon). We also give bounds for heavy boundary traces of empty balls, rich facets of convex 4-polytopes, and ellipses of bounded aspect ratio, together with exact finite hitting numbers. On some ten-point sets, seven points are necessary to hit every ball containing at least three of the points. Lean 4 proofs accompany the primal and dual lower bounds, the four-dimensional facet bound, and the finite hitting-number certificates.",
+   "authors": [
+    "Xu Cao",
+    "Wenxuan Xiao",
+    "Wenrui Zhao"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15139",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.CG",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "球で切れる点集合の代表点はいくつ要る?",
+   "summary": "3次元の球が含む点の割合がε以上の範囲を必ず1点は選ぶ集合の大きさに、従来の線形より少し速く増えるln ln(1/ε)級の下限を示した。本当の増え方は未解決のまま。"
+  },
+  {
+   "id": "arxiv:2612.15058",
+   "title": "Tractability of the Strong and Weak Graph Distance Under Novel Parameterizations",
+   "abstract": "The strong and weak graph distance are distance measures for immersed graphs based on continuous mappings between the graphs. They can be used to compare realworld networks, e.g., two road networks. However, both distances are NP-complete to decide on general immersed graphs. In fact, intractability is known for various restricted cases. We present several novel preprocessing steps to simplify instances for the decision problem for both distances, and then describe a reduction to the binary constraint satisfaction problem (CSP) that will allow for an XP-time decision algorithm when parameterized in the treewidth of a simplified instance. Our preprocessing is based on observations that some vertices, edges or placements (informally, equivalence classes of mapping options for a vertex) can be disregarded from consideration. The vertices and edges because we can guarantee that there will always exist a feasible mapping option for them if the simplified instance has a mapping, and the placements because we can show that they may never be used in a feasible mapping. We also describe a simpler backtracking algorithm that decides the problem in XP-time when parameterized in the maximum feedback vertex set size of a connected component of the simplified instance, which can possibly be improved using heuristics. These results improve previous tractability results for nonplanar networks while removing any dimensionality and planarity constraints. We also briefly discuss that previous results for less general instances can potentially be used as subroutines. All our XP algorithms can be understood as FPT algorithms when parameterized in a problem-specific parameter in addition to the treewidth/feedback vertex set size. Furthermore, we extend previous hardness results.",
+   "authors": [
+    "Maike Buchin",
+    "Wolf Kißler",
+    "Fabian Kubon"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15058",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.CG",
+   "tldr": "Several novel preprocessing steps to simplify instances for the decision problem for both strong and weak graph distance are presented, and a reduction to the binary constraint satisfaction problem (CSP) is described that will allow for an XP-time decision algorithm when parameterized in the treewidth of a simplified instance.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 1,
+   "q": "道路網どうしの似かたを測る計算は速くなる?",
+   "summary": "道路網のような地図を比べる距離は、一般には計算が難しい。前処理で問題を小さくして制約充足問題に直し、木幅などを条件に多項式時間で解く方法を示した。"
+  },
+  {
+   "id": "arxiv:2612.14988",
+   "title": "Bowyer-Watson algorithm for Delaunay triangulation on hyperbolic surfaces",
+   "abstract": "The well known Bowyer-Watson algorithm constructs the Delaunay triangu- lation of a point set in the plane incrementally. The restoration of the Delaunay property in the conflict zone of an inserted point is non-ambiguous since this zone is a topological disk. This property no longer holds on a surface with non-trivial topology. We propose an extension of the Bowyer-Watson algorithm to hyperbolic surfaces. Our algorithm uses a thin/thick decomposition of the hyperbolic surface [19]. It first computes an initial point set together with its Delaunay triangulation via an epsilon-net sampling of the surface. We prove that the insertion procedure in the thick part of the surface can be done as in the original algorithm in the plane. We design a new procedure for the insertion in the thin part to overcome the possibly non-trivial topology of the conflict zone.",
+   "authors": [
+    "Vincent Despré",
+    "Dorian Perrot",
+    "Marc Pouget"
+   ],
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14988",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.CG",
+   "tldr": "It is proved that the insertion procedure in the thick part of the surface can be done as in the original algorithm in the plane, and a new procedure for the insertion in the thin part to overcome the possibly non-trivial topology of the conflict zone.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 1,
+   "q": "ねじれた双曲面でも三角形分割は作れる?",
+   "summary": "平面の点集合の三角形分割を作るボワイエ・ワトソン法を、複雑な形の双曲曲面へ広げた。曲面を細い部分と太い部分に分け、細い部分では新しい挿入手順を設計した。"
+  },
+  {
+   "id": "arxiv:2612.17329",
+   "title": "Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number",
+   "abstract": "We introduce the function $\\dim_2(\\{n_1, \\dots, n_c\\})$ that gives the minimum dimension of a two-distance embedding of a graph with prescribed clique sizes and clique covering number. We give several bounds on this function and observations on the corresponding constructions and relate it to known problems in combinatorial designs.",
+   "authors": [
+    "Roman Pervutinskiy",
+    "Oleg R. Musin"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17329",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 1,
+   "q": "2種類の距離だけの配置は何次元で作れる?",
+   "summary": "2種類の距離しか現れない点の配置で、点が属する塊の大きさと数を決めたとき必要な最小の次元を表す関数を導入した。その上下の限界を調べ、組合せデザインとの関係を示した。"
+  },
+  {
+   "id": "arxiv:2612.17292",
+   "title": "Sparse halves above one third",
+   "abstract": "Erdős conjectured that every triangle-free $n$-vertex graph contains $\\lfloor n/2\\rfloor$ vertices spanning at most $n^2/50$ edges. We prove this for graphs with minimum degree greater than $n/3$.",
+   "authors": [
+    "Cesar Bispo",
+    "Walner Mendonça",
+    "Guilherme Oliveira Mota"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17292",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "エルデシュ予想の半分が証明されたって?",
+   "summary": "三角形のないグラフでは、頂点の半分を選んで辺を全体の n²/50 以下にできるとエルデシュが予想した。各頂点の辺数が n/3 を超えるグラフで、この予想を証明した。"
+  },
+  {
+   "id": "arxiv:2612.17245",
+   "title": "Reconfiguration of acyclic sets in tournaments",
+   "abstract": "A $tournament$ $T$ = ($V$, $E$) is a simple directed graph such that for any two vertices $u,\\ v \\in V(T)$, there is exactly one edge between $u$ and $v$. We use $u\\rightarrow v$ to denote an edge directed from $u$ to $v$. A $transitive$ tournament is a tournament whose vertices can be ordered ($v_1$, $v_2$,...,$v_n$) such that $v_i\\rightarrow v_j$ if $i< j$. We define an acyclic set in a tournament as a set of vertices which induces a transitive subtournament. In this paper we study reconfiguration of acyclic sets in tournaments. We prove that deciding whether we can transform one acyclic set of a tournament to another acyclic set under token addition and removal is PSPACE-complete. For some classes of tournaments, we also study the reconfiguration of acyclic sets under the token sliding model.",
+   "authors": [
+    "Manoj Belavadi",
+    "Kathie Cameron",
+    "Ni Luh Dewi Sintiari",
+    "Sophie Spirkl"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17245",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "score": 2,
+   "q": "点の選び方の組み替えはどれほど難しい?",
+   "summary": "トーナメント(総当たり戦の勝敗図)で、矛盾のない順位が付く点の集合を、点の出し入れで別の集合へ組み替えられるか判定する問題は、解くのが極めて難しい問題の一種だと示した。"
+  },
+  {
+   "id": "arxiv:2612.17212",
+   "title": "On hypergraphs with cliques of size $p+1$ among any $kp+1$ vertices",
+   "abstract": "We improve results of Frankl and of Frankl--Huang--Rödl on the following question: What is the minimum possible number of edges that an $r$-uniform hypergraph on $n$ vertices can have, if among any $kp+1$ vertices there is a clique of size $p+1$? Here $p$ is assumed to be large with respect to $r$ and $k$, and $n$ is assumed to be large with respect to $p$. Under these assumptions we give an exact answer to this problem, which in particular resolves a conjecture of Frankl, Huang and Rödl. We also prove a stability version of our result.",
+   "authors": [
+    "Marcus Kühn",
+    "Lisa Sauermann"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17212",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "どの頂点の組にも仲間の塊がある最小の形は?",
+   "summary": "どのkp+1個の頂点の中にも大きさp+1の完全な塊がある超グラフで、辺の最小個数を厳密に決め、フランクルらの予想を解決した。頂点数が大きい場合の安定性も示した。"
+  },
+  {
+   "id": "arxiv:2612.17153",
+   "title": "Gap Sets for the Spectra of Regular Graphs and Expanders",
+   "abstract": "We introduce a general method for producing gaps in the spectra of regular graphs: replacing every vertex of a base $d$-regular graph with a copy of a fixed gadget graph yields intervals containing no eigenvalues of the resulting graph for all choices of base graphs simultaneously. This construction preserves expansion. As a consequence, we extend a theorem of Kollár and Sarnak to expanders of arbitrary degree: for every $d \\geq 3$, there are finitely many $d$-regular expander families whose gap sets cover $[-d,d)$.",
+   "authors": [
+    "Mutasim Mim"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17153",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "グラフの固有値に必ず空く隙間は作れる?",
+   "summary": "各頂点を小さなグラフに置き換えると、元のグラフによらず固有値が入らない区間ができ、拡がりの良さも保たれる。これでコラーとサルナクの定理を任意の次数に広げた。"
+  },
+  {
+   "id": "arxiv:2612.17291",
+   "title": "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
+   "abstract": "A finite set of positive integers is sum-distinct if all of its subset sums are pairwise distinct. For the Conway-Guy sequence $u_0 = 0$, $u_1 = 1$, $u_n = 2u_{n-1} - u_{p(n)}$ with $p(n) = n - 1 - \\operatorname{round}(\\sqrt{2(n-1)})$ ($n \\ge 2$), let $S_n = \\{a_0(n) < \\dots < a_{n-1}(n) = u_n\\}$ ($a_i(n) = u_n - u_{n-1-i}$) and $C_{n-2} = S_n \\setminus \\{a_0(n), a_1(n)\\}$. Building on the signed subset-sum interval bounds of Lunnon (1988, Theorem 3.9), we give a self-contained Lean 4 formalization of the two contiguous forbidden bands $[1, a_1(n)-a_0(n)-1]$ and $[a_1(n)+1, a_0(n)+a_1(n)-1]$ in the difference set of $C_{n-2}$ for all $n \\ge 5$. From these bands we derive a sharp all-$n$ dichotomy for every $n$-element sum-distinct extension $C_{n-2} \\cup \\{x, y\\}$ with $x, y \\notin C_{n-2}$ and $0 < x < y < a_0(n) + a_1(n)$: away from the triangular transitions $p(n) = p(n-1)$ ($n \\in \\{5, 8, 12, 17, 23, \\dots\\}$), $(x, y) = (a_0(n), a_1(n))$ is unique; at every transition, the sole alternative is the same-height twin $(a_1(n)-a_0(n), a_0(n))$, which always exists by a universal $\\{2d, 3d\\} \\mapsto \\{d, 2d\\}$ swap lemma (unifying the known twins at $n = 5, 8$). For $n = 11$ ($u_{11} = 594$, $a_0 + a_1 = 718$), we further establish across all $\\binom{11}{2} = 55$ nine-element cores (allowing arbitrary permutations, unbounded replacements, and subset-sum reordering) that every $11$-element sum-distinct set sharing at least nine elements with $S_{11}$ and bounded by $718$ is either $S_{11}$ or one of exactly $15$ explicit sets attaining $718$. All main results are formally verified by the Lean 4.19.0 kernel with standard axioms only (zero sorry, admit, or native_decide). A separate dual-verified computation (not formalized in Lean) shows that even under three replacements ($165$ cores), the minimum non-seed maximum remains $718$. Neither result alters $526 \\le f(11) \\le 594$.",
+   "authors": [
+    "Le Shen"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17291",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.DM",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 1,
+   "q": "和がすべて違う数の集合を定理証明器で確かめた?",
+   "summary": "部分和がすべて異なる数の集合を作るコンウェイ・ガイ列について、末尾に2数を足す延長の可能性を分類した。証明は Lean 4 で機械検証し、n=11 の場合も全て確かめた。"
+  },
+  {
+   "id": "arxiv:2612.16099",
+   "title": "The Minimum Size and Classification of Local Identifying Codes in the Binary Eight-Cube",
+   "abstract": "A local identifying code dominates a graph and distinguishes the endpoints of each edge by their intersections with the code in their closed neighborhoods. In the binary eight-cube, Duong constructed a 40-word code and proved that 40 is optimal among antipodal codes. We prove that every local identifying code has at least 40 words. Exactly two optimal codes occur up to coordinate permutations and translations. One is total dominating and has 645,120 labelled copies. The other has sixteen isolated codewords and is precisely the orbit that Duong enumerated for his construction, with 26,880 labelled copies. The proof separates a code into its two parity halves and bounds the cost of completing a half to a cover. This reduction permits an exhaustive search that excludes size 39 and classifies the solutions at size 40. The accompanying archive reproduces the searches and checks the SAT contradictions by reverse unit propagation.",
+   "authors": [
+    "Yuta Kawakami"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16099",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "cs.DM",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "8次元立方体の識別符号は40語より短くなる?",
+   "summary": "8次元立方体の局所識別符号の最小は40語だと示した。最適な符号は2種類だけで、全探索とSATの矛盾検証で39語を除外した。検証用の資料も公開している。"
+  },
+  {
+   "id": "arxiv:2612.17328",
+   "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+   "abstract": "On a half-filled bipartite lattice, the tendency of repulsive electrons to develop staggered order depends on the spectral weight near the Fermi energy. We show that the geometric phase a spinor acquires around a plaquette, encoded in the spin connection, can redistribute this weight and thereby determine whether repulsion generates a fermion mass. Within Hartree theory for the Hubbard model on hyperbolic lattices with open boundary conditions (OBC), the spin connection induces Néel order on a $\\{10,3\\}$ lattice and restores a time-reversal-symmetric state with no local spin polarization on a $\\{12,3\\}$ lattice at the same repulsion and interior coordination. Kasteleyn's dimer theorem identifies the plaquette flux at which all dimer coverings contribute with the same phase, maximizing the product of the absolute single-particle energies. For ordinary hopping, the zero-energy density of states vanishes on $\\{10,3\\}$ and is finite on $\\{12,3\\}$. The spin connection reverses this pattern, making the zero-energy density of states finite on $\\{10,3\\}$ and zero on $\\{12,3\\}$. Whether hopping with or without the spin connection realizes the Kasteleyn flux depends only on the Schläfli symbol $\\{p,q\\}$. Across the seven tilings studied where only one hopping prescription realizes this flux, shifting away from it promotes mass generation and shifting onto it suppresses mass generation. On both the $\\{10,3\\}$ and $\\{12,3\\}$ lattices, the instability toward a charge-density wave driven by nearest-neighbor repulsion switches in the same way.",
+   "authors": [
+    "Ana Đorđević",
+    "Vladimir Juričić"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17328",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "fold",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.17328.png",
+   "image_src": "https://arxiv.org/html/2612.17328v1/Fig1.png",
+   "score": 4,
+   "q": "空間の曲がりが電子の磁気秩序を決める?",
+   "summary": "双曲格子上の電子模型で、スピンが曲がった空間で受ける位相が、反発する電子に磁気秩序を生むかどうかを左右すると示した。{10,3}格子では秩序が出て、{12,3}格子では消える。"
+  },
+  {
+   "id": "arxiv:2612.17275",
+   "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+   "abstract": "Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions but cannot show which states the data support and which partition a continuum. To locate discrete structure in disease trajectories, we introduce Discreteness Profiling by Guided Perturbation (dPRO). dPRO refits a state model to random subsets and guided subsets enriched for state-like trajectories. Discrete states should recur in both, while states cut from a continuum should be easier to recover in the guided ones. Model certainty or a large language model guides selection, and recovery is calibrated against simulated discrete and continuous courses. In 2,310 patients with MS, the relapse phase, a positive control derived from a binary indicator, behaved most like a discrete state. Other phases lay between the benchmarks, consistent with simulated relapse episodes interrupting continuous progression or with patient heterogeneity. Thus, dPRO shows where, rather than whether, disease courses support discrete representations.",
+   "authors": [
+    "Susanne Weber",
+    "Clemens Schächter",
+    "Sibylle Frase",
+    "Emiel van den Hoven"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17275",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "fold",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "病気の進み方は段階的か連続的か?",
+   "summary": "多発性硬化症の経過を段階に分けるモデルが本当に妥当かを調べる方法を作った。患者2,310人では再発期だけがはっきり別の状態で、ほかの時期は連続的な進行に近かった。"
+  },
+  {
+   "id": "arxiv:2612.17098",
+   "title": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins",
+   "abstract": "High-density airborne LiDAR can support transportation digital twins by providing detailed three-dimensional measurements of road networks, pedestrian infrastructure, bridges, rail corridors, roadside assets, terrain, vegetation, and the surrounding built environment. We present $\\textbf{INSIGHTS}$, the $\\textbf{In}$frastructure $\\textbf{S}$ystems $\\textbf{I}$nsights through $\\textbf{G}$eospatial-sensing for $\\textbf{H}$olistic $\\textbf{T}$ransportation $\\textbf{S}$olutions dataset, a high-density airborne LiDAR resource developed by MIT Lincoln Laboratory and sponsored by the U.S. Department of Transportation Advanced Research Projects Agency - Infrastructure (ARPA-I). INSIGHTS covers approximately $1.6 \\times 10^3~\\text{km}^2$ across the Salt Lake City and Denver metropolitan regions and surrounding transportation corridors, with more than 140 billion points across 82,429 tiles. The release includes three complementary products: processed LiDAR point clouds with SpatioTemporal Asset Catalog (STAC) and GeoParquet indexes, GIS-derived surface labels for mapped transportation surfaces, and a 1.08$\\text{km}^2$ manually annotated semantic segmentation subset with transportation-oriented surface and roadside infrastructure classes. These products support geospatial analysis, weakly supervised learning, semantic segmentation, and transportation digital twin workflows. The LiDAR corpus is research-grade: local geometry is millimetric, but documented georegistration, inter-sortie consistency and noise limitations require user-side assessment.",
+   "authors": [
+    "Jeffrey Liu",
+    "James Kuczynski",
+    "Richard Gervin",
+    "Emma McDaniel"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17098",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "fold",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "都市まるごとを上空から測ったデータは何に使える?",
+   "summary": "交通の仮想複製づくりに向け、道路・橋・鉄道・植生などを詳細にとらえた高密度の航空レーザー測量データセット INSIGHTS を公開した。複数の大都市圏をカバーする。"
+  },
+  {
+   "id": "arxiv:2612.16864",
+   "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+   "abstract": "In agentic reinforcement learning (agent RL), multi-turn trajectories frequently branch from shared interaction histories rather than strictly extending prior turns, forcing training updates to recompute common prefixes. Organizing shared prefixes into a tree avoids this redundancy, but flattening trees into training batches breaks the contiguous causal structure assumed by context parallelism (CP) and block-sparse attention kernels. We introduce Tree-MSA, a prefix-sharing training system for long-context models with MiniMax Sparse Attention (MSA), where an indexer scans each query's visible history to select TopK KV blocks for main attention. Tree-MSA packs block-aligned prefix trees into self-contained, fixed-capacity inputs with low prefix replication, recovering per-call losses and mathematically equivalent gradients from a single forward and backward pass. Because branch-visibility masks are derived ahead of execution, Tree-MSA balances the indexer scan across GPUs, exchanges shared history hierarchically across nodes, and overlaps communication with sparse block selection. It also precompiles reusable tile masks for the indexer kernel and passes the selected blocks directly to existing sparse-attention kernels. Across representative agent RL workloads, prefix sharing reduces training tokens by 25--83\\%. Tree-MSA accelerates the training phase of 192K-context agent RL on MiniMax-M3.1 by $1.31\\times$ (up to $1.77\\times$ per step) while matching baseline reward curves, and delivers \\mbox{$1.4\\times$--$2.5\\times$} per-step speedups in large-scale post-training of MiniMax-M4 at up to 1M context length.",
+   "authors": [
+    "Zihang Ma",
+    "Yudong Pan",
+    "Da Chen",
+    "Yufeng Yang"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16864",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "fold",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 1,
+   "q": "AIの強化学習で重複する計算は省ける?",
+   "summary": "対話型AIの強化学習では、途中まで同じ履歴から枝分かれする記録が多く、共通部分を何度も計算してしまう。木の形で共有部分を束ね、同じ勾配を保ったまま重複計算を減らす学習方式を作った。"
+  },
+  {
+   "id": "arxiv:2612.16588",
+   "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+   "abstract": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage spread to every generated view. We present TesserOn, which generates synchronized multi-view try-on videos from a monocular video, a garment image, and view-specific body conditions with one unified network. TesserOn tiles the views of a time instant on a canvas and stacks canvases along time, so that editing the garment in the observed view and synthesizing the unobserved views become a single inpainting problem, solved by a pretrained image DiT without new view or temporal layers. NCS-PosMap, a new dense body representation, combines invariant anatomical colours with view-dependent normal shading to condition generation and guide correspondence routing in Structured Cross-View Attention (SCVA), without requiring camera parameters as network inputs. A role-conditioned training scheme with noise-perturbed context enables the network to autoregressively extend its outputs across time and viewpoints spanning $360^\\circ$. Area-weighted flow matching up-weights supervision on the regions to be generated. As a video VTON model on our ViViD test subset, TesserOn lowers FVD from 74.6 to 47.0 and LPIPS from 0.063 to 0.038 against the best competing result for each metric; on MV-Fashion, the complete TesserOn reduces paired novel-view FVD from 456.0 to 29.7 and LPIPS from 0.112 to 0.055 against a retrained Eevee + MV-Adapter cascade, evaluated across nine generated viewpoints. Code is available at: https://github.com/locphattruong/TesserOn",
+   "authors": [
+    "Xiangyu Sai",
+    "Loc-Phat Truong",
+    "Hugo Bertiche",
+    "Alberto Garcia-Garcia"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16588",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "fold",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "score": 3,
+   "q": "1本の動画から全方位の試着映像は作れる?",
+   "summary": "1本の動画と服の画像から、360度のあらゆる向きで時間もそろった試着映像を作るAIを提案した。複数視点を1枚にタイル状に並べ、画像生成の補完問題として解く。"
+  },
+  {
+   "id": "openalex:W7249507718",
+   "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
+   "abstract": "Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive learning framework for cancer drug response prediction that integrates drug molecular structures with multi-omics profiles of cancer cell lines. GCB-MCDRP incorporates gene expression, somatic mutation, DNA methylation, and pathway activity information to characterize heterogeneous cellular states. Drug molecules are represented as molecular graphs, and Chebyshev graph convolution is employed to learn topology-aware drug representations. Graph contrastive learning is further introduced to improve the consistency and robustness of drug representations under graph perturbations. The resulting drug and multi-omics cell-line representations are integrated through a bilinear interaction module to model drug–cell associations for IC 50 prediction. Experiments on benchmark datasets show that GCB-MCDRP consistently outperforms representative deep learning and graph-based models across multiple evaluation metrics. Case studies and interpretability analyses further identify molecular features and pathways associated with the predicted drug response patterns.",
+   "authors": [
+    "BingWei Zhou",
+    "Hao Zhang",
+    "Xingmingyue Chen",
+    "Xiting Cai"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1371/journal.pcbi.1015009",
+   "venue": "PLoS Computational Biology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 1,
+   "q": "薬の効き目をAIはどこまで当てられる?",
+   "summary": "がん細胞の遺伝子情報と薬の分子構造を組み合わせ、薬の効き目(IC50)を予測するAIを作った。標準的なデータで既存の手法より高い性能を示したと報告している。"
+  },
+  {
+   "id": "openalex:W7249809082",
+   "title": "Preferential Adsorption of Trisodium Citrate at Step Edges of NaCl(001) under Various Humidities Observed by Frequency Modulation Atomic Force Microscopy",
+   "abstract": "Under ambient conditions, sodium chloride (NaCl) surfaces are covered with a thin adsorbed water layer whose thickness depends on relative humidity (RH). In such thin water layers, step evolution can occur on a longer timescale than in bulk solution, enabling nanoscale observation of adsorption processes on highly soluble crystal surfaces. Frequency modulation atomic force microscopy (FM-AFM) was used to investigate adsorption behavior of trisodium citrate (TSC) on NaCl(001) surfaces under varying RHs, providing nanoscale insight into the additive-induced crystal habit modification of NaCl. At a low RH (∼17%), TSC formed initial clusters along step edges, interpreted as TSC-rich clusters under low hydration conditions. Molecular dynamics (MD) simulations suggest that citrate clustering is mediated by Na+ bridges. As RH increased, the clusters transformed into laterally extended water-containing islands that expanded toward lower terraces until complete surface coverage was achieved. The observed lateral expansion is consistent with enhanced mobility and redistribution of TSC-derived species under more hydrated conditions. During RH cycling, the islands did not revert to the initial morphology, indicating persistent hydration-induced reorganization over the experimental timescale. Persistent adsorption at step edges suggests that these sites stabilize both TSC clusters and extensive water-containing islands.",
+   "authors": [
+    "Voni Fulitasari",
+    "Ryoto Tanigawa",
+    "Yuki Araki",
+    "Hiroki Nada"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1021/acs.cgd.6c00715",
+   "venue": "Crystal Growth & Design",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 2,
+   "q": "塩の表面にクエン酸はどこへ付く?",
+   "summary": "湿った空気中の食塩の表面で、クエン酸ナトリウムが原子スケールの段差の縁に優先して付くことを、原子間力顕微鏡で観察した。湿度の違いでの様子も調べた。"
+  },
+  {
+   "id": "openalex:W7248841744",
+   "title": "Gaussian-KAN LDLC Decoding with Reliability-Guided Chase Post-Processing",
+   "abstract": "Low-Density Lattice Codes (LDLCs) can approach the capacity of unconstrained AWGN channels with belief-propagation (BP) decoding on a sparse lattice matrix. Practical LDLC decoding still has two main problems. First, the number of Gaussian-mixture components grows exponentially during variable-node updates. This growth leads to high computational and memory costs. Second, the final decision usually maps the Gaussian beliefs to integers by using only their estimated means. This operation drops the uncertainty contained in the final variances and can leave unreliable integer decisions uncorrected. We propose a two-stage LDLC decoding framework to address these problems. The first stage is GKAN-LDLC. It uses a compact Gaussian-KAN module to approximate the nonlinear variable-node update from information-domain features. The model predicts the outgoing Gaussian parameters without explicitly listing all Gaussian-mixture combinations during decoding. The second stage is a reliability-guided K/C Chase post-processor. It maps the final Gaussian means and variances to the integer domain and ranks the integer coordinates by reliability. It then tests sparse ±1 changes among the K least reliable coordinates, with at most C changes in each candidate. The decoder selects the valid lattice point closest to the received vector. Simulation results show that GKAN-LDLC closely follows the SER performance of three/two Gaussian LDLC decoding while reducing the variable-node cost for the important case of d=7. the K/C Chase post-processor provides VNR gains of approximately 0.71, 0.52, 0.25, 0.05, and 0.08 dB for (8,3), (100,3), (100,5), (1000,7), and (10000,7), respectively, at an SER of 10−3.",
+   "authors": [
+    "Yuanting Mu",
+    "Brian M. Kurkoski"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.3390/e28121354",
+   "venue": "Entropy",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "tldr": "Simulation results show that GKAN-LDLC closely follows the SER performance of three/two Gaussian LDLC decoding while reducing the variable-node cost for the important case of d=7, and a reliability-guided K/C Chase post-processor is proposed to address these problems.",
+   "score": 1,
+   "q": "格子符号の復号はAIで軽くなる?",
+   "summary": "通信用の格子符号の復号で、計算量が爆発する部分を小さなAIモジュールで近似した。最後に信頼度の低い箇所を少しずつ変えて候補を試す後処理も加えた。"
+  },
+  {
+   "id": "openalex:W7248880066",
+   "title": "MARCO: Mission-Aware Runtime Conflict Resolution for Task-Dependent Multi-Robot Systems",
+   "abstract": "Multi-robot systems executing task-dependent missions in constrained environments frequently encounter motion conflicts at shared resources such as aisles, intersections, and doorways. While existing online conflict-resolution methods rely on local priorities or path-level costs, they often overlook the mission-level impact of delays propagated through task dependencies. Conversely, online task-motion replanning is computationally expensive. This article presents MARCO, a mission-aware conflict-resolution framework that evaluates alternative resolutions according to their effect on the remaining mission makespan. MARCO combines an offline chain-based branch-and-bound assignment (Chain-BnB) with an online conflict-resolution method, Multi-branch Disjunctive Graph Search (MDGS). MDGS models candidate actions, including waiting, rerouting, and coordinated multi-robot clearance maneuvers, as branches of an execution graph that captures both robot motion and remaining task dependencies. It then selects the action with the smallest predicted makespan. Under an event-triggered execution scheme, committed decisions remain free of collisions and circular waits despite execution delays. Simulation results show that MARCO consistently completes all tested missions and reduces makespan by up to 11.0% compared with representative local decision rules. Experiments in AI2-THOR and on physical robots further demonstrate the practicality of the proposed framework. Mission-aware conflict resolution thus can substantially improve mission efficiency without the computational cost of repeated task-motion replanning.",
+   "authors": [
+    "Thang Tran Viet",
+    "Thanh Nguyen Canh",
+    "Duc Manh Do",
+    "Phuc Dinh Van"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.48550/arxiv.2612.12560",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 2,
+   "q": "倉庫のロボットが道を譲り合う賢い方法は?",
+   "summary": "複数のロボットが通路で鉢合わせたとき、全体の作業完了までの時間が短くなる譲り方を選ぶ方法を作った。シミュレーションで全ての課題を終え、所要時間を短縮したと報告している。"
+  },
+  {
+   "id": "openalex:W7248763772",
+   "title": "Counting polyominoes up to n=72",
+   "abstract": "A polyomino is a finite, edge-connected set of unit squares on the square lattice (holes are allowed). Polyominoes have long been studied in the recreational puzzle community. In particular, the problem of counting and enumerating distinct polyominoes consisting of n unit squares has attracted considerable attention in combinatorics and enumerative mathematics. The number of fixed polyominoes, for which rotations and reflections are regarded as distinct, was previously known up to n = 70. On the other hand, the number of free polyominoes, under the more natural convention that shapes related by rotations or reflections are identified, was previously known only up to n = 59. In this paper, we present the counts of both fixed and free polyominoes up to n = 72, obtained through algorithmic improvements and high performance computations.",
+   "authors": [
+    "Toshihiro Shirakawa",
+    "Sora Kase",
+    "Ryuhei Uehara"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.48550/arxiv.2612.10477",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 4,
+   "q": "ポリオミノの数え上げはどこまで進んだ?",
+   "summary": "正方形をつないだ図形ポリオミノの個数を、回転や反転を同一視する場合も含めて n=72 まで数えた。従来は固定型が70、自由型が59までだった。アルゴリズム改良と大規模計算による。"
+  },
+  {
+   "id": "openalex:W7241980507",
+   "title": "Flash Communication: Nickel-Catalyzed Multicomponent Synthesis of N -Acyl Phosphinimines Powered by Visible Light",
+   "abstract": "We report a nickel-catalyzed multicomponent coupling approach to synthesize N-acyl phosphinimines. The transformation exploits the ability of photoexcited nickel catalysts to activate alkyl iodides to carbonylation and the buildup of reactive acyl azides for selective trapping with phosphines. Modulation of the building blocks can be used to access a range of phosphinimines from combinations of four commercially available reagents.",
+   "authors": [
+    "Waren Mendizza",
+    "Jean-Luc Boutros",
+    "Cuihan Zhou",
+    "Bruce A. Arndtsen"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acs.organomet.6c00363",
+   "venue": "Organometallics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 1,
+   "q": "光とニッケルで新しい分子は作れる?",
+   "summary": "可視光を当てたニッケル触媒で、4種類の市販の原料から N-アシルホスフィンイミンという化合物を一度に作る方法を報告した。原料の組み合わせを変えて幅広く作れる。"
+  },
+  {
+   "id": "openalex:W7225796210",
+   "title": "Electron-Driven Ag Migration and Interfacial Growth in ZIF-8/α-Ag2WO4 Heterostructures",
+   "abstract": "ZIF-8/α-Ag2WO4 heterostructures were designed to investigate electron-driven Ag evolution at MOF-semiconductor interfaces. In situ electron microscopy revealed structural integration and preferential Ag nanoparticle growth on ZIF-8 under irradiation. Interfacial charge redistribution is proposed to mediate this process, offering opportunities for catalytic, sensing, and antimicrobial applications.",
+   "authors": [
+    "Giovanna A. Grasser",
+    "Marcelo Assis",
+    "Marcio Daldin Teodoro",
+    "Julio  Ricardo Sambrano"
+   ],
+   "date": "2026-11-11",
+   "url": "https://doi.org/10.1021/acs.inorgchem.6c05500",
+   "venue": "Inorganic Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "電子線を当てると銀の粒はどこに育つ?",
+   "summary": "多孔質のZIF-8と銀タングステン酸塩を合わせた材料に電子線を当てると、銀のナノ粒子がZIF-8側に優先して育つのを電子顕微鏡で観察した。界面での電荷の動きが原因と考えている。"
+  },
+  {
+   "id": "openalex:W7224078097",
+   "title": "Axially chiral P,olefin ligands for palladium-catalyzed asymmetric allylic amination with phthalimides",
+   "abstract": "A Pd-catalyzed asymmetric allylic amination of allylic acetates with phthalimides has been developed using an axially chiral P,olefin ligand, affording allylic amines in excellent yields and enantioselectivities under mild conditions. Density functional theory (DFT) calculations identify a favored W-type pathway consistent with the observed absolute configuration. Structural comparisons and distortion-energy analysis suggest that the intermediate Pd-C bond asymmetry associated with the phosphine trans influence contributes to a lower energetic cost of structural reorganization toward the favored transition state.",
+   "authors": [
+    "Kohei Watanabe",
+    "Ayato Sato",
+    "Yasushi Yoshida",
+    "Yoshio Kasashima"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1039/d6ob01503d",
+   "venue": "Organic & Biomolecular Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 1,
+   "q": "ねじれた配位子で片手型の分子だけ作れる?",
+   "summary": "パラジウム触媒と軸のねじれた配位子を使い、アリルアミンという化合物を高収率で、鏡像の片方だけに偏らせて作れた。計算で反応の経路を調べ、偏りの理由を説明した。"
+  },
+  {
+   "id": "openalex:W7229602841",
+   "title": "Crystallography-Constrained Nuclear-Spin Dynamics and Temporal Control in Forsterite (Mg₂SiO₄): A Reproducible Theoretical Computational Study of Experiments 38–39B-3",
+   "abstract": "This theoretical computational study documents Experiments 38 through 39B-3, conducted November 13–14, 2026, investigating nuclear-spin dynamics, crystallographic site equivalence, quadrupolar interactions, electron–nuclear coupling, and temporal control in crystalline forsterite (Mg₂SiO₄). Using published crystallographic coordinates, nuclear magnetic resonance parameters, and electron paramagnetic resonance data, the research team constructed and evaluated finite-dimensional quantum spin Hamiltonians. The investigation progressed from 36-dimensional magnesium-25 (²⁵Mg) nuclear-spin models to a 24-dimensional chromium(III) (Cr³⁺) electron–nuclear model and a 144-dimensional three-spin configuration. Experiments 38 and 39A examined quadrupolar suppression, electric-field-gradient symmetry, magnetic-field dependence, and nuclear central-transition exchange. Experiment 39B-1 investigated electron-conditioned nuclear spectral shifts. Experiment 39B-2 evaluated whether a shared electron center could support nuclear population exchange beyond direct nuclear dipolar coupling. The passive three-spin calculations did not establish enhanced population exchange above the predefined numerical threshold, although indirect electron-associated nuclear correlations were observed. Experiment 39B-3 extended the investigation through a non-optimized temporal-ordering audit using two predefined orthogonal electron Zeeman field operations. At 1.0 T, the calculations identified transient schedule-dependent nuclear partner-population differences reaching 4.21 × 10⁻³. These responses depended on the modeled electron–nuclear interactions. However, differences between the completed control sequences remained below the predefined 10⁻⁴ threshold. At 14.1 T, the selected partner-population ordering differences also remained below that threshold. The study documents positive, negative, and unresolved computational findings, including numerical validation procedures, corrected probability bounds, interaction-ablation controls, and SHA-256 provenance information.",
+   "authors": [
+    "Denise Venerable",
+    "Grok SpaceXAI",
+    "Gemini Google",
+    "ChatGPT OpenAI"
+   ],
+   "date": "2026-11-14",
+   "url": "https://doi.org/10.5281/zenodo.24219336",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 1,
+   "account": "chem",
+   "score": 1,
+   "q": "苦土かんらん石の核スピンは計算で制御できる?",
+   "summary": "苦土かんらん石(Mg₂SiO₄)の核スピンと電子スピンの動きを、量子スピン模型で数値計算した。電子を介した核スピンの相関は見えたが、人口交換の増強は基準に達しなかった。"
+  },
+  {
+   "id": "openalex:W7249910547",
+   "title": "Amino-Functionalized Pyridine Diselenide Leads to Selective Colon Cancer Cell Death Through Thiol Reactivity and ROS-Mediated Mitochondrial Dysfunction: One-Pot Synthesis, and Structure Elucidation of Regioisomer",
+   "abstract": "Establishing molecular design principles that couple selenium-centered redox chemistry with selective anticancer activity is crucial for developing next-generation organoselenium therapeutics. Herein, we report the rational synthesis of two regioisomeric amino-pyridine...",
+   "authors": [
+    "Pranav Shryeshkar",
+    "Anand Kumar Patel",
+    "Komal Gupta",
+    "Surya Prakash Verma"
+   ],
+   "date": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6ma01583b",
+   "venue": "Materials Advances",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "セレンを含む分子は大腸がん細胞だけ倒せる?",
+   "summary": "アミノ基を持つセレン化合物を合成し、大腸がん細胞が選ばれて死ぬことを示した。チオール(硫黄を含む基)との反応や活性酸素、ミトコンドリアの不調が関わるとしている。"
+  },
+  {
+   "id": "openalex:W7233761304",
+   "title": "Evaluation of direct assimilation of brightness temperature to update Arctic sea-ice model fields",
+   "abstract": "Traditionally, sea-ice concentration (SIC) derived from satellite brightness temperature (Tb) observations is assimilated in operational ocean prediction systems. However, SIC is a bounded variable, which violates the Gaussian assumptions commonly used in data assimilation. Moreover, different algorithms for retrieval of sea-ice variables often introduce inconsistencies, particularly in the marginal ice zone (MIZ). Also, the valuable sea-ice age information inherent in Tb measurements is lost in the SIC product. In this study, we investigate the direct assimilation of Level-1 Tb observations from the Advanced Microwave Scanning Radiometer (AMSR2) satellite mission into an Arctic coupled ocean-sea-ice numerical model during a winter season. Since Tb is not a model variable, a radiative transfer model (RTM) is implemented, incorporating four parameterizations for the effective emissivity over sea-ice areas. These include a fixed parameterization with constant values across the region, an Atlas-based climatology parameterization, a new method based on a Distance Along the Line (DAL) computation, and a machine learning approach. We evaluate each parameterization by comparing the RTM-simulated Tbs to the AMSR2 Tbs. The DAL-based parametrization yields the best results, with mean absolute differences less than 4 K. Then, the assimilation is performed through a series of standalone analyses using the Ensemble Kalman Filter to update the sea-ice forecast fields by running five different experiments, one assimilating a high-resolution SIC product (SIRANO), and the others assimilating AMSR2 Tbs using the four different RTM parameterizations. When the resulting analyses are compared to SIRANO SIC, the DAL experiment shows the lowest differences. This is corroborated by the comparison to another SIC product (Bremen ARTIST Sea Ice). In the MIZ, the Tb-assimilation experiments demonstrate a 2–9 % reduction in the mean absolute difference compared to the AMSR2 SIC observations (SIRANO and Bremen) relative to the SIC-assimilation experiment. These findings are encouraging and highlight the potential of assimilating Level-1 Tb observations to improve sea-ice analyses and forecasts.",
+   "authors": [
+    "Marina Durán Moro",
+    "Thomas Lavergne",
+    "Laurent Bertino",
+    "Cyril Palerme"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.5194/egusphere-2026-6669",
+   "venue": "",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "衛星の生データで北極の海氷予報は良くなる?",
+   "summary": "海氷の面積に加工する前の衛星の輝度温度を、予報モデルに直接取り込む方法を北極で評価した。海氷の年齢の情報も生かせる利点があるとしている。"
+  },
+  {
+   "id": "openalex:W7233772570",
+   "title": "Design Blueprint: A Vacuum Pyrolysis Oxygen Extractor for Lunar Regolith: Dissociation Temperature, Radiative Loss and Yield Budgets",
+   "abstract": "Design blueprint derived from the source paper (DOI 10.5281/zenodo.24268531): In a chamber open to the lunar vacuum, regolith is heated until its oxides thermally dissociate; lowering the ambient pressure lowers the temperature at which oxygen leaves the melt, and the evolved gases are pumped across condensers that trap metal vapours while oxygen passes to storage. Its operating principle: thermal dissociation of regolith oxides under vacuum, where reduced pressure shifts the dissociation equilibrium so oxygen evolves at lower temperature. Headline values are vpyr oxygen production vpyr kg per day vpyr = 107.2; vpyr feed kg vpyr per kg oxygen vpyr = 8.772; vpyr extractable oxygen vpyr fraction of feed vpyr = 0.19; vpyr process recovery vpyr fraction = 0.6; vpyr sensible heating vpyr energy kwh per vpyr day = 556.3; vpyr reaction energy vpyr kwh per day vpyr = 313.3. Recovery is printed prominently because in this route the gap between oxygen liberated and oxygen collected is the whole engineering problem. SIMULATED, NOT MEASURED. A computed study for civilian resource production in aid of exploration, supplying oxygen to a surface station; the extractor has no targeting function, and nothing in it applies a weapon against anyone, any country, or any earthly object. Status: DESIGN BLUEPRINT — SIMULATED, NOT MEASURED — NOT BUILT. All numbers are simulated values from the source paper's computation, deposited with this blueprint as compute.py and results.json. The design is a civilian resource and exploration-support system for regolith oxygen extraction and beneficiation, and has no targeting or weapon application. AI-use disclosure: Dave, an AI research system, assisted with the computation and drafting under the author's direction; author of record William Alexander Aldred.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.5281/zenodo.24268714",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "月の砂から酸素を真空で取り出す装置とは?",
+   "summary": "月の真空中で砂を熱して酸化物を分解し、出てきた酸素だけを集める装置の設計案を示した。圧力が低いほど低温で酸素が出るのを利用する。温度・熱損失・収量の計算を含む。"
+  },
+  {
+   "id": "openalex:W7162540173",
+   "title": "Moisture sources and isotopic composition of heavy coastal snowfall linked to the Japan-Sea Polar-Airmass Convergence Zone",
+   "abstract": "The Japan-Sea Polar-Airmass Convergence Zone (JPCZ) is a major cause of heavy snowfall along the Japan Sea coast. Understanding its moisture sources and isotopic characteristics is essential for improving snowfall prediction and mitigating related disaster risks. This study investigates a JPCZ event in late December 2013 using an Isotopic Regional Spectral Model. The results reveal abundant water vapor inflow into the JPCZ, particularly from the Southern Japan Sea, Northeast Asia, and Northern Japan Sea during the developmental stage, associated with convergence of northwesterly monsoonal flows. In this study, we show that local vapor from the Southern Japan Sea accounted for more than 65% of total precipitation in December 2013 JPCZ-induced San'in coastal snowfall during its peak, highlighting the critical role of local evaporation driven by enhanced latent heat flux under intensified surface winds. In contrast, while most remote contributions declined after the peak, the Northern Japan Sea contribution increased, likely due to sensible heat flux–induced increases in boundary-layer saturation specific humidity that enabled retention of long-range transported vapor. The December 2013 JPCZ-induced San'in coastal snowfall showed low δ 2 H and high d-excess due to low SST and humidity over the Japan Sea. The additional SST experiment indicated that increased SST, accompanied by decreased relative humidity, led to higher δ 2 H and d-excess in water vapor over the eastern part of the southern Japan Sea, as well as in the subsequent JPCZ-induced San'in coastal snowfall.",
+   "authors": [
+    "Xiaoyang Li",
+    "Kouhei Sugaya",
+    "Ryuichi Kawamura",
+    "Tetsuya Kawano"
+   ],
+   "date": "2026-11-12",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109446",
+   "venue": "Atmospheric Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "日本海側の大雪の水蒸気はどこから来る?",
+   "summary": "2013年12月の日本海寄りの大雪を、水の同位体も追える気象モデルで再現した。水蒸気は主に南部の日本海、北東アジア、北部の日本海から流れ込んでいた。"
+  },
+  {
+   "id": "openalex:W7241947599",
+   "title": "Regional Specificity of SAR-Based Illegal Mining Signatures in the Brazilian Amazon: A Cause Attribution Framework for Deforestation Alerts",
+   "abstract": "Illegal gold mining is a rapidly expanding driver of deforestation in the Brazilian Amazon, yet current monitoring systems detect where and when forest loss occurs without identifying its cause. This study addresses deforestation cause attribution by classifying validated alert polygons as either illegal mining or other drivers, using features derived exclusively from Sentinel-1 Synthetic Aperture Radar (SAR) imagery. Because SAR alone cannot establish illegality, the approach is two-step: the radar model attributes mining-type morphology to a validated alert, and the legal/illegal distinction is resolved separately by cross-referencing public mining registries, whose update lag and unreported over-extraction limit its reliability. We develop a polygon-level stacking-ensemble framework and evaluate it across four Amazonian states (Pará, Mato Grosso, Amazonas, Roraima). State-specific models perform strongly (AUC-ROC above 0.85 in all states; AUC-PR from 0.51 to 0.94; F1 from 0.48 to 0.88). However, cross-state transfer is regionally selective, governed not by mining modality but by the contrast between illegal mining and the dominant agricultural class. A feature-level analysis (Cliff’s Delta) shows this degradation reflects reduced effect sizes and greater class overlap, not a complete loss of signal. These results show that the discriminative SAR signature of illegal mining is not spatially stationary, highlighting the need for regionally adapted operational monitoring.",
+   "authors": [
+    "Gabriel dos Santos Oliveira",
+    "Mateus Habermann",
+    "Daniel Alberto Pamplona",
+    "Tahisa Neitzel Kuck"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.3390/rs18234153",
+   "venue": "Remote Sensing",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "衛星レーダーで違法採掘の跡を見分けられる?",
+   "summary": "アマゾンの森林減少の警報地点を、レーダー衛星の画像だけで違法採掘とそれ以外に分ける手法を作った。州ごとの精度は高いが、別の州への転用は農地との差が小さいと落ちる。"
+  },
+  {
+   "id": "openalex:W7236832127",
+   "title": "Analysing the Long-Term Planform Dynamics and Active Channel Retention in an Anthropogenically Modified, Sequential-Dammed River System",
+   "abstract": "Scripts, derived tables, polygons, results and figures supporting the manuscript on active-channel retention of the Penna River, India (1991-2020): Google Earth Engine scripts, Python analyses, the machine-learning pipeline (nine- and eleven-predictor models; the eleven-predictor model is the final analysis), and the final figures and supplement tables. Start with README.md, ANALYSIS_MAP.md and REPRODUCIBILITY.md. IMPORTANT - IMD rainfall files (for review only): The daily area-weighted rainfall series of the four reaches are derived from rainfall data of the India Meteorological Department (IMD). They are included ONLY so that the results of the study can be reviewed. They must not be used for any other purpose, reused, redistributed or published; the CC BY 4.0 licence does not apply to them. Anyone who needs IMD rainfall data must obtain it from IMD under IMD's data-supply conditions (https://dsp.imdpune.gov.in). The files are listed in THIRD_PARTY_DATA.md. Limits of this release (please read before reuse): 1. The annual polygons are deposited as files, but the original annual maps cannot be rebuilt from this package. 2. The Earth Engine scripts are provided as the processing record. They need an Earth Engine account and the study assets (placeholder project PENNA_PROJECT); one script was smoke-tested on one reach and one year. The exported tables are included. 3. Raw classified raster stacks, the 30 m DEM, the CAMELS-IND files and the submitted Word files are not included; the scripts that need them are listed in REPRODUCIBILITY.md. 4. Third-party data keep their providers' terms (THIRD_PARTY_DATA.md). The CC BY 4.0 licence covers the authors' own material only and does not cover the IMD-derived rainfall files. 5. The machine-learning scripts take hours to run; saved results are included, and the shorter scripts reproduce them.",
+   "authors": [
+    "Rishi Gupta",
+    "Vinay Chembolu",
+    "Richard Boothroyd"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.5281/zenodo.24361264",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 1,
+   "q": "ダムだらけの川は流れの筋をどれだけ保てる?",
+   "summary": "インドのペンナ川で、1991〜2020年に連続したダムの下流で主な流路がどれだけ残ったかを解析した。衛星画像と機械学習の解析用スクリプトやデータを公開している。"
+  },
+  {
+   "id": "openalex:W7248782845",
+   "title": "Extreme Heat, Urban Financial Resilience, and Rural Income: Evidence from 295 Chinese Cities",
+   "abstract": "Extreme heat is an increasingly important source of rural income risk in China, yet whether local financial systems can buffer its income consequences remains unclear. This paper examines the relationship between extreme heat and rural income across 295 Chinese prefecture-level cities from 2010 to 2024, and asks whether urban financial resilience moderates that relationship. We construct an entropy-weighted financial resilience index along three dimensions (resistance, recovery, and renewal) using 12 indicators, and estimate two-way fixed-effects models with city and year fixed effects. After controlling for city economic and social characteristics, extreme heat is negatively associated with rural income, and the association remains broadly robust across a range of checks. The association is weaker in cities with higher financial resilience. Dimension decomposition shows that this buffering is concentrated in the recovery and renewal dimensions rather than in ex ante resistance, suggesting that financial resilience operates mainly through post-shock repair and adaptive adjustment. The negative association and the buffering effect are more pronounced in cities southeast of the Hu Huanyong Line, in major grain-producing areas, and in resource-based cities. This paper expands research on extreme climate risks and rural residents' income, providing empirical evidence for identifying rural income's climate vulnerability.",
+   "authors": [
+    "Yi Li"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.21203/rs.3.rs-11656078/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "猛暑の農村への打撃を都市の金融は和らげる?",
+   "summary": "中国の295都市の2010〜2024年のデータで、猛暑は農村の所得を下げ、都市の金融の回復力が高いほど影響が弱いと分かった。効果は事前の備えより事後の立て直しで大きい。"
+  },
+  {
+   "id": "openalex:W7238745962",
+   "title": "Conscious coins: an interpretive structural approach to understanding behavioral drivers of green cryptocurrency investment",
+   "abstract": "Purpose This study systematically aims to explore and structures the key enablers driving green cryptocurrencies adoption. Design/methodology/approach The study uses interpretive structural modelling approach to delve into the complex interplay between psychological, technological, financial and regulatory factors, revealing both direct and indirect influences on investment decisions. Findings Drawing on a comprehensive literature review and insights from 20 domain experts, the research identifies 19 critical factors influencing green cryptocurrency adoption. These factors are organised into a five-tier hierarchical structure, uncovering their causal relationships and classifying them according to their influence levels. Research limitations/implications The present research is constrained by expert-driven analysis, which may affect the objectivity of the findings. Further quantitative validation of the identified factor interrelationships is warranted. The exclusion of demographic and psychographic influences restricts user segmentation insights, while the static view limits generalisability. Practical implications From a practical perspective, the study provides actionable recommendations for businesses, policymakers and environmental advocates by helping to promote sustainable practices, address key barriers and foster a more resilient green cryptocurrency ecosystem. Social implications The study emphasises that advancing green cryptocurrency adoption can drive a collective shift towards sustainable digital finance, fostering eco-conscious investment behaviour, enhancing financial literacy on environmental responsibility and reinforcing the social norm of aligning technological innovation with sustainability values. Originality/value The findings contribute to the broader theoretical discourse on sustainable digital finance by integrating micro- and macro-level influences within a unified framework. Furthermore, the study introduces a novel conceptual model grounded in the means-end chain theory, offering deeper insights into the dynamics of green cryptocurrency investments.",
+   "authors": [
+    "Sana Rhoudri"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1108/qrfm-11-2025-0414",
+   "venue": "Qualitative Research in Financial Markets",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 1,
+   "q": "環境にやさしい暗号資産に人が投資する動機は?",
+   "summary": "専門家20人への聞き取りから、環境配慮型の暗号資産への投資を左右する19の要因を挙げ、5段階の階層に整理した。専門家の判断に基づくため、数量的な検証は今後の課題とした。"
+  },
+  {
+   "id": "openalex:W7242998389",
+   "title": "Dampak Insentif Pajak dan Skema Tarif Final UMKM terhadap Pertumbuhan Usaha dan Kepatuhan Wajib Pajak Mikro",
+   "abstract": "MSMEs contribute about 60.5 percent of Indonesia's GDP, yet their tax participation remains low. Government Regulation No. 20 of 2026 made the 0.5 percent final income tax permanent for individual and single-owner taxpayers, while turnover up to IDR 500 million remains untaxed. This study analyzes how these incentives affect business growth and micro taxpayer compliance using a systematic literature review of empirical studies from 2020–2026, complemented by regulatory and official data analysis. The incentive tends to improve compliance and business performance through lower tax burdens, simpler administration, and additional working capital, but is constrained by weak socialization, low tax literacy, turnover bunching, and business splitting. Bookkeeping assistance, digital simplification, and graduation mechanisms are recommended.",
+   "authors": [
+    "Gita Safitri"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.63822/jejakdigital.v3i1.5866",
+   "venue": "Jejak digital Jurnal Ilmiah Multidisiplin",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 1,
+   "q": "零細企業の税優遇は納税と成長を後押しする?",
+   "summary": "インドネシアで零細事業者の税率0.5%の優遇が恒久化された。2020〜2026年の実証研究を整理し、納税の遵守と事業の成長を促す傾向があると論じた。"
+  },
+  {
+   "id": "openalex:W7241588690",
+   "title": "Determining the dimension of the EU Council voting rule",
+   "abstract": "The dimension of a simple game is the smallest number of weighted games whose intersection it is. While most real-world voting rules have a relatively small dimension that is easy to determine, for the qualified majority rule of the Council of the European Union under the Treaty of Lisbon, with 28 member states and the 2014 population data, the best published lower and upper bounds on the dimension are 8 and 24, respectively. Determining the exact dimension has been posed as a challenge to the community by Kurz and Napel in 2015. We describe a heuristic for finding small systems of weighted games for simple games of the structure of the voting rule in the Treaty of Lisbon. Using our heuristic, we obtain an explicit representation of the rule as an intersection of eight weighted games with integer weights for the 2014 population data. This upper bound matches the previously best known lower bound from Kober and Weltge (2021). Thus, the dimension of the voting rule of the Council of the European Union under the Treaty of Lisbon for the 2014 population data is 8.",
+   "authors": [
+    "Eva Ley",
+    "Maximilian Merkert"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.48550/arxiv.2611.37353",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 4,
+   "q": "EU理事会の投票ルールは何個の多数決でできる?",
+   "summary": "EU理事会の投票規則は、重み付き多数決を何個重ねれば再現できるか。8個で表せると示し、既知の下限8と一致したので、次元はちょうど8だと決まった。2015年の課題を解決した。"
+  },
+  {
+   "id": "openalex:W7247591134",
+   "title": "Toward Affordable Health Care In California: Offset Credits To Accelerate Value-Based Care In Integrated Delivery Systems",
+   "abstract": "California is implementing spending growth targets to make health care more affordable. Spending growth targets are a blunt instrument that does not change how organizations earn their revenue or how they spend it. We propose that California use its targets as a forcing function to change the underlying business models of the state's many integrated delivery systems. Specifically, we propose a system of offset credits or exemptions for those organizations that do not meet the initial 3.5 percent growth target but that meet value-based payment thresholds, participate in accountable care organizations, and make investments in primary care.",
+   "authors": [
+    "Stephen M. Shortell",
+    "Richard M. Scheffler",
+    "Becky Staiger"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1377/hlthaff.2026.00864",
+   "venue": "Health Affairs",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "tldr": "This paper proposes a system of offset credits or exemptions for those organizations that do not meet the initial 3.5 percent growth target but that meet value-based payment thresholds, participate in accountable care organizations, and make investments in primary care.",
+   "score": 1,
+   "q": "医療費の伸びの抑制をどう仕組みで変える?",
+   "summary": "カリフォルニア州の医療費の伸びの目標は粗い手段だと指摘した。目標を達成できなくても、成果に応じた支払い制度に移った組織には免除や相殺の点を与える案を提案した。"
+  },
+  {
+   "id": "openalex:W7234836643",
+   "title": "Experimental investigation on emission optimization of a diesel engine fueled with used temple oil methyl ester at different injection pressures",
+   "abstract": "Biodiesel recognized as a renewable energy source, is increasingly considered a viable alternative to diesel in internal combustion engines. Given the cultural and religious significance of Used Temple Oil (UTO) in India, there is a growing interest in utilizing UTO as a feedstock for biodiesel production. This study aims to investigate the effect of injection pressure on the emission characteristics of a diesel engine fueled with biodiesel derived from Used Temple Oil (UTO), while also evaluating key parameters to determine the lower emissions. The biodiesel was produced through a transesterification process, and its fuel properties were assessed according to ASTM standards. Emission and performance tests were conducted on a 4-stroke, direct-injection diesel engine at injection pressures of 180, 200, and 220 bar, under various load conditions. The results revealed that CO and HC emissions were significantly reduced with the B20 biodiesel blend, especially at 200 bar injection pressure, with model R 2 values of 97.95% and 95.96%, respectively. However, NO x emissions and smoke opacity were slightly higher compared to diesel, with NO x having an R 2 value of 99.81%, indicating a strong dependence on engine load. Smoke opacity exhibited a similar trend, with a model R 2 of 97.85%. These findings highlight the critical role of injection pressure and engine load in controlling emissions when using UTOME in diesel engines. Intermediate injection pressure resulted in reduced HC, CO and NO x emissions as revealed from regression analysis.",
+   "authors": [
+    "Sharanabasappa Saddu",
+    "Sangamesh B. Kivade",
+    "Mahadevappa Nagamadhu",
+    "Kapilan Natesan"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1007/s42452-026-09830-4",
+   "venue": "Discover Applied Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 1,
+   "q": "お寺の廃油で作った燃料でエンジンは綺麗になる?",
+   "summary": "インドの寺院で使われた廃油から作った軽油代替燃料を、噴射圧を変えてディーゼルエンジンで試し、排ガスの特性を調べた。排出が少なくなる条件を探している。"
+  },
+  {
+   "id": "openalex:W4417442610",
+   "title": "Iron Doping in Layered Bi 3 O 4 Br for Enhanced Alkaline Electrocatalytic H 2 Production",
+   "abstract": "Two‐dimensional bismuth oxyhalides are lately well noticed in the scientific community owing to their excellent light harvesting properties for various catalytic reactions. Electrocatalytic application of these layered oxyhalides is not well explored in literature, especially the transition metal doped bismuth rich oxyhalides. Alkaline water electrolysis is challenging due to unfavourable bond‐breaking, and we sought to address this by doping the surface of the layered Bi 3 O 4 Br with iron atoms. We synthesized Fe‐Bi 3 O 4 Br with varying mole percentage of iron (Fe(x)‐Bi 3 OBr, 0.5≤x≤6) using hydrothermal method and explored the effect of iron concentration in the alkaline hydrogen evolution reaction (HER) activity. Our results highlight that optimum doping of 1.5% Fe(3+) to pristine Bi 3 O 4 Br have positive impact on electrocatalytic HER in alkaline medium. It regulates the electronic structure by acting as an electron transfer site. This creates additional active sites on the doped Bi 3 O 4 Br surface, thereby facilitating substrate adsorption. Our study elucidates the positive effects of optimal doping of iron in bismuth oxyhalides to unlock their potential as affordable catalysts for future generation energy devices.",
+   "authors": [
+    "M Bharath",
+    "Ashish Kumar Dhillon",
+    "Ritika Gaur",
+    "Santanu Pattanayak"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/cctc.71193",
+   "venue": "ChemCatChem",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 1,
+   "q": "鉄を少し混ぜると水素を作る触媒は良くなる?",
+   "summary": "層状のBi₃O₄Brに鉄を1.5%加えると、アルカリ水の電気分解で水素を作る性能が上がった。鉄が電子の受け渡しの場になり、反応の活性点が増えると説明している。"
+  },
+  {
+   "id": "openalex:W7242609202",
+   "title": "Application of Local Dolomite-derived Catalyst in the Kinetic Study of Biodiesel Synthesis from an Optimized Blend of Four Oils",
+   "abstract": "The growing demand for sustainable fuel alternatives has driven interest in biodiesel production from non-edible and waste oil feedstocks. Heterogeneous solid catalysts derived from locally available mineral materials offer a cost-effective and environmentally favourable alternative to conventional homogeneous alkali catalysts, which require energy-intensive separation steps and generate undesirable soap by-products when FFA is high. Jatropha oil, neem oil, palm kernel oil, and waste cooking oil were tested as a feedstock blend for esterification using the simplex lattice mixture design method. Twenty experimental runs were conducted, involving four independent variables and one dependent variable. Transesterification reactions were performed using calcined clay with catalyst loadings varied from 2 wt% to 10 wt%. The effects of temperature (30–60℃) and reaction time (30–90 minutes) were studied using a fixed methanol-to-oil mole ratio of 9:1. Esterifying oil blends with the simplex lattice mixture design resulted in a 79.16% decrease in FFA. Raw clay analysis showed mineral constituents as dolomite (78%), albite (10%), quartz (8%), and muscovite (5%), which converted to metal oxides upon calcination at 900℃, producing 95.78 wt% CaO and 3.057908 wt% MgO. FTIR analysis of the catalyst displayed a medium O-H stretch peak. The SEM micrograph showed uniform spherical particles. The FAME yield at a catalyst load of 6wt% was 92.9%. The reaction rate constants were 0.0141 min ¹ at 30℃, 0.0143 min ¹ at 40℃, 0.0186 min ¹ at 50℃, and 0.03283 min ¹ at 60℃, with an activation energy of 23.18 kJ/mol and a frequency factor ko of 0.0552 L · mol ¹ · s ¹. First-order kinetics better described the reaction in the biodiesel reactor. The dolomite-derived catalyst from local clay sediment demonstrates effective catalytic activity for biodiesel production from a blended non-edible and waste oil feedstock, with kinetic parameters consistent with reported values for heterogeneous transesterification systems.",
+   "authors": [
+    "Frederick O.O.",
+    "Jeremiah D.O."
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.48198/njpas/26.a08",
+   "venue": "Nigerian Journal of Pure and Applied Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 1,
+   "q": "地元の白雲石でバイオ燃料の触媒は作れる?",
+   "summary": "地元で採れる白雲石から作った触媒で、4種の油を混ぜた原料からバイオディーゼルを作る反応の速さを調べた。高価な触媒に代わる安価な選択肢として提案している。"
+  },
+  {
+   "id": "openalex:W7238864381",
+   "title": "Green ammonia first: the cost of a Morocco–Belgium renewable hydrogen corridor in a post-Nord Stream Europe",
+   "abstract": "This working paper estimates the cost of delivering Moroccan renewable hydrogen to Antwerp-Bruges, Belgium. An open techno-economic model covers six Moroccan sites, four delivery routes (liquid hydrogen ship, ammonia ship with or without cracking, pipeline via Spain) and two horizons (2030, 2050), with 10,000-draw Monte Carlo simulations under independent and correlated inputs. Results are compared with nine independent estimates, with grey ammonia plus the EU carbon border adjustment (CBAM), with nuclear-based hydrogen in Belgium and France, and with ten expert interviews. Green ammonia for direct industrial use is the cheapest route: about USD 5.0/kg H2-equivalent (USD 890/t NH3) in 2030, below German-made renewable hydrogen and within 10–15% of grey ammonia plus CBAM. By 2050 most routes beat fossil hydrogen, and a pipeline via Spain becomes competitive. Electrolyser capital cost, not electricity, is the main cost driver. The deposit contains: (1) the working paper; (2) the extended 45-page study, a revised edition of the author's master's thesis (Vrije Universiteit Brussel, 2024); (3) the reproducible Python model with inputs and results.",
+   "authors": [
+    "Aron Kazaj"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.5281/zenodo.24477616",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 3,
+   "q": "モロッコの水素をベルギーへ運ぶ最安の道は?",
+   "summary": "モロッコからベルギーへ再生可能水素を運ぶ費用を試算した。2030年は水素ではなくグリーンアンモニアのまま産業に使うのが最安で、1kgあたり約5米ドル。主な費用は電気代でなく電解装置。"
+  },
+  {
+   "id": "openalex:W7226026064",
+   "title": "Design Blueprint: A Wind Turbine for Titan's Dense Cold Nitrogen Atmosphere: Rated and Mean Power Sizing",
+   "abstract": "Design blueprint derived from the source paper (DOI 10.5281/zenodo.24203008): This study sizes the Titan surface system named in its title for operation in the Titan surface environment, and reports the result as SIMULATED, NOT MEASURED. The design is developed from stated physical relations and a shared environmental basis, and every performance figure is computed by the deposited script rather than asserted. Among the computed results are rated electrical power of 150.0 watts, mean power output at the mean wind speed of 15.2 watts, rotor speed at rated conditions of 14.32 revolutions per minute. Mass and power budgets are assembled from components so that they can be audited, off-design behaviour and materials uncertainty are discussed openly, and the limits of the sizing are stated in full. The wind turbine is a civilian power system for surface science stations; it carries only a generator and has no application beyond supplying electricity to peaceful infrastructure. Status: DESIGN BLUEPRINT — SIMULATED, NOT MEASURED — NOT BUILT. All numbers are simulated values from the source paper's computation, deposited with this blueprint as compute.py and results.json. The design is a civilian science, mobility and power system for Titan surface operations and has no targeting or weapon application. AI-use disclosure: Dave, an AI research system, assisted with the computation and drafting under the author's direction; author of record William Alexander Aldred.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-13",
+   "url": "https://doi.org/10.5281/zenodo.24203582",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 3,
+   "q": "土星の衛星タイタンで風力発電はできる?",
+   "summary": "濃くて冷たい窒素の大気を持つタイタンで風力発電をする設計を、計算で示した。定格150ワット、平均風速15.2m/sで平均15.2ワットなど。実測ではなくシミュレーションの値。"
+  },
+  {
+   "id": "doi:10.5575/geosoc.2025.0037",
+   "title": "上部三畳系美祢層群桃ノ木層の昆虫化石群と含化石層の堆積環境",
+   "title_en": "Fossil-insect assemblages and sedimentary environments of the Upper Triassic Momonoki Formation, Mine Group, southwest Japan",
+   "abstract": "山口県美祢市に分布する上部三畳系美祢層群桃ノ木層の堆積相および昆虫化石群の産状・構成および保存状態を詳細に調査し，含昆虫化石層の堆積環境と形成要因を考察した．調査地域は，下位から礫質の河川堆積相，泥質の湖沼堆積相，砂質の河川堆積相の3ユニットに分けられる．そのうち昆虫化石は泥質の湖沼堆積相から産出し，中でも層厚5～10 cmの黒色泥岩中の合計21層準から産出する．本層には陸生昆虫の単離した翅化石が多産する一方，水生昆虫，特に現地性の幼虫化石が稀という特徴を示す．また，小型で断片的な植物化石とともに微粒炭も含まれる．これらのことから，水生昆虫類があまり生息できないような静穏な湖沼もしくは後背湿地環境に周辺から陸生昆虫を含む生物遺骸片が頻繁に供給されたと考えられる．この供給はCPE期の頻繁な降雨と山火事に伴う土砂流出の活発化が複合的に作用した結果である可能性がある．",
+   "authors": [
+    "大山 望",
+    "脇田 浩二"
+   ],
+   "date": "2025",
+   "venue": "地質学雑誌",
+   "url": "https://www.jstage.jst.go.jp/article/geosoc/131/1/131_2025.0037/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "昆虫",
+   "account": "jstage",
+   "score": 2,
+   "q": "三畳紀の昆虫化石はなぜ陸の虫ばかり?",
+   "summary": "山口県の約2億3千万年前の地層から出る昆虫化石を調べた。陸の昆虫の翅が多く、水生昆虫は稀だった。静かな湖や湿地に、大雨や山火事で流れた遺骸が運ばれたと考えられる。"
+  },
+  {
+   "id": "doi:10.2508/chikusan.97.1",
+   "title": "シマウマのシマ模様の機能と畜産への応用",
+   "title_en": "",
+   "abstract": "シマウマのシマ模様の機能は，吸血昆虫の忌避とする仮説が現在のところ最も有力視されている．吸血昆虫は家畜生産においても深刻な被害をもたらす害虫である．本解説では，4種に大別されるシマウマのシマ模様の機能仮説について概説し，筆者らが実施したシマ模様の機能仮説を畜産に応用した研究をはじめ，吸血昆虫忌避仮説に関する先行研究および吸血昆虫と家畜生産との関係について解説した．",
+   "authors": [
+    "兒嶋 朋貴",
+    "大石 風人",
+    "広岡 博之"
+   ],
+   "date": "2026",
+   "venue": "日本畜産学会報",
+   "url": "https://www.jstage.jst.go.jp/article/chikusan/97/1/97_1/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "昆虫",
+   "account": "jstage",
+   "score": 4,
+   "q": "シマウマの縞はなぜ家畜の役に立つ?",
+   "summary": "シマウマの縞は吸血昆虫を避ける役目だという説が有力だ。この解説では、その説を家畜に応用した研究を紹介し、吸血昆虫が家畜の生産に与える被害との関係をまとめた。"
+  }
+ ]
+}
