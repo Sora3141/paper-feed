@@ -1,3 +1,4 @@
 .DS_Store
 feed/work/
 __pycache__/
+web/node_modules/
