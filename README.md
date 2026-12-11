@@ -4,8 +4,8 @@
 
 ## 🔗 リンク
 
-- 遊ぶ: https://t-of.github.io/paper-feed/
-- 制作: [T.OF...](https://t-of.github.io/)
+- 遊ぶ: https://sora3141.github.io/paper-feed/
+- ソース: https://github.com/Sora3141/paper-feed
 
 ## 遊び方
 

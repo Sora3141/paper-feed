@@ -1,8 +1,6 @@
 # PAPER FEED
 
-T.OF... のアプリ。https://t-of.github.io/paper-feed/
+オーナー個人の試作（T.OF... のアプリではない。2026-12-11 に t-of から Sora3141 へ移した）。https://sora3141.github.io/paper-feed/
 
-- ルールは本部の `~/GitHub/tof/t-of.github.io/RULES.md` に従う（全アプリ共通）。ブランドは `docs/BRAND.md`。
-- 直したら本部で `npm run audit:browser -- paper-feed` を通す。
-- 公開は本部の `docs/RELEASE.md` の手順。大きな作業は本部で Claude を起動すると、役割を分けて進められる。
-- localStorage のキーは `paper-feed.` で始める。SW のキャッシュ名は `paper-feed-` で始める。
+- ビルドなしの静的ページ。データは data/（tools/fetch.py と .github/workflows/daily.yml が毎朝作る）。
+- localStorage のキーは `paper-feed.` で始める。SW のキャッシュ名は `paper-feed-` で始める（同じ github.io の別ページと混ざらないように）。
