@@ -1,0 +1,1200 @@
+{
+ "v": 1,
+ "date": "2026-12-12",
+ "posts": [
+  {
+   "id": "openalex:W7250276890",
+   "title": "Verifiable Criteria Evaluation in Certificate Issuance: Design and Implementation with a zkVM",
+   "abstract": "A digital certificate, such as a verifiable credential, represents that a certifier, as the certificate issuer, has validated a claim indicated in the certificate. However, a validator, as the certificate recipient, can verify only the certifier's signature and must trust that the certifier has validated the claim according to the certifier's policy. Existing schemes, such as Certificate Transparency and audits, track issuance or check it retrospectively, but do not confirm the validation each issuance presupposes. To address this gap, we propose a scheme that lets the validator verify, per certificate, the deterministic part of the certifier's validation. We define \"validation criteria\" as a part of the certifier's policy expressible as deterministic predicates, and split the validation into criteria evaluation and the remaining discretionary judgment. In the proposed scheme, the certifier embeds in the certificate commitments to the criteria and the evidence, and a zero-knowledge proof that the criteria evaluation has yielded true. The validator can verify the evaluation without seeing the evidence, which may contain the subject's private information. With the proposed scheme, the validator's trust in the certifier is reduced to policy adoption, criteria formalization, and discretionary judgment. We implemented a prototype for mortgage pre-approval and evaluated its performance.",
+   "authors": [
+    "Ryosuke Abe",
+    "Rintaro Inagaki",
+    "Shigeya Suzuki"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16254",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 2,
+   "q": "証明書の審査を中身を見ずに確かめられる？",
+   "summary": "証明書の発行者が基準どおりに審査したかを、個人情報を見せずにゼロ知識証明で受け手が確かめる方式を提案した。住宅ローンの事前審査で試作し、性能を評価した。"
+  },
+  {
+   "id": "openalex:W7236279558",
+   "title": "Spatial and Seasonal Variation in Forensically Important Blow Fly Communities Across Three Arizona Locations",
+   "abstract": "Regional information on blow fly occurrence and seasonal activity is necessary for interpreting entomological evidence, but contemporary data remain limited for Arizona. This study compared adult blow fly communities at one fixed sampling site in each of three Arizona locations: Glendale, Tucson, and Flagstaff. Adult blow flies were sampled monthly from May 2020 through December 2024 using 24-h baited traps. Temperature and relative humidity were recorded using on-site data loggers. A total of 7972 blow flies representing 11 species were collected across 168 sampling events. Mean monthly abundance did not differ significantly among sites, although species richness, Shannon diversity, Simpson diversity, and zero-capture frequency differed. The Glendale site had the lowest diversity and greatest frequency of zero captures, whereas the Flagstaff site had the greatest richness and diversity. Lucilia sericata was the most abundant species overall, followed by Calliphora latifrons, Phormia regina, and Lucilia mexicana. Species composition and seasonal activity also varied among sites. The Glendale site exhibited a concentrated spring peak and no captures during July-September, whereas the Flagstaff site supported a broader warm-season activity period. The absence of captures in Glendale during the hottest summer months suggests that extreme heat may suppress adult blow fly activity, affecting the interpretation of insect evidence used for postmortem interval estimation in hot, arid environments. These findings provide a contemporary multiyear baseline for three fixed Arizona sites and show that species absence and seasonal expectations from one location should be applied cautiously elsewhere or when inferring a maximum postmortem interval.",
+   "authors": [
+    "Jonathan J. Parrott",
+    "Sydnee Wedel",
+    "Kathryn Melancon",
+    "Alexandier Bossia"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.3390/insects17111207",
+   "venue": "Insects",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 2,
+   "q": "猛暑の夏にはハエがいなくなる？",
+   "summary": "アリゾナ3地点で2020〜2024年にクロバエを捕獲し、計7972匹・11種を得た。グレンデールは7〜9月に捕獲ゼロで、猛暑が活動を抑える可能性を示した。"
+  },
+  {
+   "id": "openalex:W7247720762",
+   "title": "Taxonomic composition, substrate associations and distribution of mosses in a lowland rainforest of peninsular Malaysia",
+   "abstract": "The moss flora of the lowland forests of the Tengku Hassanal Wildlife Reserve was assessed based on 990 specimens from five localities and herbarium material. A total of 114 species, one subspecies, and one variety in 53 genera and 22 families were recorded, representing 22% of the moss species known from Peninsular Malaysia. Ecological data, including substrate type, fertility, and species occurrence among localities, were recorded for each specimen, and species composition was compared among sites using Sørensen’s similarity coefficient. Calymperaceae and Sematophyllaceae were the most species-rich families, consistent with other lowland forest sites. Epiphytic species dominated (62%), followed by lignicolous (18%), terricolous, and epilithic taxa. Fertility varied among species, with Sematophyllaceae and Hypnaceae showing high sporophyte production, whereas Calymperaceae was largely sterile, suggesting reliance on vegetative reproduction. An identification key to all recorded species is provided. Three species (Neckeropsis fleischeri, Rhaphidostichum piliferum, and Syrrhopodon sarawakensis) are restricted to the reserve or are otherwise known only from a few localities in Pahang, Peninsular Malaysia. Diagnostic characters, habitat information, and illustrations are provided for these species. Sørensen similarity analysis indicated a relatively high affinity with other lowland forests in Peninsular Malaysia, particularly Ulu Muda and Lembangan Langat.",
+   "authors": [
+    "Gaik Ee Lee",
+    "Ahmad Damanhuri",
+    "H. Y. Tang",
+    "Abdul Latiff"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1556/034.2026.00636",
+   "venue": "Acta Botanica Hungarica",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "tldr": "The moss flora of the lowland forests of the Tengku Hassanal Wildlife Reserve was assessed, and Sørensen similarity analysis indicated a relatively high affinity with other lowland forests in Peninsular Malaysia, particularly Ulu Muda and Lembangan Langat.",
+   "score": 1,
+   "q": "熱帯雨林にコケは何種いる？",
+   "summary": "マレーシア低地林で990標本から114種のコケを記録した。着生種が62%を占め、一部は数か所でしか知られない種だった。同定用の検索表も付いている。"
+  },
+  {
+   "id": "openalex:W7241957915",
+   "title": "Myofibrillar Protein Denaturation and Quality Changes in Precooked Scallop Adductor Muscle Subjected to Freeze–Thaw Cycles: A Proteomic Perspective",
+   "abstract": "Freeze–thaw (FT) cycles can induce secondary damage to heat-denatured proteins in precooked aquatic products, further compromising product quality. Hence, this study investigated the effects of FT cycles on the quality and protein characteristics of precooked scallop adductor muscles (SAM). Results showed that as the number of FT cycles increased, the interstitial gaps of SAM fibers expanded and texture deteriorated, with cooking loss and centrifugal loss increasing to 24.33% and 31.67%, respectively. Additionally, the L* value decreased by 21.37%, and the a* value decreased by 78.88% (p < 0.05). Concurrently, FT cycles exerted a significant effect on protein structure. This was manifested in a 49.71% decrease in α-helix content and a 78.77% increase in particle size, while surface hydrophobicity exhibited an initial rise before declining. Proteomics analysis of SAM samples subjected to zero, three, and seven FT cycles identified 856 differentially abundant proteins (DAPs). Gene Ontology (GO) analysis revealed a shift in DAP enrichment from translation-related proteins at FT-3 to cytoskeletal disintegration at FT-7. The FT-7 samples showed a higher abundance of metabolic enzymes such as A0A210R6I0 and A0A210QNL0, with samples demonstrating significant structural protein degradation and the formation of larger protein aggregates. These results provided a theoretical basis for enhancing the quality stability of precooked SAM during FT cycles and frozen storage.",
+   "authors": [
+    "Yingyu Zhou",
+    "Ji Li",
+    "Xiaoying Wang",
+    "Yifei Zheng"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.3390/foods15234297",
+   "venue": "Foods",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 2,
+   "q": "冷凍と解凍を繰り返すとホタテはどう傷む？",
+   "summary": "加熱済みのホタテ貝柱を凍結と解凍で繰り返し傷めると、組織の隙間が広がり食感が落ちた。タンパク質の構造変化と856種のタンパク質量の違いも調べた。"
+  },
+  {
+   "id": "openalex:W7238853491",
+   "title": "Plotinus’ Two Powers for Representation and the Unity of Consciousness",
+   "abstract": "In Enn. IV 3.31, Plotinus endorses the thesis that we have two powers for representation (φανταστικά), which belong, respectively, to our higher and lower souls. In this paper, we first (in Section 1) situate that thesis as a corollary of Plotinus’ psychology of two souls and his account of memory, and engage critically with the alternative interpretations (Section 1.1): those that consider it a thesis introduced by Plotinus to explain an otherwise unexplainable problem, and those that posit a single φανταστικόν with two aspects. Then, in Section 2, we demonstrate that the thesis reveals a profound tension between Plotinus’ divided psychology and the unity of consciousness, which becomes particularly apparent in cases of motivational conflict: even though the conflicting motivations inhere in different metaphysical subjects, our conscious experience of them remains unified. Analysing these cases within his psychological framework supplemented by the above thesis gives occasion for Plotinus to develop an original account of the unity of consciousness, based on the cooperation of two distinct centres of conscious awareness. We argue that he suggests grounding the unity of consciousness in the unity of agency granted by the higher soul’s role as the ultimate seat of decision-making.",
+   "authors": [
+    "Attila Hangai",
+    "Dániel Attila Kovács"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1515/elen-2026-0015",
+   "venue": "Elenchos",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 3,
+   "q": "一つの心に意識の統一は保てるのか？",
+   "summary": "プロティノスは人に二つの表象の力があるとし、魂が二つに分かれていても意識が一つにまとまる理由を考えた。決定を担う高次の魂の働きが統一の根拠だと論じる。"
+  },
+  {
+   "id": "openalex:W7233630257",
+   "title": "Fear of Missing Out (FoMO) in the Qur’an and Islamic Psychology: Analysis and Solution-Oriented Approaches",
+   "abstract": "The rapid growth of social media has intensified the fear of missing out (FoMO), a persistent anxiety that others are enjoying rewarding experiences in which one is absent. Islamic studies of FoMO have tended to treat single remedies in isolation, such as qana’ah or zuhd, or to rely on one exegetical source, leaving the link between the mechanisms of FoMO and its treatment underexplained. This qualitative library study uses thematic analysis of Qur’anic verses, exegetical works, and psychological literature to map that link. The findings show that FoMO is associated with social comparison, the need for approval, and weak spiritual grounding. Surah At-Takathur, Al-Hadid, An-Nisa, and Taha offer a moral diagnosis of these dynamics through warnings against worldly rivalry, envy, and heedlessness. Islamic psychology adds an explanation of the mechanism: attention and self-worth come to depend on human approval when the qalb is attached to worldly things and the nafs is dominated by desire. The study’s analytical contribution is a three-level integrative model of awareness, purification (dhikr, shukr, qana’ah, tawakkul, muhasabah, tazkiyat al-nafs), and mindful digital behavior, which connects the Qur’anic diagnosis to practical strategies. Counselors, educators, preachers, and parents can use it to design guidance for Muslim adolescents and young adults. Its effectiveness still needs empirical testing.",
+   "authors": [
+    "Destiani Rahmawati",
+    "Irmawati"
+   ],
+   "date": "2026-11-13",
+   "url": "https://lptnunganjuk.com/ojs/index.php/kartika/article/view/1332",
+   "venue": "Kartika Jurnal Studi Keislaman",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "コーランは見逃す不安にどう答える？",
+   "summary": "SNSによる見逃す不安（FoMO）を、コーランの章句とイスラム心理学の文献から分析した。気づき・心の浄化・節度あるネット利用の三段階の案を示したが、効果は未検証。"
+  },
+  {
+   "id": "openalex:W7247585463",
+   "title": "Temporal Aspects of Annual Festivals in Polish ‘Rodzimowierstwo’",
+   "abstract": "Rodzimowierstwo (Native Faith) is one of the trends of contemporary Polish paganism, which refers to the pre-Christian religion of the Slavs. Due to the limited number of historical sources concerning Slavic culture from the pagan period, the followers of Rodzimowierstwo must (re)construct their beliefs and rituals using various types of materials. Based on my field research, I discuss the main features and problems of such (re)constructions and analyze how they are conditioned by competing ideas and circumstances of pre-modern, modern, and post-modern times. Analyzing the way of temporal organization of the ritual year, I argue that various factors typical of late modernity (economic, social, political), significantly change the traditional way of thinking about sacred time and are of greater importance than the rules of folk rituals present in ethnographic sources. Such a situation, in turn, is one of the factors limiting the development of Rodzimowierstwo and puts its followers in a problematic position. They have to make difficult choices and reconcile the contradictions between the realities of life in post-modern society and the principles of thinking and acting which are characteristic of folk cultures and the religion of pre-Christian Slavs.",
+   "authors": [
+    "Piotr Grochowski"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1558/pome.23287",
+   "venue": "Pomegranate The International Journal of Pagan Studies",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 3,
+   "q": "古代の祭りを現代人はどう再現する？",
+   "summary": "スラブの古い宗教を復興するポーランドの人々が、年中行事の時間の捉え方をどう組み立てるかを現地調査で分析した。現代社会の事情が、民俗の決まりより強く影響している。"
+  },
+  {
+   "id": "openalex:W7237969602",
+   "title": "Downregulation of PRKCZ confers apoptosis resistance and promotes angiogenesis in breast cancer cells",
+   "abstract": "Worldwide, breast cancer (BC) has overtaken lung cancer and is now the most commonly diagnosed malignancy. Despite this, the molecular mechanisms leading to its initiation and progression remain poorly understood. Clinically, conventional TNM staging is the major tool for prognostic evaluation, while it ignores tumor heterogeneity and yields limited accuracy for risk stratification. Pathological angiogenesis constitutes a key event that sustains tumor progression and metastatic dissemination. Here, we screened 93 differentially expressed angiogenesis-related genes and built a nine-gene expression signature derived from angiogenesis-annotated sets. The nine-gene score stratified survival in the analyzed cohorts, with reported ROC AUCs of 0.64 in TCGA-BRCA and 0.60 in GSE20685. We proceeded to examine cellular phenotypes linked to PRKCZ expression in breast cancer. The in vitro data demonstrate that PRKCZ knockdown altered cell viability, nuclear morphology, and Bcl-2/Bax expression, accompanied by induced VEGFA secretion from tumor cells and increased VEGFR2 expression in HUVECs.",
+   "authors": [
+    "Yue Kang",
+    "Tianfu Wang",
+    "Ling'ao Meng",
+    "Xinfeng Zhang"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.1016/j.jrras.2026.102838",
+   "venue": "Journal of Radiation Research and Applied Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 2,
+   "q": "乳がんの血管新生を促す遺伝子は？",
+   "summary": "血管新生に関わる遺伝子9個で乳がんの生存を分ける指標を作った。PRKCZを抑えると細胞死への抵抗が増し、血管を作る信号も増えた。指標の精度は高くない（AUC0.60〜0.64）。"
+  },
+  {
+   "id": "openalex:W7249533439",
+   "title": "Prioritizing rare Dorado modified basecalling with ModRare",
+   "abstract": "Modkit, one of the most widely-used bioinformatic tools for handling Oxford Nanopore modified basecalls, is compromised in identifying rare nucleotide modifications. We attribute the above limitation to the suboptimal modification threshold estimation, and report the ModRare statistical framework as a solution. We demonstrate that ModRare is able to recapitulate HeLa cell mRNA pseudouridine sites, which are completely omitted by Modkit. ModRare presents an important add-on to the current Modkit framework, focusing on recovering false negative modified basecalls. ModRare is available as a CRAN R package.",
+   "authors": [
+    "Jincheng Yu",
+    "Ziyuan Wang",
+    "Qini Xia",
+    "Ziyang Liu"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1186/s12864-026-13518-9",
+   "venue": "BMC Genomics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 1,
+   "q": "珍しいRNA修飾を取りこぼさない方法は？",
+   "summary": "ナノポア配列解析の既存ツールは、まれな塩基修飾を取り逃がす。しきい値推定を改良したRのパッケージModRareを作り、HeLa細胞のmRNAのシュードウリジン部位を再現した。"
+  },
+  {
+   "id": "openalex:W7213978039",
+   "title": "Exercise preconditioning confers skeletal muscle myometaplasticity",
+   "abstract": "Previously exercise trained skeletal muscle is more growth-responsive to retraining. Using a murine training-detraining-retraining approach and multi-omics, we find that skeletal muscle Pecam1 gene expression is lower, but capillarization is appreciably higher in previously trained (preconditioned) relative to naïve trained controls. Greater muscle capillarity could be permissive for accelerated hypertrophic adaptation. Exercise preconditioned myonuclei feature differential promoter CpG regulation in genes related to Wnt signaling. These epigenetic alterations with retraining align with our prior observations of methylation changes within the same pathway after a longer period of chronic training, suggesting a more rapid response due to preconditioning. Methylome-transcriptome integration and single myonucleus RNA-sequencing expose the polyamine metabolism enzyme Smox as a target that relates to heightened hypertrophic adaptability with retraining. Smox induction is sufficient to cause hypertrophy in aligned mature myotubes cultured on a stiffness-tuned substrate along with a growth-supportive transcriptional program. Integration of our multi-omics data suggests that Smox regulates repression of Ddit4/Redd1 (an inhibitor of mTOR signaling) gene and protein to facilitate retraining. Smox may govern a favorable muscle fiber growth environment in previously trained muscle by sensitizing anabolic potential through polyamine metabolism. A lower adaptive threshold mediated by Smox could contribute to myometaplasticity, or a change to how subsequent muscle adaptations are made.",
+   "authors": [
+    "Toby L. Chambers",
+    "Ana Regina Cabrera",
+    "Ronald G. Jones",
+    "Pieter Jan Koopmans"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.molmet.2026.102482",
+   "venue": "Molecular Metabolism",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 2,
+   "q": "過去の運動が筋肉に残す記憶とは？",
+   "summary": "マウスで訓練・休止・再訓練を行うと、以前に鍛えた筋肉は毛細血管が多く、再訓練で育ちやすかった。多項目解析から、Smoxという酵素が関わると示唆された。"
+  },
+  {
+   "id": "openalex:W7247712565",
+   "title": "Business Cycle Theory In An Islamic Economic Perspective : An Analysis Of Business Cycles, Aggregate Demand, And Aggregate Supply",
+   "abstract": "Aktivitas ekonomi tidak tumbuh dengan laju yang konstan, melainkan melalui fase-fase pertumbuhan, perlambatan, stagnasi, dan pemulihan. Proses tersebut menjadikan teori siklus bisnis sangat relevan untuk memahami aktivitas ekonomi dan membantu perusahaan merespons perubahan pasar secara efektif. Dalam artikel ini, teori siklus bisnis dibahas secara mendalam pada dua tingkatan: siklus bisnis pada tingkat makroekonomi serta siklus ketenagakerjaan dan pendapatan pada tingkat mikroekonomi — sekaligus menjelaskan hubungannya dengan permintaan agregat dan penawaran agregat dalam kerangka ekonomi Islam. Penelitian ini merupakan studi pustaka yang mengkaji buku-buku utama dan artikel-artikel akademik, serta menganalisis isinya secara mendalam. Hasil penelitian menunjukkan bahwa siklus makroekonomi melewati fase ekspansi, puncak, kontraksi (atau resesi), dan pemulihan. Pada tingkat perusahaan individual, siklus bisnis berkaitan erat dengan pengelolaan persediaan, pembayaran pelanggan, utang, dan arus kas. Di sisi lain, permintaan agregat terdiri dari konsumsi, investasi, belanja pemerintah, dan ekspor neto, sedangkan penawaran agregat ditentukan oleh tenaga kerja, modal, sumber daya alam, teknologi, produktivitas, dan biaya. Dalam ekonomi Islam, pengelolaan ekonomi tidak hanya bertujuan untuk menjamin lapangan kerja dan menghasilkan keuntungan, tetapi juga untuk mewujudkan keadilan, keseimbangan, dan kemaslahatan umum (maslahah), serta menolak riba dan kegiatan spekulatif. Oleh karena itu, pemahaman yang mendalam tentang dinamika perdagangan di berbagai era dapat menjadi dasar bagi pengambilan keputusan ekonomi yang adaptif dan sesuai dengan prinsip-prinsip syariah. Kata Kunci: siklus perdagangan, permintaan agregat, penawaran agregat, ekonomi Islam.",
+   "authors": [
+    "Sabrina Miftahul Jannah",
+    "Desiati Desiati",
+    "Makki Mahdi Merghani Elmakki",
+    "Titin Hartini"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.63922/ijebir.v5i06.7790",
+   "venue": "International Journal of Economics Business and Innovation Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "イスラム経済学は景気循環をどう見る？",
+   "summary": "景気循環と総需要・総供給を、イスラム経済の立場から文献で整理した研究。公正や公共の利益を重んじ、利子や投機を退ける点を特徴として述べる。"
+  },
+  {
+   "id": "openalex:W7236937421",
+   "title": "Pengaruh Transformasi Digital Terhadap Daya Saing Pasar UMKM di Krueng Geukuh",
+   "abstract": "Penelitian ini bertujuan menganalisis pengaruh transformasi digital terhadap daya saing pasar UMKM di Krueng Geukuh, Kecamatan Dewantara, Kabupaten Aceh Utara. Penelitian dilatarbelakangi oleh penerapan teknologi digital yang belum merata pada UMKM di tengah persaingan pasar yang semakin kompetitif. Penelitian menggunakan pendekatan kuantitatif dengan jenis asosiatif kausal. Populasi berjumlah 45 UMKM, sedangkan sampel sebanyak 30 pemilik atau pengelola UMKM ditentukan melalui purposive sampling. Data primer dikumpulkan menggunakan kuesioner tertutup dengan skala Likert lima tingkat dan dianalisis melalui statistik deskriptif serta regresi linear sederhana dengan SPSS versi 25. Instrumen dinyatakan valid dan reliabel, dengan Cronbach’s Alpha sebesar 0,785 untuk transformasi digital dan 0,721 untuk daya saing pasar. Residual berdistribusi normal berdasarkan uji Kolmogorov–Smirnov (0,200), sedangkan uji Glejser menunjukkan tidak terdapat heteroskedastisitas (0,196). Hasil regresi menghasilkan persamaan Y = 16,022 + 0,443X, dengan nilai t sebesar 4,459 dan signifikansi 0,000. Nilai koefisien determinasi (R²) sebesar 0,415 menunjukkan bahwa transformasi digital menjelaskan 41,5% variasi daya saing pasar. Indikator tertinggi transformasi digital adalah penggunaan aplikasi digital untuk operasional usaha (mean 3,87), sedangkan indikator terendah adalah kecepatan menerapkan inovasi digital (mean 2,90). Hasil penelitian menunjukkan bahwa transformasi digital berpengaruh positif dan signifikan terhadap daya saing pasar UMKM. Pelaku UMKM perlu meningkatkan kemampuan mengadopsi inovasi digital melalui pelatihan praktis dan pendampingan berkelanjutan.",
+   "authors": [
+    "Karina Karina",
+    "Maisyura Maisyura",
+    "Sutriani Sutriani",
+    "Cut Sukmawati"
+   ],
+   "date": "2026-11-18",
+   "url": "https://jicnusantara.com/index.php/jicn/article/view/8505",
+   "venue": "Jurnal Intelek Dan Cendikiawan Nusantara",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "デジタル化は小さな店の競争力を上げる？",
+   "summary": "インドネシアの零細企業30社へのアンケートで、デジタル化が競争力の41.5%を説明し、正の影響があると分かった。導入の速さは最も低い項目だった。"
+  },
+  {
+   "id": "openalex:W7248762677",
+   "title": "Do Longer Conversations Mean Happier Customers? Engagement Versus Satisfaction in Social Media Customer Service",
+   "abstract": "Social media care teams often read a long exchange with a customer as proof of good service. This paper tests that habit on 2,400 simulated threads involving 48 brands, 12 in each of four industries. A question in the brand's first reply raises the number of follow-up rounds (Welch t(1778.4) = 5.38, p < .001, d = 0.23), average CSAT varies by industry (F(3, 2396) = 66.53, p < .001, η² = .077), and longer waits are linked to lower CSAT (r = −.19, p < .001). In a regression (R² = .21), empathy gives the largest lift, yet management ranks it last (Spearman ρ = −.30). Engaged threads look more satisfying at first (3.43 vs. 3.19), but the difference vanishes once issue resolution enters the model (b = 0.02, p = .553). When the problem stayed unsolved, customers who kept replying were no happier than those who went quiet (2.94 vs. 2.90, d = 0.05). Engagement is a poor signal of satisfaction, so teams should measure resolution and CSAT directly. The conversations are simulated teaching data and describe no real firm. An AI assistant helped with data extraction, coding, and drafting; the author checked all results.",
+   "authors": [
+    "Mohammed Muzaffar Rayees"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.5281/zenodo.24977486",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 2,
+   "q": "長い会話は満足の高い客を意味する？",
+   "summary": "SNS接客の模擬データ2400件で、会話が長くても問題が解決しなければ満足度は上がらなかった。会話の長さより解決と満足度を直接測るべきだと述べる。実在の企業の話ではない。"
+  },
+  {
+   "id": "openalex:W7237093308",
+   "title": "Access to C5-β-aminoalkylated indoles from indolines and N -arylsulfonyl aziridines via tandem ring-opening/oxidation",
+   "abstract": "A metal-free, one-pot regioselective C5-β-aminoalkylation of indoles is reported, using indolines and N-arylsulfonyl aziridines via SN2-type ring-opening in HFIP followed by MnO2-mediated aromatization, affording C5-functionalized indoles in 57-84% yield. DFT calculations show that HFIP activates the aziridine via hydrogen bonding, and that the higher distortion energy of the C7 pathway favors C5 selectivity.",
+   "authors": [
+    "Volkan Akyildiz",
+    "Yunus Taskesenligil",
+    "Selçuk Eşsiz",
+    "Nurullah Saraçoğlu"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1039/d6cc05753e",
+   "venue": "Chemical Communications",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 1,
+   "q": "アジリジンでインドールを作り分けられる？",
+   "summary": "インドリンとアジリジンから、金属を使わず一つの容器でインドールの5位に狙って官能基をつける方法を報告した。収率は57〜84%で、計算でも選択性を説明した。"
+  },
+  {
+   "id": "openalex:W7233831132",
+   "title": "Sustainable synthesis of atomically dispersed Pt on titanium nitride: insights into catalytic activity and stability",
+   "abstract": "Platinum single-atom catalysts (SACs) offer exceptional catalytic efficiency and selectivity by maximizing atomic utilization and creating unique electronic interactions with the support. Here, we report a visible-light-mediated mild synthesis method for controlled Pt deposition on plasmonic titanium nitride (TiN) nanomaterials. Depositing single Pt atoms on transition metal nitride such as titanium nitride (TiN) offers better metal-support interactions and a refractory, thermally stable support that enhances catalytic activity. Visible-light excitation of plasmonic TiN generates charge carriers that drive room-temperature reduction of the Pt precursor, enabling controlled deposition of isolated Pt atoms. This approach suppresses unwanted UV-induced self-reduction of the precursor, which predominantly leads to nanoparticle formation. X-ray photoelectron spectroscopy (XPS) and density functional theory (DFT) calculations highlight the importance of oxygen-containing sites in the native oxide layer on TiN as complementary anchoring centers for Pt single atoms, alongside nitrogen vacancies. The superior catalytic efficiency of single-atom Pt on TiN (Pt1/TiN), relative to Pt nanoparticles on TiN (PtNP/TiN)catalysts, was demonstrated in the nitrobenzene reduction reaction. Pt single atoms on TiN remained thermally stable, remaining predominantly isolated at 225 °C and partially retained at 400 °C, whereas aggregates dominated at 500 °C. But even after aggregation, the resulting Pt single-atom (Pt1/TiN) sample retains stronger adsorption characteristics than Pt nanoparticles on TiN. This work reveals how native surface oxides govern Pt atom binding, underscores the need to control photoinduced side reactions for the photodeposition of atomically dispersed Pt on TiN, and highlights the promise of these catalysts for advanced catalytic applications.",
+   "authors": [
+    "Hirithya Sharad Jeyashangararaj",
+    "Naomi Helsel",
+    "Xuan Pham",
+    "Corey A. Leclerc"
+   ],
+   "date": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00700g",
+   "venue": "Nanoscale Advances",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "白金を原子一つずつ並べて触媒にできる？",
+   "summary": "可視光を使い、室温で窒化チタンの上に白金を原子単位で載せる方法を示した。ニトロベンゼンの還元で粒子状の白金より高性能で、225度まで孤立状態を保った。"
+  },
+  {
+   "id": "openalex:W7241605178",
+   "title": "Synthesis of Clobazam Impurities and Process-Related Analogues: Method Development, Characterization, and In Silico Risk Assessment",
+   "abstract": "The availability of authentic impurity reference standards is essential for pharmaceutical process development, analytical method validation, and regulatory compliance. In this study, efficient and practical synthetic routes were developed for four European Pharmacopoeia (EP) clobazam impurities, namely EP-A (C2), EP-B (C5), EP-E (C6), and EP-F (C8), together with the corresponding N-nitroso derivative of EP-E (C9). The synthetic strategy employed readily accessible diamine precursors in place of the clobazam active pharmaceutical ingredient (API), thereby avoiding API-dependent synthesis while providing operationally straightforward routes with improved yields, simplified workup procedures, and minimal chromatographic purification. During route optimization, two previously unreported process-related analogues, a cyclic benzotriazole derivative (C10) and a linear malonate derivative (C11), were identified, synthesized independently, and fully characterized by HPLC, mass spectrometry, and NMR spectroscopy. Retrosynthetic analysis and reaction optimization established practical pathways for the preparation of pharmacopeial impurity standards and provided insight into potential nitrosamine formation during process development. To support early impurity prioritization, a preliminary in silico assessment of physicochemical properties and bacterial mutagenicity was performed using an ICH M7(R2)-compliant QSAR platform. The computational results identified the N-nitroso derivative as the principal mutagenic concern, whereas the remaining impurities showed comparatively lower predicted risk. Collectively, this work provides practical synthetic methodologies, authentic impurity reference standards, and an integrated framework for impurity characterization and early risk assessment to support pharmaceutical process development, analytical control, and regulatory submissions.",
+   "authors": [
+    "Shreyas R. Chitte",
+    "Mahesh B. Pawar",
+    "Anil B. Gawade",
+    "Bapu A. Gawade"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acs.oprd.6c00319",
+   "venue": "Organic Process Research & Development",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "tldr": "Practical synthetic methodologies, authentic impurity reference standards, and an integrated framework for impurity characterization and early risk assessment to support pharmaceutical process development, analytical control, and regulatory submissions are provided.",
+   "score": 1,
+   "q": "薬の不純物を安く作る道はあるか？",
+   "summary": "抗てんかん薬クロバザムの不純物4種と関連化合物を、原薬を使わずに合成する経路を作った。新たな類縁体2種を見つけ、毒性予測も行った。"
+  },
+  {
+   "id": "openalex:W7226017433",
+   "title": "Geomechanically and Geochemically Constrained Natural Hydrogen Prospectivity of the Manipur Ophiolite Complex and the Indo-Burma Range, Northeast India with a National Multi-Criteria Prospectivity Ranking",
+   "abstract": "Natural hydrogen (H₂) is an evolving underground energy asset, however its geological viability in India is yet inadequately defined. This research assesses ten methods for hydrogen creation and release within Indian geological regions, incorporating published petrological, geochemical, and structural data from the Manipur Ophiolite Complex (MOC) and the Indo-Burma Range. A twelve-criterion weighted prospectivity framework is enhanced by serpentinization screening, a significant hydrogen-generation estimation, and three quantitative sensitivity evaluations. Three-dimensional fault-plane traction analyses investigate Coulomb slip vulnerability under representative principal-stress conditions. A hypothesized stress–aperture closure principle assesses comparative fracture transmissivity and Monte Carlo variations also assess the responsiveness of prospectivity rankings. A geographical excerpt from the World Stress Map 2025 provides stress-orientation scenarios without serving as a direct gage of shallow MOC stress intensities. The documented ultramafic compositions and extensive serpentinization point to good source rock conditions. The overall MOC prospectivity score is 8.39 out of 10. Still, the key intra-belt goals have very similar scores, and the hydraulic properties of fractures, the effectiveness of trapping, and direct examples of subsurface hydrogen are still unknown. The proposed rankings and volumetric evaluations function as screening tools instead of confirmed accumulations or recoverable resources. Focused fluid extraction, structural assessment, and subsurface investigations are essential to validate hydrogen charge, migration and preservation.",
+   "authors": [
+    "Dilip Mahata",
+    "SAYANTAN GHOSH"
+   ],
+   "date": "2026-11-13",
+   "url": "https://doi.org/10.21203/rs.3.rs-11435088/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "インドに天然水素は眠っている？",
+   "summary": "北東インドのマニプール蛇紋岩帯で、天然水素の有望度を複数の基準で評価し、総合点は10点中8.39だった。ただし実際の水素の存在は未確認で、絞り込みの道具にとどまる。"
+  },
+  {
+   "id": "openalex:W7241636588",
+   "title": "Sensitivity of the Pacific-Atlantic sea level difference to deep overturning circulation and winds",
+   "abstract": "We demonstrate how winds and overturning circulations influence the sea level difference between the tropical east Atlantic and the Pacific coasts, using diagnostics of climatechange simulations from 16 models by considering two twenty-year means at the beginning and the end of the simulations, separated by 60 years. Splitting the sea level into steric signals above 300 m, steric from 300 to 1300 m, and reference pressure at 1300 m, we find that the latter two signals can be well predicted from momentum balance arguments given knowledge of winds and the zonally integrated Indo-Pacific deep currents at, and depth-integrated below, 1300 m. Alternatively, using winds, integrated Atlantic deep currents, and an integral summarizing the northward deflection of the ACC above 1300 m near South America also predicts this component of the sea level difference well. For the mean state, the variance between models predominantly results from differences in the steric signal above 300 m and reference pressure at 1300 m (which has a surprising, but explained, inverse relation with sea level), but the mean across models is well described by the momentum balance with winds being a major factor. For transients, the momentum balance plays as large a role as the steric above 300 m, and is much less sensitive to reference pressures, demonstrating a strong influence of overturning circulation changes on the Pacific-Atlantic sea level difference, which would be expected to reduce by 1.125 cm per sverdrup of reduction in the Atlantic Meridional Overturning circulation.",
+   "authors": [
+    "Saranraj Gururaj",
+    "Christopher W. Hughes",
+    "Rory J. Bingham",
+    "Adam T. Blaker"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.22541/essoar.15013043/v1",
+   "venue": "ESS Open Archive",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "太平洋と大西洋の海面差は何で決まる？",
+   "summary": "気候モデル16個から、太平洋と大西洋の海面の差が風と深層の大循環で説明できると示した。差は、循環の変化によって将来変わりうる。"
+  },
+  {
+   "id": "openalex:W7248879580",
+   "title": "The Lunar Underground eXplorer (LUX) Mission Concept",
+   "abstract": "Lunar and Martian lava tubes represent some of the most scientifically compelling yet uncharted frontiers in the inner solar system. The protected subsurface environments of lunar caves are expected to provide shielding from radiation, impacts, and extreme thermal fluctuations, potentially preserving a record of lunar conditions dating back billions of years. Additionally, exploring these subterranean voids is a pragmatic approach for establishing long-term lunar (and Martian) human habitats, as they offer future astronauts natural occurring structures for protection against harsh surface conditions. However, exploration of these environments presents formidable robotic challenges, including completely unknown 3D topographies, no sunlight, and the limitations of wireless communication imposed by non-line-of-sight attenuation. To address these challenges and enable multi-kilometer explorations into an extraterrestrial cave, we introduce the Lunar Underground eXplorer (LUX) mission concept. LUX is a novel, non-polluting propulsively stabilized hovering vehicle designed for autonomous planetary cave exploration. When coupled with field-proven terrestrial approaches, LUX provides a robust mission architecture to enable kilometer-plus subsurface exploration and sustained robotic and human activity beyond Earth. The capabilities of its systems include: six-degree-of-freedom autonomous SLAM navigation in three dimensional unstructured environments, self-deploying fiber-optic waveguides for non-line-of-sight communication and data transfer out of the cave, and optical Power-over-Fiber (PoF) for persistent laser-based power delivery to the exploring vehicle. LUX is a SIMPLEx-class lunar mission with an estimated three-year development timeline that advances beyond existing pit or surface-based concepts to explore deep within a lunar cave.",
+   "authors": [
+    "Gilly Elor",
+    "William C. Stone",
+    "Nathan E. Bramall",
+    "Brent C. Christner"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.48550/arxiv.2612.11968",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "月の洞窟を飛んで探検できるか？",
+   "summary": "月や火星の溶岩洞窟を調べる、推進で空中に浮く探査機LUXの構想を示した。自律的な地図作りや、光ファイバーによる通信などを備え、数キロの探査を目指す。"
+  },
+  {
+   "id": "openalex:W7241652607",
+   "title": "Technological Innovation and Stock Price Volatility under Systemic Risk Shocks: Evidence from Chinese Listed Companies",
+   "abstract": "This paper examines how systemic risk shocks affect stock price volatility and whether corporate innovation capability moderates that relationship. Using quarterly data on 1,868 Chinese A-share listed companies over the period 2018–2022, which yield a balanced panel of 37,360 firm–quarter observations, the paper identifies systemic risk shocks as episodes in which the CSI 300 index fell by more than 12% within a window of no more than 16 trading days. Innovation capability is measured by an equal-weighted composite of R&D expenditure, invention patent applications and the proportion of employees holding a bachelor’s degree or above, each normalised by its range. Fixed-effects estimates with cluster-robust standard errors show that systemic risk shocks significantly raise stock price volatility, whereas innovation capability significantly lowers it. The interaction between the two is significantly negative, indicating that innovation capability attenuates the volatility-enhancing effect of systemic risk shocks; at one standard deviation above the mean level of innovation capability, the estimated shock effect on the standard deviation of daily returns falls by roughly one seventh. These patterns are heterogeneous. The shock effect is estimated more precisely, and the moderating role of innovation is more pronounced, among non-state-owned firms; innovation effects are measured more precisely in manufacturing, whereas the moderating role is stronger outside it; and the shock effect is smallest in magnitude on ChiNext, where no moderating effect can be detected. The results survive the use of three alternative innovation measures and a stricter shock threshold. The evidence suggests that firm-level innovation capability acts as an internal buffer against systemic risk and therefore complements macroprudential regulation in stabilising equity markets.",
+   "authors": [
+    "Jie Tan"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.54097/hxerej95",
+   "venue": "International Journal of World Economic Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "技術革新は株価の乱高下を和らげる？",
+   "summary": "中国上場企業1868社の2018〜2022年のデータで、市場の急落時に革新力が高い企業ほど株価の変動が小さかった。影響は約7分の1の抑制で、国有かどうかなどで差があった。"
+  },
+  {
+   "id": "openalex:W7238758436",
+   "title": "Aligning Policy With Innovation in Rural Cancer Care",
+   "abstract": "In the United States, geography is a critical factor underlying cancer survival. This often spurs discussions of whether ZIP codes or genetic codes are more predictive of cancer outcomes, with the consensus leaning toward the former. Between 2015 and 2021, 5-year cancer survival in metropolitan areas was as much as 7% higher than in nonmetropolitan settings.1 Yet this disparity persists despite efforts during the same period to broaden the reach of clinical expertise, precision medicine, and virtual care in community oncology. Chasms in rural cancer care are widening. Although innovative delivery models have emerged, they will not scale without commensurate policy reform. This Commentary explores how innovation and regulation can balance the perils of rural health economics with the promises of technology. Historically, these disparities existed but in reverse. In the late 1960s, living in a rural area meant less cancer mortality risk, but that trend reversed by the 1990s and early 2000s-likely due, in part, to access inequities caused by the concentration of medical advancements in wellresourced areas. The growing subspecialization of cancer care may have further intensified this divide, as advanced, disease-specific expertise became more difficult to deliver in person in rural settings. This reversal is particularly pronounced for lung, colorectal, and breast cancers. For example, between 2021 and 2023, death rates for males and females with lung cancer were 55% and 47% higher, respectively, in rural regions than in urban ones, after being 26% and 35% lower between 1969 and 1971. 2 Closing this gap requires innovative care delivery and policy action that supports the financial resilience and technology uptake (and related upskilling) of rural clinics and hospitals. Current payment, quality, and regulatory frameworks were largely developed for a centralized model of oncology care and have not evolved at the same pace as increasingly distributed and technology-enabled models of care. UNIQUE BARRIERS TO RURAL CANCER CARERural patients with cancer face unique barriers that urban patients generally do not. These barriers involve factors of geography and economics with a shared effect making diagnostics, care delivery, and adherence more challenging for rural-residing patients with cancer. Access and InfrastructureRural patients with cancer travel farther to receive health care services, for primary and especially specialty care. For many rural patients, dista",
+   "authors": [
+    "Bobby Daly",
+    "Wade Thomas Swenson II",
+    "Vida Almario Passero",
+    "Muhammad Shaalan Beg"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1200/op-26-00994",
+   "venue": "JCO Oncology Practice",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "がんの生存率に都会と田舎で差があるのはなぜ？",
+   "summary": "米国では2015〜2021年の5年生存率が都市部で最大7%高い。かつては逆だったが、先端医療が資源のある地域に集中して差が開いたと考えられる。解決には政策の改革も要る。"
+  },
+  {
+   "id": "openalex:W7239416411",
+   "title": "When shocks repeat: Recurrent disasters, recombination capacity and entrepreneurial regeneration",
+   "abstract": "Entrepreneurs increasingly face adversity that recurs before recovery is complete, yet research on entrepreneurship and crises has mostly examined isolated shocks. We ask how repeated shocks change local entrepreneurial regeneration and which endogenous local capacities are associated with it. We introduce endogenous resource recombination capacity (ERRC), the capacity of a local economy to recombine the resources that remain after a shock, and distinguish its agents (a base of young firms) from its raw material (the variety of local activities). Linking federal major disaster declarations for natural hazards in 3,119 U.S. counties between 2000 and 2023 to Census business dynamics, we estimate local projections that separate isolated from repeated shocks. Isolated disasters are followed by a modest rise in establishment entry and repeated disasters by higher exit. Shocks preceded by declarations in three or more of the previous five years are followed by lower startup, entry and net job creation rates, also when the hazard-proneness of counties is controlled for. Exploratory analyses suggest that the local characteristics associated with post-shock startups differ by shock history. After isolated shocks, startups rise more where the young-firm base is larger, but this association largely reflects scale. After repeated shocks without federal assistance to households, startups fall less where sectoral variety is greater; this association survives scale and severity checks but is sensitive to the measure of variety, to long-difference specifications and to restricting shocks to hurricanes and floods. Sustaining entrepreneurship under recurrent adversity may require capacities built between shocks. JEL classification: L26; Q54; R11; H84",
+   "authors": [
+    "Cosimo Damiano Carpentiere"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.21203/rs.3.rs-11553739/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "災害が繰り返すと町の起業は萎える？",
+   "summary": "米国3119郡の2000〜2023年のデータで、災害が単発なら開業が少し増えるが、繰り返すと廃業が増え、開業や雇用の伸びも下がった。地域の多様性が下支えになる可能性も示された。"
+  },
+  {
+   "id": "openalex:W7235139080",
+   "title": "Correlating wake-model performance to the atmospheric state: a SCADA-based analysis at two offshore wind farms",
+   "abstract": "Engineering wake models are routinely validated against SCADA measurements with discrepancies between predicted and observed power often attributed directly to limitations in the wake model itself or to inadequate calibration. Wind farm power assessment however involves a sequence of processing steps, of which wake modelling is only the final stage. Disagreement between predictions and observations may therefore stem from the wake-model physics itself but also from the software implementation, the reconstructed inflow, or the atmospheric conditions sampled. This work aims to assess these different contributions independently by evaluating the entire wake modelling chain, from wind-resource assessment to the final power estimation. SCADA data from two offshore wind farms, Westermost Rough and Anholt, are processed using two independently developed filtering workflows and complemented with profiling LiDAR measurements and 1 km-resolution WRF simulations. The resulting inflow conditions are used to drive two wake models, Jensen and TurbOPark, both sensitized to the ambient turbulence intensity. Three wake-modelling software packages are considered (FLORIS, PyWake, and FOXES) while WindIO is used to ensure identical inputs across all implementations. The two SCADA-filtering workflows yield nearly interchangeable wind speed timeseries (bias ≤ 0.04 m s−1, r ≈ 1), but differ in wind direction by up to 7.27° at Anholt, likely due to differences in northing calibration procedure. For identical inputs, software implementation alone produces bias spreads of up to 4 % for TurbOPark, comparable to the effect of the wake-model choice itself, while Jensen remains consistent across packages. Farm-level bias is further shown to be an insufficient performance indicator that should therefore be complemented by additional metrics such as farm-level RMSE, correlation, and turbine-level statistics. Indeed, bias compensation can lead to near-zero farm-wide biases that hide binned farm-mean errors of ±5 % and farm-MAE exceeding 20 % under very stable or strongly heterogeneous inflow conditions. At the turbine-level, the analysis highlights the need to account for local wind speed gradients when evaluating individual turbine power, establishing clear spatial correlation between wind speedup maps and turbine power error spatial distribution. Overall, these results support a shift away from AEP-based validation toward time-series or condition-binned approaches. They additionally mot",
+   "authors": [
+    "Maxime Lejeune",
+    "Lukas Vollmer",
+    "Nicolas Coudou",
+    "Leonardo Alcayaga"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.5194/wes-2026-164",
+   "venue": "Wind Energy Science Discussions",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "風車の発電予測の誤差は何が原因？",
+   "summary": "洋上風力2か所の実測で、予測の食い違いが後流モデルだけでなく、データ処理や風向の校正、大気の状態にも由来しうると整理した。風向の差は最大7.27度だった。"
+  },
+  {
+   "id": "openalex:W7250197613",
+   "title": "Asymmetric‐Wettable Trilayer PAN/PCL/C Janus Membrane for Efficient Solar Evaporation",
+   "abstract": "Solar‐driven interfacial evaporation has attracted attention for mitigating freshwater scarcity owing to its sustainability and efficient solar utilization. Excellent unidirectional water transport sustains directional water supply via a capillary‐force gradient, forming a thin water film while suppressing downward heat and water transport. This localizes solar energy at the evaporation interface, reducing heat loss, enlarging the effective evaporation area, and mitigating salt retention. Herein, we engineered a Janus trilayer evaporative membrane with asymmetric wettability via electrohydrodynamic jetting‐enabled fibrous assembly. The membrane comprised an electrospun hydrophilic polyacrylonitrile/polyethylene glycol layer, an electrospun hydrophobic polycaprolactone layer, and a spray‐coated carbon black layer on the hydrophilic layer. The optimized membrane (PGL‐16%/CB‐5%) prepared with 16% PCL and a 5% carbon black weight increase exhibited a diffusion rate of 210.7 mm 2 /s and an evaporation rate of 2.095 kg·m −2 ·h −1. The evaporation rate remained stable under varying salinity conditions, with a salt rejection rate of up to 99.93%. Over 10 evaporation cycles, the membrane maintained a stable evaporation rate of approximately 2.095 kg·m −2 ·h −1 with minimal fluctuation, indicating excellent salt resistance and cycling stability. Quantitative analysis revealed that the wettability gradient and gradient pore structure synergistically enhance water transport, showing a positive correlation between unidirectional water transport and evaporation performance.",
+   "authors": [
+    "Haifan Fan",
+    "Jiali Zhang",
+    "Jiaxin Xu",
+    "Yuqi Li"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/ente.70743",
+   "venue": "Energy Technology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "塩水から真水を速く取れる膜は作れる？",
+   "summary": "水を通しやすい層と弾く層を重ねた三層の膜を作り、太陽光で水を蒸発させた。蒸発速度は2.095 kg/m²/hで、塩の除去率は最大99.93%、10回繰り返しても安定した。"
+  },
+  {
+   "id": "openalex:W7221172182",
+   "title": "Competing pathways in electrocarboxylation on copper electrodes: defining reactivity regimes through substrate activation and CO 2 reduction",
+   "abstract": "Electrocarboxylation of organic substrates offers a promising route for CO2 utilization in sustainable synthesis, but its practical application is limited by poor selectivity arising from competing electrochemical pathways. Here, we investigate the electrocarboxylation of benzyl bromide, benzaldehyde, and styrene on polycrystalline copper electrodes in acetonitrile to elucidate how substrate structure and applied potential govern reaction selectivity. By combining cyclic voltammetry, bulk electrolysis, and in situ FTIR spectroscopy, we found electrocarboxylation does not follow a single mechanistic pathway but is instead controlled by the competition between substrate activation, CO2 reduction, and parallel side reactions. Benzyl bromide exhibits the highest electrocarboxylation efficiency, consistent with facile substrate activation and rapid coupling with CO2. In contrast, benzaldehyde forms a ketyl intermediate that predominantly undergoes dimerization and hydrogenation, limiting carboxylation. For styrene, the more negative potentials required for substrate activation overlap with CO2 reduction, resulting in a regime dominated by CO2-derived products and minimal electrocarboxylation. These findings demonstrate that the relative alignment of substrate and CO2 reduction potentials defines distinct reactivity regimes that determine electrocarboxylation selectivity. This mechanistic framework contributes to the basis for rational design of electrochemical systems for efficient CO2 utilization.",
+   "authors": [
+    "Eleni Menou Aikateriniadou",
+    "Connor Deacon-Price",
+    "Nina Chen",
+    "Myrthe Zwart"
+   ],
+   "date": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6fd00073h",
+   "venue": "Faraday Discussions",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "CO2を材料にする電解はなぜ失敗する？",
+   "summary": "銅の電極で3種の物質にCO2を結合させる実験を行い、基質の反応電位とCO2還元の電位の近さが成否を分けると示した。臭化ベンジルが最も効率よく反応した。"
+  },
+  {
+   "id": "openalex:W7236152361",
+   "title": "Growth of the Common kingfisher (Alcedo atthis)",
+   "abstract": "Many studies examine bird growth curves using classical modelling approaches, such as the sigmoid logistic model, the Gompertz model, the von Bertalanffy model, or the double Richards model. This study presents the growth curves of wing and bill length and body weight in the chicks of the Common kingfisher (Alcedo atthis). The wing growth curve has a sigmoid shape, as in other species, and can be well described by classical models. Also, bill growth has a sigmoid shape. However, the body weight trajectory shows an unusual pattern that could not be captured by classical models. Therefore, a GAM model was applied for the first time in this context. The maximum body weight of the chicks is reached at 15–16 days of age, when it overshoots the final weight by approximately 41% and after it decreases. By the time of fledging (typically at 24 days of age, range 23–25), the chicks have practically reached the weight of adult individuals. In contrast, the bill length of fledged chicks is approximately 42% shorter than that of adults. To accurately determine the age of the chicks, acoustic monitoring of their vocalisations during hatching was introduced as a novel method in suitable nests. This approach provided the exact age for some chicks, which fully corresponded to the ages calculated at the first check from their wing lengths. For the first time, asynchronous hatching was documented in this species: in 65.6% of nest holes, the age difference between the youngest and oldest sibling exceeded 1 day. Age-related differences among nestlings persisted until fledging.",
+   "authors": [
+    "Alena Hadravová",
+    "Lubomír Peške"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1080/03949370.2026.2730336",
+   "venue": "Ethology Ecology & Evolution",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 3,
+   "q": "カワセミのヒナは親より太って巣立つ？",
+   "summary": "カワセミのヒナの体重は生後15〜16日に最終体重を約41%超え、その後減って24日ごろの巣立ちに至る。孵化中の鳴き声で日齢を決め、孵化の時間差も初めて確認した。"
+  },
+  {
+   "id": "openalex:W7250217384",
+   "title": "A Daily SCS–CN Factorial Framework for Separating Rainfall–AMC and Urban Curve–Number Effects on Modeled Monsoon Runoff in Pune District, India",
+   "abstract": "Urban expansion and interannual rainfall variability jointly alter runoff generation, but conventional multiyear SCS–CN comparisons commonly combine the rainfall and landsurface conditions of the same year and therefore cannot separate their effects. This study developed a daily Soil Conservation Service Curve Number (SCS–CN) factorial framework for Pune District, India. Daily Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) rainfall, five-day antecedent moisture condition (AMC), texture-derived hydrologic soil groups and random-forest-supported land-cover maps were used to construct year-specific curve-number (CN) surfaces and simulate monsoon direct runoff for 2005, 2010, 2015, 2020 and 2022. A balanced 5 × 5 experiment paired every rainfall/AMC sequence with every CN surface. Shapley decomposition, fixed-rainfall urban-conversion counterfactuals, approximately 10-km spatial-block bootstrap and parameter sensitivity were used for attribution and robustness assessment. Corresponding-year factorial baseline mean runoff ranged from 119.74 to 339.00 mm. Within the selected factorial scenarios, rainfall/ AMC accounted for 96.97% of dispersion, the CN surface for 2.83%, and their interaction for 0.20%. Holding rainfall constant, conversion to built-up land increased modeled runoff by 75.61 mm on average. The framework separates hydroclimatic and land-surface controls while maintaining a strict distinction between modeled direct runoff, routed discharge and flood inundation.",
+   "authors": [
+    "Anjali A. Jagtap"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.46488/nept.2026.v25is1.bs110",
+   "venue": "Nature Environment and Pollution Technology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 1,
+   "account": "env",
+   "score": 2,
+   "q": "都市化と雨、洪水にはどちらが効く？",
+   "summary": "インドのプネ周辺で、モデルが出す雨期の流出のばらつきの96.97%は雨と土壌の湿り具合で、地表の違いは2.83%だった。雨量を固定すると、市街化で流出は平均75.61mm増えた。"
+  },
+  {
+   "id": "openalex:W7238870800",
+   "title": "Are fungi and their enzymes effective for biodegradable microplastics in wastewater? Linking particle retention to polymer-carbon conversion",
+   "abstract": "Biodegradable microplastics (BMPs) can persist through wastewater treatment and be transferred from water to sludge without substantial polymer degradation, posing potential risks to aquatic and terrestrial ecosystems. Fungi can colonize biodegradable polyester particles and produce extracellular enzymes capable of depolymerization, but their effectiveness in continuous municipal wastewater treatment remains uncertain. This critical review examines the relationships among particle retention, fungal enzyme activity, polymer hydrolysis, and the fate of released carbon. We distinguish physical capture from depolymerization, assimilation, and mineralization, drawing on evidence from fungal cultures, isolated enzymes, and mixed microbial systems. Three potential treatment configurations are evaluated: recoverable fungal pellets, attached fungal growth, and enzymatic hydrolysis of concentrated BMP fractions. Their feasibility depends on sustained particle–enzyme contact, catalytic activity under non-sterile conditions, and downstream utilization or recovery of hydrolysis products. We propose evaluation criteria incorporating polymer-specific inventories across effluent, sludge, and retained solids; isotope-based carbon tracing; matched experimental controls; and energy and material accounting. This framework identifies the evidence needed to determine whether fungal interventions achieve genuine reductions in residual polymer discharge rather than merely transferring biodegradable microplastics between environmental compartments.",
+   "authors": [
+    "Parnian Mojahednia",
+    "Seyed Hesam‐Aldin Samaei",
+    "Chen Jianfei",
+    "Jinkai Xue"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.26434/chemrxiv.15012590/v1",
+   "venue": "ChemRxiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "菌で生分解性マイクロプラは消せる？",
+   "summary": "下水処理で生分解性マイクロプラスチックに菌や酵素を使う案を、文献から検討した。粒子を捕まえることと分解は別物で、炭素の行方を追う評価基準が必要だと述べる。"
+  },
+  {
+   "id": "openalex:W7234131637",
+   "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
+   "abstract": "Caves are subterranean ecosystems that host diverse microbial communities involved in key biogeochemical processes. Yet, the diversity and ecological roles of viruses within these systems remain poorly understood. Here, we analyzed metagenomic data collected from 30 globally distributed cave systems, identifying 8,176 viral operational taxonomic units (≥ 10kb size) that have little representation within a recent database of environmental viruses. In addition, cave-specific environmental fingerprints are shown to be a strong driver of viral distribution, reflected in a high degree of endemism both within and across cave systems. Viral-host associations suggest that viruses are primarily associated with Pseudomonadota and Actinomycetota lineages, the most abundant groups across all samples and involved in diverse carbon, sulfur, and nitrogen metabolisms. The high proportion of lytic viruses targeting these groups suggests strong top-down viral control, with virus-mediated microbial turnover likely contributing to organic matter recycling. This is further supported by lytic viruses carrying the majority of auxiliary metabolic genes (AMGs), with functions related to enhancing viral progeny production by increasing resource availability and reallocating cellular resources toward viral replication. In this study, we highlight how cave environments shape viral ecology and unveil a still yet unknown component of the subsurface virosphere.",
+   "authors": [
+    "Bernardo Barosa",
+    "Andrea Firrincieli",
+    "Luca Gabrieli",
+    "Alice Turatto"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.64898/2026.11.13.766150",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "How cave environments shape viral ecology and unveil a still yet unknown component of the subsurface virosphere are highlighted and metagenomic data collected from 30 globally distributed cave systems are analyzed.",
+   "score": 3,
+   "q": "洞窟の中にウイルスの世界はあるか？",
+   "summary": "世界30か所の洞窟のメタゲノムから、8176種のウイルス候補を見つけ、既存データベースにほとんどなかった。洞窟ごとに固有性が高く、細菌の増減を左右している可能性がある。"
+  },
+  {
+   "id": "openalex:W7131800006",
+   "title": "Tissue‐Distinct Features of Follicular Cytotoxic CD8 + T Cells in Trypanosoma cruzi Infection",
+   "abstract": "T follicular cytotoxic (Tfc) cells are a specialized subset of CD8+ T lymphocytes that combine helper and cytotoxic functions. While their phenotypic and functional properties have been described in several infectious and inflammatory settings, little is known whether Tfc cells exhibit distinct characteristics across secondary lymphoid organs. Using acute Trypanosoma cruzi infection as a model of systemic immune activation, we performed a comparative phenotypic, transcriptomic, metabolic, and functional characterization of Tfc cells arising in the spleen and inguinal lymph nodes. Tfc cells emerged transiently in both organs with similar kinetics and antigen specificity yet segregated primarily according to tissue of analysis at the transcriptional level. Splenic Tfc cells exhibited enhanced glycolytic and mTORC1-associated signatures, increased mitochondrial mass, and stronger cytotoxic and B cell helper functions, promoting immunoglobulin production and plasmablast death. In contrast, Tfc cells from lymph nodes preferentially displayed memory-associated features, including higher CD127 and CD122 expression, increased IL-2 production, and preferential persistence during chronic infection. Together, these findings demonstrate that Tfc cells are not a homogeneous population but can adopt organ-associated transcriptional, metabolic, and functional states during T. cruzi infection.",
+   "authors": [
+    "Yamila Gazzoni",
+    "Laura Almada",
+    "Julio Cesar Gareca",
+    "Cinthia Carolina Stempin"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1111/imm.70240",
+   "venue": "Immunology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "It is demonstrated that Tfc cells are not a homogeneous population but can adopt organ-associated transcriptional, metabolic, and functional states during T. cruzi infection.",
+   "score": 2,
+   "q": "同じ免疫細胞が臓器で別の顔を持つ？",
+   "summary": "クルーズトリパノソーマ感染で、脾臓とリンパ節の細胞傷害性T細胞は同じ型でも性質が違った。脾臓では殺す力と抗体を助ける力が強く、リンパ節では記憶の特徴が強かった。"
+  },
+  {
+   "id": "openalex:W7241640844",
+   "title": "From broad-spectrum anti-inflammation to spatially precise immunomodulation in atherosclerosis: reappraising targets via single-cell and spatial immunity",
+   "abstract": "The onset and progression of atherosclerosis (AS) depend not only on lipid deposition but also on the spatial microenvironment intraplaque, composed immune cells, structural cells, and local signaling networks. Systemic anti-inflammatory therapies has shown limited benefits in several clinical trials, suggesting that circulating inflammatory markers may not accurately reflect the local immune status of the plaque. This review introduces a spatial immunology perspective, reframing the atherosclerotic immune microenvironment from a “list of cells” to a spatially organized niche. It further categorizes key mechanisms—such as endothelial immune priming, monocyte recruitment, adaptive immune amplification, fibrous cap remodeling, and impaired efferocytosis—into the three stages of initiation, progression, and destabilization. On this basis, we discuss the appropriate stages and limitations of intervention strategies targeting NOD-, LRR- and pyrin domain-containing protein 3 (NLRP3)/Interleukin-1 beta (IL-1β), Interleukin-6 (IL-6), immune checkpoints, metabolic immunology, antifibrosis, and the gut-vascular axis. This review emphasizes the importance of advancing precision immunological interventions based on stage-specific, spatially localized, and causal nodes, thereby providing guidance for clinical trial stratification and target prioritization.",
+   "authors": [
+    "Zhilong Li",
+    "Shuang Xu",
+    "Hao-Bo Wang",
+    "Zhenxun Wan"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.3389/fcvm.2026.1985958",
+   "venue": "Frontiers in Cardiovascular Medicine",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "A spatial immunology perspective is introduced, reframing the atherosclerotic immune microenvironment from a “list of cells” to a spatially organized niche, thereby providing guidance for clinical trial stratification and target prioritization.",
+   "score": 2,
+   "q": "動脈硬化の炎症は場所で狙い分けるべき？",
+   "summary": "全身の抗炎症薬の効果が限られることから、動脈硬化のプラーク内の免疫を空間的な構造として捉え直す総説。段階ごとに標的を考え、臨床試験の層別化の指針を示す。"
+  },
+  {
+   "id": "openalex:W7242381107",
+   "title": "Оценка нарушений функций центральной нервной системы у крыс при интоксикации продуктами термодеструкции полиакрилонитрила",
+   "abstract": "Introduction. In the modern world, the problem of cyanide intoxication remains relevant. There is a threat of hydrogen cyanide intoxication during the thermodestruction of nitrogen-containing polymer materials in fire conditions. However, information about delayed and long-term CNS disorders after exposure to cyanides is limited. The aim of the study is to evaluate the memory and learning impairments in rats after intoxication with the products of thermodestruction of polyacrylonitrile. Materias and methods. Rats were subjected to acute static inhalation intoxication with the products of thermodestruction of polyacrylonitrile fiber in a sublethal concentration. The arteriovenous difference in oxygen in the blood of laboratory animals was determined immediately after intoxication. The state of the CNS functions (memory and learning ability) in rats was evaluated using the method of forming and reproducing a conditioned search reflex in an eight-arm radial maze at various times after intoxication. Results. During the thermodestruction of a sample of polyacrylonitrile fiber in an inhalation chamber, hydrogen cyanide (24 [22; 26] ppm) and carbon monoxide (720 [680; 760] ppm) were detected. The concentration of carboxyhemoglobin in the blood was 3 [2; 5] %. The decrease in the arteriovenous difference in oxygen in the blood of the experimental animals (27.5 [25.7; 29.2] mmHg) was determined in comparison with the control (40 [29; 44] mmHg). In the early stages after the onset of intoxication (the first day), no memory or learning disorders were observed in the rats. In the delayed period, changes in cognitive functions were recorded: a decrease in learning starting from the 7 th and 28 th days after exposure, as well as impaired memory when reproducing the conditioned search reflex on the 7 th , 14 th , 21 st , 28 th , and 35 th days after intoxication. These impairments may be related to the indirect mechanisms of the neurotoxic effects of hydrogen cyanide. Limitations. The gas composition analysis in the chamber included the determination of hydrogen cyanide, carbon monoxide, carbon dioxide, and oxygen. Other thermal degradation products of the polyacrylonitrile suspension were not determined. Conclusion. Studying the mechanisms of developing remote CNS disorders after cyanide intoxication will allow us to justify rational pharmacological therapy aimed at their prevention. Compliance with ethical standards. The study was approved by the local Ethics Committee",
+   "authors": [
+    "Ерофеева Татьяна Александровна",
+    "Егор Дмитриевич Лобода",
+    "Степан Денисович Золотин",
+    "Дамир Рафикович Давлетгараев"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.47470/0869-7922-2026-34-5-369-375",
+   "venue": "Toxicological Review",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 2,
+   "q": "シアン中毒の後遺症は遅れて出る？",
+   "summary": "ポリアクリロニトリルの燃焼ガスに半致死未満で曝したラットでは、1日目は異常がなかったが、その後に学習能力の低下が確認された。迷路課題で調べた。"
+  },
+  {
+   "id": "openalex:W7237353295",
+   "title": "Antifungal Susceptibility Pattern of Moulds Isolated from Wounds of Students in Some Tertiary Institutions in Imo State, Nigeria",
+   "abstract": "The Antifungal susceptibility pattern of moulds isolated from wounds of students studying at Imo State University, Owerri and University of Agriculture and Environmental Sciences both in Imo State were studied. Fifty wound samples were aseptically collected, isolated, characterized and identified using culturable and non culturable standard microbiological methods. Culturable methods of morphological and biochemical characteristics and non culturable molecular characteristics using 18S rRNA sequencing method was employed. Six antifungal agents namely amphotericin B, fluconazole, itraconazole, ketoconazole, voriconazole and nystatin were employed in performing antifungal susceptibility pattern using the disc diffusion method.",
+   "authors": [
+    "N.B. Ohabughiro"
+   ],
+   "date": "2026-11-21",
+   "url": "https://doi.org/10.38124/ijisrt/26nov494",
+   "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "Six antifungal agents namely amphotericin B, fluconazole, itraconazole, ketoconazole, voriconazole, voriconazole and nystatin were employed in performing antifungal susceptibility pattern using the disc diffusion method.",
+   "score": 1,
+   "q": "傷から見つかるカビに薬は効く？",
+   "summary": "ナイジェリアの大学生の傷50検体からカビを分離し、6種類の抗真菌薬を円板法で調べた。概要から分かる結果は限られ、詳しい感受性は書かれていない。"
+  },
+  {
+   "id": "openalex:W7233699676",
+   "title": "Baicalein and Baicalein-loaded liposomes attenuate manganese-induced injury in the rat substantia nigra",
+   "abstract": "BACKGROUND/OBJECTIVES: Manganese (Mn) can accumulate in the brain, damage the basal ganglia and cause Parkinsonian phenotypes. Baicalein (BA), a natural flavonoid, shows therapeutic promise driven by its antioxidant and anti-inflammatory properties. This study aimed to evaluate whether BA and baicalein-loaded liposomes (BA-LPs) reduce Mn-induced injury to the substantia nigra. METHODS: Sixty male Wistar rats were allocated into six groups: control, Mn (50 mg/kg), BA (30 mg/kg), BA-LPs, and Mn combined with either BA or BA-LPs. Treatments were administered intraperitoneally twice weekly for four weeks, with BA and BA-LP pretreatments one hour before Mn exposure. Markers of oxidative stress and antioxidant defence, glial and astrocyte presence, neuroinflammation, apoptosis, histopathological and ultrastructural damage, and tyrosine hydroxylase (TH) and dopamine levels in the substantia nigra were assessed. RESULTS: Mn exposure significantly disrupted redox homeostasis, evidenced by significantly reduced Nrf2, HO-1, SOD, CAT, and GPx expression and protein activities, and elevated malondialdehyde levels. Mn exposure increased microglial and astrocytic biomarkers, as shown by elevated Iba-1 and GFAP, and induced neuroinflammation with elevated TLR4, NF-κB, IL-1β, IL-6, TNF-α, NO, and iNOS expression and protein activities. Mn increased levels of caspases 3 and 8 and a Bax/Bcl-2 ratio indicative of elevated apoptosis. Mn treatment caused histopathological and ultrastructural damage, and reduced TH and dopamine levels. In the Mn + BA and Mn + BA-LPs co-treatments, markers of antioxidant defences were significantly restored, neuroinflammation reduced, apoptosis attenuated, and TH and dopamine levels partially restored. Histological and ultrastructural findings confirmed reduced cellular damage in neuronal tissue with BA and BA-LPs co-treatments. CONCLUSIONS: BA and BA delivered via liposomes reduce Mn-induced neurotoxicity, lowering markers of oxidative stress, neuroinflammation, apoptosis, and neurodegenerative injury, with effects typically more extensive in the BA-LPs group.",
+   "authors": [
+    "Wesam Nofal",
+    "Ayat Badr Al-Ghafari",
+    "Huda Abdulaziz Al Doghaither",
+    "Ahmad Najem Alshammari"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1371/journal.pone.0362801",
+   "venue": "PLoS ONE",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "BA and BA delivered via liposomes reduce Mn-induced neurotoxicity, lowering markers of oxidative stress, neuroinflammation, apoptosis, and neurodegenerative injury, with effects typically more extensive in the BA-LPs group.",
+   "score": 2,
+   "q": "フラボノイドはマンガン毒性を和らげる？",
+   "summary": "ラットで、マンガンによる黒質の障害に対し、バイカレインとそのリポソームが酸化ストレス・炎症・細胞死を減らした。効果はリポソームのほうが全般に大きい傾向だった。"
+  },
+  {
+   "id": "openalex:W7248801023",
+   "title": "Large and Dense Networks Reduce the Performance of Multivariate Directed Functional Connectivity Estimates from EEG: A Simulation study",
+   "abstract": "1 Abstract Studying directed functional connectivity networks is essential for understanding brain function and pathology. However, estimating directed functional connectivity from electroencephalography (EEG) recordings remains challenging, and commonly used bivariate methods are prone to detecting spurious connections. Multivariate approaches have been proposed to address this issue and have shown good performance in large sparse networks, but their performance in large dense networks and under more realistic signal dynamics remains unclear. We evaluated the performance of generalized partial directed coherence (gPDC), multivariate transfer entropy (mTE), and PCMCI in large dense networks using multivariate vector autoregressive (MVAR) and extended Jansen-Rit neural mass model (NMM) simulations under varying signal-to-noise ratio (SNR) and sample-length conditions. MVAR simulations provided a validation benchmark, whereas NMM simulations enabled evaluation under more realistic EEG-like signal dynamics. All methods showed reduced performance with increasing network size and density. However, the magnitude of this decline depended on the simulation type. In MVAR simulations, the methods performed comparably, whereas in NMM simulations mTE was most strongly affected by increasing size and density, while gPDC and PCMCI showed similar overall performance. These findings indicate that signal dynamics can substantially influence the accuracy of directed connectivity estimates, especially in large dense networks.",
+   "authors": [
+    "Katja Törmä",
+    "Jari Hyttinen",
+    "Narayan Puthanmadam Subramaniyam"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.64898/2026.12.04.771301",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "It is indicated that signal dynamics can substantially influence the accuracy of directed connectivity estimates, especially in large dense networks.",
+   "score": 2,
+   "q": "脳波の結合推定は密なほど外れる？",
+   "summary": "脳波から脳領域間の向きつき結合を推定する3手法を模擬データで比べた。ネットワークが大きく密になるほど、どの手法も精度が落ちた。"
+  },
+  {
+   "id": "openalex:W7225732286",
+   "title": "States, localization, and oxidation dynamics in gene segments with CAG repeats",
+   "abstract": "We study coherent quantum-mechanical properties of gene segments with repeats: eigenstates including density of states, mean over time probabilities of finding the hole at each site after initial oxidation at a particular site, mean transfer rates between sites, participation ratios, and inverse participation ratios. The genes are analyzed at the base-pair level within the framework of the Tight-Binding Wire Model. All selected genes share a common feature: a region consisting of multiple repeats of the triplet (referring to a strand in the 5 ′ – 3 ′ direction). For each gene, there exists a range of repeat numbers for which the gene remains functional, while values outside this range are associated with pathogenicity. We examine the genes associated with (a) Huntington’s disease, (b) Kennedy’s disease, (c) Spinocerebellar Ataxia 6, and (d) Spinocerebellar Ataxia 7. These genes differ in the sequences flanking the repeats, as well as in the thresholds separating non-pathogenic and pathogenic repeat lengths. In the literature, the underlying cause of these disorders is attributed to errors in DNA replication, repair and transcription leading to expansion of the triplet repeats. We model both pathogenic and non-pathogenic sequences. We find that periodic regions promote hole delocalization, while primers break periodicity, enhancing localization. This is of purely coherent quantum-mechanical origin, arising from the periodic structure of the repeats and the disruption of periodicity at the primers, and cannot be explained by thermally activated hopping. Finally, transfer depends on oxidation site, e.g., a hole generated at a or site is mainly transferred through other and base pairs, while transfer through sites is much less probable.",
+   "authors": [
+    "Gerasimos Papadopoulos",
+    "Constantinos Simserides"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1103/t1g3-jt3f",
+   "venue": "Physical review. E",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "It is found that periodic CAG regions promote hole delocalization, while primers break periodicity, enhancing localization, which is of purely coherent quantum-mechanical origin, arising from the periodic structure of the CAG repeats and the disruption of periodicity at the primers.",
+   "score": 3,
+   "q": "DNAの電子の動きは繰り返しで変わる？",
+   "summary": "CAG繰り返しを持つ4つの遺伝子で、DNA上の電子の穴の動きを量子力学の模型で調べた。繰り返し部分では広がりやすく、境界で局在しやすいことを、熱による跳躍では説明できないと示した。"
+  },
+  {
+   "id": "openalex:W7239414000",
+   "title": "Leukoencephalopathy with calcifications and cysts: retrospective stude of 7 clinical cases",
+   "abstract": "INTRODUCTION: Leukoencephalopathy with calcifications and cysts (LCC) is a rare hereditary disease caused by biallelic mutations in the SNORD118 gene (17p13.1). The disease manifests with a characteristic triad of signs, including leukoencephalopathy, intracerebral calcifications, and cystic formations. Currently, issues related to the diagnosis and morphological nature of the disease remain relevant, especially due to its morphological heterogeneity and similarity to other neurovascular and hereditary diseases. OBJECTIVE: The aim of this study is to conduct a clinical-neuroimaging and morphological analysis of 7 cases of LCC, as well as to investigate the variability of clinical manifestations, imaging features, and histological examination specifics to improve diagnosis and understanding of the disease’s pathogenesis. MATERIALS AND METHODS: The study included 7 patients with a confirmed diagnosis of LCC based on clinical data, computed tomography (CT), magnetic resonance imaging (MRI) results, as well as histological and immunohistochemical studies. Clinical manifestations, imaging features of the disease were analyzed, and a morphological assessment of the lesions was performed. In some cases, neurosurgical interventions were performed due to mass effect from cysts or obstructive hydrocephalus. RESULTS: All patients exhibited typical signs of LCC — a combination of leukoencephalopathy, intracerebral calcifications, and cystic formations. High variability in clinical symptoms and their course was found. Imaging data obtained via MRI show characteristic signs, including pathognomonic lesion zones. Histological studies confirmed the presence of degenerative changes and calcifications in brain tissue. Some patients required neurosurgical intervention due to complications caused by mass effect. DISCUSSION: The study demonstrates a wide clinical polymorphism in the course of LCC, which complicates differential diagnosis with tumors, parasitic, and other hereditary diseases. An important feature is the presence of pathognomonic signs on MRI; however, imaging studies require a comprehensive approach. Histological data help clarify the nature of the lesions and confirm the diagnosis. The most critical task remains the search for criteria allowing the differentiation of LCC from other diseases with similar clinical and imaging presentations. CONCLUSION: This work emphasizes the necessity of a comprehensive approach to diagnosing LCC, including neuroimaging, clini",
+   "authors": [
+    "S V Serkov",
+    "A. M. Abdulaeva",
+    "L V Shishkina",
+    "Igor Pronin"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.22328/2079-5343-2026-17-3-24-38",
+   "venue": "Diagnostic radiology and radiotherapy",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "A wide clinical polymorphism in the course of LCC complicates differential diagnosis with tumors, parasitic, and other hereditary diseases and emphasizes the necessity of a comprehensive approach to diagnosing LCC, including neuroimaging, clinical, and morphological methods.",
+   "score": 1,
+   "q": "珍しい脳の病気は症例でどう違う？",
+   "summary": "SNORD118遺伝子の変異による稀な病気LCCの7症例を調べた。石灰化・嚢胞・白質の異常は共通するが症状は多様で、腫瘍などとの区別が難しい。"
+  },
+  {
+   "id": "openalex:W7250266627",
+   "title": "Paper 122CO Collective Contact Processes, Material Records, and Color Tests",
+   "abstract": "We construct and test an assigned collective event process on the occupied geometry inheritedfrom Paper 122CI, retaining all 3939 material identities. An explicit admission rule completeseach phase request. Actual material displacements and supplied normal coefficients determineits reciprocal regular-contact work. Three opposite-pair maxima summarize forward admission,but a reverse request distinguishes preparations with identical maxima. Two existing-port ordersreach the same positions and pair-work totals while leaving different individual work records. Distributed readings recover six initial phases on an admitted box. An actual off-axis probesupplies an orientation write/read interface and couples that arrangement to an axial request. Contact retrace restores the orientation; a supplied held-angle return leaves ten material centerschanged, with a distinguishable later probe admission. A second existing probe resolves thetwo orientation signs and provides an alternative signed write. The axial-contact continuation’sleast-change clamp merges distinct modeled preparations, so it is not itself an invertible coloroperation on those coordinates. On an explicit open cell the original two-input response has atwo-dimensional Abelian control algebra. Work-addressed operations through the two probes arereversible and noncommuting, but generate an infinite-dimensional endpoint-response algebra. The six-phase geometry has capacity for a local complex-triplet comparison, but no tested processyet realizes the intended SU (3) color action. Separate vacancy-endpoint and bounded-releasecertificates distinguish admitted preparations from complete hops. Neither the selected contactprocesses nor minimum vacant-address spacing establishes QCD color, quantum entanglement oran excitation spectrum. The self-contained producer provides a practical collective simulationand identifies the next bounded task: test one declared effective color-to-material couplingthrough independently reconstructed records and subsequent responses.",
+   "authors": [
+    "Michael Sarnowski"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.5281/zenodo.25029686",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 1,
+   "q": "接触過程で色の操作を実現できる？",
+   "summary": "物質の接触過程の理論的な模型で、複数の操作の可換性などを調べた論文。概要は専門的で、意図した色の作用は実現していないと書かれている。"
+  },
+  {
+   "id": "openalex:W7240944315",
+   "title": "Exact-Arithmetic Modular-Form Canary: 2-Charge 1/η²⁴ Rademacher I_13 (31-Digit) vs. 4-Charge Igusa 1/Φ_10 Dyon Degeneracies in 4D N=4 Heterotic String Theory (Benchmark 53)",
+   "abstract": "Series Positioning & Honest Scope Statement: Unlike Benchmarks 46–52 (which analyze 4D N=1 phenomenology on the T⁶/ℤ₆-II Model 1 orbifold), Benchmark 53 lives in 4D N=4 heterotic string theory on T⁶ — a different compactification, spectrum, and physical question — and functions as the harness's exact-arithmetic modular-form and black-hole microstate regression canary (extending Benchmarks 42–43's Cardy–Rademacher entropy track from zero-area states to nonzero classical Bekenstein–Hawking horizon area). All underlying mathematical identities (1/η²⁴ partition counts, Rademacher I_13, the K3 elliptic genus 2φ_0,1, and the genus-2 Igusa cusp form 1/Φ_10 dyon formula) are classical published results (NOVELTY_TAG: CLASSICAL_BRIDGE: Rademacher 1937, Dijkgraaf–Verlinde–Verlinde 1997, Kawai 1997, Sen 2007, Banerjee–Jatkar–Sen 2008). The specific engineering contribution of this benchmark is a self-contained, zero-bare-assert exact-integer implementation with 0-discriminant-conflict and dual-chamber mirror-symmetry gates and OS-independent LF canonical hashing (6/6 PASS, 0.81 s, bit-identical under python and python -O): 1. Exact 1/η²⁴ Series Calibration (Check 1, [Tier M1]): The exact sparse dictionary-series multiplication engine used for 1/Φ_10 reproduces d(-1... 5) = [1, 24, 324, 3200, 25650, 176256, 1073720] and the 41-digit integer d(100) = 42858230146280763122576588095449376191360, matching an independent partition DP identically. 2. Exact K3 Elliptic Genus 2φ_0,1(τ, z) (Check 2, [Tier M1]): Exact integer Jacobi-theta series arithmetic through q^49 computes all K3 elliptic-genus coefficients c(N) up to N = 196 with 0 discriminant conflicts, certifying c(-1) = 2, c(0) = 20, c(3) = -128, c(4) = 216, c(8) = 1616, c(12) = 8032, c(20) = 117280, and exact vanishing for N ≡ 1, 2 ±od 4. 3. Exact Genus-2 Igusa 1/Φ_10 Product Inversion (Check 3, [Tier M1]): Inverting the 795-factor Borcherds–Gritsenko–Nikulin product through n, m ≤ 7 in both expansion chambers (A: | y| > 1, B: | y| < 1) generates 3,711 exact Fourier coefficients per chamber (g_table_sha256: 42e4517d...), certifying exact mirror symmetry g_B(n, m, l) = g_A(n, m, -l), 0 n ↔ m asymmetries, exact polar rows (n = -1 or m = -1), and the classic 4-charge degeneracy d(1, 1, 0) = 50,064 (g(1,1,0) = -50,064). 4. Semi-Independent 50-Digit Algorithmic Cross-Check (Check 4, [Tier M3]): Direct 50-digit mpmath evaluation of the truncated product vs. the Fourier sum from the persisted g table at (τ, σ, z) = (2i, 2i, ±",
+   "authors": [
+    "Myo Oo"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.5281/zenodo.24628309",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 1,
+   "q": "弦理論の計算を正確に検算できる？",
+   "summary": "弦理論の数え上げの公式を、整数だけの厳密な計算で実装し、6項目の検査に合格したというプログラム検証の報告。理論そのものは既知の結果だと書かれている。"
+  },
+  {
+   "id": "openalex:W7241609911",
+   "title": "Bayesian Techniques in Quantum Thermodynamics: Insights into Belief Updates and Information Geometry — E8 Intelligence Research",
+   "abstract": "FINDING: Bayesian methods applied in quantum thermodynamics reveal significant mathematical insights into belief updates and information geometry. | MATH: Bayes' theorem \\( P(H|E) = \\frac{P(E|H)P(H)}{P(E)} \\), dynamical Bayesian networks' mathematical formulations. | CONNECTION: The geometric interpretation of probabilities may yield parallels to ratios in geometric harmony, particularly in shaping belief landscapes but requires further investigation to confirm specific ratios. | DEPTH: 8 FINDING: Dynamical Bayesian networks facilitate the understanding of thermodynamic processes under uncertainty, linking information theory with physical systems. | MATH: Activation probabilities and updating rules within Bayesian networks; various dynamical equations in thermodynamics. | CONNECTION: Potential connections to entropy measures and geometric principles in information theory, although not explicitly tied to the noted harmony ratios. | DEPTH: 7 FINDING: The information geometry of fluxe Author: Andrew Stewart Caldin, Independent Researcher, UK. Part of the E8 Intelligence Research series. Platform: e8intelligence.com",
+   "authors": [
+    "Andrew Stewart Caldin"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.5281/zenodo.24673597",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 1,
+   "q": "量子熱力学にベイズは役立つ？",
+   "summary": "量子熱力学へのベイズ手法を扱うと称する、独立研究者のシリーズ文書。概要は箇条書きの断片で、具体的な結果や数値は読み取れない。"
+  },
+  {
+   "id": "openalex:W7240222881",
+   "title": "Sleep, harmful behaviours and mental health are associated with accidents and near misses due to sleepiness in US Navy operations",
+   "abstract": "Introduction Sleep disruption is common in military populations, with consequences for readiness, health, safety and mission execution. Despite this, limited research has explored relationships between sleep quantity and quality and mission-related accidents across different types of operational commands, particularly non-combat commands. While previous work indicates relationships between sleep, harmful behaviours and mental health symptoms in US sailors, these factors have not been examined together with safety. We examine them all in relation to risk for accidents or mishaps in multiple non-deployed contexts. Methods Voluntary, confidential cross-sectional surveys were collected from five US Navy commands: two aircraft carriers in port, one helicopter squadron and two shore-based commands, as part of a larger longitudinal mixed-methods study examining mental and behavioural health and harmful behaviours. Using self-reported accidents and near misses due to sleepiness during the past month as the outcome, logistic regression models were fit with variables of interest from validated measures (sleep, mental health, harmful behaviours) controlling for demographic characteristics. Results Most of the 2652 participants were male (79.6%), junior enlisted ranks E1–E4 (49.4%), had ≥1 probable mental health condition (59.1%) and reported aggressive behaviour(s) (66.7%). Half (50.3%) reported fairly bad to very bad sleep and nightly sleep averaged 5 hours and 41 min. Nearly 1 in 5 (18.4%) reported an accident or near miss. Poorer sleep quality, shorter sleep, ≥1 positive mental health screen, aggression, hazardous alcohol use and lower rank were all associated with self-reported accidents or near misses due to sleepiness. Conclusions In this study, mental and behavioural health characteristics, including poor sleep, were positively associated with accidents and near misses due to sleepiness in a variety of non-combat operational contexts. Sailors in non-deployed commands may also be at risk for accidents due to fatigue and might benefit from interventions that target sleep, mental healthand harmful behaviours.",
+   "authors": [
+    "Elizabeth M. Harrison",
+    "John L. Ferrand",
+    "Robyn Martin Englert",
+    "Jennifer N. Belding"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1136/military-2026-003426",
+   "venue": "BMJ Military Health",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 3,
+   "q": "眠気は海軍の事故にどう響く？",
+   "summary": "米海軍2652人の調査で、約5分の1（18.4%）が眠気による事故や危うい事態を報告した。睡眠の悪さ、短さ、精神面の不調、攻撃的な行動、飲酒が関連していた。"
+  },
+  {
+   "id": "openalex:W7238777527",
+   "title": "Designing Sidewalks for Human-Robot Coexistence: How Spatial Separation Affects Pedestrian Acceptance of Public Mobile Robots",
+   "abstract": "Public mobile robots (PMRs) are increasingly being deployed on urban sidewalks, yet little is known about how sidewalk design influences pedestrian acceptance of human–robot coexistence. This study examined how three sidewalk separation types (Shared Space, Semi-separated Space, and Fully-separated Space) shape pedestrians’ subjective perceptions and coexistence acceptance. A within-subjects experiment with 500 participants evaluated the three sidewalk designs using image-based stimuli. Repeated-measures ANOVA showed that Shared Space consistently produced the least favorable evaluations, whereas Semi-separated Space and Fully-separated Space generated similarly positive responses, suggesting that physical separation substantially improves pedestrian acceptance. Partial least squares structural equation modeling supported nine of the ten hypothesized relationships. Perceived discomfort emerged as the strongest predictor of both perceived ease of use and perceived usefulness, while sidewalk design acceptance was the strongest predictor of coexistence intention. These findings provide empirical evidence that sidewalk design is a critical determinant of public acceptance of PMRs.",
+   "authors": [
+    "Suhwan Jung",
+    "Young Woo Kim",
+    "Kyuho Maeng",
+    "Jieun Lee"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35090067",
+   "venue": "Figshare",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 2,
+   "q": "歩道に配達ロボットは受け入れられる？",
+   "summary": "500人の画像実験で、歩道の分離が進むほどロボットとの共存が受け入れられた。人と同じ道を使う形が最も不評で、半分離と完全分離は同程度に好まれた。"
+  },
+  {
+   "id": "openalex:W7167411786",
+   "title": "Supporting Students Anywhere, Anytime: The Development of The Counselling Armchair Podcast for On-demand Mental Health Support",
+   "abstract": "University counselling services frequently struggle with meeting rising demand for services with limited resources. While one-on-one support is essential, group sessions and webinars can only reach students at scheduled times. Podcasts, as on-demand content, offer an accessible, scalable way to address this challenge. Although few university counselling services have explored podcast production, podcasts have surged in popularity due to their accessibility and educational value, especially among 18–34-year-olds—a key university demographic. The Counselling Armchair: Nurturing Well Being and Study podcast was developed at the RMIT University counselling service to enhance capacity to meet student needs. Key steps included upskilling hosts in podcast production (recording, editing, and distribution), creating a podcast design, using data from clients and counsellors to guide episode topics, and promoting episodes through RMIT University's communication channels. Since its launch, the podcast has published 35 episodes with over 4,968 plays. Clinicians refer clients to episodes, and feedback highlights its role in reducing stigma, fostering familiarity with counselling staff, and offering interim support while students await appointments. The project illustrates how low-cost tools and collaborative design can produce meaningful, scalable mental health resources. Future directions include expanding student engagement through targeted promotion and community-building initiatives. This model offers a replicable framework for other institutions seeking to embed wellbeing into everyday university life.",
+   "authors": [
+    "Elizabeth Matjacic"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.30688/janzssa.2026-3-01",
+   "venue": "Journal of the Australian and New Zealand Student Services Association",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "ポッドキャストは学生の相談を補えるか？",
+   "summary": "RMIT大学の相談室が、待ち時間にも使える音声番組を作った。35話・4968回再生があり、スティグマの軽減や相談員への親しみに役立つとの反応があった。"
+  },
+  {
+   "id": "openalex:W7242419064",
+   "title": "The Peaceful Revolution Trap: Coercion, Reversal, and the Structural Limits of Nonviolent Regime Change in Post-Soviet Eurasia",
+   "abstract": "The post-Soviet color revolutions of 2003-05 produced trajectories of post-revolutionary politics that have proven difficult to assimilate to either democratic-consolidation or authoritarian-resilience frameworks. This article argues that the recurrent bifurcation across these cases – between coercive consolidation by reformist governments and rapid electoral reversal in favor of restored old-regime actors – reflects a structural dilemma faced by post-revolutionary executives that inherit patronal and coercive infrastructures intact. Substantive transformation of such inheritances is structurally pressured toward coercive forms; institutional restraint produces reversal. Through a paired comparison of Georgia’s Rose Revolution and Ukraine’s Orange Revolution, supplemented by briefer treatment of Kyrgyzstan, Egypt, the elite-negotiated transitions of 1989, and Venezuela, the article specifies the dilemma’s mechanisms, develops a typology of post-revolutionary coercion that distinguishes the democratic costs of its five forms, identifies the scope conditions under which the argument applies, and engages four leading alternative explanations. The paired comparison shows that Saakashvili’s coercive route produced a decade of state-building reform alongside competitive-authoritarian consolidation, while Yushchenko’s refusal of coercion produced paralysis, electoral reversal, and the deferred violence of the 2014 Maidan. The article concludes by advancing a temporal reframing of revolutionary violence: nonviolent methods do not avoid the violence implicit in revolutionary transformation but reallocate it across time and across targets. The analysis is integrative and reinterpretive rather than dependent on new empirical material.",
+   "authors": [
+    "Lasha Markozashvili"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.58183/pjps.01042026",
+   "venue": "Polish Journal of Political Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "非暴力革命はなぜ失敗しやすい？",
+   "summary": "ジョージアとウクライナの革命を比べ、政権が旧体制の強制力を受け継ぐと、強制に頼るか逆戻りするかの板挟みになると論じる。非暴力は暴力を時間的に後ろにずらすだけとする見方も示す。"
+  },
+  {
+   "id": "openalex:W2097191489",
+   "title": "Two New Critical Internet Studies-Books: Marcus Breen’s “Uprising” and Eran Fisher’s “Media and New Capitalism in the Digital Age”",
+   "abstract": "This article is a review essay of two books: * Breen, Marcus. 2011. Uprising. The Internet’s unintended consequences. Champaign, IL: Common Ground. ISBN 978-1-863-35866-8. * Fisher, Eran. 2010. Media and new capitalism in the digital age. The spirit of networks. New York: Palgrave Macmillan. ISBN 978-0-230-61607-3.",
+   "authors": [
+    "Christian Fuchs"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.31269/triplec.v9i2.268",
+   "venue": "tripleC Communication Capitalism & Critique Open Access Journal for a Global Sustainable Information Society",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 7,
+   "account": "society",
+   "score": 1,
+   "q": "インターネットの批評本はどう読まれる？",
+   "summary": "インターネットを批判的に論じる2冊の書評である。概要には書名と書誌情報しかなく、内容の評価は書かれていない。"
+  },
+  {
+   "id": "openalex:W7239754988",
+   "title": "MENEMPATKAN GURU SEBAGAI FASILITATOR: EKSPLORASI STUDENT-CENTERED LEARNING DALAM PEMBELAJARAN PAI",
+   "abstract": "Islamic Religious Education (PAI) in many schools is still dominated by a teacher-centered approach, in which teachers act as the main source of information and students tend to be passive and accustomed to memorizing. Previous studies have mostly focused on implementation, student achievement, or general learning design, while the teacher’s role as a facilitator in PAI has not been mapped in detail. This study examines the concept and characteristics of Student-Centered Learning (SCL), changes in students’ learning patterns, the teacher’s role as facilitator, forms of learning independence, and examples of application based on students’ learning styles. It uses a qualitative library research method, analyzing books, journal articles, and relevant regulations through descriptive content analysis. The findings map seven roles of the PAI teacher as facilitator: discussion leader, motivator, guide and evaluator, director who corrects misunderstandings, learning designer, classroom manager, and provider of scaffolding. The study also emphasizes that a facilitator is not a passive teacher, since the teacher remains the reference for ensuring that students’ understanding aligns with authentic Islamic sources. Student independence, expressed in seven forms of learning activity, results from the teacher’s design and guidance rather than from leaving students alone. SCL can be adapted to visual, auditory, and kinesthetic learning styles.",
+   "authors": [
+    "Nabila Firjatulloh Zunifa",
+    "Niken Dwiana",
+    "Putri Malika Oktaviani",
+    "M. Yunus Abu Bakar"
+   ],
+   "date": "2026-11-15",
+   "url": "https://doi.org/10.23969/jp.v11i04.74350",
+   "venue": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 1,
+   "q": "先生は教える人から支える人へ変わる？",
+   "summary": "イスラム宗教教育で、生徒中心の学びにおける教師の役割を文献から整理した。討論の進行や動機づけなど七つの役割を挙げ、教師は受け身の存在ではないと述べる。"
+  },
+  {
+   "id": "openalex:W7141641890",
+   "title": "Physiological monitoring and metabolic adaptation during a progressive conditioning program in horses: a pilot study",
+   "abstract": "Background: Endurance performance depends on progressive conditioning, controlled metabolic adaptation, and close veterinary supervision. This study documents the physiological and metabolic changes in two Arabian geldings during a 12-week structured conditioning program designed on Long Slow Distance (LSD) principles. Both horses underwent a four-phase training protocol including walking, trotting, cantering, and tapering, with continuous heart-rate and lactate monitoring. Data were recorded weekly for resting heart rate (HRrest), post-exercise heart rate (HR10), lactate concentration, and recovery time. Feeding emphasized slow-release energy substrates (fibre and oil) and electrolyte supplementation. Both horses demonstrated significant cardiovascular and metabolic adaptation. In Horse A, HRrest decreased from 44 to 36 bpm, HR10 from 108 to 68 bpm, and blood lactate from 7.1 to 2.9 mmol/L. Horse B showed a decline from 48 to 38 bpm (HRrest) and from 115 to 72 bpm (HR10), with lactate falling from 7.8 to 3.2 mmol/L. Recovery time improved from >20 min to 8 min. Progressive conditioning improved aerobic fitness, reduced lactic acidosis, and enhanced recovery efficiency. The veterinary role remains essential in designing individualized programs and ensuring physiological adaptation without metabolic or orthopedic compromise.",
+   "authors": [
+    "Vlad Cocioba",
+    "Paula Nicoleta Nistor",
+    "Dorin Alexandru Vizitiu",
+    "Șerban Blaga"
+   ],
+   "date": "2026-12-30",
+   "url": "https://doi.org/10.59463/rjvs.2025.4.24",
+   "venue": "Romanian Journal of Veterinary Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 1,
+   "q": "ウマの持久力は12週でどこまで伸びる？",
+   "summary": "アラブ種のウマ2頭で、12週の段階的な訓練により安静時の心拍が下がり、乳酸値も下がった。回復時間は20分超から8分に縮んだが、2頭のみの予備的な報告。"
+  },
+  {
+   "id": "openalex:W7234497146",
+   "title": "Membranous Ezrin Expression Is Associated With Regional Lymph Node Involvement in Canine Mast Cell Tumours",
+   "abstract": "Canine mast cell tumours (MCTs) show variable biological behaviour, ranging from localized tumours to aggressive disease with regional lymph node involvement. Understanding cellular features associated with this variability may help characterize their biological behaviour. Ezrin, a member of the ERM protein family involved in cell motility, has been associated with tumour progression in several neoplasms. However, its role in canine MCT remains unclear. This study aimed to evaluate ezrin immunoreactivity and its association with regional lymph node histological status in a retrospective series of 27 canine cutaneous and subcutaneous MCTs. Cytoplasmic and membranous immunolabelling were scored by intensity and percentage of positive neoplastic cells. Cytoplasmic positivity exceeded 50% in 26/27 tumours (96.3%) and membranous positivity exceeded 50% in 19/27 (70.4%). Histological lymph node categories (HN0-HN3) were documented for 26 tumours. The ordinal percentage score for membranous immunolabel correlated positively with HN category (Spearman's ρ = 0.418, two-sided p = 0.034; n = 26), whereas the combined membranous score did not (ρ = 0.259, p = 0.202). The diffuse immunolabelling pattern also showed no statistically significant correlation with HN category (ρ = 0.165, p = 0.430; n = 25). These findings suggest an association between the proportion of MCT cells showing membranous ezrin immunoreactivity and regional lymph node histological status. Further studies are required in order to enlighten ezrin's role in MCT disease evolution.",
+   "authors": [
+    "Mylena Assis dos Santos",
+    "Priscyanne Barreto Siqueira",
+    "Tábata Maués",
+    "Angélica Consalter"
+   ],
+   "date": "2026-11-15",
+   "url": "https://doi.org/10.1111/vco.70131",
+   "venue": "Veterinary and Comparative Oncology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "An association between the proportion of MCT cells showing membranous ezrin immunoreactivity and regional lymph node histological status is suggested and further studies are required in order to enlighten ezrin's role in MCT disease evolution.",
+   "score": 1,
+   "q": "犬の腫瘍の転移を示す目印は？",
+   "summary": "犬の肥満細胞腫27例で、エズリンというタンパク質が細胞膜に多いほど所属リンパ節の病理分類が重い傾向があった（ρ=0.418）。結論には追加の研究が要るとされる。"
+  },
+  {
+   "id": "openalex:W7245079507",
+   "title": "Physiological Effect of Vitamin A in Horse Health, a Review of Evidence from 2021 to 2026",
+   "abstract": "Vitamin A is essential organic molecules for improved normal vision, epithelial cells differentiation, immune defense action and maintain normal growth and reproduction. Horses usually get most of their active vitamin A by converting beta carotene from green forage during conserved forage loses carotene during storage. This narrative review article examines 2021–2026 publications as well as veterinary guidance, in focusing on dietary deficiency, supply, practical requirements, and supplementation with consideration to toxicity. Recent direct interference trials specific to vitamin A are scarce. A 2022 an overview explain beta carotene with other antioxidants, without isolate its clinical effect. Nowadays veterinary guidance illustrated that 30 IU/kg body weight /day for control and maintain when fresh forage is unavailable and 60 IU/kg for gestating or lactating mares is required. Excessive vitamin A can harm to skeletal development and pregnancy. The practical estmation is to evaluate the whole amount, pasture access and life stage before adding fortified products; evidence yet does not establish benefits from supplementing adequately in horse fed.",
+   "authors": [
+    "Mohammed Asker",
+    "Hayder Abed"
+   ],
+   "date": "2026-12-05",
+   "url": "https://svbsj.shu.edu.iq/index.php/svbsj/article/view/118",
+   "venue": "مجلة الشطرة للعلوم البيطرية والاحيائية",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 1,
+   "q": "ウマにビタミンAは足りているか？",
+   "summary": "2021〜2026年の文献を整理した総説。保存した牧草では不足しうるが、十分に足りている馬への追加が有益だという根拠は確立していない。過剰は骨や妊娠に悪影響がある。"
+  },
+  {
+   "id": "epmc:MED:43168240",
+   "title": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation.",
+   "abstract": "Oral anticoagulation (OAC), particularly with direct oral anticoagulants, is the pharmacological standard for prevention of stroke and systemic embolism in atrial fibrillation. However, its long-term use may be limited by bleeding risk, inability to sustain treatment, or patient preference. Transcatheter left atrial appendage closure (LAAC) provides a device-based strategy to reduce left atrial appendage-mediated thromboembolic risk, but its clinical role varies across therapeutic settings. It may be considered as an alternative when long-term OAC is feasible but undesirable or difficult to sustain, as a need when long-term OAC is contraindicated, and as a potential adjunct in patients with residual thromboembolic risk despite adequate anticoagulation. Randomized evidence has evolved from warfarin-controlled trials to contemporary comparisons with direct oral anticoagulant therapy. Pooled randomized data, largely in patients eligible for long-term OAC, indicate similar rates of any stroke and major bleeding with LAAC and medical therapy, while showing lower rates of non-procedural major bleeding but increased risk of ischaemic stroke with LAAC, leaving the overall clinical trade-off uncertain in this population. In contrast, randomized evidence remains limited and inconclusive in patients with a contraindication to long-term OAC, whereas adjunctive transcatheter LAAC is still investigational. Current procedural risk is overall low, but procedural complications and early post-implant antithrombotic therapy warrant consideration, especially in frail patients. This review critically reappraises these distinct therapeutic roles and examines how the indication for LAAC, the strength of supporting evidence, and the balance between ischaemic and bleeding outcomes should guide patient selection.",
+   "authors": [
+    "Raffo C",
+    "Greco A",
+    "Bujak K",
+    "Mauro MS"
+   ],
+   "date": "2026-12-11",
+   "venue": "European heart journal",
+   "url": "https://doi.org/10.1093/eurheartj/ehag925",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 2,
+   "q": "心房細動の脳梗塞予防、器具は薬に勝てる？",
+   "summary": "心房細動の脳梗塞予防で、左心耳を塞ぐ器具と抗凝固薬を比べた総説。薬を使える人では出血は少ないが虚血性脳卒中は増え、全体の損得はまだ不確かだとする。"
+  },
+  {
+   "id": "epmc:MED:43168460",
+   "title": "Treatment strategies and long-term outcomes in clinically significant SLE-associated autoimmune haemolytic anaemia.",
+   "abstract": "Evidence regarding long-term outcomes and optimal treatment strategies for SLE-associated autoimmune haemolytic anaemia (AIHA) remains limited. We examined early response to induction treatment and long-term relapse-free survival. This retrospective multicentre cohort study included adults fulfilling the 2019 EULAR/ACR classification criteria for SLE with AIHA. Clinically significant AIHA was defined as a haemoglobin level <10 g/dL on two consecutive measurements. The primary outcome was treatment response at 3-6 months according to the induction treatment strategy. Long-term treatment effectiveness was evaluated using relapse-free survival. Among 184 patients with SLE-associated AIHA, 164 (89.1%) achieved sustained first-line treatment response at 3-6 months. Response was more frequent in patients receiving additional immunosuppressive therapy than in those who did not (92.2% vs 73.3%, p = 0.006). In the 6-month landmark cohort (n = 170), mycophenolate mofetil (MMF) was associated with a lower risk of relapse than no additional immunosuppressive therapy (adjusted HR 0.19, 95% CI 0.08-0.43). No relapse events occurred in the landmark rituximab (RTX) cohort, precluding comparative analysis. The estimated 36-month relapse-free survival rates were 59.4% for no additional immunosuppressive therapy, 87.4% for AZA, and 93.4% for MMF (global log-rank p = 0.043). Early immunosuppressive therapy may improve both early treatment response and long-term disease control in adults with SLE-associated AIHA. MMF was associated with a lower risk of relapse in the landmark analysis, whereas no relapse events were observed among the patients who received RTX at the 6-month landmark. These findings support prospective evaluation of both MMF and RTX as treatment strategies for SLE-associated AIHA.",
+   "authors": [
+    "Akleylek C",
+    "Uzun GS",
+    "Akyazi Sener E",
+    "Yardimci H"
+   ],
+   "date": "2026-12-11",
+   "venue": "Rheumatology (Oxford, England)",
+   "url": "https://doi.org/10.1093/rheumatology/keag695",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 2,
+   "q": "SLEの貧血は何の薬で再発が減る？",
+   "summary": "SLEに伴う自己免疫性溶血性貧血184人で、約9割が3〜6か月で反応した。追加の免疫抑制療法で反応が良く、ミコフェノール酸モフェチルは再発リスクが低かった。"
+  },
+  {
+   "id": "epmc:MED:43165794",
+   "title": "Development of an address-weighted postcode-level New Zealand Index of Deprivation lookup tool.",
+   "abstract": "Area-level socio-economic measures are widely used in health research when individual-level socio-economic data are unavailable. In New Zealand, the New Zealand Index of Deprivation (NZDep) is available for small census geographies, but not routinely by postcode. We developed an address-weighted postcode-level NZDep lookup workflow and Shiny application (https://bit.ly/NZDep_postcodes). Publicly available Toitū Te Whenua Land Information New Zealand (LINZ) address points were spatially assigned to contemporary postcode polygons and to census geographies: meshblocks (1991, 1996, 2001, 2006 and 2013), and Statistical Area 1 (SA1) units (2018 and 2023). NZDep scores were converted to percentile ranks on a 1-100 scale. For each postcode, summaries were calculated across contributing address records, with each unique LINZ address_id treated as one observation. The final database included 1,073 postcodes and 2,405,589 contributing address records. The application allows manual entry or CSV upload of postcodes. For selected census years, it returns the address-weighted median NZDep percentile, with optional display of mean, interquartile range, contributing address counts, contributing meshblock/SA1 counts, missingness and postcode locality names. The tool provides pragmatic postcode-level summaries of NZDep distributions when address-level linkage is not feasible. Outputs are not official postcode-level NZDep values and should be interpreted as address-weighted summaries.",
+   "authors": [
+    "Januszewski AS",
+    "Stewart RAH",
+    "Simes RJ",
+    "Keech AC"
+   ],
+   "date": "2026-12-11",
+   "venue": "The New Zealand medical journal",
+   "url": "https://doi.org/10.26635/6965.7561",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "cites": 0,
+   "score": 1,
+   "q": "郵便番号から地域の貧困度を調べられる？",
+   "summary": "ニュージーランドの貧困指数を、郵便番号ごとに住所数で重みづけして調べる公開ツールを作った。1073地区・約240万件の住所を使った。公式の値ではない。"
+  },
+  {
+   "id": "epmc:MED:43168434",
+   "title": "Enhancing the Participation of Geriatric Populations with Multimorbid Conditions in Clinical Trials: Perspective.",
+   "abstract": "In the past 30 years, regulatory authorities have published guidances to promote the inclusion of geriatric patients in clinical studies. With more patients aged 65 years and older, more complicated patients with multiple chronic diseases, taking many concomitant medications, are also enrolled. Because patients who have multimorbidity are also more likely to suffer adverse reactions, care must be taken to define their baseline conditions, but their inclusion will yield useful and more generalizable results.",
+   "authors": [
+    "Korth-Bradley JM"
+   ],
+   "date": "2026-12-11",
+   "venue": "Clinical pharmacology and therapeutics",
+   "url": "https://doi.org/10.1002/cpt.70603",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 1,
+   "q": "高齢の多病の人も治験に入れるべき？",
+   "summary": "高齢で複数の持病を持つ患者は副作用が出やすいが、治験に含めることで結果の一般化に役立つ。基準状態を丁寧に定める必要があるとする短い見解の論文。"
+  },
+  {
+   "id": "epmc:MED:43167420",
+   "title": "Exercise as a candidate neuroimmune modulator in depression: integrating molecular mechanisms and clinical translation.",
+   "abstract": "Major depressive disorder is a leading cause of global disability, and despite advances in pharmacological treatment, remission rates remain insufficient and adverse effects limit adherence. Physical exercise is a low-risk, low-cost intervention with a plausible, though not yet demonstrated, neurobiological rationale. This narrative review synthesizes evidence from 98 sources published mainly between 2020 and 2026, including randomized controlled trials, systematic reviews, and meta-analyses, examining the effects of aerobic, resistance, concurrent, and high-intensity interval training (HIIT) on depression. The evidence spans diagnosed major depressive disorder, elevated depressive symptoms on validated scales, subthreshold depression, and samples not selected for depression; these strata are distinguished throughout, since findings from non-diagnosed samples do not establish efficacy in major depressive disorder. The 2026 update of the Cochrane review found that exercise may reduce depressive symptoms compared with control conditions (57 trials, 2,189 participants; SMD = - 0.67, 95% CI - 0.82 to - 0.52; low-certainty evidence), with a smaller effect in the seven trials at lowest risk of bias (SMD = - 0.46) and little to no difference from psychological therapy (10 trials, 414 participants; moderate certainty) or pharmacotherapy (5 trials, 330 participants; low certainty). The largest network meta-analysis (218 randomized trials, n = 14,170) reported reductions versus active controls from g = - 0.42 (tai chi or qigong) to g = - 0.62 (walking or jogging), but only one included trial met Cochrane criteria for low risk of bias and confidence in the estimates was low to very low. Pooled estimates in older adults (SMD = - 0.23 to - 0.68 by modality), postpartum women (SMD = - 0.52), breast cancer survivors (SMD = - 0.63), children and adolescents (SMD = - 0.64), multiple sclerosis (Hedges' g = 0.52 favoring exercise) and Parkinson's disease (SMD = - 0.71) point in the same direction, but most come from samples not selected for depression and from small trials at high or unclear risk of bias. Evidence specific to HIIT and concurrent training consists mainly of small or pilot trials, often in non-diagnosed samples and often without significant between-group differences. At the mechanistic level, exercise has been proposed to act on hypothalamic-pituitary-adrenal (HPA) axis regulation, neurotrophic signaling (BDNF, IGF-1), neuroimmune signaling, and dopaminergic a",
+   "authors": [
+    "Vergara Nieto ÁA",
+    "Diaz AH",
+    "Millán MH",
+    "Oyarzo DS"
+   ],
+   "date": "2026-12-11",
+   "venue": "European archives of psychiatry and clinical neuroscience",
+   "url": "https://doi.org/10.1007/s00406-026-02422-8",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "tldr": "This narrative review synthesizes evidence from 98 sources published mainly between 2020 and 2026, including randomized controlled trials, systematic reviews, and meta-analyses, examining the effects of aerobic, resistance, concurrent, and high-intensity interval training (HIIT) on depression.",
+   "cites": 0,
+   "score": 2,
+   "q": "運動はうつ病に効く？",
+   "summary": "98件の文献を整理し、運動は抑うつ症状を減らす可能性があると述べる（効果量−0.67、確実性は低い）。心理療法や薬との差は小さかった。確かな効果の証明にはまだ遠い。"
+  },
+  {
+   "id": "epmc:MED:43167444",
+   "title": "Prospective clinical study on the clinical behavior of monolithic three-unit fixed dental prostheses made of IPS e.max ZirCAD Prime - Three-year clinical results.",
+   "abstract": "To evaluate the clinical performance of tooth-supported three-unit fixed dental prostheses (FDPs) composed of shade-graded monolithic 3Y-TZP (Tetragonal Zirconia Polycrystal)/5Y-PSZ (Partially Stabilized Zirconia) zirconia over a three-year period, in terms of survival rate and restoration quality using modified FDI criteria. Maxillary or mandibular three-unit FDPs (N = 20) were fabricated using a subtractive milling technology (PrograMill PM7, Ivoclar) and high-translucent shade-graded monolithic zirconia (IPS e.max ZirCAD Prime, Ivoclar). A universal resin cement (Variolink Esthetic DC, Ivoclar) was used to bond all FDPs. FDPs were assessed four weeks after cementation (baseline) as well as one, two, and three years later. Evaluating the restorations' survival and complication rates was the primary objective. Additionally, the quality of the restorations was assessed using modified and chosen FDI (World Dental Federation) standards, which include biological, functional, and aesthetic factors. At one, two, and three years, twenty FDPs were assessed. The survival rate was 95.5%. No technical complications were noted. Abutment teeth showed normal vitality at all follow-ups, no additional root canal treatment was needed over 36 months. Significant changes could be observed over 36-months for the parameter patients view (improvement, p = 0.014), for the parameter postoperative hypersensitivity (improvement, p = 0.014), and functional form (deterioration, p = 0.045). One biological complication was reported (secondary caries, followed by renewal of the FDP). All FDI parameters showed a result of \"clinically acceptable\" or better. At three years, monolithic shade-graded zirconia FDPs showed 95.5% survival. One major biological complication occurred, which led to a renewal of the FDP. No technical complications were reported after 36 months.",
+   "authors": [
+    "Keul C",
+    "Edelhoff D",
+    "Schweiger J",
+    "Schubert O"
+   ],
+   "date": "2026-12-11",
+   "venue": "Clinical oral investigations",
+   "url": "https://doi.org/10.1007/s00784-026-07329-1",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "cites": 0,
+   "score": 1,
+   "q": "ジルコニアの3本ブリッジは3年もつ？",
+   "summary": "3本つながったジルコニアの歯の被せ物20個を3年追った前向き研究。生存率は95.5%で、技術的な不具合はなかった。二次う蝕による作り直しが1例あった。"
+  },
+  {
+   "id": "doi:10.1299/jsmetsd.2025.b34",
+   "title": "生ゴミからエネルギー",
+   "title_en": "Energy from a Kitchen Garbage",
+   "abstract": "Although we are anxious about the global warming-up as the global environment problems, mass consumption of fossil fuels is mentioned as one of the main factors. If a consumption of energy is continued as it is, since a fossil fuel is depleted in the near future, we need to consider alternative energy immediately. In this research, as an alternative energy, we challenged the methane generation from the kitchen garbage that is wasted from a home. Furthermore, we conducted the combustion test and evaluated the combustion performance of the generated methane. Methane fermentation is the method of generating methane with the anaerobic bacteria which works in an environment without oxygen. Since the materials are kitchen garbage, the methane fermentation system built by this research can generate the methane at home. In addition, we can use the digestive juices obtained in process of methane fermentation as a liquefied fertilizer. Eventually, we manufactured the methane fermentation system which uses a kitchen garbage as materials, and succeeded in the methane generation of about 6 liters in 40 days.",
+   "authors": [
+    "星 朗",
+    "齋藤 颯良"
+   ],
+   "date": "2025",
+   "venue": "公開研究会・講演会技術と社会の関連を巡って : 技術史から経営戦略まで : 講演論文集",
+   "url": "https://www.jstage.jst.go.jp/article/jsmetsd/2025/0/2025_B34/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "発酵",
+   "account": "jstage",
+   "score": 1,
+   "q": "生ゴミから家庭でメタンは作れる？",
+   "summary": "家庭の生ゴミでメタン発酵の装置を作り、40日で約6リットルのメタンを得た。燃焼試験も行い、発酵液は液体肥料に使えるとしている。"
+  },
+  {
+   "id": "doi:10.2208/jscejj.25-25025",
+   "title": "セルロース主体の都市廃棄物を対象とした水熱処理メタン発酵プロセスにおける高速立上方法と窒素濃度制御方法の確立",
+   "title_en": "ESTABLISHMENT OF A RAPID STARTUP METHOD AND NITROGEN CONTROL METHOD FOR ANAEROBIC DIGESTION OF HYDROTHERMAL TREATMENT PRODUCTS OF CELLULOSE-BASED MUNICIPAL SOLID WASTE",
+   "abstract": "セルロース主体の都市廃棄物の水熱処理メタン発酵プロセスの運転コスト低減を目的に，立上方法と窒素濃度制御方法を検討した．模擬廃棄物の水熱処理物を原料に高温メタン発酵を行い，負荷増加率+55%/週でpHを調整しながら運転することで，28日間で8.7倍の負荷増加を達成すると共に，メタン発生量230Nm3/t-TS以上を得られる安定運転を達成した．メタン発生には窒素の外部供給が必要であったが，メタン発酵液の遠心分離液を循環利用することで窒素添加コストを約1/4まで削減するとともに，NH4-N 230mgN/Lにおいても安定運転を維持できた．本研究により，立上期間の短縮，安定運転とコスト削減を実現する運転手法を確立し，セルロース系バイオマス水熱処理物を対象としたメタン発酵の可能性を示した．",
+   "authors": [
+    "鵜飼 展行",
+    "藤原 拓",
+    "日髙 平"
+   ],
+   "date": "2025",
+   "venue": "土木学会論文集",
+   "url": "https://www.jstage.jst.go.jp/article/jscejj/81/25/81_25-25025/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "発酵",
+   "account": "jstage",
+   "score": 2,
+   "q": "ごみのメタン発酵を速く安定させるには？",
+   "summary": "セルロース系の都市ごみの水熱処理物で、負荷を週55%ずつ上げて28日で8.7倍にし、安定運転を達成した。発酵液の循環で窒素の添加費を約4分の1に抑えた。"
+  },
+  {
+   "id": "doi:10.4327/jsnfs.78.191",
+   "title": "長崎県産未利用農産物を活用した機能性食品開発",
+   "title_en": "Development of Functional Foods Using Unused Agricultural Products from Nagasaki Prefecture",
+   "abstract": "長崎県では多種多様な農林水産物が収穫 (収獲) されているが, その中には一部だけ利用されているものや必ずしも有効に利用されていないものもある。そこで筆者らは, 未利用の県産農産物に着目し, これら素材の有効活用に取り組んだ。未利用のビワ葉と緑茶三番茶葉を利用した新たな茶の製造に着手し, 味や香りに優れる高品質の発酵茶を開発した。この発酵茶はヒトの内臓脂肪面積減少作用を有することが明らかになり, 機能性表示食品として販売している。次に, ビワ葉に代えて五島列島産の未利用のツバキ葉を活用した発酵茶を製造開発し, 紅茶風味の飲みやすい発酵茶が完成した。ミカンの栽培において未熟なミカン果実 (摘果ミカン) の大部分は廃棄されているが, この摘果ミカンを用いた発酵茶を商品化した。この発酵茶にはヒトにおいて種々の健康機能性が確認され, 機能性表示食品として登録されている。地元特産の素材を活用した新たな発酵茶は順調な売り上げを示し, 地域活性化に結びつく貴重な取り組みとして評価されている。",
+   "authors": [
+    "田中 一成",
+    "宮田 裕次"
+   ],
+   "date": "2025",
+   "venue": "日本栄養・食糧学会誌",
+   "url": "https://www.jstage.jst.go.jp/article/jsnfs/78/4/78_191/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "発酵",
+   "account": "jstage",
+   "score": 1,
+   "q": "使われない農産物はお茶に変えられる？",
+   "summary": "長崎県の未利用のビワ葉、ツバキ葉、摘果ミカンなどで発酵茶を開発した。内臓脂肪を減らすなどの機能が確認され、機能性表示食品として販売している。"
+  },
+  {
+   "id": "doi:10.4327/jsnfs.78.173",
+   "title": "高血圧自然発症ラットにおける無塩大豆発酵食品の血圧上昇抑制作用",
+   "title_en": "Anti-hypertensive Effect of Salt-free Fermented Soy Paste in Spontaneously Hypertensive Rats",
+   "abstract": "食塩を用いずに大豆を発酵させた無塩大豆発酵食品の摂食が高血圧自然発症ラット (Spontaneously Hypertensive Rat: SHR) の血圧上昇に与える影響を検討した。対照飼料および無塩大豆発酵食品を2.5％, 5％, 10％含む飼料をSHR/Izmに10週間摂食させた。すべての群で実験期間中に顕著な血圧上昇を認めた。無塩大豆発酵食品を摂食したSHR/Izmの収縮期血圧は, 開始3週間時点で対照群と比較して有意に低値を示した。拡張期血圧も, 開始9週間時点までにすべての無塩大豆発酵食品摂食群が対照群と比較して低値を示した。この無塩大豆発酵食品の血圧上昇抑制作用には明確な用量依存性を認めず, 血清生化学検査でも群間で有意差が生じた項目は無かった。以上の結果から, 少なくとも2.5％の無塩大豆発酵食品を含む飼料の摂食がSHR/Izmの血圧上昇を減弱することが示され, 高血圧に対する無塩大豆発酵食品摂食の潜在的な有用性が示唆された。",
+   "authors": [
+    "唐崎 航平",
+    "高橋 規郎",
+    "小久保 博樹",
+    "渡邊 敦光"
+   ],
+   "date": "2025",
+   "venue": "日本栄養・食糧学会誌",
+   "url": "https://www.jstage.jst.go.jp/article/jsnfs/78/3/78_173/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "発酵",
+   "account": "jstage",
+   "score": 2,
+   "q": "塩なしの発酵大豆は血圧を下げる？",
+   "summary": "食塩を使わない大豆の発酵食品を高血圧のラットに10週与えると、2.5%以上で血圧の上昇が抑えられた。量に比例した効果ははっきりせず、血清検査にも差がなかった。"
+  }
+ ]
+}
