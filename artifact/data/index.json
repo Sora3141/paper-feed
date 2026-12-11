@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-11T14:23+09:00",
+ "updated": "2026-12-11T14:30+09:00",
  "days": [
   "2026-12-11"
  ],
@@ -10,7 +10,7 @@
    "name": "計算幾何",
    "mark": "幾",
    "color": "#5cc8ff",
-   "group": "near",
+   "group": "past",
    "bio": "図形と計算。展開図、折り紙、配置の問題。"
   },
   {
@@ -18,7 +18,7 @@
    "name": "組合せ論",
    "mark": "組",
    "color": "#ff7a90",
-   "group": "near",
+   "group": "past",
    "bio": "数え上げ、グラフ、パズルの数学。"
   },
   {
@@ -26,7 +26,7 @@
    "name": "離散数学",
    "mark": "離",
    "color": "#7ee08a",
-   "group": "near",
+   "group": "past",
    "bio": "とびとびのものの数学。グラフ、組合せ、計算量。"
   },
   {
@@ -34,7 +34,7 @@
    "name": "折る・並べる",
    "mark": "折",
    "color": "#ffd35c",
-   "group": "near",
+   "group": "past",
    "bio": "折り紙、展開図、ポリオミノ、タイル張りの新着（arXiv をことばで検索）。"
   },
   {
@@ -44,6 +44,116 @@
    "color": "#e0a526",
    "group": "jaist",
    "bio": "JAISTの人が関わった新しい論文。隣の研究室は何をしている？"
+  },
+  {
+   "handle": "ax-math",
+   "name": "数学",
+   "mark": "数",
+   "color": "#ff7a90",
+   "group": "world",
+   "arxiv": "cat:math.*",
+   "prefix": "math.",
+   "bio": "数学の全分野。数論から確率まで。"
+  },
+  {
+   "handle": "ax-cs",
+   "name": "情報科学",
+   "mark": "情",
+   "color": "#5cc8ff",
+   "group": "world",
+   "arxiv": "cat:cs.*",
+   "prefix": "cs.",
+   "bio": "計算機、AI、アルゴリズム、ネットワーク。"
+  },
+  {
+   "handle": "ax-physics",
+   "name": "物理学",
+   "mark": "物",
+   "color": "#a7b8ff",
+   "group": "world",
+   "arxiv": "cat:physics.*",
+   "prefix": "physics.",
+   "bio": "流体、光、生物物理、教育まで幅広い物理。"
+  },
+  {
+   "handle": "ax-astro",
+   "name": "天文学",
+   "mark": "天",
+   "color": "#8fa8ff",
+   "group": "world",
+   "arxiv": "cat:astro-ph.*",
+   "prefix": "astro-ph",
+   "bio": "星、銀河、惑星、宇宙論。"
+  },
+  {
+   "handle": "ax-cond",
+   "name": "物性物理",
+   "mark": "晶",
+   "color": "#9fd0c4",
+   "group": "world",
+   "arxiv": "cat:cond-mat.*",
+   "prefix": "cond-mat",
+   "bio": "固体、ソフトマター、超伝導。"
+  },
+  {
+   "handle": "ax-quant",
+   "name": "量子",
+   "mark": "量",
+   "color": "#c39bff",
+   "group": "world",
+   "arxiv": "cat:quant-ph",
+   "prefix": "quant-ph",
+   "bio": "量子コンピュータと量子の不思議。"
+  },
+  {
+   "handle": "ax-qbio",
+   "name": "数理生物学",
+   "mark": "生",
+   "color": "#7ee08a",
+   "group": "world",
+   "arxiv": "cat:q-bio.*",
+   "prefix": "q-bio.",
+   "bio": "生き物を数式と計算で見る。"
+  },
+  {
+   "handle": "ax-qfin",
+   "name": "金融工学",
+   "mark": "金",
+   "color": "#e0c060",
+   "group": "world",
+   "arxiv": "cat:q-fin.*",
+   "prefix": "q-fin.",
+   "bio": "市場、リスク、価格の数学。"
+  },
+  {
+   "handle": "ax-stat",
+   "name": "統計学",
+   "mark": "統",
+   "color": "#7fc6d6",
+   "group": "world",
+   "arxiv": "cat:stat.*",
+   "prefix": "stat.",
+   "bio": "データから確かなことを言う方法。"
+  },
+  {
+   "handle": "ax-eess",
+   "name": "電気と信号",
+   "mark": "信",
+   "color": "#ffb35c",
+   "group": "world",
+   "arxiv": "cat:eess.*",
+   "prefix": "eess.",
+   "bio": "音声、画像、制御、通信。"
+  },
+  {
+   "handle": "ax-nlin",
+   "name": "非線形とカオス",
+   "mark": "渦",
+   "color": "#ff9d7a",
+   "group": "world",
+   "arxiv": "cat:nlin.*",
+   "prefix": "nlin.",
+   "bio": "カオス、パターン、自己組織化。"
   },
   {
    "handle": "agri",

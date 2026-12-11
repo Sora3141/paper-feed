@@ -870,6 +870,1124 @@
    "score": 4,
    "q": "シマウマの縞はなぜ家畜の役に立つ?",
    "summary": "シマウマの縞は吸血昆虫を避ける役目だという説が有力だ。この解説では、その説を家畜に応用した研究を紹介し、吸血昆虫が家畜の生産に与える被害との関係をまとめた。"
+  },
+  {
+   "id": "arxiv:2612.17338",
+   "title": "Gaussian limit profiles for cut-and-paste processes",
+   "abstract": "We consider the mixing time of the cut-and-paste process. Under a mild hypothesis, we prove that the total variation limit profile is Gaussian, with a $\\sqrt{\\log n}$ cutoff window. This extends the results of Crane and Lalley, which established the cutoff phenomenon for this process. As an application, we show that the twisted Bose-Einstein Markov chain on $[k]^n$ has the same total-variation Gaussian limit profile and cutoff window. This generalizes the recent limit profile result of Nestoridi and Sly in the $k=2$ case. For the non-twisted Bose-Einstein Markov chain, this also resolves the total-variation part of Diaconis, Lin, and Ram's cutoff conjecture.",
+   "authors": [
+    "Ivan Z. Feng",
+    "J. E. Paguyo"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17338",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-math",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "カードを混ぜる回数の限界は何で決まる？",
+   "summary": "混ぜ方の一種が「十分混ざった」状態に近づく様子を、ガウス分布の形で正確に示した。急に混ざり始める時期の幅も√(log n)と決まった。"
+  },
+  {
+   "id": "arxiv:2612.17347",
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
+   "authors": [
+    "Kartik Narayan",
+    "Tian Cao",
+    "Zhen Yang",
+    "Peng Zhou"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17347",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cs",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "画像検索AIは複数画像を読めるか？",
+   "summary": "複数の画像をまたいで調べ、推論する力を測るAI用の試験問題集を作った。画像を単なる検索の手がかりでなく推論の中心に置く。"
+  },
+  {
+   "id": "arxiv:2612.17346",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+   "authors": [
+    "Hongyang Du",
+    "Yunfei Xie",
+    "Cheng Wan",
+    "Xiaoyan Cong"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17346",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cs",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "AIの絵の文字や数はプログラムで直せる？",
+   "summary": "画像生成の途中で言語モデルが書いたプログラムが絵を直接補正し、文字・個数・配置を正確にする。追加学習はいらない。"
+  },
+  {
+   "id": "arxiv:2612.17340",
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+   "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interactions that ab initio methods find where the antiviral drug lenacapavir binds the capsid of human immunodeficiency virus, which superposed atomic densities do not. In X-ray crystallography, RhoVER densities reproduce the improvements of explicit quantum calculations over conventional spherical-atom models, while in electron diffraction they reveal a hydrogen bond absent from a previously deposited structure. These results establish electron-density learning as a physics-based framework for predicting diverse observables without property-specific training, making electronic structure accessible at biological scales.",
+   "authors": [
+    "Alejandro J. Garza",
+    "Duccio Malinverni",
+    "Nidhin Thomas",
+    "Franco Pellegrini"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17340",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-physics",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "AIは電子の分布を一瞬で予測できる？",
+   "summary": "原子の座標から電子の密度を機械学習で予測する手法RhoVERを作った。多くの構造で化学的精度を出し、数十億原子の系も扱える。"
+  },
+  {
+   "id": "arxiv:2612.17314",
+   "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+   "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. The additional memory does not depend on the lattice length and amounts to six adjoint values per particle, plus temporary values for the parameters of the current element. In a test on a FODO lattice, the memory stays constant beyond the lattice length at which a tape-based code runs out of memory, and with 200 parameters, the forward and backward pass together take only 3.6 times as long as a gradient-free simulation. Benchmarked on the Integrable Optics Test Accelerator ring, the implementation tunes 39 quadrupoles for the conservation of both invariants of the nonlinear insert over 1,000 turns with 1M particles in 6.7s per gradient evaluation on four GPUs, where a tape would need about 37TiB of memory. This work also describes how to extend the method to collective effects with well-known particle-in-cell primitives.",
+   "authors": [
+    "Axel Huebl",
+    "Chad E. Mitchell"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17314",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-physics",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "粒子加速器の計算のメモリを減らせる？",
+   "summary": "加速器の粒子追跡で、途中状態を全部保存せず逆向きに計算し直すことでメモリを一定にした。パラメータ200個の勾配計算も3.6倍の時間で済む。"
+  },
+  {
+   "id": "arxiv:2612.17332",
+   "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
+   "abstract": "Pressure bumps in protoplanetary disks are commonly proposed as the locations where ALMA-observed dust rings originate and where the first planetesimals form. We present a planet formation model in which the pressure bump's initial morphology is dictated by a Gaussian gap with amplitude (\\(A\\)) and width parameter (\\(w\\)). We explore how these gap parameters affect the resulting distribution of planetesimals and planets formed in the bump. Our simulation framework uses DustPy, a dust and gas evolution code, coupled with SyMBAp, an \\(N\\)-body integrator, with the initial Gaussian gap centred at 10~au. Our simulations span a $7\\times7$ parameter grid ($A$, $w$) under two disk configurations characterised by two values of the fragmentation Stokes number ($\\mathrm{St}_{\\mathrm{frag}} \\propto v_{\\mathrm{frag}}^2/α$) that result in planetesimal formation within 1 Myr. Independent of gap geometry, the disk's $\\mathrm{St}_{\\mathrm{frag}}$ determines whether planet formation proceeds in one generation or several: the higher-\\(\\mathrm{St}_{\\mathrm{frag}}\\) configuration imposes a minimum amplitude threshold below which no planet forms at all, and once massive first-generation planets form they consume so much material that a second generation emerges in only 7.7\\% of runs. On the other hand, the lower-\\(\\mathrm{St}_{\\mathrm{frag}}\\) configuration more readily permits sequential formation across two generations (32.7\\% of runs). Within both configurations, we find that \\(A\\) is the primary factor governing both the mass of the single largest planet and the total planetary mass assembled within the first generation, and that the maximum logarithmic pressure gradient \\(G_{\\mathrm{max}}\\), which combines \\(A\\) and \\(w\\), performs comparably well. On the other hand, \\(w\\) alone plays a secondary role, postponing the onset of planetesimal formation.",
+   "authors": [
+    "Ramadilen Moodelly",
+    "Ralph E. Pudritz",
+    "Tommy Chi Ho Lau",
+    "Timmy N. Delage"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17332",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-astro",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "惑星の生まれ方は円盤の隙間で決まる？",
+   "summary": "原始惑星系円盤の圧力の山で惑星が育つ様子を模擬した。山の振幅が主な鍵で、円盤の性質で惑星が1世代か2世代かが変わる。"
+  },
+  {
+   "id": "arxiv:2612.17327",
+   "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+   "abstract": "The origin of large scale cosmic and galactic magnetic fields remains a major open question. The Population (Pop) III.1 model for supermassive black hole (SMBH) seeding predicts that progenitor supermassive stars flash ionized the universe at redshifts of $z\\sim20$ via a burst of overlapping R-type HII regions of typical size $\\sim1$ cMpc. We evaluate the implications of this model for the generation of cosmic magnetic ($B-$) fields that would permeate the intergalactic medium (IGM) and early galactic halos. In a process we term ``Flash Induction'', electrons gain radially directed motion in advance of the R-type ionization front, leading to transient electric currents and induced magnetic fields of up to $\\sim1$ G. We estimate a fraction, $\\sim10^{-5}$, of these magnetic fields remain frozen in the high-redshift IGM due to local gas motions. For early galaxies, such an initial seed $B-$fields of $\\sim10$ ${\\rm μG}$ would be dynamically important, without need for significant further dynamo amplification. After cosmic expansion to the present day, the IGM $B-$field strength is estimated to be $\\sim10^{-11}$ G and with coherence length scales $\\lesssim1$ cMpc. Such a field is consistent with observational lower limit constraints from TeV blazars and upper limit constraints from rotation measures of extragalactic radio sources.",
+   "authors": [
+    "Jorie McDermott",
+    "Jonathan C. Tan"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17327",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-astro",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 4,
+   "q": "宇宙最初の光が磁場を生んだ？",
+   "summary": "初代の巨大星が宇宙を電離したとき電流が流れ、磁場の種ができたと見積もった。現在の宇宙磁場は約10⁻¹¹ガウスで、観測の制限と矛盾しない。"
+  },
+  {
+   "id": "arxiv:2612.17341",
+   "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+   "abstract": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinement. Here, CdSe/CdS core/shell QDs embedded in plasmonic nanocavities display asPL for pump photons detuned up to 400 meV below the QD exciton. Such large anti-Stokes shifts are rarely observed. A narrow excitation resonance at 360 meV below the exciton, a linear power dependence, and a shorter prompt decay than Stokes PL (sPL) support a surface-state-assisted pathway to emissive trion-like configurations. Bright and dim asPL populations have comparable mean photon delays, indicating that fluctuations primarily modulate access to the emitting state. We propose a cycle in which charge priming enables sub-gap absorption and near-band-edge recombination, while non-equilibrium interfacial processes supply the energy required for repeated emission. Exciton-polariton signatures and correlated enhancement of asPL and ligand Raman scattering further reveal the influence of the local nanocavity environment. These results provide a route to probe individual sub-gap pathways and explore selective optical access to charged QD states for quantum technologies and optoelectronics.",
+   "authors": [
+    "Lille Børresen",
+    "Zhenyao Jiang",
+    "Rowena Davies",
+    "Shijie Zhu"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17341",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cond",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "量子ドットは低いエネルギーの光で光る？",
+   "summary": "極小の金属すき間に入れた量子ドットが、励起より低いエネルギーの光でも発光した。表面の欠陥を介した経路が示唆される。"
+  },
+  {
+   "id": "arxiv:2612.17337",
+   "title": "Quantum dynamics of repeated Gutzwiller projection",
+   "abstract": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupancy after each period of brickwork hopping. The resulting nonunitary dynamics couples singlet filtering to spin exchange, selecting a Dicke state as the unique nondecaying state in each conserved magnetization sector. An exact solution of the one-magnon spectrum reveals mode-dependent exceptional points separating purely relaxational and damped oscillatory modes. Global SU(2) symmetry extends these exact modes across magnetization sectors, and analytical arguments near both unitary limits identify the slowest nonstationary modes within the descendant multiplets. Many-body numerical simulations further characterize the crossover from diffusive relaxation to damped oscillatory dynamics through the evolution of Dicke fidelity, spin correlations, and entanglement entropy. These results establish stroboscopically enforced occupancy constraints as a route to nonunitary dynamics of strongly entangled quantum many-body states, revealing the interplay of singlet filtering, diffusive relaxation, and SWAP-driven state recurrence and oscillations.",
+   "authors": [
+    "Rui Wang",
+    "Elio J. König",
+    "Wen-Han Kao"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17337",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cond",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.17337.png",
+   "image_src": "https://arxiv.org/html/2612.17337v1/Fig_phase_diagram.png",
+   "score": 2,
+   "q": "繰り返し制約をかけた電子はどう動く？",
+   "summary": "電子を1か所に1個へ絞る操作を毎周期かけた回路を解析した。減衰型と振動型の動きの境目や、最後まで残る状態を厳密に求めた。"
+  },
+  {
+   "id": "arxiv:2612.17325",
+   "title": "An efficient quantum Fourier transform over the symmetric group",
+   "abstract": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Our reduction in gate complexity is achieved via replacing the $O(n)$-step inner loop in the Beals-type construction that uncomputes an ancilla register by an $O(n^{1/2})$-step oblivious amplitude amplification protocol. To facilitate future implementation and improvement, we compute logical resource estimates for the QFT over $S_n$ at arbitrary $n$ in an open-source repository, and we identify the dominant constant factor costs.",
+   "authors": [
+    "Joel Rajakumar",
+    "Dikshant Rathore",
+    "Leo Zhou"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17325",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-quant",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "量子コンピュータで並べ替えの波を速く計算できる？",
+   "summary": "n個の並べ替えの群での量子フーリエ変換を、必要なゲート数O(n^2.5)ほどに減らす回路を作った。従来はn³程度だった。"
+  },
+  {
+   "id": "arxiv:2612.17315",
+   "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
+   "abstract": "Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings. The former scales inversely with the spectral gap, which cannot exceed $2/3$ for entangled graph states under separable measurements. We show that nonadaptive Pauli measurements attain this bound for every entangled graph state, and the bound $1/2$ with only $X$ and $Z$ measurements. This resolves two conjectures. At the maximum gap $2/3$, the minimum number of Pauli settings for entangled $n$-qubit graph states ranges from three to \\mbox{$2^{n-1}+1$}. Up to local Clifford transformations, the extremes are attained precisely by self-dual Calderbank--Shor--Steane states on the nonisolated qubits and Greenberger--Horne--Zeilinger states. For typical graph states, the minimum scales as $\\sqrt n$ with a sharp coefficient. Sacrificing a small fixed amount of gap, however, reduces the worst-case setting cost from exponential to linear. We also give polynomial-time algorithms for constructing linear-setting protocols, attaining the maximum gap for typical graph states and gap at least $1/3$ for all graph states.",
+   "authors": [
+    "Chaoxu Li",
+    "Yiwen Wu",
+    "Zihao Li",
+    "Huangjun Zhu"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17315",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-quant",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "量子状態の検査は何回の測定で足りる？",
+   "summary": "グラフ状態という量子状態の検証で、測定回数の限界に達する方法を示し、二つの予想を解決した。測定設定は3種類から指数個まで幅がある。"
+  },
+  {
+   "id": "arxiv:2612.17289",
+   "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+   "abstract": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled variation in naturalistic face images. We vary one facial property at a time within matched image sets and repeat the same edits across diverse identities. The predicted responses show broad but heterogeneous property representation across visual cortical regions. We assess the consistency of these patterns across three image-to-fMRI models and nine participants from two fMRI datasets. We further compare five complementary analysis families (response sensitivity, cross-identity representational geometry, coding-direction consistency, linear decoding, and property-wise encoding) and find that they agree only partially. Together, the framework enables controlled comparisons across diverse, naturalistic images and visual cortical regions, and the results suggest that conclusions about what is \"represented\" depend on the question we ask and the metric we use to answer it.",
+   "authors": [
+    "Navve Wasserman",
+    "Colin Conwell"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17289",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qbio",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "顔の特徴は脳のどこで処理される？",
+   "summary": "画像編集で顔の特徴を一つずつ変え、画像から脳活動を予測するAIで調べた。視覚野の広い領域に特徴が表現されるが、領域ごとに差がある。"
+  },
+  {
+   "id": "arxiv:2612.17267",
+   "title": "Massively Parallel Simulation of Peptide Interactions",
+   "abstract": "Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited existing all-atom peptide datasets to short, isolated chains. Here we introduce Replix, an implementation of replica exchange molecular dynamics that enables concurrent simulation of many distinct molecular systems on graphics processing units. Using Replix, we generate ReplixDB, a dataset of 277,886 all-atom implicit-solvent simulations of 233,179 systems, including 127,340 dimers, at an estimated 93% lower cost than equivalent simulations with OpenMM / OpenMMTools. Chains range from 1 to 20 residues in length, with dimers covering all length pairings. The dataset spans naturally occurring sequences and sparsely populated regions of sequence space, and includes 28,344 point mutants. To probe sensitivity to the choice of force field, we simulate 19% of the systems with two force fields, finding substantial differences in predicted chain compaction and intermolecular association. Replix and ReplixDB are openly available and provide a basis for developing physics-based and machine-learning methods to predict peptide conformations and interactions from sequence.",
+   "authors": [
+    "Charlie B. Tan",
+    "Sebastian Pujalte Ojeda",
+    "Alex Abrudan",
+    "Saifuddin Syed"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17267",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qbio",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "ペプチドの動きを大量に計算できる？",
+   "summary": "GPUで多数の分子系を同時にシミュレーションする手法を作り、約23万系・27万回超の計算データを公開した。費用は従来比で推定93%減。"
+  },
+  {
+   "id": "arxiv:2612.17089",
+   "title": "Managing AI risk: an insurance perspective",
+   "abstract": "As artificial intelligence systems are increasingly being deployed in high-stakes settings, understanding how the risks associated with their use can be managed and transferred has become a key challenge. In this paper, we propose an insurance-theoretic framework for addressing AI risk through a Stackelberg game between an insurer and an insured agent. Both agents assess the risk carried by AI-dependent losses through convex risk measures. We establish general conditions for the existence of equilibria. We then apply our framework to an explicit model. For such a model, we explicitly characterize the optimal insurance coverage and operational choices. In addition, we examine how insurance and operational decisions shape the resulting arrangements through numerical examples.",
+   "authors": [
+    "Ofelia Bonesini",
+    "Alessandro Doldi",
+    "Beatrice Ongarato"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17089",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qfin",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "AIの事故は保険で引き受けられる？",
+   "summary": "AIの損害リスクを、保険会社と利用者のゲームとして数理モデル化した。均衡が存在する条件と、最適な補償の形を求めた。"
+  },
+  {
+   "id": "arxiv:2612.16306",
+   "title": "Optimal time to sell a stock in the presence of gap, default and volatility risks",
+   "abstract": "Consider a small investor who holds a stock that is subject to default risk and seeks to identify the optimal time to sell the asset in the sense of minimizing the ``prophet's drawdown'', which is the ratio of the ultimate maximum of the stock price at the time default and the value of the stock price at the moment of sale. Assuming that default occurs at a constant rate and that at the moment of default there is a random recovery value, we solve this stochastic optimisation problem explicitly in the case the log-price of the stock prior to default is modelled by a general spectrally negative Lévy process. We provide an algorithm for the computation of the optimal exercise policy in terms of the Lévy measure, volatility and drift parameters of the Lévy process and apply this algorithm to a number of widely used models in the literature.",
+   "authors": [
+    "Aleksandar Mijatović",
+    "Martijn R. Pistorius",
+    "Dante Mata"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16306",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qfin",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "倒産リスクのある株はいつ売るのが最善？",
+   "summary": "倒産の恐れがある株について、売却後に値上がりを逃す損が最小になる売り時を、価格が飛ぶモデルの下で厳密に求めた。"
+  },
+  {
+   "id": "arxiv:2612.17321",
+   "title": "A reliable AI-powered Kaplan-Meier estimator",
+   "abstract": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for the population survival function, the AI-powered Kaplan-Meier estimator, that combines the trial data, the covariates of these covariate-only individuals, and any machine-learning predictor of event times. The estimator builds upon the celebrated Kaplan-Meier estimator and inherits its favorable statistical properties: it is a uniformly consistent and asymptotically normal estimator of the population survival function, regardless of the event-time predictor used. At the same time, the AI-powered Kaplan-Meier estimator leverages information contained in the event-time predictions to exhibit a larger effective sample size, and therefore tighter confidence intervals, than the Kaplan-Meier estimator based on the trial data alone. The better the predictions, the greater this boost in effective sample size, which enables investigators to translate machine-learning advances into improved statistical power. The approach naturally yields analogous AI-powered estimators for scalar quantities derived from the survival function, such as the median event time and the restricted mean survival time. We demonstrate the benefits of the AI-powered Kaplan-Meier estimator on tabular, histopathology, and radiography datasets, with a suite of event-time predictors ranging from Cox models to tabular and vision foundation models.",
+   "authors": [
+    "Rebecca Farina",
+    "Allen Goodman",
+    "Nikita Makarov",
+    "Clara Fannjiang"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17321",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-stat",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "AIの予測で臨床試験の人数不足を補える？",
+   "summary": "治験の生存分析で、参加者以外の人の情報と機械学習の予測を組み合わせ、信頼区間を狭める手法を作った。予測が良いほど効果が大きい。"
+  },
+  {
+   "id": "arxiv:2612.17297",
+   "title": "Gaussian Process Regression with Ordinal Mixed Inputs",
+   "abstract": "Regression in science and engineering often involves both quantitative and categorical predictors. Even at fixed quantitative covariates, an ordinal level can conceal how the response depends on a continuous input that varies within that level. Our errors-in-variables Gaussian process (EIV--GP) links the ordinal measurements to individual continuous inputs and models the mean response as a function of those inputs and the quantitative covariates. Exact measurements from a subset of individuals calibrate the levels to the physical scale of the underlying inputs. EIV--GP estimates both the mixed-input response function and the response surface on the physical input scale while imputing missing continuous inputs from the ordinal measurements and training responses. In simulations with identical grade means, EIV--GP estimated those means most accurately when the response varied smoothly within and across grades. Applications in which we withheld continuous measurements for some individuals illustrate how EIV--GP can improve response prediction while quantifying uncertainty about the missing inputs.",
+   "authors": [
+    "Sheng Jiang",
+    "Penghui Fu",
+    "Xinye Chen",
+    "Jianhua Z. Huang"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17297",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-stat",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 1,
+   "q": "順序つきの回答から連続量を推定できる？",
+   "summary": "「弱・中・強」のような段階の測定を、背後の連続量に結びつけて回帰するガウス過程の手法を提案した。一部は正確な測定で較正する。"
+  },
+  {
+   "id": "arxiv:2612.17274",
+   "title": "Adaptive Load Balancing with Quadratic Cost: Extended Version",
+   "abstract": "When a persistent excitation (PE) condition fails due to redundant information across regressor components, a deleterious situation arises in which the steady-state parameter recovered by adaptation laws is ambiguous. This paper presents the adaptive load balancing (ALB) problem, whose aim is to resolve this ambiguity by placing a cost on the steady-state parameter. We propose a modified gradient law that solves ALB in the case of a quadratic cost, proving parameter convergence, exponential stability, and robustness without a PE condition. Several applications are given to showcase the potential of ALB.",
+   "authors": [
+    "Erick Mejia Uzeda",
+    "Mireille E. Broucke"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17274",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-eess",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 1,
+   "q": "情報が足りない学習で値を一意に決める？",
+   "summary": "情報が重複して持続励振の条件が崩れるとき、定常のパラメータを二次のコストで一つに決める適応則を提案し、収束と安定性を示した。"
+  },
+  {
+   "id": "arxiv:2612.17211",
+   "title": "Total Least Squares identification of Kernel Dirac structures",
+   "abstract": "Port-Hamiltonian systems modelling has gained traction in recent years due to its cross-domain modelling, excellent interconnectivity and guaranteed dissipativity. However, existing identification methods for these types of systems focus exclusively on obtaining input-state-output representations of the system, which are restricted to modelling the behaviour of a specific input-output mapping. In this work, an alternative parametrization of port-Hamiltonian systems is considered, focusing on the identification of the systems' Dirac structure instead. By shifting to the Dirac structure, signals are treated equally without having to make an a priori distinction between inputs and outputs. Both an ordinary least squares and total least squares approach are considered to estimate the model parameters, of which a comparison is provided for a simulated example, taking into account varying noise levels.",
+   "authors": [
+    "G. J. E. van Otterdijk",
+    "S. Weiland",
+    "M. Schoukens"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17211",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-eess",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "score": 1,
+   "q": "入出力を分けずにシステムを同定できる？",
+   "summary": "物理系を表すポート・ハミルトン系で、入力と出力を区別せずにディラック構造として同定する、全最小二乗法の手法を扱った。"
+  },
+  {
+   "id": "arxiv:2612.16982",
+   "title": "Propagation delay in inertial swarmalators with finite-range coupling",
+   "abstract": "We study inertial swarmalators with finite-range coupling whose interactions travel at a finite speed $c$, so that every delay $τ_{ij}=|\\mathbf{x}_i-\\mathbf{x}_j|/c$ is set by the swarm's geometry and bounded by $r/c$. The state dependence of the delay drops out of the linear stability of stationary states, and neither delay nor inertia can move a steady stability boundary: they act only through Hopf crossings. For the states we study these reduce to a scalar problem that we solve in closed form. In one dimension the async state maps exactly onto this problem, giving a critical signal speed $c_H=r|J|/π^2$ in the overdamped symmetric case. In two dimensions the phase sector of the synchronized crystal obeys the delay-independent criterion $2μKD_i\\le1$ known from damped consensus networks; we show that it marks the onset of resonance of the local phase mode and is sharp. The async disk loses stability through a uniform phase mode that decouples from the positions, with the range-independent threshold $c_H=2|K|/π^2$; for a uniform delay the same mode gives $|K_c|τ=\\mathrm{const}$, explaining a reported power law. With a common intrinsic frequency the delay survives as a distance-dependent phase lag that drives a transition to a $120^\\circ$ state. Direct simulations, and integrations of the linearized delay equations on relaxed configurations, confirm the predictions.",
+   "authors": [
+    "Anirban Ray"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16982",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-nlin",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "群れの信号の遅れで同期は崩れる？",
+   "summary": "信号が有限の速さで伝わる群れで、遅れが安定性に及ぼす影響を解析した。1次元で臨界の信号速度を閉じた式で求めた。"
+  },
+  {
+   "id": "arxiv:2612.16325",
+   "title": "Fleeting Coherence in Chaotic Dynamics",
+   "abstract": "Chaos theory introduced us to the surprising phenomenon: even low-dimensional natural phenomena can exhibit chaotic dynamics. And yet, fleeting coherent phenomena occur in chaotic processes as diverse as turbulent fluid convection and short-time coherent sleep spindles in neurology. They exhibit organized patterns that appear and disappear irregularly into the chaos. We characterize them using frequency-localized Koopman pseudo-eigenfunctions. We define the concept of Koopman Wavelet Modes (KWM), and relate their transient expression to passages near unstable periodic orbits and Cantor sets, and introduce the concept of initial condition-frequency analysis (ICON-FA) for study of coherence in chaotic dynamical systems. The framework connects operator-theoretic functional calculus, wavelet analysis, and dynamical systems, yielding a direct, matrix-free method - the Koopman Wavelet Algorithm (KWA) - for detecting finite-duration organization in chaotic dynamics. Applications include fluid convection and analysis of sleep spindle waves using multi-lead EEG measurements, in which KWA achieved the highest observed event F1 among sixteen implementations, including two pretrained neural networks. With no learned weights, this illustrates how an interpretable, lean computational method can extract short-lived organized activity from complex data.",
+   "authors": [
+    "Igor Mezic"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16325",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-nlin",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "score": 3,
+   "q": "カオスの中の一瞬の秩序を捉えられる？",
+   "summary": "カオスに現れては消える短い規則性を、クープマン作用素とウェーブレットで検出する手法を作った。睡眠紡錘波の検出で16手法中最高のF1を得た。"
+  },
+  {
+   "id": "openalex:W7240226282",
+   "title": "Circular Economy Potential of Winemaking By-Products: Romania in the Context of Major EU Wine Producers",
+   "abstract": "Winemaking by-products are rarely quantified and valued at the national level. This study estimates the circular economy potential of grape pomace, seeds, stalks, wine lees and vine shoots in Romania and eight major EU wine producers over 2010–2025, using Eurostat and OIV data, literature-based coefficients in three scenarios, two valorisation pathways and 2025 prices. In 2025, the nine countries generated an estimated 10.35 Mt of by-products (range 6.39–14.30 Mt), of which Romania accounted for 487 kt. Romania’s apparent wine yield (480 L t⁻¹) was significantly lower than that of seven of the other eight countries (p < 0.001), suggesting that part of its by-product flow is not captured by recorded wine production. Vine shoots were the largest stream in every country (44–64%) and the main source of uncertainty. Pelletising stalks and vine shoots would yield 63.2 M EUR in Romania, while an integrated cascade adding distillation, seed oil, tartrate and compost would yield 78.5 M EUR (30.7–137.7 M EUR), or 71.7 M EUR if limited to recorded processing, with grape seed oil providing about 80% of the additional value. Recovering by-products from small producers and measuring pruning biomass are key conditions for realising this potential.",
+   "authors": [
+    "Catalin Alexandru Bitea",
+    "Ioana Mihaela Bălan",
+    "Teodor Ioan Traşcă",
+    "Olimpia-Alina Iordănescu"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.20944/preprints202611.2840.v1",
+   "venue": "Preprints.org",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 2,
+   "q": "ワインの搾りかすはどれだけ価値がある？",
+   "summary": "ルーマニアなどEU主要ワイン生産9か国の搾りかす等を2025年に約1035万トンと推定した。ルーマニアは回収量が低めに見える。"
+  },
+  {
+   "id": "openalex:W7242614875",
+   "title": "Valorization of organic waste using integrated compost quality assessment, statistical evaluation, and machine learning",
+   "abstract": "The rapid generation and improper disposal of biodegradable waste has been a major concern particularly in urban areas where large amounts of organic waste are generated and largely unutilized. Composting is a sustainable way of turning such waste into nutrient rich soil amendment. The quality of compost is, however, influenced by composting time and the composition of the raw materials. In the present study, five compost piles were prepared with various combinations of flower waste (FW), vegetable and fruit waste (VFW) and wheat stubble (S) and tested for 45 days under aerobic conditions. The moisture content, pH, electrical conductivity (EC), organic carbon, nitrogen, available phosphorus and potassium were measured to evaluate the physicochemical quality, nutrient status, and progression of composting among the different formulations. The two-way ANOVA showed that composting duration had a significant effect on most of the parameters ( p < 0.001), whereas pile composition significantly affected EC, organic carbon, moisture content and nutrient parameters (N, P, K). The calculated comparative quality score was positively correlated with N, available P, K and composting duration in the Pearson correlation analysis. A Random Forest (RF) model was used to examine the relationship between the measured physico-chemical parameters and the calculated comparative quality score. The RF model yielded a mean squared error (MSE) of 2.736. Feature importance and SHAP analysis showed that EC had the highest contribution to the model output, followed by potassium, available phosphorus and nitrogen. PCA demonstrated separation of the compost piles according to differences in nutrient and physico-chemical profiles, while ridge regression provided a complementary assessment of the relationship between the selected predictor variables and the calculated comparative quality score. Pile 3 (60% FW, 30% VFW, 10% S) gave the best results among compost piles, showing the most favorable physicochemical and nutrient profile among the tested formulations. Clinical trial number Not applicable. This study did not involve a clinical trial or human participants.",
+   "authors": [
+    "Harsha Sejwal",
+    "Satyakam Pugla",
+    "Ashutosh Tripathi-I",
+    "Praveen Dahiya"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1007/s44274-026-01242-w",
+   "venue": "Discover Environment",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 1,
+   "q": "花や野菜のごみは良い堆肥になる？",
+   "summary": "花・野菜果物のごみと麦わらを混ぜた5種の堆肥を45日間調べ、統計と機械学習で品質を評価した。"
+  },
+  {
+   "id": "openalex:W7241674148",
+   "title": "Project Stakeholders’ Engagement in the Sustainable Development of Alginate for Pharmaceutical Uses from Sargassum Seaweed on Lagos Coastal Waters",
+   "abstract": "Objectives : This study aims to identify and engage research and development project stakeholders involved in the sustainable development of alginate for pharmaceutical uses from Sargassum seaweed harvested from Lagos coastal waters. The research also seeks to address the impact of the Sargassum influx on the local economy, which has hindered fishing and tourism activities, and to devise a stakeholder engagement strategy for the research and development project's success. Methods : The study employed snowball sampling to identify 11 key stakeholders, starting from secondary data and further refined through focus group discussions and interviews. Additionally, participatory observation was conducted during the collection, preparation, transportation, and development phases to identify stakeholders. Stakeholder analysis was performed using the RACI matrix, while the stakeholder engagement plan was developed using a stakeholder's ranking chart and the Power/Interest Grid Model. Results : The study identified 11 key stakeholders for the research and development project. Using the RACI matrix and Power/Interest Grid Model, the study created a stakeholder engagement plan detailing their roles and responsibilities. This plan outlines which stakeholders need to be informed, managed closely, and maintain regular contact with during and after the project. Conclusion : This study's stakeholder mapping and engagement plan will help project managers or Researchers in the sustainable development of alginate from Sargassum seaweed for pharmaceuticals. It will facilitate effective stakeholder engagement during the project and ensure their ongoing involvement afterwards, aiding its long-term success.",
+   "authors": [
+    "Fagbohun Michael. A.",
+    "Olagunju Joseph. A.",
+    "Anetekhai Martins.A.",
+    "Olateju Olawale Ibrahim"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.47772/ijriss.2026.101100163",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 1,
+   "q": "海藻の薬原料化に誰が関わるべき？",
+   "summary": "ラゴス沖の海藻サルガッサムから薬用アルギン酸を作る計画で、関係者11者を特定し、関与の戦略を検討した。"
+  },
+  {
+   "id": "openalex:W7172317659",
+   "title": "Representation of Power Relations in Court Photographs of the Naserid Era: A Case Study of 50 Photographs from the Album House of Golestan Palace",
+   "abstract": "Photography in the Naserid era was not merely an artistic or technological phenomenon; rather, it acquired meaning within the discourse of power and became an instrument for representing, consolidating, and surveilling royal relations. The present study aims to examine the representation of power relations in court photographs of this period through a case study of 50 photographs from the Album House of Golestan Palace. The theoretical framework of the study is based on three axes: the concept of the “visual regime” as a visual equivalent of Foucauldian discourse, John Tagg’s theory of “photographic evidence,” which regards photographic realism as a social practice rather than a technical essence, and Foucault’s discourse analysis of power, which emphasizes the production of truth by institutions of power (Foucault, 1972, 1977; Tagg, 1988). The research method is qualitative and follows visual and semiotic analysis. The findings indicate that in these photographs: (1) the king is represented as the “central signifier” of photographic discourse, appearing larger, more centrally positioned, and placed within more privileged frames than others; (2) photographs of servants and enslaved attendants, through submissive poses and direct gazes toward the camera, reproduce a “sense of being under command”; (3) Naser al-Din Shah’s handwritten annotations on photographs, including naming, correction, or the crossing out of individuals’ names, constitute a display of his absolute power over the representation of others; and (4) photographic albums function as visual archives that depict the king’s domain and enable surveillance beyond the spatial boundaries of the palace. The study concludes that court photography in the Naserid era reflects not naked reality, but rather a truth constructed by power; in this context, the “camera” becomes the king’s secondary eye for seeing and for making his subjects visible.",
+   "authors": [
+    "Shima Farzadi",
+    "Hayide Khamseh",
+    "Maryam Kolbadinejad"
+   ],
+   "date": "2027-01-01",
+   "url": "https://doi.org/10.61838/jhrlp.364",
+   "venue": "Journal of Historical Research Law and Policy",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "19世紀イランの王室写真は権力をどう映す？",
+   "summary": "ナーセロッディーン朝の王宮写真50枚を分析し、写真が王の権力を表現・強化・監視する道具だった点を論じた。"
+  },
+  {
+   "id": "openalex:W7248877442",
+   "title": "An Integrated Model of Academic Self-Beliefs and Their Influence on English Language Performance",
+   "abstract": "Academic self-beliefs constitute a critical psychological foundation for student learning and achievement. Among the various dimensions of self-beliefs, academic self-concept and academic self-efficacy have emerged as influential predictors of academic outcomes across diverse educational settings. This study develops an integrated conceptual model explaining how academic self-beliefs influence English language performance. The paper synthesizes existing literature on self-concept, self-efficacy, and academic achievement to establish a theoretical framework that connects learners’ perceptions of competence with their actual academic performance. Using a research and review approach, evidence from previous studies is critically examined to identify patterns, relationships, and explanatory mechanisms underlying English language achievement. The findings indicate that positive academic self-concept and strong self-efficacy beliefs significantly contribute to improved language learning outcomes through enhanced motivation, persistence, engagement, and strategic learning behaviors. The study further reveals that self-efficacy functions as a mediating and reinforcing mechanism within the broader framework of academic self-beliefs. The integrated model provides theoretical and practical insights for educators, policymakers, and researchers seeking to improve language achievement through psychological and instructional interventions. The study concludes that strengthening learners’ self-beliefs represents a sustainable strategy for enhancing English language performance and overall academic success.",
+   "authors": [
+    "Nora Al-Qahtani"
+   ],
+   "date": "2026-12-06",
+   "url": "https://doi.org/10.55640/tprjsms-v03i12-01",
+   "venue": "The Pinnacle Research Journal of Scientific and Management Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 1,
+   "q": "自信は英語の成績を左右する？",
+   "summary": "学業的な自己概念と自己効力感が英語の成績にどう影響するかを、文献から統合したモデルとして整理した。"
+  },
+  {
+   "id": "openalex:W7239766968",
+   "title": "Poured Earth",
+   "abstract": "Poured Earth presented a body of practice-based research exploring the architectural potential of earth cast in a fluid state. Bringing together full-scale prototypes, material experiments, sculptural installations and film, the exhibition investigated how techniques associated with casting architectural ceramics might be adapted to new forms of earth construction. The work was developed through a residency at Darwen Terracotta and presented as part of the Art in Manufacturing programme at the National Festival of Making 2025.",
+   "authors": [
+    "Lewis Jones"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.25405/ncl.35076484",
+   "venue": "Newcastle University research repository",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "流し込める土で建築は作れる？",
+   "summary": "液状にした土を型に流し込む建築を、実物大の試作・素材実験・展示・映像で探った。陶器の鋳造技術を土の建築に応用する。"
+  },
+  {
+   "id": "openalex:W7241998936",
+   "title": "Asymmetric low-power electric stimulation triggers lethal calcium overload and caspase-dependent apoptosis in ovarian cancer cells via microenvironmental alkalinization",
+   "abstract": "Asymmetric low-power electric stimulation (ALES) represents a sub-ablative biophysical approach to direct cancer cell death while minimizing physical membrane electroporation. Engineered with a 150:1 working-to-counter electrode surface area ratio and temporal phase asymmetry (60 s anodic / 2 s cathodic pulses), ALES operates at micro-watt power levels (< 45 microWatt) and sub-millivolt induced transmembrane potentials ( = 0.14 to 0.21 mV), preserving initial plasma membrane physical integrity while maintaining local temperature fluctuations within ± 1 °C. This geometric and temporal asymmetry drives localized electrochemical water electrolysis to generate a transient microenvironmental alkaline wave. Rather than acting through direct voltage depolarization, this localized extracellular alkalinization serves as a biophysical cue that increases the open probability of plasma membrane voltage-gated calcium channels (VGCCs) and suppresses sarco/endoplasmic reticulum Ca 2+ -ATPase (SERCA) reuptake pumps. This dual chemical action unlocks a synergistic cytosolic Ca 2+ overload derived from both extracellular influx and endoplasmic reticulum store mobilization. In human ES-2 clear cell ovarian carcinoma cells, this unresolvable calcium accumulation provokes mitochondrial membrane depolarization, cytosolic cytochrome c release, and executioner Caspase-3 cleavage. Immediately post-treatment (0 h), ALES induces no primary necrotic cell death, lactate dehydrogenase leakage, or pro-inflammatory cytokine surges (IL-1β, IL-6, TNF-α), while maintaining unblocked autophagic flux. Overall, this in vitro proof-of-concept demonstrates that sub-ablative ALES executes caspase-dependent apoptosis through electrochemically engineered microenvironmental alkalinization and calcium channel gating.",
+   "authors": [
+    "楊秉駪",
+    "Chenhao Lin",
+    "彭靖淳",
+    "Chingtzu Liu"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.mtbio.2026.103889",
+   "venue": "Materials Today Bio",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 3,
+   "q": "弱い電気だけでがん細胞を死なせられる？",
+   "summary": "微弱な電気刺激で周囲をアルカリ化し、卵巣がん細胞にカルシウムを過剰に流入させて細胞死へ導いた。培養細胞での結果。"
+  },
+  {
+   "id": "openalex:W7234158349",
+   "title": "CoMn Nanosheets Mediate Water-Driven Luminol Electrochemiluminescence via Coupled Electrocatalysis and Nanozyme Activity for Biosensing",
+   "abstract": "The development of luminol-based electrochemiluminescence (ECL) biosensors has been constrained by the intrinsic instability of hydrogen peroxide and the sluggish activation of dissolved oxygen. We report a water-driven ECL platform based on cobalt-manganese nanosheets (CoMn-NS), which exhibit dual catalytic functionalities integrating interfacial oxygen evolution reaction (OER) electrocatalysis with oxidase-like nanozyme activity. In this system, O2 generated through OER is sequentially and efficiently converted into superoxide anion radical (O2·-) and singlet oxygen (1O2) via nanozyme catalysis, yielding a substantial 61-fold signal amplification in the co-reactant-free luminol/H2O system. A dual-quenching strategy integrating reactive oxygen species elimination with energy transfer was further established for target-responsive ECL signal modulation. Leveraging this design, the immunosensor achieved ultrasensitive detection of N-terminal pro-B-type natriuretic peptide with an impressive detection limit of 2.5 fg·mL-1 (linear range: 10 fg·mL-1 to 100 ng·mL-1) and demonstrating high recoveries (97.30% to 100.3%) in human serum. This ECL sensing strategy demonstrates excellent practical applicability and establishes an electrocatalytic-nanozyme paradigm for constructing stable water-driven ECL interfaces.",
+   "authors": [
+    "Zhi Luo",
+    "Shenglan Hu",
+    "Biyang Deng",
+    "Jing Li"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1021/acs.analchem.6c05644",
+   "venue": "Analytical Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 2,
+   "q": "水だけで光るセンサーは作れる？",
+   "summary": "コバルト・マンガンのナノシートで、水から発光を生む仕組みを作った。信号は61倍に増え、バイオセンサーへの応用を目指す。"
+  },
+  {
+   "id": "openalex:W7239763259",
+   "title": "Computational Redesign of Brazzein, Single-Chain Monellin and Thaumatin with ProteinMPNN, ESMFold and FoldX",
+   "abstract": "Sweet proteins taste sweet at very low concentrations, and their sequences can be redesigned on the computer. This paper computes redesigns of three sweet proteins: brazzein, single-chain monellin (MNEI) and thaumatin. In each protein every cysteine and a chosen set of residues stay fixed. ProteinMPNN sampled 1,000 designs per set and temperature, and each scaffold was set beside 2,000 random control sequences. Every sequence was scored with ESM2 pseudo-perplexity and an ESMFold model. A design passes when its pseudo-perplexity is below 1.1 times that of the wild type and its C-alpha model lies within 1.5 Å of the scaffold. 518 of 1,000 thaumatin designs and 368 of 1,000 monellin designs pass both filters, and none of the 8,000 controls passes. FoldX 5.1 estimates an energy below the scaffold's (ddG below −0.5 kcal/mol) for 186 monellin and 21 thaumatin designs, so 207 designs pass all three filters. Brazzein is the weakest set: it has 1 of 3,918 designs that pass both filters and none that passes all three. All results are computed. No experimental data are reported in this paper. Files in this record. The paper as PDF and HTML; P16_package.zip, the package with the data, code, inputs and research record (file map in README.txt inside the zip); and P16_package.zip.sha256, the SHA-256 of the zip. Licences: paper and data CC BY 4.0, code MIT (see legal/ in the zip).",
+   "authors": [
+    "Priyanca Iyengar Ford"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.5281/zenodo.24511357",
+   "venue": "OSF Preprints (OSF Preprints)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 2,
+   "q": "AIで甘いタンパク質を作り替えられる？",
+   "summary": "甘味タンパク質3種をAIで計算上再設計した。タウマチンは1000件中518件が基準を通ったが、ブラゼインはほぼ全滅。実験はなし。"
+  },
+  {
+   "id": "openalex:W7235630517",
+   "title": "FinTech-Enabled Mobile Banking Services and Bank Performance: An Empirical Analysis of HDFC Bank",
+   "abstract": "FinTech-Enabled Mobile Banking Services and Bank Performance: An Empirical Analysis of HDFC Bank Dr. Spoorthi Patil Associate Professor, Sharnbasva University, Kalaburagi, Karnataka, India Abstract: Indian banking is one of the largest banking systems in the world. It caters the diverse needs of customers. Fintech, the application of digital technology to financial services, is reshaping the future of finance so this study examines the impact of fintech mobile banking services on HDFC Bank's performance. Secondary data have been chosen for the study and financial data is collected form HDFC and RBI website for 12 years. Correlation is used for statistical analysis using SPSS Software. Analysis of key financial metrics reveals significant growth in equity, assets, income, and profits, indicating successful digital transformation. Findings show varying correlations between transaction volumes/values and financial ratios. Higher transaction values correlate with improved net margins and reduced financial costs, while increased volumes and values negatively impact Return on Equity (ROE). Return on Assets (ROA) shows consistent efficiency. Keywords: Banking, FinTech, Mobile Banking, Banking Services, HDFC Bank, Bank Performance",
+   "authors": [
+    "Spoorthi Patil"
+   ],
+   "date": "2026-11-15",
+   "url": "https://doi.org/10.5281/zenodo.24310713",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "スマホ銀行の利用は銀行の業績を上げる？",
+   "summary": "インドのHDFC銀行を対象に、モバイルバンキングと業績の関係を12年分の公開データで相関分析した。"
+  },
+  {
+   "id": "openalex:W7242551019",
+   "title": "Pengaruh Kualitas Produk dan Label Halal Terhadap Keputusan Pembelian Produk Merek Barenbliss Oleh Konsumen Gen Z di Kota Makassar yang di Moderasi Country of Origin",
+   "abstract": "Intensifying competition in the cosmetics industry makes Generation Z consumers more selective in their purchasing decisions, while previous findings on the role of halal labels remain inconsistent. This study analyzes the effect of product quality and halal labels on purchase decisions for Barenbliss products and tests the moderating role of country of origin (COO). This quantitative, causal-associative study involved 190 Generation Z consumers in Makassar selected through purposive sampling. Data were collected using a Likert-scale questionnaire and analyzed with SEM-PLS in SmartPLS 4.0. The results show that product quality and halal labels have positive and significant effects on purchase decisions. COO positively moderates the effect of product quality but negatively moderates the effect of halal labels. The model explains 48.1% of the variance in purchase decisions. These findings indicate that a positive perception of South Korea strengthens the role of product quality but weakens that of halal labels. Companies should maintain product quality and safety, improve the transparency of halal information, and leverage country-of-origin image in their marketing strategies.",
+   "authors": [
+    "Widya Ramadhani",
+    "Ahmad Efendi",
+    "Wahidah Abdullah"
+   ],
+   "date": "2026-12-02",
+   "url": "https://ipssj.com/index.php/ojs/article/view/2401",
+   "venue": "Integrative Perspectives of Social and Science Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "ハラルラベルは化粧品の購入を後押しする？",
+   "summary": "マカッサルのZ世代190人への調査で、品質とハラル表示が購入決定に正の影響を持つかを分析し、原産国の調整効果も調べた。"
+  },
+  {
+   "id": "openalex:W7242120448",
+   "title": "From Public Issues to Institutional Provisions: How AI Firms Participate in Technology Governance Through Communicative Translation",
+   "abstract": "AI companies are becoming more important knowledge sources for technology governance. The relationship between their public communication, policy proposals and formal institutional procedures poses a new question for communication studies in understanding technological power. Prior research has demonstrated how firms practice AI governance through sociotechnical imaginaries, stakeholder networks and strategic discourse. However, the process of tracing from corporate texts to policy provisions, and the distinction between issue convergence, procedural participation and substantive institutional influence, still require further analysis. This paper proposes the working concept of \"institutional communication capacity\" in a theoretical conversation between issue construction, discursive institutionalism and nonmarket strategy, and constructs an analytical framework of \"issue initiation-knowledge reformulation-procedural access-institutional filtering\". It employs bounded public-document process tracing to compare the 2025 U.S. AI Action Plan consultation process with California's SB 53 legislative process. In both cases, firms can shape technical claims into policy texts that decision-making bodies can process, but the evidence of influence is very different. In the US case, it is possible to check formal submissions, thematic overlap with policy topics, and the non-adoption of several demands. However, it is not possible to attribute specific policy provisions to particular sources. In the California case a rather complete procedural chain can be reconstructed through an independent expert report, committee deliberation, corporate endorsement documents and the final legislative text, but this mainly confirms firms' public participation and political positions, not their dominance over legislation. Thus, the paper defines firms' institutional communication capacity in processual rather than outcome terms. The paper discusses how verifiable knowledge, organizational continuity, pluralistic participation, and regulatory autonomy constrain institutional translation. The study suggests a testable pathway to connect communication analysis with studies of institutional processes.",
+   "authors": [
+    "Hang Dong"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.54097/m8g9v186",
+   "venue": "Academic journal of management and social sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 2,
+   "q": "AI企業は政策づくりにどう入り込む？",
+   "summary": "AI企業の公開発言が政策案や制度の条文へと変わっていく過程を、「制度的翻訳」という概念で分析した。"
+  },
+  {
+   "id": "openalex:W7242543631",
+   "title": "Upcycling Minyak Jelantah Menjadi Lilin Aromaterapi Melalui Edukasi dan Praktik Bersama KPSPL Salimah Kota Metro",
+   "abstract": "Minyak jelantah merupakan limbah rumah tangga yang berpotensi menimbulkan gangguan lingkungan apabila dibuang secara langsung ke saluran air atau tanah. Salah satu alternatif pemanfaatannya adalah upcycling menjadi lilin aromaterapi. Kegiatan pengabdian kepada masyarakat ini bertujuan meningkatkan pemahaman dan keterampilan anggota Komunitas Perempuan Sehat Peduli Lingkungan (KPSPL) Salimah Kota Metro dalam mengelola minyak jelantah melalui edukasi dan praktik pembuatan lilin aromaterapi. Kegiatan dilaksanakan pada 16 Agustus 2026 di Sekretariat Pimpinan Cabang Salimah Metro Pusat dengan melibatkan 21 peserta. Metode kegiatan meliputi persiapan, penyampaian materi, diskusi, praktik langsung, serta evaluasi menggunakan pre-test dan post-test yang masing-masing terdiri atas 10 pertanyaan. Hasil evaluasi menunjukkan bahwa persentase jawaban benar meningkat dari 85,24% pada pre-test menjadi 98,57% pada post-test, atau naik 13,33 poin persentase. Pada aspek pengetahuan cara membuat lilin, sebelum kegiatan tidak ada peserta yang menjawab mengetahui cara pembuatannya, sedangkan setelah kegiatan 18 peserta (85,7%) menjawab mengetahui, dua peserta (9,5%) menjawab sedikit mengetahui, dan satu peserta (4,8%) menjawab belum mengetahui. Praktik menghasilkan tiga lilin aromaterapi yang mengeras dengan baik. Hasil ini menunjukkan bahwa perpaduan edukasi dan praktik langsung berpotensi meningkatkan pemahaman peserta mengenai pengelolaan minyak jelantah. Namun, evaluasi jangka panjang dan pengujian mutu produk belum dilakukan.",
+   "authors": [
+    "Natalina Natalina",
+    "Rani Ismiarti Ergantara",
+    "Ainurrahmah Ibni Yusuf",
+    "Intan Natalia"
+   ],
+   "date": "2026-12-01",
+   "url": "http://jahe.or.id/index.php/jahe/article/view/3186",
+   "venue": "Journal of Human and Education (JAHE)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 1,
+   "q": "廃油はアロマキャンドルに生まれ変わる？",
+   "summary": "インドネシアの女性団体の21人に、使用済み食用油をアロマキャンドルにする講習と実習を行った。"
+  },
+  {
+   "id": "openalex:W7242238710",
+   "title": "Heterogeneity and Temporal Shifts in the Driving Structure of the Urban Thermal Environment from a Functional Zone Perspective: A Comparison of Xi’an in 2021 and 2025",
+   "abstract": "Rapid urbanization has exacerbated the rise in land surface temperature (LST) and hindered the sustainable development of cities; therefore, it is necessary to examine the evolution of the driving mechanisms of the urban thermal environment over time from the perspective of urban functional zones (UFZ). By integrating multi-source data, we delineated six UFZs in the central urban area of Xi’an, extracted land surface temperature anomalies for the summers of 2021 and 2025, and constructed random forest models for each functional zone to analyze the spatial heterogeneity and temporal drift of the driving factors. The results show that: (1) the zoning pattern was highly stable (99.6% of UFZ types unchanged), and the change in LST anomaly showed relative warming in the south and relative cooling in the north, varying by zone—only commercial blocks warmed relative to the study-area background (+0.379 °C), whereas industrial, public service and mixed blocks cooled (−1.094, −0.850 and −0.211 °C); (2) dominant factors differed by zone: imperviousness factors (NDBBI) in public service and residential zones, human activity (POI-KDI) in industrial zones, and vegetation cover in commercial and mixed-use zones. Zone-specific models were at least as accurate as the global model on identical test blocks (R2 = 0.710 vs. 0.618) and equivalent to it under spatially blocked validation, while preserving mechanism differences among zones; (3) the sign of each factor’s effect remained stable while relative importance shifted: human activity gained importance in public service and industrial zones, vegetation cover in commercial zones, and impervious-surface factors in green space and residential zones, while 3D morphological factors changed little; (4) differentiated regulation strategies by zone were proposed around the key thresholds identified from the nonlinear response curves. Overall, the study reveals temporal drift within a stable pattern and provides evidence for refined thermal environment management and spatial planning.",
+   "authors": [
+    "Yuhan Du",
+    "赵海莉 ZHAO Haili",
+    "Jun Li",
+    "Haoming Xu"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.3390/su182312334",
+   "venue": "Sustainability",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "都市の暑さの原因は年とともに変わる？",
+   "summary": "西安の中心部を6種の機能区に分け、2021年と2025年の夏の地表温度の要因をランダムフォレストで比較した。区分は99.6%安定していた。"
+  },
+  {
+   "id": "openalex:W7237342592",
+   "title": "Seven Ways to Assess the Impact of Drones in Conservation: An Evidence-Informed Framework Across Air, Land and Water",
+   "abstract": "This practitioner-led foundation paper proposes an evidence-informed framework for assessing the conservation value of drones across air, land, surface-water and underwater settings. The framework considers six potential contributions: better ecological information; better use of money, time and resources; changes in risk to people; delivery of a usable result when needed; effects on wildlife and habitats; and making previously difficult conservation work possible. A seventh, overarching question asks whether the work improves conservation decisions and ecological outcomes. Assessment begins with the conservation need, the people responsible and feasible alternatives. It considers the complete operation, including data quality, costs, risks, wildlife welfare, local capability, and First Nations and Indigenous authority and knowledge. Four evidence levels distinguish technical achievement, comparative evidence, documented management use and ecological outcomes. Levels apply to individual claims. A comparison may favour a drone, favour an alternative or remain inconclusive. The accompanying technical supplement provides fourteen assessment categories, seven technical measures, a reusable worksheet and evidence guidance. Project ECHIDNA (drones) is a proposed test case; ground and underwater examples are hypothetical. Version 1.0 provides a foundation for practical toolkit development, user testing and further scientific evaluation. An online tool and AI assistance are possible future developments. This conceptual framework has not been independently validated, and the paper has not undergone journal peer review.",
+   "authors": [
+    "David Roy Guerin"
+   ],
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.5281/zenodo.24388127",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "ドローンは自然保護に役立ったと言える？",
+   "summary": "ドローンの保全への貢献を、情報の質・費用・野生生物への影響など7つの観点で評価する枠組みを提案した。"
+  },
+  {
+   "id": "openalex:W7242308650",
+   "title": "Temporal Trends, Spatial Clustering, and Climate Drivers of Cerebrospinal Meningitis Outbreaks in North-Western Nigeria (2000–2025)",
+   "abstract": "Background: Cerebrospinal meningitis (CSM) remains a major public health threat in the African meningitis belt. While vaccination campaigns have lowered disease burden, climate variability continues to drive seasonal transmission. Objective: This study examined the temporal trends, spatial distribution, and climate correlations of CSM outbreaks across four high-burden states in North-Western Nigeria (Kano, Sokoto, Zamfara, and Kebbi) from 2000 to 2025. Methods: We used a mixed-methods design integrating a 26-year time-series of monthly epidemiological data (n = 20,276 cases) from the Nigeria Centre for Disease Control (NCDC) and climate data from the Nigerian Meteorological Agency (NiMet). Spatial patterns at the Local Government Area (LGA) level were analysed using Global Moran’s I and Getis-Ord Gi* statistics. Multiple linear regression evaluated the independent effects of mean temperature, relative humidity, rainfall, wind speed, and dust concentration. Community perceptions were assessed via a structured survey (N = 200). Results: A significant secular decline in cases was observed following the 2010 introduction of MenAfriVac (beta = -412 cases per 5-year interval, p < .01), yet strong dry-season seasonality persisted, with 88.5% of cases occurring between December and May. Significant positive spatial autocorrelation was confirmed across all states (pooled Moran’s I = 0.39, z = 6.12, p < .001), identifying 23 distinct hotspot LGAs primarily in northern border areas. Relative humidity showed the strongest negative correlation with incidence (r = -0.68, p < .001), while mean temperature (r = 0.61), dust (r = 0.58), rainfall (r = -0.54), and wind speed (r = 0.47) were also significantly associated. The climate regression model explained 62% of monthly variance (R² = .62, p < .001). Community surveys confirmed high experiential awareness of dry-season and dust-related risks (87.0% and 75.5%, respectively).",
+   "authors": [
+    "K. Bello",
+    "D. Ishaleku",
+    "Akyala A. I.",
+    "A. K. Uduma"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.36349/easms.2026.v09i12.001",
+   "venue": "East African Scholars Journal of Medical Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 2,
+   "q": "髄膜炎の流行は気候で変わる？",
+   "summary": "ナイジェリア北西部の2000〜2025年、2万件超の髄膜炎患者データと気候の関係を調べ、時間的傾向と地域的な偏りを分析した。"
+  },
+  {
+   "id": "openalex:W7240550269",
+   "title": "DUAL NEUTRALIZATION OF MMP2 AND TNFR2 ALONG WITH GENTAMICIN AMELIORATES MRSA INDUCED SEPTIC ARTHRITIS WITH SYSTEMIC DISSEMINATION BY DOWNREGULATING NEUTROPHIL PROTEASE ACTIVITIES INCLUDING NETOSIS",
+   "abstract": "Septic arthritis is an intricate paradigm of pro- and anti-inflammatory processes, specifically exacerbated by MRSA infection. It requires novel treatment to reduce mortality. Our research aims to understand how neutralizing MMP2 and TNFR2 singly or in combination with antibiotic therapy coordinates the host’s defence against MRSA infection by studying neutrophil functional activities. We studied role of NETosis and neutrophil protease activities which are now a hot topic in field of immunology. The experiment was conducted with 84 male Swiss albino mice. 24 hours post-infection, antibody-antibiotic therapy was administered to treatment groups on days 1,8 and 12 of experiment. Mice were sacrificed on days 3, 10 and 14 and samples were collected for further evaluation. Combination treatment involving TNFR2 Ab and Gentamicin significantly improved arthritic score while MMP2 Ab, TNFR2 Ab and gentamicin treatment reduced bacterial load in blood, spleen and synovial tissue. Similarly it lowered neutrophil elastase, Cathepsin G, ROS, MPO, and arginase activity. The NETosis% was observed to be significantly lowered by dual neutralization of MMP2 and TNFR2. Western blot evaluation suggested that combination treatment successfully lowered expression levels of TNFR1, TLR2, MMP2, RANKL, STAT1, and STAT3 proteins. While anti-oxidant properties of SOD, CAT and GPx were significantly recovered by MMP2 neutralization. Combination therapy of MMP2 Ab, TNFR2 Ab and gentamicin holds the potential to effectively regulate neutrophil protease activities, making it a promising future therapy to combat septic arthritis.",
+   "authors": [
+    "Biswadev Bishayi2 Sharmistha Ghosh1*"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.5281/zenodo.24620830",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 2,
+   "q": "抗体と抗生物質でMRSAの関節炎は治る？",
+   "summary": "マウスで、MMP2とTNFR2を中和する抗体と抗生物質を併用し、MRSAによる化膿性関節炎の症状を抑えた。好中球の働きに着目している。"
+  },
+  {
+   "id": "openalex:W7225875004",
+   "title": "Respiratory Haemophilus influenzae in Henoch–Schönlein Purpura and Pneumonia: Capsular Type Associations in Children",
+   "abstract": "Haemophilus influenzae (Hi) is a common commensal of the pediatric respiratory tract and a lower-respiratory pathogen frequently detected in Henoch–Schönlein purpura (HSP, IgA vasculitis). Pathogenicity is largely capsule-determined, but the relationship between Hi capsular type and disease phenotype in children remains unclear. Detection rates were analyzed in a single-center cohort of 11,017 children who underwent bacterial nucleic-acid testing (HSP 2596; other respiratory diseases 8382; 39 with other respiratory diagnoses not entered into the comparisons), with 39 concurrently examined healthy children tested by the same assay as an external reference group. Hi-positive specimens were capsular-typed by an in-house two-step qPCR (bexA screening, then Region II multiplex, a–f). Associations were estimated by logistic regression with complementary age-confounding control and immune-status/testing-intensity sensitivity analyses; pathogenic potential was profiled in 44 reference genomes. Hi detection was higher in HSP than in other respiratory diseases (57.0% vs. 11.4%; adjusted OR 9.8, 95%CI 8.7–11.1) and healthy children (12.8%), consistent across age-handling methods and immune-normal subsets (ORs 7.8–9.8), and HSP-specific rather than severity-related. Capsular type spectra differed: HSP was relatively enriched for encapsulated type c (~50% vs. 75–79% NTHi; OR 2.68–3.78). In pneumonia, NTHi patients were younger (median 3 vs. 8 years) and more pneumonia-prone (74% vs. 18%). Genomic pathogenic potential was stratified by capsule; NTHi retained a rich virulence-factor repertoire. Respiratory Hi is highly detected in pediatric pneumonia and HSP, with distinct capsular type spectra and type–phenotype associations. These associations are observational and hypothesis-generating; they are compatible with, but do not establish, capsule-related differences in disease association, and require mechanistic validation.",
+   "authors": [
+    "Jing Hao",
+    "Hao Chen",
+    "Xiaotong Wang",
+    "Deze Li"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.3390/microorganisms14122757",
+   "venue": "Microorganisms",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 1,
+   "q": "インフルエンザ菌の型は紫斑病と関係する？",
+   "summary": "子ども約1万1千人の検査データで、ヘモフィルス・インフルエンザ菌の莢膜型と、紫斑病や肺炎との関連を調べた。"
+  },
+  {
+   "id": "openalex:W7242531140",
+   "title": "Nuclear Imaging Phenotypes of Paraganglioma and Pheochromocytoma in a Large Cohort of Patients with von Hippel–Lindau Disease",
+   "abstract": "The optimal functional imaging radiotracer for hereditary pheochromocytomas/paragangliomas (PPGLs) is dependent on the identified genetic pathogenic variant. However, the optimal radiotracer to identify PPGL in patients with von Hippel-Lindau (VHL) disease remains unknown. The aim of this retrospective cohort study was to assess the performance of 3 PET/CT radiotracers (18F-FDG, 18F-DOPA, and 68Ga-SSA) for the diagnosis of PPGL in the context of VHL disease. Methods: Patients from 8 tertiary care centers in France with expertise in the management of PPGL and VHL disease were included in this retrospective cohort study. Patients were eligible for inclusion if they were age 18 y or older and had a diagnosis of VHL disease and PPGL. A diagnosis of PPGL was established either with pathologic examination or with composite criteria in nonsurgical patients. Patients were excluded if PET/CT images were unavailable for reevaluation by an experienced nuclear medicine radiologist. Results: Sixty patients were included in the study, with a total of 65 pheochromocytomas, 18 thoracoabdominal paragangliomas, 6 head and neck paragangliomas (HNPGLs), and 2 metastases. 18F-FDG PET/CT images were available for 26 patients, 18F-DOPA PET/CT images for 41 patients, 68Ga-SSA PET/CT images for 6 patients. Ten patients had both 18F-FDG PET/CT and 18F-DOPA PET/CT images. 18F-FDG and 18F-DOPA PET/CT carried a similar detection rate of 100% for all pheochromocytomas, thoracoabdominal PGL, and HNPGL in all patients. Conclusion: Although international guidelines recommend 18F-DOPA as the tracer of choice for PPGL in the context of VHL disease, 18F-FDG PET/CT and 18F-DOPA PET/CT showed similar performances in this study. Thus, 18F-FDG PET/CT could be reconsidered as an imaging modality of equal standing to 18F-DOPA PET/CT in these patients. The role of 68Ga-SSA PET/CT in the identification of PPGL in patients with VHL disease requires further investigation.",
+   "authors": [
+    "Louis Pantel",
+    "Charlotte Lussey‐Lepoutre",
+    "Mylène Lacombe",
+    "Chamia Gaid"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.2967/jnumed.126.273354",
+   "venue": "Journal of Nuclear Medicine",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 1,
+   "q": "どの画像検査薬が腫瘍を見つけやすい？",
+   "summary": "フォン・ヒッペル・リンドウ病の患者で、褐色細胞腫などを見つける3種類のPET検査薬の性能を比較した。"
+  },
+  {
+   "id": "openalex:W7240267956",
+   "title": "Outcomes After Pediatric En Bloc Kidney Transplantation",
+   "abstract": "BACKGROUND: En-bloc kidney transplantation (EBKT) from very small pediatric donors may expand the donor pool for children with kidney failure, but vascular complications remain a concern. We evaluated graft thrombosis and long-term graft and patient survival after pediatric EBKT compared with single-kidney transplantation (SKT) in pediatric recipients. METHODS: Retrospective cohort study using the United Network for Organ Sharing registry (October 1987-September 2020). Pediatric recipients (< 18 years) of deceased-donor, donation-after-brain-death kidneys were categorized as EBKT from pediatric donors or SKT from donors of any age. The studied outcomes were graft thrombosis, primary non-function, delayed graft function, discharge creatinine, and 3-month, overall graft, and patient survival. Multivariable logistic and Cox models adjusted for pre-specified covariates. RESULTS: Among 12 965 recipients, 192 received EBKT and 12 773 SKT. Graft thrombosis was more frequent after EBKT (6.8% vs. 2.2%; adjusted hazard ratio 2.325; 95% CI: 1.119-4.829, p = 0.024). There was no difference between the two groups regarding primary non-function (p = 0.726) or delayed graft function rates (p = 0.335). After adjustment, EBKT similar results with SKT in terms of 3-month graft survival (p = 0.862), as well as overall graft (p = 0.517) and patient survival (p = 0.252). CONCLUSIONS: Pediatric EBKT is associated with a higher risk for graft thrombosis, but comparable graft and patient survival. EBKT may expand the use of very small pediatric donors if vascular risk is carefully managed.",
+   "authors": [
+    "Dimitrios Chatziisaak",
+    "Chrysanthos D. Christou",
+    "Panayiotis Papatheodorou",
+    "Ioannis D. Kostakis"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1111/petr.70551",
+   "venue": "Pediatric Transplantation",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 1,
+   "q": "小さなドナーの腎臓2個移植は安全？",
+   "summary": "小児ドナーの腎臓を2個まとめて移植した場合の血栓や長期の生存率を、単独移植と米国の登録データで比べた。"
+  },
+  {
+   "id": "openalex:W7238730521",
+   "title": "Transpalpebral Subperiosteal Browpexy: Development and Technique",
+   "abstract": "Aims and Backgrounds: Brow ptosis frequently contributes to an aged appearance of the upper third of the face and restoration of the eyebrow to its proper position is often needed for comprehensive periorbital rejuvenation. Among the numerous browpexy techniques described, the transpalpebral browpexy has advantages among the options, because it is performed through the same upper eyelid incision utilized for blepharoplasty and adds neither an additional scar nor a separate operative field. Anatomy and Patient Selection: We review the patient selection considerations that we utilize in counseling patients, detail our preoperative assessment and operative technique, and review prior literature comparing outcomes of the technique relative to alternative brow-lifting approaches. Techniques: We describe our approach to internal browpexy performed through a transpalpebral incision, utilizing a subperiosteal plane of elevation, and sutures or a biodegradable fixation device to achieve secure, multipoint fixation of the elevated brow. With this approach, the brow depressor musculature can be directly addressed to attenuate its effect in opposing desired brow elevation. Conclusions and Clinical Relevance: We believe the transpalpebral approach with fixation offers a reliable, minimally invasive means of addressing central and lateral brow ptosis, particularly in patients already undergoing upper eyelid surgery.",
+   "authors": [
+    "Eli Stein",
+    "Dimitri A. Godur",
+    "Anthony P. Sclafani"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1055/a-3003-2609",
+   "venue": "Facial Plastic Surgery",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 1,
+   "q": "まぶたの切開だけで眉を上げられる？",
+   "summary": "上まぶたの切開から眉を引き上げる手術法の適応と手順を解説した。追加の傷跡が残らない利点がある。"
+  },
+  {
+   "id": "openalex:W7235916575",
+   "title": "Molecular Cloning of Oxytocin and Oxytocin Receptor Genes and Their Ligand–Receptor Binding in the Root Vole (Microtus oeconomus)",
+   "abstract": "INTRODUCTION: The root vole (Microtus oeconomus), a small mammal native to the Qinghai-Tibet Plateau, is adapted to chronic high-altitude hypoxia and exhibits a polygynous mating system. whereas the prairie vole (Microtus ochrogaster) from North American grasslands is a model of social monogamy. Oxytocin (OXT) and its receptor (OXTR) play central to prosocial behaviors including pair bonding, yet their sequences and evolutionary implications in the root vole remain unclear. METHODS: we retrieved cytochrome b, OXT, and OXTR sequences from 21 species via GenBank. Coding and regulatory regions of the OXT and OXTR in the root vole were cloned by PCR, nucleotide and amino acid sequences were aligned using DNAMAN 6 and Multalin tool. Phylogenetic trees were constructed in MEGA X using the neighbor-joining (NJ) method. The three-dimensional (3D) structures of the OXT-OXTR complexes for mouse, M. oeconomus, and M. ochrogaster were predicted with AlphaFold 3. and Hydrogen bonds were analyzed in ChimeraX (1.11.1). RESULTS: We cloned the OXT and OXTR coding and regulatory regions from hypothalamus of M. oeconomus. Phylogenetic trees placed M. oeconomus, M. ochrogaster, and Mus musculus in a single major clade, with the two-vole species sharing the same branch. Species-specific sequence variations between the two voles were identified. Predicted 3D structures revealed differences in ligand-receptor binding interfaces and in hydrogen-bond networks across species. Notably, the M. ochrogaster complex contained the greatest number of hydrogen bonds, suggesting a tighter ligand-receptor interaction. CONCLUSION: We propose that variation in the OXT-OXTR hydrogen-bond network, the ligand-binding pocket (TM4), and the intracellular loops IC1 and IC3 may be related to underlie species differences in ligand-receptor binding affinity and, consequently, in pair-bonding behavior.",
+   "authors": [
+    "Fangyuan Xia",
+    "Yilin Chen",
+    "Huiqi Lin",
+    "Xiaokang Xu"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1159/nen/advag016",
+   "venue": "Neuroendocrinology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 2,
+   "q": "一夫多妻のハタネズミにも愛のホルモンがある？",
+   "summary": "高地に住むタイリクハタネズミで、絆に関わるオキシトシンとその受容体の遺伝子をクローニングし、一夫一妻の近縁種と比較した。"
+  },
+  {
+   "id": "openalex:W7239844297",
+   "title": "Barriers and solutions to accessing autism supports and services",
+   "abstract": "Background Autism prevalence in Canada continues to rise, with some provincial estimates reporting 1 in 25 children. This increase has intensified pressure on diagnostic and support systems operating at capacity. Access to timely and coordinated autism care varies by geography, with families outside urban centers typically experiencing longer waits and fewer services. Recent shifts toward separate autism funding pathways have further fragmented care, particularly for families reliant on public funding. Diagnostic-linked eligibility for support is inconsistent, and caregivers are increasingly reporting limited or absent follow-up. Understanding caregiver-reported barriers and facilitators to access is critical to informing more equitable and responsive autism service delivery. Objectives To examine caregiver-reported barriers and facilitators to accessing autism diagnostic and support services within a provincial context of rising demand, with attention to geographic, socio-economic, and pathway-related inequities. Design/Methods A province-wide, cross-sectional survey of caregivers of autistic children 0-18 years was conducted using community-based and provincial health recruitment channels in late 2025. Closed- and open-ended questions captured diagnostic experiences, service access, and family impacts. Descriptive statistics summarized demographics and service use. Participant and diagnostician postal codes were geocoded using Statistics Canada’s Postal Code Conversion File Plus (PCCF+) and linked to health authority boundaries. Multinomial regression examined factors associated with access to no supports, separate funding only, public supports, or combined services. Qualitative responses were analyzed using reflexive thematic analysis. Results A total of 191 caregivers participated. Nearly 40% reported diagnostic wait time of ≥12 months; 61% reported no follow-up after diagnosis. Twenty-five percent reported household income of ≤$59,500. Forty percent accessed only separate funding, 24% received no supports, and 76% reported unmet needs. Diagnosticians were concentrated in urban/tertiary-adjacent regions (77%), despite 42% of respondents residing outside these areas. Children ≥12 years were significantly less likely to access support compared to younger children (RRR = 0.13, p = 0.012). Children diagnosed in settings typically without integrated teams were less likely to later access supports compared to those diagnosed with co-located teams (RRR = 0.09",
+   "authors": [
+    "Ghita Wiebe",
+    "Daniel A Adeyinka",
+    "Dominic Ong",
+    "Natalie E. Houser"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1093/pch/pxag119.008",
+   "venue": "Paediatrics & Child Health",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 1,
+   "q": "自閉症の支援を受けにくい理由は何？",
+   "summary": "カナダの養育者から見た、自閉症の支援や診断を受ける際の障壁と解決策を調べた。地方では待ち時間が長い。"
+  },
+  {
+   "id": "openalex:W7242134534",
+   "title": "Study-aware integration of public mouse auditory transcriptomes reveals reproducible inflammatory-proteostasis dynamics after noise exposure",
+   "abstract": "Noise-induced hearing loss involves vascular, neural, immune and metabolic responses that change over time. However, public mouse cochlear transcriptomic studies differ in noise exposure, tissue, sampling time, assay platform and biological replication, making direct integration of expression matrices unreliable. This study aimed to identify transcriptional programs that recur across independent datasets while preserving each study’s biological unit and experimental design, and to test whether candidate directions replicate across studies. In a curated evidence synthesis, 25 public accessions were screened; eight supplied complementary strain-associated, temporal, validation, localization and glucocorticoid-context roles. Each dataset was analyzed separately, complete moderated-statistic rankings were evaluated by correlation-adjusted gene-set testing, and signed evidence was synthesized within acute/exposure-end, approximately 24-h and later-versus-early strata. Single-cell data were analyzed as mouse-by-broad-cell-class pseudobulk. At exposure end or 1 h, tumor necrosis factor-α (TNF-α)/nuclear factor-κB (NF-κB) signaling, inflammatory response and unfolded protein response (UPR) increased in all four validation studies (4/4 concordance); permutation-calibrated combined evidence was confirmatory for TNF-α/NF-κB and UPR (FDRs 5 × 10^-5, 2 × 10^-4) and exploratory for inflammatory response (FDR 0.0638). These directions persisted in leave-one-study-out subsets, design-restricted two-study analysis, alternative preprocessing and weighting, and permutation calibration. The same three programs increased in all three approximately 24-h studies (3/3; FDR 0.0064 each). Two studies informed the later-versus-early stratum: TNF-α/NF-κB and inflammatory response decreased concordantly (2/2; permutation FDR 0.0498, confirmatory at the boundary, and 0.0725, exploratory), UPR concordantly in direction without permutation support (FDR 0.38). At the primary gene-correlation setting, an activation-to-resolution test supported TNF-α/NF-κB, inflammatory response and E2F transitions (FDR < 0.05), whereas UPR was not supported and oxidative phosphorylation was suggestive. Sensitivity analyses are provided in Additional file 6 . Oxidative phosphorylation and acute E2F responses were directionally heterogeneous across studies. Mouse Hallmark sensitivity preserved all 55 targeted directions; single-cell pseudobulk analysis gave broad, hypothesis-generating localization, with dir",
+   "authors": [
+    "Guorui Li",
+    "Boxuan Wu",
+    "Jialin Xia",
+    "Chenhua Wang"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.1186/s12864-026-13645-3",
+   "venue": "BMC Genomics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 2,
+   "q": "騒音による難聴で内耳の遺伝子はどう動く？",
+   "summary": "マウスの騒音曝露に関する公開データ8件を統合し、内耳で炎症とタンパク質の品質管理に関わる反応が、研究をまたいで再現することを示した。"
+  },
+  {
+   "id": "openalex:W7236269758",
+   "title": "Supernova Bounds on Neutrino Dipole Moments from a Modern Perspective",
+   "abstract": "Neutrinos may have nonstandard magnetic dipole moments $μ_ν$. In the dense cores of supernovae (SNe), these would convert part of the neutrinos into sterile, right-handed states through the electromagnetic fluctuations of the charged plasma. The streaming sterile neutrinos with 100-MeV energies can convert back to standard neutrinos in the Galactic magnetic field, leading to a high-energy neutrino flux unobserved from the historical SN 1987A. We reassess the production rates, including scattering on both protons and electrons, and, building upon advances in SN simulations and in the description of the Milky Way magnetic field, we revisit the bounds on magnetic dipole moments. We find for Dirac electron neutrinos $μ_{ν_e} \\lesssim 4.8 \\times 10^{-13} μ_B$, superseding all existing terrestrial and astrophysical constraints.",
+   "authors": [
+    "Damiano F. G. Fiorillo",
+    "Martina La Rosa",
+    "Federico Testagrossa",
+    "Edoardo Vitagliano"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.48550/arxiv.2611.21729",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 1,
+   "account": "physics",
+   "score": 3,
+   "q": "超新星はニュートリノの磁気を測る？",
+   "summary": "SN1987Aのデータから、電子ニュートリノの磁気モーメントを約4.8×10⁻¹³ボーア磁子以下と制限した。地上・天文の既存の制限を上回る。"
+  },
+  {
+   "id": "openalex:W7226038622",
+   "title": "Star-Forming Galaxies in the Diffuse Background: Why a Steep Spectrum Confines Them to Low Energies",
+   "abstract": "Star-forming galaxies emit gamma rays from cosmic-ray interactions in their interstellar media, and the Fermi Large Area Telescope collaboration has estimated their collective contribution to the isotropic background. This paper recomputes that contribution's energy dependence from the published central intensity at 1 GeV and the steep, pion-decay-like spectrum of the population, with the published uncertainty band carried through. It finds fraction at 1GeV = 0.12; fraction at 10GeV = 0.05; fraction at 100GeV = 0.0209. Even at the top of the published band, star-forming galaxies cannot supply the high-energy background; at the bottom, they are a minor correction even at low energy. The study is simulated and computed, not measured.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-13",
+   "url": "https://doi.org/10.5281/zenodo.24183058",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 2,
+   "q": "星形成銀河は高エネルギーのガンマ線背景の主役？",
+   "summary": "星形成銀河の寄与は1GeVで12%、100GeVで約2%と計算し、高エネルギー側の背景は説明できないとした。計算のみの研究。"
+  },
+  {
+   "id": "openalex:W7164901225",
+   "title": "Assessing the enrichment of heat-producing elements in deep-mantle structures using a directional geoneutrino detector",
+   "abstract": "Determining the spatial distribution of heat-producing elements (HPEs) within the Earth is critical for understanding the planet’s thermal and chemical evolution. A central debate is whether domains in the deep mantle, particularly the Large Low-Velocity Provinces (LLVP), represent anomalous, radiogenically enriched reservoirs. Variation in the surface flux of geoneutrinos provide a direct probe of Earth’s internal radioactivity. However, current continental located detectors measure only the angle-integrated flux, leading to strong spatial trade-offs that substantially limit the ability of practical networks to uniquely resolve mantle compositional heterogeneity. In this study, we quantify the potential of directional geoneutrino detection to overcome this limitation. By evaluating realistic LLVP geometries in the context of the proposed Ocean Bottom Detector (OBD), we demonstrate that resolving the incoming direction of geoneutrinos can substantially improve the precision with which HPE enrichment in LLVPs can be constrained relative to the surrounding mantle, for a range of target angular resolutions envisioned for a future directional geoneutrino detector. These results indicate that future directional geoneutrino measurements could help determine whether LLVP host enhanced HPE abundances and assess their contribution to Earth’s radiogenic heat budget. Such measurements would provide a new observational constraint on the chemical heterogeneity of the deep mantle and its role in Earth’s long-term thermal evolution.",
+   "authors": [
+    "Zhewei Xu",
+    "Misaki HOSOYA",
+    "W. F. McDonough",
+    "T. Sakai"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120477",
+   "venue": "Earth and Planetary Science Letters",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 1,
+   "account": "physics",
+   "score": 3,
+   "q": "地球深部の放射熱はニュートリノで探れる？",
+   "summary": "方向を測れる地球ニュートリノ検出器があれば、マントル深部の巨大な構造に熱源元素が多いかを、より精度よく絞れると示した。"
+  },
+  {
+   "id": "openalex:W7242815785",
+   "title": "Falsehood, Truth, and Trust in School Relationships: A Descriptive Survey With Counseling Implications",
+   "abstract": "Falsehood in school relationships is not only a moral issue but also a counseling concern because it can weaken trust, reduce emotional safety, and complicate communication among students and other members of the school community. This study aimed to examine students’ perceptions of obvious lies, unintentional falsehood, relational consequences, and the situational justifiability of lying. A descriptive survey combining four closed-ended items and one open-ended reflective item was conducted with 22 students in grades 6 to 12 at a private school in Bali, Indonesia, from August to October 2025. Closed-ended responses were analyzed using frequency counts and percentages, while open-ended responses were examined through thematic condensation. The findings showed that 90.9% of participants often or sometimes encountered obvious lies, 50.0% reported relational effects, 45.4% often or sometimes experienced unintentional falsehood, and 95.5% accepted that lying may be justified in some situations. Students nevertheless associated truth with reality, honesty, and trust while recognizing emotional pain and protective white lies. These findings suggest that school counseling should address falsehood relationally by promoting empathetic truth-telling, distinguishing intentional deception from unintentional inaccuracy, strengthening interpersonal trust, and supporting trust repair after dishonesty.",
+   "authors": [
+    "Chiara Aliyah Sinari Jolly",
+    "Fitriah Assagaff"
+   ],
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.31258/jes.10.12.p.374-389",
+   "venue": "JOURNAL OF EDUCATIONAL SCIENCES",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "子どもは嘘と信頼をどう考える？",
+   "summary": "バリ島の私立学校の児童生徒22人に、嘘と信頼について尋ね、カウンセリングへの示唆を整理した。"
+  },
+  {
+   "id": "openalex:W7247610361",
+   "title": "Mediating Pathways of Basic Psychological Needs and Mentalization in the Relationship Between Attachment Anxiety, Attachment Avoidance, and Emotion Dysregulation Among Late Adolescents",
+   "abstract": "This study examined the mediating pathways of basic psychological needs and mentalization in the relationship between attachment anxiety, attachment avoidance, and emotion dysregulation among late adolescents aged 19 to 24. Data from 315 late adolescents enrolled in universities nationwide were used. Based on attachment theory and self-determination theory, a research model including the direct paths of the two attachment dimensions and all individual and sequential mediation paths of the two mediators was analyzed using AMOS 24.0, and specific indirect effects and their differences were tested with bootstrapping. First, attachment anxiety affected emotion dysregulation directly and also indirectly through the individual mediation path of basic psychological needs and the sequential mediation path of basic psychological needs and mentalization. Second, the direct effect of attachment avoidance was not significant; attachment avoidance was related to emotion dysregulation through the individual mediation path of basic psychological needs and the sequential mediation path. Third, for both attachment dimensions, the individual mediating effect of mentalization was not significant; the individual mediating effect of basic psychological needs and the sequential mediating effect were significantly larger than the individual mediating effect of mentalization, and the two effects did not differ significantly from each other. These results suggest that basic psychological need satisfaction is a major mediator explaining the relationship between the two attachment dimensions and emotion dysregulation, and they provide a basis for play therapy and counseling interventions that support need satisfaction and mentalization while taking attachment characteristics into account.",
+   "authors": [
+    "Esther Hur",
+    "You-jin Han"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.17641/kapt.29.4.4",
+   "venue": "Korean Journal of Play Therapy",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "愛着の不安は感情の乱れにどうつながる？",
+   "summary": "19〜24歳の315人の調査で、愛着不安・回避と感情調整の困難の関係を、基本的欲求とメンタライゼーションが媒介するかを分析した。"
+  },
+  {
+   "id": "openalex:W7242531024",
+   "title": "DRIVE-NET: smart driver drowsiness monitoring and alert system using deep learning based SwinFaster R-CNN network",
+   "abstract": "Smart driver drowsiness monitoring systems detect fatigue in real time and provide timely alerts to prevent accidents. However, existing techniques struggle with varying driving conditions and subtle facial cues, reducing detection accuracy. To address these challenges, DRIVE-NET is proposed for accurate driver state detection and timely alerts. An in-vehicle webcam continuously captures live video, analyzed using SwinFaster R-CNN that combines Swin Transformer for local and global facial feature extraction with Faster R-CNN for precise detection. The Region Proposal Network and Region of Interest (RoI) Align improve facial region localization for enabling classification into five states: normal, drowsy, talking, eye blinking, and gazing away. A fuzzy rule-based system evaluates detected states and activates an audible buzzer when abnormal behavior is identified. SwinFaster R-CNN achieves an inference time of 10.47 ms and a model size of 69.5 MB, demonstrating computational efficiency and suitability for real-time driver drowsiness monitoring.",
+   "authors": [
+    "A. Kanchana",
+    "G. Revathy",
+    "S. Manikandan",
+    "S. Senthilvadivu"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1016/j.asej.2026.104530",
+   "venue": "Ain Shams Engineering Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "居眠り運転をカメラで見抜ける？",
+   "summary": "車内のカメラ映像から、深層学習で運転者の眠気を5段階に判定し警告するシステムDRIVE-NETを提案した。"
+  },
+  {
+   "id": "openalex:W7240035386",
+   "title": "Architectures of Sovereign AI in the Neural Age: Epistemic Agency, Managed Interdependence, and the 2027 Horizon",
+   "abstract": "This teaching note synthesises operational doctrines for sovereign artificial intelligence developed across the KSCCN Series on Critical AI & Digital Sovereignty Studies. It treats sovereignty not as territorial enclosure or slogan but as the sustained capacity of a political community to maintain autonomous control over the epistemic and ontological foundations of its strategic existence. The note is organised around six interlocking domains of practice—local capability formation, enterprise resilience, cross-border technical arrangements, regulatory coherence, the balance of innovation and safeguards, and cross-jurisdictional accountability—each placed in dialogue with contesting theories and epistemologies. It closes with a structured forecast of the global landscape in 2027. KSCCN Teaching Note, KSCCN Working Paper Series, November 2026 (5 pages). Synthesises and references: From Prohibition to Enforcement (doi:10.5281/zenodo.22989889); Sovereign AI, Digital Statecraft, and the Cognitive Commons (doi:10.5281/zenodo.22989893); Operationalizing Sovereignty, Volume II (doi:10.5281/zenodo.22990625); Sovereign Interoperability and the Cognitive Domain, Vol. I (doi:10.5281/zenodo.22993712); The Sovereign Co-Specialized Helix (doi:10.5281/zenodo.23841583); Operationalising Sovereign AI: Autonomy-Agency-Franchise, the Triple-Lock, and Win-Win Architectures (doi:10.5281/zenodo.22995414); and KSCCN Series on Critical AI & Digital Sovereignty Studies, Volume XI (doi:10.5281/zenodo.22991045).",
+   "authors": [
+    "Syed Muntasir Mamun"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.5281/zenodo.24547225",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 2,
+   "account": "society",
+   "score": 1,
+   "q": "国は自前のAIをどう持つべき？",
+   "summary": "各国がAIで自律性を保つための考え方を、能力形成・規制・国際協力など6分野で整理した教材ノート。"
+  },
+  {
+   "id": "openalex:W7240288090",
+   "title": "思政认知迁移在艺术实践互动与深度学习之间的中介效应研究",
+   "abstract": "“大思政课”建设要求推动思政小课堂与社会大课堂相结合，艺术实践课程因其真实的实践属性与情感感染力，成为落实这一理念的重要载体。本研究将艺术实践课程思政中的互动区分为学生与内容互动、学生与学生互动、学生与教师互动三种类型，以思政认知迁移为中介变量，以深度学习为结果变量，构建“互动-迁移-深度学习”的中介模型。研究以H省高校舞蹈专业参与艺术实践课程思政项目的261名学生为有效样本，采用偏最小二乘结构方程模型（PLS-SEM）进行路径检验。三类互动影响深度学习的路径模式可归纳为部分中介、完全中介与直接效应主导三种类型，揭示了艺术实践课程思政中深度学习形成的多元路径。本研究为“大思政课”视域下艺术实践课程思政的互动设计与教学优化提供了实证依据。",
+   "authors": [
+    "唐敏"
+   ],
+   "date": "2026-11-26",
+   "url": "https://lkpress.com/index.php/xdrw/article/view/125",
+   "venue": "現代人文社科前沿",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 1,
+   "q": "芸術の実践授業で学びが深まる仕組みは？",
+   "summary": "中国の大学の舞踊専攻261人を対象に、授業内の交流と認知の転移が深い学習へつながる経路を構造方程式で検証した。"
+  },
+  {
+   "id": "openalex:W7237206792",
+   "title": "Citizens’ Preferences for Comparative Performance Information to Hold Government to Account",
+   "abstract": "Comparisons help citizens evaluate performance to hold government to account by comparing outcomes with benchmark standards. Comparative performance information has been shown to influence citizens’ beliefs and evaluations of performance. However, little is currently known about citizens’ preferences for having comparative performance information provided to them, nor the relative importance to them of having different forms of comparison. We use a discrete choice experiment to estimate citizens’ preferences for government reporting of social, historical and target-based comparisons of performance. We find that citizens prefer to have each of the three forms of comparison to not having these comparisons and prefer more extensive to basic forms of comparison for historical and target-based, but not social, comparisons. Using estimates of citizens’ willingness to pay, we find that the extensive form of target-based comparison is the most relevant comparison for them. Citizens’ willingness to pay these costs of accountability should encourage governments to provide comparisons, and their preferences should inform the design of performance reporting systems to help boost their legitimacy and use by citizens.",
+   "authors": [
+    "Oliver James",
+    "Amandine Lerusse",
+    "Jamie Mccauley"
+   ],
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1080/15309576.2026.2764991",
+   "venue": "Public Performance & Management Review",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "市民はどんな比較データを見たがる？",
+   "summary": "政府の成果を過去・他地域・目標と比べる情報について、市民が好む形を選択実験で調べた。三種類とも無いよりは好まれた。"
+  },
+  {
+   "id": "openalex:W7247591941",
+   "title": "Good In Vitro Reporting Standards (GIVReSt) - Guidance Document",
+   "abstract": "This document presents Version 1 of the Good In Vitro Reporting Standards (GIVReSt), an international initiative aimed at improving the transparency, reproducibility, interpretability, and reuse of in vitro research through standardized reporting. Building upon existing reporting and good practice guidance, including Good Cell and Tissue Culture Practice (GCCP 2.0) and the OECD Guidance Document on Good In Vitro Method Practices (GIVIMP), Version 1 was developed following an international stakeholder consultation in 2025 and an expert workshop in April 2026. GIVReSt comprises five overarching reporting principles and 24 sub-principles addressing: Cell types and test systems; Generation, differentiation, configuration, and functional characterization of stem-cell-derived and complex in vitro models; Experimental design, procedures, and protocols; Data preparation, analysis, presentation, and accessibility; Regulatory, ethical, and research integrity considerations. The guidance is applicable across a broad range of in vitro systems, including conventional cell cultures, stem cell-derived models, co-cultures, organoids, spheroids, microphysiological systems (MPS), and, where applicable, acellular test systems. GIVReSt is intended to support researchers, reviewers, editors, publishers, and evidence assessors by defining what information should be reported rather than prescribing how experiments should be conducted. This document presents version 1 of GIVReSt guidance and is intended to evolve through stakeholder feedback, practical implementation, and scientific advancements.",
+   "authors": [
+    "Ronit Mohapatra",
+    "David Pamies",
+    "Paul Whaley",
+    "Costanza Rovida"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.5281/zenodo.24912750",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 2,
+   "q": "培養細胞実験の報告はどう統一する？",
+   "summary": "細胞を使う実験の透明性と再現性を高めるため、5つの原則と24の細目からなる報告基準の第1版をまとめた。"
+  },
+  {
+   "id": "openalex:W7248838537",
+   "title": "Knowledge, attitudes, and practices of South African equine veterinarians using extra-corporeal shockwave therapy",
+   "abstract": "There has been an increase in the number of equine veterinarians using extracorporeal shock wave therapy (ESWT) to treat a variety of injuries and conditions in horses in South Africa. However, there is no evidence of studies that investigate the Knowledge, Attitude and Practices (KAP) among South African equine veterinary practitioners towards ESWT. This study investigates the KAP of Equine Veterinarians in South Africa towards ESWT. A cross-sectional 42-item questionnaire-based study design was adopted. All veterinarians listed on the South African Equine Veterinary Association (SAEVA) database were invited to participate in the study. A total of 42 veterinarians completed the questionnaire. The study revealed a predominance of specialized equine-only practices and a gender balance with just over half of respondents being femaleMost respondents were South African trainedAge and experience-based stratification highlighted that most participants belonged to the 36–50 and > 50 years old age group, and had over 10 years of experience. There were no respondents aged 18–25 years old and very few who were aged 26–35 years old in the study group. Though many veterinarians acknowledged the regenerative effects of extracorporeal shockwave therapy (ESWT), significant knowledge gaps about regarding the mechanisms and protocols for ESWT were identified. The majority considered ESWT to be beneficial for treating conditions like tendon and ligament injuries, and most identified the recommended treatment protocols. Overall the respondents had a positive attitude towards ESWT as a treatment modality, however there is room for improvement. Although most practices owned a shockwave device, referral of cases for treatment elsewhere was preferred. There is a need to improve the KAP of South African equine practitioners towards the ESWT. In view of this, creation of an internet-based open web-portal, with a question-and-answer section about feasibility and outcomes of different equine conditions treated using ESWT, as well as a recommendation of treatment protocols is recommended. Given the limited scope of this study, findings reported here should be interpreted with caution. Further studies involving a larger sample size are recommended to confirm findings reported here.",
+   "authors": [
+    "S. W. Robinson",
+    "C. M. E. McCrindle",
+    "James Wabwire Oguttu"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1186/s12917-026-06173-5",
+   "venue": "BMC Veterinary Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 1,
+   "q": "南アの馬の獣医は衝撃波治療をどう使う？",
+   "summary": "南アフリカの馬専門の獣医42人への調査で、体外衝撃波治療の知識・態度・実践を調べた。"
+  },
+  {
+   "id": "openalex:W7243768895",
+   "title": "Cutaneous Progressive Angiomatosis in a Sugar Glider (Petaurus breviceps)",
+   "abstract": "A 3-year-old male sugar glider (Petaurus breviceps) was presented with swelling and loss of function of the right manus. Amputation was performed, and histopathological evaluation revealed cutaneous angiomatosis. No recurrence was detected at 1 year post-surgery. This case report documents the first recognised case of this condition in a sugar glider.",
+   "authors": [
+    "Miranda Govoni",
+    "Barbara Bertuletti",
+    "Margherita Orlandi",
+    "Sebastiano Gerosa"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1111/vde.70153",
+   "venue": "Veterinary Dermatology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 2,
+   "q": "フクロモモンガに珍しい血管の腫瘍？",
+   "summary": "3歳のフクロモモンガの前肢に血管の増殖性病変が見つかり、切断後1年再発なし。この動物での初めての報告とされる。"
   }
  ]
 }

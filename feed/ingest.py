@@ -5,7 +5,7 @@
   （ここで Claude が candidates.json の各件に score・q・summary を足す。feed/SUMMARIZE.md の手順）
   python3 feed/ingest.py build     # 要約を入れた候補から artifact/data/ の日ごとのファイルを作る
 
-入り口: arXiv（自分の研究の近く）、OpenAlex（JAIST と、毎日ちがう遠い分野）、Europe PMC（生命科学）、
+入り口: arXiv（11 の大分類すべて）、OpenAlex（JAIST と、16 分野すべて）、Europe PMC（生命科学）、
 J-STAGE（日本の学会誌。概要は OpenAlex から DOI で引く）、Semantic Scholar（一文要約と被引用数を足す。失敗してもよい）。
 標準ライブラリだけで動く。どの入り口が落ちても、残りで続ける。
 """
@@ -32,11 +32,10 @@ FREE = ('creativecommons.org/licenses/by/', 'creativecommons.org/licenses/by-sa/
 NS = {'a': 'http://www.w3.org/2005/Atom', 'x': 'http://arxiv.org/schemas/atom'}
 TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
 
-# 1 日に取る本数
-PER_ARXIV = 5           # 自分の近くの分野ごと
+# 1 日に取る本数。分野をかたよらせず、毎日すべての分野から少しずつ取る
+PER_ARXIV = 2           # arXiv の大分類ごと（11 分類）
 PER_JAIST = 5
-WORLD_FIELDS_PER_DAY = 4
-PER_WORLD = 5
+PER_WORLD = 3           # OpenAlex の分野ごと（16 分野）
 PER_EPMC = 6
 JSTAGE_WORDS = ['発酵', '方言', '睡眠', '祭り', '漆', '鉄道', '古文書', '地震', '和菓子', '温泉', '城', '茶',
                 '盆栽', '着物', '俳句', '能', '酒', '米', '森林', '漁業', '雪', '火山', '昆虫', '絵巻', '民謡']
@@ -68,7 +67,7 @@ def log(*a):
 
 
 # ---- arXiv ----
-def arxiv(query, n, cat=None):
+def arxiv(query, n, cat=None, prefix=None):
     q = urllib.parse.urlencode({'search_query': query, 'sortBy': 'submittedDate', 'sortOrder': 'descending', 'max_results': n * 3})
     root = ET.fromstring(get('https://export.arxiv.org/api/query?' + q, 3.1))
     out = []
@@ -76,6 +75,8 @@ def arxiv(query, n, cat=None):
         prim = e.find('x:primary_category', NS)
         if cat and prim is not None and prim.get('term') != cat:
             continue
+        if prefix and prim is not None and not prim.get('term', '').startswith(prefix):
+            continue  # 主分類がこの大分類のものだけ（ほかの分野からの相乗りは除く）
         aid = e.find('a:id', NS).text.strip().rsplit('/abs/', 1)[-1]
         base = re.sub(r'v\d+$', '', aid)
         out.append({'id': 'arxiv:' + base, 'version': aid, 'title': clean(e.find('a:title', NS).text),
@@ -263,17 +264,14 @@ def collect():
         except Exception as e:
             log(f'! {handle}: {e}')
 
-    for h in ('cs.CG', 'math.CO', 'cs.DM'):
-        safe(h, lambda h=h: arxiv(f'cat:{h}', PER_ARXIV, cat=h))
-    safe('fold', lambda: arxiv('abs:origami OR abs:polyomino OR abs:unfolding OR abs:polyhedra OR abs:tiling', PER_ARXIV))
+    for a in [a for a in ACCOUNTS if a.get('arxiv')]:
+        safe(a['handle'], lambda a=a: arxiv(a['arxiv'], PER_ARXIV, prefix=a['prefix']))
     safe('jaist', lambda: openalex_works('institutions.id:I177738480', PER_JAIST))
 
-    # 遠い分野は毎日ちがう 4 つ（26 日ほどで一回り）
-    world = [a for a in ACCOUNTS if a.get('field')]
+    # OpenAlex の分野は毎日すべてから（新着 30 日の中から日ごとに無作為）
     k = TODAY.toordinal()
-    start = (k * WORLD_FIELDS_PER_DAY) % len(world)
     since = (TODAY - dt.timedelta(days=30)).isoformat()
-    for a in [world[(start + i) % len(world)] for i in range(WORLD_FIELDS_PER_DAY)]:
+    for a in [a for a in ACCOUNTS if a.get('field')]:
         safe(a['handle'], lambda a=a: openalex_works(
             f'primary_topic.field.id:{a["field"]},from_publication_date:{since},language:en', PER_WORLD, sample_seed=k))
     safe('epmc', lambda: europepmc(PER_EPMC))
