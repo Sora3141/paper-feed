@@ -42,6 +42,12 @@ ANTHROPIC_API_KEY=... python3 tools/fetch.py       # Claude で日本語の要�
 - 図: arXiv の OAI-PMH で許諾を調べ、CC BY / CC BY-SA / CC0 の論文だけ、arXiv の HTML 版の図1を直接表示する（保存はしない）。図の下に出典と許諾、「論文の情報」に題と著者を出す。
 - 要約は id ごとに引き継ぐので、2 回目からは新しい論文の分だけ API を呼ぶ。
 - arXiv の頼みどおり 3 秒に 1 回しか問い合わせない。
+- 1 つの分野の取得に失敗したら、その分野は前回の投稿を残す。全部失敗したら posts.json を書き換えない。
+
+### 毎朝の自動更新
+
+`.github/workflows/daily.yml` が毎日 6:00（日本時間）に `tools/fetch.py` を動かし、変わっていれば `data/posts.json` をコミットする（GitHub Actions の画面から手でも動かせる）。
+日本語の要約を付けるには、リポジトリの Settings → Secrets and variables → Actions に `ANTHROPIC_API_KEY` を入れる。無ければ新しい投稿は英語の概要のまま出る。
 
 ## データ
 

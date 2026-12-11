@@ -1,0 +1,38 @@
+# 毎朝、分野アカウントの投稿（data/posts.json）を新しくする。
+# 日本語の要約は、リポジトリの secret に ANTHROPIC_API_KEY があるときだけ作る（無ければ英語の概要のまま）。
+name: daily posts
+
+on:
+  schedule:
+    - cron: '0 21 * * *'   # 毎日 6:00（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-posts
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 論文を集めて要約する
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TZ: Asia/Tokyo
+        run: python3 tools/fetch.py --per 3
+      - name: 変わっていればコミットする
+        run: |
+          if git diff --quiet data/posts.json; then echo "変化なし"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/posts.json
+          git commit -m "毎朝の投稿 $(TZ=Asia/Tokyo date +%F)"
+          git push

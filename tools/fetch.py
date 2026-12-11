@@ -168,8 +168,9 @@ def main():
                 items = arxiv_new(acc['query'], args.per)
             else:
                 items = openalex_new(acc['query'], args.per)
-        except Exception as e:  # 1 つの分野が落ちても全体は止めない
+        except Exception as e:  # 1 つの分野が落ちても全体は止めない。その分野は前回の投稿を残す
             print(f'! {acc["handle"]}: {e}', file=sys.stderr)
+            posts += [p for p in old.values() if p.get('account') == acc['handle']]
             continue
         for it in items:
             prev = old.get(it['id'], {})
@@ -193,6 +194,8 @@ def main():
             posts.append(it)
             print(f'{acc["handle"]:>12} {it["id"]} {"図" if it.get("image") else "  "} {it["title"][:50]}')
 
+    if not posts:
+        sys.exit('投稿が 1 件も集まらなかった。posts.json は書き換えない')
     posts.sort(key=lambda p: p['date'], reverse=True)
     OUT.write_text(json.dumps({'v': 1, 'updated': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'posts': posts},
                               ensure_ascii=False, indent=1), encoding='utf-8')
