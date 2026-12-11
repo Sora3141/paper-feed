@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import Mark from './Mark.jsx';
 
 // ---- 小物 ----
 const ICON = { heart: 'M12 20s-7-4.4-8.6-9A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8.6 4C19 15.6 12 20 12 20z', keep: 'M6 3.5h12v17l-6-4.5-6 4.5z', copy: 'M9 9h10v11H9zM5 15V4h10', link: 'M14 4h6v6M20 4l-9 9M18 13.5V20H4V6h6.5' };
@@ -161,6 +162,7 @@ function Pick({ done }) {
   const n = prefs.follows.length;
   return <>
     <div className="pick" role="dialog" aria-label="分野をえらぶ">
+      <Mark size={64} className="mark big" />
       <h2 className="jp">気になる分野をフォローしよう</h2>
       <p className="jp">フォローした分野は「フォロー中」に、していない分野は「別の世界」に流れる。あとで「さがす」からいつでも変えられる。</p>
       <PickGrid />
@@ -575,7 +577,7 @@ export default function App() {
     <Ctx.Provider value={api}>
       <main className="app">
         <header className={'top' + (hideTop ? ' hide' : '')}>
-          <div className="row"><h1 className="logo">PAPER FEED</h1></div>
+          <div className="row"><h1 className="logo"><Mark size={22} />PAPER FEED</h1></div>
           {view === 'home' && (
             <div className="seg" role="tablist">
               {[['all', 'おすすめ'], ['following', 'フォロー中'], ['world', '別の世界']].map(([k, t]) => (

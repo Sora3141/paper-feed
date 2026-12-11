@@ -14,7 +14,10 @@ export default defineConfig({
     {
       name: 'classic-script',
       // CSS は JS に入れず assets/app.css として head で読む（読み込み中の文字にも効くように）
-      generateBundle() { this.emitFile({ type: 'asset', fileName: 'assets/app.css', source: readFileSync('src/style.css', 'utf8') }); },
+      generateBundle() {
+        this.emitFile({ type: 'asset', fileName: 'assets/app.css', source: readFileSync('src/style.css', 'utf8') });
+        this.emitFile({ type: 'asset', fileName: 'favicon.svg', source: readFileSync('../brand/mark.svg', 'utf8') }); // ロゴの記号
+      },
       transformIndexHtml: {
         order: 'post',
         // ファイル名は固定のまま、中身のハッシュを ?v= に付けて古いキャッシュを読まないようにする

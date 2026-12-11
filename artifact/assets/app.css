@@ -1,11 +1,11 @@
 /* VOICE: 通学中に親指で流す、軽いけれど中身は本物の論文
    IDEA: 分野がアカウントになったSNSのタイムライン（Threads の投稿、Instagram のストーリー、X のタブ）
    PICTURE: ストーリーの丸い列と、問い＋要約＋論文カードの投稿
-   COLOUR and TYPE: 白の地（ダークでは緑がかった黒）、分野ごとの色、しるしはロゴ 01 の青緑（濃 #0e4d52・中 #249b95・明 #30d4bc、文字 #0e3b3e）。英数字は Inter、日本語はヒラギノ（無ければ Noto Sans JP）。見出しは詰め組み（palt）
+   COLOUR and TYPE: 白の地（ダークでは緑がかった黒）、分野ごとの色、しるしはロゴ 01 の青緑（濃 #0e4d45・中 #0f837a・明 #23cfb7、文字 #0e3b3e。ダークは #004a45・#007c74・#1de2c7、地 #0d1218。brand/ の Gemini の絵から拾った）。英数字は Inter、日本語はヒラギノ（無ければ Noto Sans JP）。見出しは詰め組み（palt）
    LAYOUT: 600pxの一列、下にアイコンだけのタブ、上におすすめ／フォロー中／別の世界 */
 /* 表示はライト（既定）・ダーク・端末に合わせる。html の data-mode に light か dark を入れる */
-:root{color-scheme:light;--bg:#fff;--bg2:#eff4f4;--fg:#0f1a1c;--sub:#28353a;--muted:#66747a;--accent:#249b95;--ink:#0e6b68;--brand:#0e3b3e;--b1:#0e4d52;--b2:#249b95;--b3:#30d4bc;--like:#e0245e;--link:#1a6ed8;--line:rgba(0,0,0,.09);--glass:rgba(255,255,255,.9);--hover:rgba(0,0,0,.05);--pillb:rgba(0,0,0,.16);--pillbg:rgba(0,0,0,.03);--cover:linear-gradient(120deg,#e3f3f1,#bfe9e1 60%,#8fdccd);--skel:#e8eeee;--dock:52px;--top:84px}
-html[data-mode=dark]{color-scheme:dark;--bg:#0b1213;--bg2:#15201f;--fg:#e8f0ef;--sub:#ccd8d7;--muted:#8a9a9b;--accent:#30d4bc;--ink:#30d4bc;--brand:#e8f0ef;--like:#ff6b81;--link:#7cc4ff;--line:rgba(255,255,255,.09);--glass:rgba(11,18,19,.9);--hover:rgba(255,255,255,.07);--pillb:rgba(255,255,255,.2);--pillbg:rgba(255,255,255,.05);--cover:linear-gradient(120deg,#10282a,#0e4d52 60%,#1a7a73);--skel:#17231f}
+:root{color-scheme:light;--bg:#fff;--bg2:#eff4f4;--fg:#0f1a1c;--sub:#28353a;--muted:#66747a;--accent:#0f837a;--ink:#0b6a62;--brand:#0e3b3e;--b1:#0e4d45;--b2:#0f837a;--b3:#23cfb7;--like:#e0245e;--link:#1a6ed8;--line:rgba(0,0,0,.09);--glass:rgba(255,255,255,.9);--hover:rgba(0,0,0,.05);--pillb:rgba(0,0,0,.16);--pillbg:rgba(0,0,0,.03);--cover:linear-gradient(120deg,#e2f4f1,#b9eae1 60%,#86dccb);--skel:#e8eeee;--dock:52px;--top:84px}
+html[data-mode=dark]{color-scheme:dark;--bg:#0d1218;--bg2:#161e24;--fg:#e8f0ef;--sub:#ccd8d7;--muted:#8a9a9b;--accent:#1de2c7;--ink:#1de2c7;--brand:#e8f0ef;--b1:#004a45;--b2:#007c74;--b3:#1de2c7;--like:#ff6b81;--link:#7cc4ff;--line:rgba(255,255,255,.09);--glass:rgba(13,18,24,.9);--hover:rgba(255,255,255,.07);--pillb:rgba(255,255,255,.2);--pillbg:rgba(255,255,255,.05);--cover:linear-gradient(120deg,#10262a,#004a45 60%,#007c74);--skel:#17231f}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg)}
 body{margin:0;color:var(--fg);font:16px/1.6 "Inter","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -22,7 +22,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .top{position:sticky;top:0;z-index:10;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top);transition:transform .25s}
 .top.hide{transform:translateY(-100%)}
 .row{display:flex;align-items:center;justify-content:center;height:40px;padding:0 16px}
-.logo{margin:0;font-size:18px;font-weight:800;letter-spacing:-.01em;color:var(--brand)}
+.logo{margin:0;display:flex;align-items:center;gap:7px;font-size:18px;font-weight:800;letter-spacing:-.01em;color:var(--brand)}
+.mark{flex:none;display:block}.mark.big{margin:12px 16px 0}
 .logo i{font-style:normal;color:var(--accent)}
 .seg{display:flex}
 .seg button{flex:1;height:44px;border:0;background:none;color:var(--muted);font-size:15px;font-weight:500;cursor:pointer;position:relative}

@@ -10,7 +10,7 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 - 成果物の制約: 外のサイトへの fetch と外の画像は使えない。スクリプトは cdnjs・unpkg・jsdelivr などからだけ。自分のファイルは相対パスで読める。Service Worker・Web Share・window.open は使えない
 - 取り込み: `feed/ingest.py collect` → Claude が `feed/SUMMARIZE.md` の手順で採点・要約 → `feed/ingest.py build` → publish_files（patch）。手順は `feed/DAILY.md`
 - 毎朝 7 時の予定の仕事 `paper-feed-daily`（`~/.claude/scheduled-tasks/paper-feed-daily/SKILL.md`）が上をやる
-- 成果物の今の版: 1796975401-3997（2026-12-11、色をロゴ案 01 の青緑にした）
+- 成果物の今の版: 1796975622-97aa（2026-12-11、ロゴを入れた）
 - 論文は幅広く: arXiv 11 大分類 ×2、OpenAlex 16 分野 ×3、JAIST 5、Europe PMC 6（いま 503 で止まっている）、J-STAGE。旧「自分の研究の近く」の 4 アカウントは group `past`（新しくは取らない。画面にも出さない）
 - 古い GitHub Pages 版（`index.html`・`main.js`・`data/` と GitHub Actions、https://sora3141.github.io/paper-feed/ ）は別物で、まだ毎朝動いている。止めるかはオーナー次第
 
@@ -26,6 +26,6 @@ PAPER FEED: 分野がアカウントになって論文を「投稿」する SNS 
 
 - 2026-12-11 `fold`（折る・並べる）に折り紙と関係ない論文が 5 件入っていた。最初の取り込みの検索語（`abs:unfolding`・`abs:tiling` など意味の広い英単語）のせい。今は `fold` は group `past` で新しく取らないので再発しない。12-11 の 5 件は arXiv の主分類で本来のアカウント（ax-cond・ax-stat・ax-cs）へ移した。もし `fold` をまた取るなら、ことば検索でなく `cat:cs.CG` と語の AND にするなど絞ること
 - 2026-12-11 ロゴ・アイコン: 名前は PAPER FEED のまま。オーナーが Gemini で作った 6 案から 01（青緑の紙が折れながら下へ流れる形）に決めた（`brand/concept-01.png`）。T.OF... のデザイン（黄のしるし・濃紺）は入れない（オーナー「tofのデザイン入れようとしなくていい」）。アプリの色は 01 から拾った 濃 #0e4d52・中 #249b95・明 #30d4bc・文字 #0e3b3e に塗り替えた
-- 次: オーナーが Gemini で 01 を仕上げた絵（アイコン・ダーク版・一色版）を渡してくれたら、SVG になぞってファビコン・ヘッダーのロゴに入れる
+- 2026-12-11 Gemini の仕上げ（`brand/icon-light.jpg`・`icon-dark.jpg`・`icon-mono.jpg`）を SVG になぞった: `brand/mark.svg`（記号だけ）・`mark-dark.svg`・`icon.svg`（白地の正方形）・`icon-dark.svg`。元の絵と重ねて差がほぼ無いのを確かめた。画面では `web/src/Mark.jsx`（色は CSS の --b1〜--b3）を上のロゴと初回の分野選びに使い、`favicon.svg` はビルドで `brand/mark.svg` から出す。画面を送るときは `favicon.svg` も送る
 - 古い GitHub Pages 版には T.OF... の名残（`webapp-kit/`、`icons/`、`main.js`・`sw.js`・`tools/fetch.py` の名前や注意書き）がある。消すかはオーナー次第
 
