@@ -1,7 +1,47 @@
 {
  "v": 1,
- "updated": "2026-12-11T14:00:18+0900",
+ "updated": "2026-12-12T19:56:05+0900",
  "posts": [
+  {
+   "id": "openalex:W7239779947",
+   "title": "Acceleration of potential-induced degradation in silicon heterojunction photovoltaic modules by the deposition of Cat-CVD silicon nitride films",
+   "abstract": "We investigated the influence of catalytic chemical vapor deposited (Cat-CVD) silicon nitride (SiN x) films on the potential-induced degradation (PID) of silicon heterojunction (SHJ) photovoltaic modules. SHJ mini-modules with and without additional SiN x coatings were subjected to PID tests at −1000 V and 85 °C. Although SiN x deposition had little effect on the initial illuminated J – V characteristics and external quantum efficiency spectra, the SiN x -coated modules exhibited markedly accelerated degradation during PID testing. After 14 d, the normalized short-circuit current density decreased to approximately 0.61. These results reveal an unexpected adverse effect of Cat-CVD SiN x films on SHJ-module reliability under PID stress.",
+   "authors": [
+    "Lin Guo",
+    "Kensaku Maeda",
+    "Keisuke Ohdaira"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.35848/1347-4065/aec706",
+   "account": "jaist"
+  },
+  {
+   "id": "openalex:W7250276890",
+   "title": "Verifiable Criteria Evaluation in Certificate Issuance: Design and Implementation with a zkVM",
+   "abstract": "A digital certificate, such as a verifiable credential, represents that a certifier, as the certificate issuer, has validated a claim indicated in the certificate. However, a validator, as the certificate recipient, can verify only the certifier's signature and must trust that the certifier has validated the claim according to the certifier's policy. Existing schemes, such as Certificate Transparency and audits, track issuance or check it retrospectively, but do not confirm the validation each issuance presupposes. To address this gap, we propose a scheme that lets the validator verify, per certificate, the deterministic part of the certifier's validation. We define \"validation criteria\" as a part of the certifier's policy expressible as deterministic predicates, and split the validation into criteria evaluation and the remaining discretionary judgment. In the proposed scheme, the certifier embeds in the certificate commitments to the criteria and the evidence, and a zero-knowledge proof that the criteria evaluation has yielded true. The validator can verify the evaluation without seeing the evidence, which may contain the subject's private information. With the proposed scheme, the validator's trust in the certifier is reduced to policy adoption, criteria formalization, and discretionary judgment. We implemented a prototype for mortgage pre-approval and evaluated its performance.",
+   "authors": [
+    "Ryosuke Abe",
+    "Rintaro Inagaki",
+    "Shigeya Suzuki"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.48550/arxiv.2612.16254",
+   "account": "jaist"
+  },
+  {
+   "id": "arxiv:2612.17329",
+   "title": "Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number",
+   "abstract": "We introduce the function $\\dim_2(\\{n_1, \\dots, n_c\\})$ that gives the minimum dimension of a two-distance embedding of a graph with prescribed clique sizes and clique covering number. We give several bounds on this function and observations on the corresponding constructions and relate it to known problems in combinatorial designs.",
+   "authors": [
+    "Roman Pervutinskiy",
+    "Oleg R. Musin"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17329",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
   {
    "id": "arxiv:2612.17292",
    "title": "Sparse halves above one third",
@@ -34,17 +74,16 @@
    "image": null
   },
   {
-   "id": "arxiv:2612.17212",
-   "title": "On hypergraphs with cliques of size $p+1$ among any $kp+1$ vertices",
-   "abstract": "We improve results of Frankl and of Frankl--Huang--Rödl on the following question: What is the minimum possible number of edges that an $r$-uniform hypergraph on $n$ vertices can have, if among any $kp+1$ vertices there is a clique of size $p+1$? Here $p$ is assumed to be large with respect to $r$ and $k$, and $n$ is assumed to be large with respect to $p$. Under these assumptions we give an exact answer to this problem, which in particular resolves a conjecture of Frankl, Huang and Rödl. We also prove a stability version of our result.",
+   "id": "arxiv:2612.17339",
+   "title": "Exact Tverberg Partitions and Colorful Caratheodory in Polynomial Time",
+   "abstract": "For dimension d and a number r of at least two parts, Tverberg's theorem states that any (r-1)(d+1)+1 points admit a partition into those parts whose convex hulls intersect. We give a polynomial-time algorithm for finding such a partition for rational input, with both the dimension and the number of parts variable. The algorithm returns an exact rational point in the common intersection and exact convex coefficients certifying its membership in every part. Every returned answer is correct. A version with a fixed polynomial running-time bound succeeds with probability at least three quarters; independent repetition gives logarithmic dependence on the inverse failure probability, and repetition until success gives a Las Vegas algorithm with polynomial expected running time.",
    "authors": [
-    "Marcus Kühn",
-    "Lisa Sauermann"
+    "Mohammad T. Hajiaghayi"
    ],
    "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17212",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "url": "https://arxiv.org/abs/2612.17339",
+   "account": "cs.DS",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
   {
@@ -77,15 +116,18 @@
    "image": null
   },
   {
-   "id": "arxiv:2612.17040",
-   "title": "A Time-randomness Trade-off for Search on a Line",
-   "abstract": "We study the classical problem of searching for a target at an unknown position on a line (the cow path problem) when the searcher has access to only a limited number of random bits. Without randomness the optimal competitive ratio is $9$, and with an unlimited supply of random bits it is $R^* =1+ r^* \\approx 4.5911$, where $r^* \\approx 3.5911$ is the unique solution of $\\ln r=(1+r)/r$, $r>1$. We show that with a single unbiased random bit the optimal competitive ratio is $4+2\\sqrt2 \\approx 6.8284$, and more generally that the optimal competitive ratio of an algorithm that uses $k$ unbiased random bits is exactly \\[ f(k) = 1+\\frac{2}{2^k}\\,\\min_{x>1}\\frac{x\\,(x^{2^{k-1}}+1)}{x-1} = R^* (1+2^{-k})+O(4^{-k}). \\] Thus every additional random bit asymptotically halves the distance to the optimal randomized competitive ratio, and $\\log_2(R^* / δ)+O(1)$ random bits are necessary and sufficient to achieve a competitive ratio of $R^* +δ$. The upper bound is achieved by a geometric search that uses its random bits to choose one of $2^k$ equally spaced offsets; the lower bound is proved by a standard argument that reduces the problem to a linear recurrence inequality.",
+   "id": "arxiv:2612.17319",
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
    "authors": [
-    "Danny Krizanc"
+    "Tommaso Green",
+    "Ava Batchkala",
+    "Henry Conklin",
+    "Seraphina Goldfarb-Tarrant"
    ],
    "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17040",
-   "account": "cs.DS",
+   "url": "https://arxiv.org/abs/2612.17319",
+   "account": "cs.LG",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
@@ -100,35 +142,6 @@
    "url": "https://arxiv.org/abs/2612.17303",
    "account": "cs.LG",
    "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.17260",
-   "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
-   "abstract": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradients. We introduce PipeTempo, which sets each pipeline stage's accumulation interval from its local delay. Later stages use smaller batches and update more often, enabling more frequent updates than PipeDream-2BW while limiting local staleness to one update and retaining at most two weight versions per stage. We generalize the convergence analysis of stochastic conditional-gradient updates with momentum to coupled pipeline stages with arbitrary fixed accumulation intervals. Under an expected $μ$-Kurdyka-Łojasiewicz condition, we prove convergence for both PipeTempo and PipeDream, preserving the synchronous method's leading $\\widetilde{O}(\\varepsilon^{-3})$ stochastic complexity for expected loss gap $\\varepsilon$. Language-model pretraining experiments with Muon on FineWeb-Edu show lower validation loss than synchronous training, PipeDream, and PipeDream-2BW at matched token budgets and large concurrent batch sizes.",
-   "authors": [
-    "Artavazd Maranjyan",
-    "Philip Zmushko",
-    "Dan Alistarh",
-    "Volkan Cevher"
-   ],
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17260",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.17256",
-   "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
-   "abstract": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks. We relate the classical cost-optimal allocation rule to local e-value growth and derive an effect-aware depth under the quadratic aGRAPA approximation. Across the cost scenarios, the data-driven policies averaged over the six discovery-selected HumanEval comparisons differed from the validation-best fixed depths by at most 1.1 percentage points in rejection probability and 1.5 percentage points of budget in restricted decision cost.",
-   "authors": [
-    "Tatiana Bielakova"
-   ],
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17256",
-   "account": "cs.LG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
@@ -174,6 +187,22 @@
    "image": null
   },
   {
+   "id": "arxiv:2612.17326",
+   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+   "abstract": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process information splintered starting with the first songs, cave paintings and all the way to the written books, calculators, websites, mobile phones, Large Language Models (LLMs), Brain-Computer Interfaces (BCIs). This work addresses the spectrum of cognitive abilities impacted by use of multitude of our current and future technologies, providing the summary for future cognitive anthropologists to dig deeper. We offer a multidimensional framework to map the impact on human cognition in temporal, attentional, augmentation, diminishment, and other dimensions. Our framework builds upon analysis of over 160 papers and provides an overview of each tool in the proposed framework and its cognitive impact on each age group. Finally, we introduce KChart interactive tool to be able to track the impact on the human cognition and differentiate between multiple tools.",
+   "authors": [
+    "Nataliya Kosmyna",
+    "Eugene Hauptmann",
+    "Diane Balallo",
+    "Pattie Maes"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17326",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null
+  },
+  {
    "id": "arxiv:2612.17120",
    "title": "Detective Eyes: Environment-Responsive Narrative Interfaces that Turn Looking into Storytelling",
    "abstract": "Skilled mystery writers treat no everyday scene as mundane, extracting narrative tension from subtle traces that habitual perception filters out. Applying vision-language models (VLMs) to continuous egocentric video, however, typically yields repetitive descriptions of dominant foreground Regions of Interest (ROIs) or ungrounded plot drift. We present Detective Eyes, a mobile camera-conditioned interface in which looking (camera direction, dwell, and movement) steers a continuing detective narrative without explicit prompting. To surface peripheral clues at live exploration speeds, Detective Eyes pairs Beyond-of-Interest (BOI) clue foraging with a latency-aware, fast-slow hybrid VLM pipeline (lightweight VLM frame scanning and tactical move routing coupled with larger-model prose synthesis and revisable six-field memory) under a calibrated limited-fiction constraint. We evaluated both the experiential value of calibrated everyday fiction and the value of structured orchestration across two studies. In a counterbalanced within-subject study (N=48; four 80-second clips), participants compared our structured narrator, a matched monolithic limited-fiction narrator, and a factual narrator. Both limited-fiction narrators significantly reduced perceived repetitiveness relative to factual narration while maintaining comparable natural scene connection. On 80-second clips, structured orchestration matched the monolithic narrator on the prespecified preference endpoint (20 preferred structured, 19 preferred monolithic, 9 reported no preference; p=.760). In an in situ mobile deployment (N=20; ~2 minutes per session), all 20 participants agreed that narration made their surroundings more interesting and 19/20 agreed that camera direction influenced the story, whereas multi-turn coherence and noticing overlooked details varied across users.",
@@ -202,19 +231,6 @@
    "url": "https://arxiv.org/abs/2612.17106",
    "account": "cs.HC",
    "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.17008",
-   "title": "How Far May the Assistant Go? Reading Delegation Limits and Testing Conditional Instructions with Their Authors",
-   "abstract": "A request to a phone assistant often states how far the assistant may go: only look, prepare and stop, act only if a condition holds, or do it all. Seventeen people wrote 255 such requests and labelled the limit they meant. Frozen code rules matched 181 labels and a prompted 1.7B on-device model 54, but the rules matched only 17 of the 55 requests that reserved a final step or imposed a condition, and 37 of their 99 readings of \"do it all\" went beyond what the writer allowed. We treat clarifying a conditional request as identifying one reading in a finite family by whether it acts on concrete scenarios, and require every nonconstant reading to be shown both acting and not acting. For independent conditions, each with an unrestricted reading and a non-empty strictest one, the readings multiply while the minimum fixed suite grows by a sum: it is one more than the sum of the per-condition separation costs, and the extra case is one on which the strictest reading acts. On 20 parsed conditions, enlarging the families from 67 to 81 readings left the fixed suites at 63 cases. In a held-out run fixed in advance, an earlier compiler covered two of four clean conditions and both writers confirmed its scenarios; no one has yet answered the stronger suites. Yes answers to price scenarios cannot establish that a limit should be removed when any finite cap is possible, so we propose that a reading wider than the strictest take effect only after explicit confirmation. In tablet trials with stand-in apps, re-evaluating the limit inside the app's write let no over-limit write through (0 of 15) and refused no permitted one (0 of 16), while the version counters covering the decision refused every permitted write, 22 after a smaller cut and 21 after an unrelated edit. Completion of people's own tasks remains to be tested.",
-   "authors": [
-    "Madhav Sunil"
-   ],
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17008",
-   "account": "cs.HC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
@@ -310,6 +326,22 @@
    "image": null
   },
   {
+   "id": "arxiv:2612.17332",
+   "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
+   "abstract": "Pressure bumps in protoplanetary disks are commonly proposed as the locations where ALMA-observed dust rings originate and where the first planetesimals form. We present a planet formation model in which the pressure bump's initial morphology is dictated by a Gaussian gap with amplitude (\\(A\\)) and width parameter (\\(w\\)). We explore how these gap parameters affect the resulting distribution of planetesimals and planets formed in the bump. Our simulation framework uses DustPy, a dust and gas evolution code, coupled with SyMBAp, an \\(N\\)-body integrator, with the initial Gaussian gap centred at 10~au. Our simulations span a $7\\times7$ parameter grid ($A$, $w$) under two disk configurations characterised by two values of the fragmentation Stokes number ($\\mathrm{St}_{\\mathrm{frag}} \\propto v_{\\mathrm{frag}}^2/α$) that result in planetesimal formation within 1 Myr. Independent of gap geometry, the disk's $\\mathrm{St}_{\\mathrm{frag}}$ determines whether planet formation proceeds in one generation or several: the higher-\\(\\mathrm{St}_{\\mathrm{frag}}\\) configuration imposes a minimum amplitude threshold below which no planet forms at all, and once massive first-generation planets form they consume so much material that a second generation emerges in only 7.7\\% of runs. On the other hand, the lower-\\(\\mathrm{St}_{\\mathrm{frag}}\\) configuration more readily permits sequential formation across two generations (32.7\\% of runs). Within both configurations, we find that \\(A\\) is the primary factor governing both the mass of the single largest planet and the total planetary mass assembled within the first generation, and that the maximum logarithmic pressure gradient \\(G_{\\mathrm{max}}\\), which combines \\(A\\) and \\(w\\), performs comparably well. On the other hand, \\(w\\) alone plays a secondary role, postponing the onset of planetesimal formation.",
+   "authors": [
+    "Ramadilen Moodelly",
+    "Ralph E. Pudritz",
+    "Tommy Chi Ho Lau",
+    "Timmy N. Delage"
+   ],
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17332",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
    "id": "arxiv:2612.17295",
    "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
    "abstract": "Complex organic molecules (COMs) are considered fundamental precursors in prebiotic chemistry. The detection of oxygen-bearing COMs in Class II protoplanetary disks remains rare, mainly due to observational sensitivity limits and because they are commonly locked up in ices. We search for molecular line emission in deep ALMA Band 6 observations of the richly structured transition disk around the luminous Herbig spectroscopic binary HD 34700A, which is potentially shaped by late-stage gas infall. Line emission signatures are identified via Keplerian line shifting and stacking, together with matched filtering of the visibilities. We identify six molecular lines, specifically one transition of the simplest COM methanol ($\\rm CH_3OH$) and three para-transitions of formaldehyde (p-$\\rm H_2CO$), spatially coinciding with the disk's continuum crescent. Applying the rotational diagram analysis across three emitting regions, we derive a peak $\\rm H_2CO$ column density of $\\log N_{\\rm T}=13.6\\pm0.2\\,\\mathrm{cm}^{-2}$ with a temperature of $T_{\\rm rot}\\approx 100 \\mathrm{K}$ enclosing the $\\rm CH_3OH$ emission peak. Assuming common excitation temperatures, we determine a peak column density ratio of ${\\rm CH_3OH/H_2CO=4.9^{+1.8}_{-1.3}}$. The elevated formaldehyde excitation temperature at the $\\rm CH_3OH$ emission peak suggests sublimation of both $\\rm H_2CO$ and $\\rm CH_3OH$ from icy grain mantels at this location. As methanol is a major constituent of interstellar ices, unlike $\\rm H_2CO$, the above-unity ${\\rm CH_3OH/H_2CO}$ abundance ratio further supports thermal desorption, even though it remains below the values reported for other Herbig disks. This discrepancy could be resolved if the excitation temperature of $T_\\mathrm{rot}(\\mathrm{CH_3OH})>T_\\mathrm{rot}(\\mathrm{H_2CO})$, for which further observations of additional $\\rm CH_3OH$ transitions are needed.",
@@ -340,19 +372,6 @@
    "account": "astro-ph.EP",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": "https://arxiv.org/html/2612.17150v1/flowchartUPDATED.png"
-  },
-  {
-   "id": "arxiv:2612.17113",
-   "title": "Do We Witness a Twilight of the Kreutz Sungrazer System?",
-   "abstract": "The harvest of Kreutz sungrazers discovered from the ground in the 21st century has so far been disappointing, although only a quarter-century is behind us. The catch consists of one headless wonder and two objects that did not make it to perihelion. One may or may not call them a cluster, depending on the definition; each belongs to another population and has a different history. I offer overwhelming evidence for nontidal fragmentation, whose most striking outcome appears to be a growing deficit of naked-eye sungrazers. Other effects of this process are increasingly perceived, as time has been passing following the giant sungrazers of the 19th century, and this will continue until the 26/27th-century return, when losses are to be replenished. An interesting feature of the Kreutz system's \"aging\" is that SOHO sungrazers of Population II are sparse relative to their likes of Population I. I suggest that this is so because of --- not in spite of --- the high propensity of Population II for fragmentation, the brightness of most such objects being below the detection threshold of current spaceborne instrumentation. In the future they may be imaged as a continuous band of luminous material spread along the inbound orbit.",
-   "authors": [
-    "Zdenek Sekanina"
-   ],
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17113",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
   },
   {
    "id": "arxiv:2612.16857",
@@ -387,7 +406,7 @@
   {
    "id": "openalex:W7249507718",
    "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
-   "abstract": "Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive learning framework for cancer drug response prediction that integrates drug molecular structures with multi-omics profiles of cancer cell lines. GCB-MCDRP incorporates gene expression, somatic mutation, DNA methylation, and pathway activity information to characterize heterogeneous cellular states. Drug molecules are represented as molecular graphs, and Chebyshev graph convolution is employed to learn topology-aware drug representations. Graph contrastive learning is further introduced to improve the consistency and robustness of drug representations under graph perturbations. The resulting drug and multi-omics cell-line representations are integrated through a bilinear interaction module to model drug–cell associations for IC 50 prediction. Experiments on benchmark datasets show that GCB-MCDRP consistently outperforms representative deep learning and graph-based models across multiple evaluation metrics. Case studies and interpretability analyses further identify molecular features and pathways associated with the predicted drug response patterns.",
+   "abstract": "Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive learning framework for cancer drug response prediction that integrates drug molecular structures with multi-omics profiles of cancer cell lines. GCB-MCDRP incorporates gene expression, somatic mutation, DNA methylation, and pathway activity information to characterize heterogeneous cellular states. Drug molecules are represented as molecular graphs, and Chebyshev graph convolution is employed to learn topology-aware drug representations. Graph contrastive learning is further introduced to improve the consistency and robustness of drug representations under graph perturbations. The resulting drug and multi-omics cell-line representations are integrated through a bilinear interaction module to model drug-cell associations for IC50 prediction. Experiments on benchmark datasets show that GCB-MCDRP consistently outperforms representative deep learning and graph-based models across multiple evaluation metrics. Case studies and interpretability analyses further identify molecular features and pathways associated with the predicted drug response patterns.",
    "authors": [
     "BingWei Zhou",
     "Hao Zhang",
@@ -399,22 +418,6 @@
    "account": "jaist",
    "q": "分子とオミクスでがん薬の効きを予測できる？",
    "summary": "薬の分子構造と細胞の複数のオミクス情報を組み合わせ、薬の効き(IC50)を予測するGCB-MCDRPを提案。既存の手法を複数の指標で上回った。"
-  },
-  {
-   "id": "openalex:W7249809082",
-   "title": "Preferential Adsorption of Trisodium Citrate at Step Edges of NaCl(001) under Various Humidities Observed by Frequency Modulation Atomic Force Microscopy",
-   "abstract": "Under ambient conditions, sodium chloride (NaCl) surfaces are covered with a thin adsorbed water layer whose thickness depends on relative humidity (RH). In such thin water layers, step evolution can occur on a longer timescale than in bulk solution, enabling nanoscale observation of adsorption processes on highly soluble crystal surfaces. Frequency modulation atomic force microscopy (FM-AFM) was used to investigate adsorption behavior of trisodium citrate (TSC) on NaCl(001) surfaces under varying RHs, providing nanoscale insight into the additive-induced crystal habit modification of NaCl. At a low RH (∼17%), TSC formed initial clusters along step edges, interpreted as TSC-rich clusters under low hydration conditions. Molecular dynamics (MD) simulations suggest that citrate clustering is mediated by Na+ bridges. As RH increased, the clusters transformed into laterally extended water-containing islands that expanded toward lower terraces until complete surface coverage was achieved. The observed lateral expansion is consistent with enhanced mobility and redistribution of TSC-derived species under more hydrated conditions. During RH cycling, the islands did not revert to the initial morphology, indicating persistent hydration-induced reorganization over the experimental timescale. Persistent adsorption at step edges suggests that these sites stabilize both TSC clusters and extensive water-containing islands.",
-   "authors": [
-    "Voni Fulitasari",
-    "Ryoto Tanigawa",
-    "Yuki Araki",
-    "Hiroki Nada"
-   ],
-   "date": "2026-12-09",
-   "url": "https://doi.org/10.1021/acs.cgd.6c00715",
-   "account": "jaist",
-   "q": "塩の表面でクエン酸はどこに付く？",
-   "summary": "原子間力顕微鏡で、NaCl表面のクエン酸三ナトリウムが段差の縁にまず集まるのを観察した。湿度が上がると、水を含む島状に広がった。"
   },
   {
    "id": "arxiv:2612.15690",
@@ -482,20 +485,6 @@
    "image": null,
    "q": "未来の自分を微分しない学習で均衡は解ける？",
    "summary": "準幾何割引の成長モデルを、最良応答勾配とニューラルネットで解く方法を示した。閉形式解がある場合はそれを再現し、漁業ゲームでも同様に成り立った。"
-  },
-  {
-   "id": "openalex:W7248841744",
-   "title": "Gaussian-KAN LDLC Decoding with Reliability-Guided Chase Post-Processing",
-   "abstract": "Low-Density Lattice Codes (LDLCs) can approach the capacity of unconstrained AWGN channels with belief-propagation (BP) decoding on a sparse lattice matrix. Practical LDLC decoding still has two main problems. First, the number of Gaussian-mixture components grows exponentially during variable-node updates. This growth leads to high computational and memory costs. Second, the final decision usually maps the Gaussian beliefs to integers by using only their estimated means. This operation drops the uncertainty contained in the final variances and can leave unreliable integer decisions uncorrected. We propose a two-stage LDLC decoding framework to address these problems. The first stage is GKAN-LDLC. It uses a compact Gaussian-KAN module to approximate the nonlinear variable-node update from information-domain features. The model predicts the outgoing Gaussian parameters without explicitly listing all Gaussian-mixture combinations during decoding. The second stage is a reliability-guided K/C Chase post-processor. It maps the final Gaussian means and variances to the integer domain and ranks the integer coordinates by reliability. It then tests sparse ±1 changes among the K least reliable coordinates, with at most C changes in each candidate. The decoder selects the valid lattice point closest to the received vector. Simulation results show that GKAN-LDLC closely follows the SER performance of three/two Gaussian LDLC decoding while reducing the variable-node cost for the important case of d=7. the K/C Chase post-processor provides VNR gains of approximately 0.71, 0.52, 0.25, 0.05, and 0.08 dB for (8,3), (100,3), (100,5), (1000,7), and (10000,7), respectively, at an SER of 10−3.",
-   "authors": [
-    "Yuanting Mu",
-    "Brian M. Kurkoski"
-   ],
-   "date": "2026-12-08",
-   "url": "https://doi.org/10.3390/e28121354",
-   "account": "jaist",
-   "q": "格子符号の復号をAIで軽くできる？",
-   "summary": "格子符号の復号で、ガウス混合の増加をKANという小さなモデルで近似する方法と、信頼度の低い箇所を直す後処理を提案。誤り率は従来の復号に近いまま、計算量を減らした。"
   }
  ]
 }
