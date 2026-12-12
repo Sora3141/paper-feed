@@ -1,0 +1,1211 @@
+{
+ "v": 1,
+ "date": "2026-12-13",
+ "posts": [
+  {
+   "id": "openalex:W7239779947",
+   "title": "Acceleration of potential-induced degradation in silicon heterojunction photovoltaic modules by the deposition of Cat-CVD silicon nitride films",
+   "abstract": "We investigated the influence of catalytic chemical vapor deposited (Cat-CVD) silicon nitride (SiN x) films on the potential-induced degradation (PID) of silicon heterojunction (SHJ) photovoltaic modules. SHJ mini-modules with and without additional SiN x coatings were subjected to PID tests at −1000 V and 85 °C. Although SiN x deposition had little effect on the initial illuminated J – V characteristics and external quantum efficiency spectra, the SiN x -coated modules exhibited markedly accelerated degradation during PID testing. After 14 d, the normalized short-circuit current density decreased to approximately 0.61. These results reveal an unexpected adverse effect of Cat-CVD SiN x films on SHJ-module reliability under PID stress.",
+   "authors": [
+    "Lin Guo",
+    "Kensaku Maeda",
+    "Keisuke Ohdaira"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.35848/1347-4065/aec706",
+   "venue": "Japanese Journal of Applied Physics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 2,
+   "q": "太陽電池の劣化を窒化ケイ素膜が早める？",
+   "summary": "ヘテロ接合型太陽電池に窒化ケイ素膜を足すと、高電圧・85℃の劣化試験で14日後の短絡電流密度が約0.61まで下がった。初期性能はほぼ変わらず、膜が信頼性に悪影響を与えると分かった。"
+  },
+  {
+   "id": "openalex:W7238814304",
+   "title": "Two species of Xysticus C. L. Koch, 1835 from Kazakhstan (Araneae: Thomisidae)",
+   "abstract": "The paper presents new data on the Thomisidae from Kazakhstan. One species—Xysticus campestris sp. n. (♂♀)—is described from the valley of Ili River, Almaty Oblast of Kazakhstan. The second species—Xysticus lapidarius Utochkin, 1968 (♂♀)—is redescribed on the basis of newly collected materials; its female is described for the first time. The distribution of both species is mapped.",
+   "authors": [
+    "Dmitri V. Logunov",
+    "Anatoly V. Ozernoy"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.13156/arac.2026.20.6.3",
+   "venue": "Arachnology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "tldr": "One species—Xysticus campestris sp.",
+   "score": 2,
+   "q": "カザフスタンで新種のカニグモが見つかった？",
+   "summary": "カザフスタンのイリ川流域で、カニグモの仲間Xysticusの新種を記載した。もう一種は再記載し、メスを初めて記載した。分布も地図にした。"
+  },
+  {
+   "id": "openalex:W7240935182",
+   "title": "80-80-120 kg/ha and 15 t/ha of compost: the formula of Fabara (2001), the lowest in the block and the only one with a dosed organic amendment",
+   "abstract": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24663318. Verification against the citing manual read in full text of the recommendation of Fabara (2001) for blackberry: 80-80-120 kg/ha of nitrogen, phosphorus and potassium plus 15 t/ha of compost. The piece prints a unit precision —the citing manual expresses phosphorus and potassium without the oxide notation that the parent book applies to them—, fixes the identity of the source as an Ecuadorian training manual for producers (Ambato, 2001) and declares the original not read. Article derived from Book 42 of this publishing house, with which it is cited in a network (§23); piece BER-A080 of the harvest of Book 42, corresponding to chapter 11 of the parent book. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+   "authors": [
+    "Lucas Mateo Tabares Franco",
+    "Julián Andrés Jaramillo Ospina",
+    "Juan Carlos Velásquez Franco"
+   ],
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24663317",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 1,
+   "q": "ブラックベリーの肥料の目安はどう決まる？",
+   "summary": "エクアドルの生産者向け手引きにある、ブラックベリー用の施肥量（窒素・リン・カリが80-80-120kg/haと堆肥15t/ha）を原文で確認した記録。原典は読んでいないと明記している。"
+  },
+  {
+   "id": "openalex:W7238824631",
+   "title": "Integrated Transcriptomic and Metabolomic Analysis Reveals the Mechanisms of Seed Dormancy Release Induced by Micropyle Removal in Polygonatum cyrtonema Hua",
+   "abstract": "Polygonatum cyrtonema Hua, a perennial medicinal and edible herb highly valued for its rhizomes, exhibits seed dormancy that severely poses a major constraint to its cultivation. In this study, micropyle removal could significantly promote seed dormancy release, but the underlying molecular mechanisms remain largely unknown. To elucidate the mechanisms underlying micropyle removal-induced seed dormancy release, integrated transcriptomic and metabolomic analyses were performed on micropyle-removed (T) and untreated (CK) seeds at 0, 4, and 18 d, corresponding to the ungerminated, radicle emergence, and primary rhizome formation stages in T, with CK remaining dormant. Physiological measurements revealed that micropyle removal significantly increased the germination rate (85% vs. 0% at 4 d in CK) and enabled the seeds to subsequently proceed to primary rhizome formation by 18 d, with decreased ABA and starch contents, increased GA, IAA, and soluble sugar contents, enhanced amylase activities, and elevated CAT and SOD activities. Metabolomic and transcriptomic profiling identified numerous DAMs and DEGs that increased progressively and peaked at 18 d. Phenylpropanoid biosynthesis, flavonoid biosynthesis, and starch and sucrose metabolism were co-enriched across all three stages. Furthermore, a total of 41 common differentially expressed transcription factors (DETFs) were identified across all stages, predominantly belonging to the FAR1, ERF, WRKY, MYB, and HB-other families. Co-expression network analysis identified B3 (TRINITY_DN565_c3_g1) as a candidate TF transcription factor strongly correlated with structural genes encoding invertase (INV) in starch and sucrose metabolism and phenylalanine ammonia-lyase (PAL) in phenylpropanoid biosynthesis. These findings provide new insight into the molecular mechanism by which micropyle removal promotes dormancy release and primary rhizome formation in P. cyrtonema.",
+   "authors": [
+    "Guixiao La",
+    "Yulong Zhao",
+    "Guixia Shi",
+    "Xiaoyang Guo"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.3390/ijms272310573",
+   "venue": "International Journal of Molecular Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "tldr": "In conclusion, micropyle removal significantly increased the germination rate and enabled the seeds to subsequently proceed to primary rhizome formation by 18 d, with decreased ABA and starch contents, increased GA, IAA, and soluble sugar contents, enhanced amylase activities, and elevated CAT and SOD activities.",
+   "score": 2,
+   "q": "種の先端を削ると発芽するのはなぜ？",
+   "summary": "薬用植物オウセイの種は休眠が深いが、珠孔（種の先端の穴）を除くと発芽率が上がり、根茎の形成にも進めた。遺伝子と代謝物を調べて、その仕組みを探った。"
+  },
+  {
+   "id": "openalex:W7242659120",
+   "title": "An Analytical and Research Study of Allama Al-Kasani’s Style and Methodology in Kitab al-Sawm of Bada’i al-Sana’i",
+   "abstract": "In the classical repository of Islamic jurisprudence, Bada’i al-Sana’i fi Tartib al-Shara’i by Imam Ala’ al-Din Abu Bakr ibn Mas’ud al-Kasani (d. 587 AH) holds an exceptional status due to its systematic organization, eloquent presentation, and rigorous jurisprudential reasoning. This research paper critically examines Allama al-Kasani’s stylistic approach and analytical methodology in Kitab al-Sawm (The Book of Fasting). The study highlights how al-Kasani moves beyond the mere enumeration of positive legal rulings (furu’) by anchoring every juristic issue in the Qur’an, Sunnah, Ijma’, Qiyas, and foundational legal maxims (Qawa’id Fiqhiyyah). Through a structured analysis of rules governing crescent sighting, intention (niyyah), make-up fasting (qada’), expiation (kaffarah), and the removal of hardship (raf’ al-haraj), this paper demonstrates how al-Kasani’s methodology harmonizes textual authority with rational coherence, offering valuable guidance for resolving contemporary juristic challenges.",
+   "authors": [
+    "Ahmed Ali Shah",
+    "Zia ullah Azhari"
+   ],
+   "date": "2026-12-03",
+   "url": "https://hrj.com.pk/index.php/hrj/article/view/329",
+   "venue": "AL-HAYAT Research Journal (AHRJ)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 1,
+   "q": "イスラム法学書は断食をどう論じる？",
+   "summary": "12世紀の法学者カーサーニーの大著の断食の章を取り上げ、その文章の書き方と論の進め方を分析した研究。断食の規則を、クルアーンや預言者の言行などの根拠に結びつけて論じる点を示す。"
+  },
+  {
+   "id": "openalex:W7235392612",
+   "title": "Renunciation and Its Return: Bloom and the Dialectic of Enlightenment",
+   "abstract": "Critics have read Leopold Bloom through Horkheimer and Adorno's Odysseus as a self-binding modern subject, tied to the mast of bourgeois restraint. This essay argues that such readings stop at the first term of the Dialectic of Enlightenment. For Horkheimer and Adorno the self is formed by the introversion of sacrifice, that is, by renunciation, and renunciation breeds its own return. Tracing Bloom's deferred desire for Martha Clifford through \"Lotus Eaters\" and \"Sirens,\" the essay shows renunciation constituting the self; reading \"Nausicaa\" and \"Circe,\" it shows the renounced desire coming back as commodified solitary release and as masochistic submission. Bloom's restraint is therefore symptomatic of a bourgeois economy of selfpreservation rather than admirable in itself, and Joyce's ironies register its cost.",
+   "authors": [
+    "Javad Momeni Kolour"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1080/0895769x.2026.2764143",
+   "venue": "ANQ A Quarterly Journal of Short Articles Notes and Reviews",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "ブルームは禁欲した自己なのか？",
+   "summary": "ジョイスの『ユリシーズ』のブルームを、ホルクハイマーとアドルノの議論で読み直す。欲望を抑えることで自己ができ、抑えた欲望は後で戻ってくると論じる。"
+  },
+  {
+   "id": "openalex:W7239380708",
+   "title": "Futurity without Foundations: On Nihilistic Normative Forces",
+   "abstract": "Contemporary theories of normativity commonly assume that normative force derives from stable foundations such as reason, moral facts, or affective structures. As a result, the future is reduced to a directive horizon transmitting already established values. This article challenges that assumption by examining how fictional futures become normatively effective without relying on such foundations. Drawing on meta-ethical fictionalism, posthumanist ethics, and Nietzsche, I develop a conception of normativity grounded not in moral appeals prescribing determinate futures, but in sustaining dissensus between inherited structures and imagined transformation. The future thus appears not as an object of moral orientation, but as the medium through which normative force emerges.",
+   "authors": [
+    "Independent Researcher",
+    "Matthias Laux"
+   ],
+   "date": "2026-12-31",
+   "url": "https://doi.org/10.51865/jlsl.2026.02",
+   "venue": "Word and Text - A Journal of Literary Studies and Linguistics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "根拠なしでも未来は規範になる？",
+   "summary": "理性や道徳的事実といった土台がなくても、フィクションの未来が人を動かす規範の力を持ちうると論じる哲学論文。ニーチェなどを手がかりに、異論を保ち続けることに規範性の根拠を置く。"
+  },
+  {
+   "id": "openalex:W7240090247",
+   "title": "Synergy between tubulin code and MAPs enables selective kinesin motility",
+   "abstract": "Neuronal motors must navigate a crowded microtubule surface decorated with microtubule-associated proteins (MAPs) and intrinsically disordered tubulin tails bearing extensive glutamylation. Many MAPs, including tau, linked to Alzheimer’s disease and frontotemporal dementia, form condensates on microtubules that block motors, yet how cells regulate access through these barriers is not well understood. Combining in vitro reconstitution and single-molecule imaging, we show that tubulin glutamylation enables processive motility of the anterograde motor kinesin-3 KIF1A through tau condensates which are otherwise impenetrable. Glutamylation drives a monotonic increase in tau diffusivity within condensates, altering their material properties to facilitate motor passage. This mechanism is motor-specific: kinesin-1 KIF5B cannot traverse tau condensates, even with its activator MAP7, while MAP9 synergizes with glutamylation to potently enhance KIF1A motility to near tau-free levels. Together, these findings establish that track-specific transport in the crowded neuronal milieu is an emergent property arising from the interplay between motor-specific properties, MAP composition, and the tubulin code.",
+   "authors": [
+    "Ilia Zhernov",
+    "Kassandra M Ori-McKenney",
+    "Agnieszka Szyk",
+    "Antonina Roll‐Mecak"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.64898/2026.11.23.767929",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "It is shown that tubulin glutamylation enables processive motility of the anterograde motor kinesin-3 KIF1A through tau condensates which are otherwise impenetrable, establishing that track-specific transport in the crowded neuronal milieu is an emergent property arising from the interplay between motor-specific properties, MAP composition, and the tubulin code.",
+   "score": 4,
+   "q": "微小管の目印が運び屋を通すの？",
+   "summary": "神経の運び屋タンパク質KIF1Aは、アルツハイマー病に関わるタウの塊に道を塞がれる。だが微小管にグルタミン酸の鎖がつくと、塊の中を進めると示した。"
+  },
+  {
+   "id": "openalex:W7240529627",
+   "title": "Atomic Insights into the Mycobacterium tuberculosis Cytochrome bcc:aa 3 Oxidase for Mechanism-Based Inhibitor Discovery",
+   "abstract": "Tuberculosis remains the leading global infectious killer. The causative pathogen,Mycobacterium tuberculosis(Mtb), depends on oxidative phosphorylation for energy conservation and survival, making its respiratory chain an attractive therapeutic target. The cytochrome bcc:aa3 (cyt-bcc:aa3) oxidase supercomplex is central to this pathway, yet its molecular mechanisms and druggable sites remain incompletely understood. Here, we determine a 2.38 Å cryo-EM structure of the complete Mtb cyt-bcc:aa3 supercomplex, resolving key cofactors, water networks, and oxygen molecules. The structure delineates electron- and proton-transfer pathways and identifies oxygen channels leading to the catalytic binuclear center. We further establish an experimentally validated induced-fit docking framework that recapitulates Q203 binding and captures the conformational plasticity of the QcrB Qo site. Docking of menaquinone and menaquinol supports sequential substrate binding and reveals overlapping inhibitor and substrate-binding modes. Together, these findings provide an atomic framework for understanding Mtb respiration and enable structure-guided discovery of next-generation inhibitors.",
+   "authors": [
+    "Emilia Xin Yi Tan",
+    "Vikneswaran Mathiyazakan",
+    "Adiparambil Sukumaran Harikrishna",
+    "Wuan Geok Saw"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1021/acsinfecdis.6c00981",
+   "venue": "ACS Infectious Diseases",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "A 2.38 Å cryo-EM structure is determined of the complete Mtb cyt-bcc:aa3 supercomplex, resolving key cofactors, water networks, and oxygen molecules and enabling structure-guided discovery of next-generation inhibitors.",
+   "score": 3,
+   "q": "結核菌のエネルギー装置はどんな形？",
+   "summary": "結核菌が呼吸でエネルギーを作る酵素の複合体を、2.38Å分解能のクライオ電子顕微鏡で調べ、補因子や水の並びを見た。新しい薬を設計する手がかりになる。"
+  },
+  {
+   "id": "openalex:W7239423670",
+   "title": "Structure–activity–guided design of potent and selective SSTR2 agonists inspired by a cone snail venom peptide",
+   "abstract": "The human somatostatin 2 receptor (SSTR2) is an important diagnostic and therapeutic target in neuroendocrine disorders and cancer. Because the endogenous peptide hormone somatostatin lacks in vivo stability and receptor subtype selectivity, significant effort has gone into the development of stable and selective peptide ligands such as octreotide and vapreotide. We recently identified Consomatin pG1, a somatostatin mimic from the venomous fish-hunting cone snail Conus geographus , that shares key stability-enhancing features with clinical somatostatin analogs, including a compact cyclic fold and a D-Trp residue, while exhibiting superior selectivity for SSTR2. Here, we define the structural basis of this selectivity by determining the cryo-electron microscopy (cryo-EM) structure of the pG1-human SSTR2-Gαi3 complex at 1.9 Å resolution. Combined with receptor chimera and mutagenesis studies, these data reveal how pG1 engages the orthosteric binding site and forms critical interactions with extracellular loop (ECL) regions, notably ECL2. Guided by these insights, we designed a series of pG1 analogs with further enhanced potency, while retaining selectivity at SSTR2. Together, our findings offer insight into the molecular determinants of SSTR2 engagement and selectivity and provide new SSTR2-selective tool compounds and potential therapeutic leads.",
+   "authors": [
+    "Ho Yan Yeung",
+    "Nicholas Schumann",
+    "Alina Vo Vo",
+    "Drake Hampton"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.64898/2026.11.24.768804",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "The structural basis of this selectivity is defined by determining the cryo-electron microscopy structure of the pG1-human SSTR2-Gαi3 complex at 1.9 Å resolution, and a series of pG1 analogs are designed with further enhanced potency, while retaining selectivity at SSTR2.",
+   "score": 3,
+   "q": "巻貝の毒が新薬の手本になる？",
+   "summary": "魚を食べる巻貝の毒から見つけたペプチドを手本に、がんなどの標的であるSSTR2に選択的に効く薬を設計した。1.9Åの構造で、選択性の理由を示した。"
+  },
+  {
+   "id": "openalex:W7226029296",
+   "title": "How Consumers Interpret Visible Cracks on Biodegradable Plastic Products: Structural-Defect Attribution, Durability Trust, and Design Cues",
+   "abstract": "Poly(lactic acid) (PLA) and other biodegradable plastics appear in phone cases, kitchenware, and similar durable products, in which PLA can craze, whiten, and crack while it remains functional. Drawing on attribution theory and research on sustainability liability, we propose that consumers read visible degradation on a biodegradable product as evidence that the material is defective and that this structural-defect attribution lowers durability trust and, through it, purchase intention. Two design cues were tested as ways to interrupt the inference: a matte micro-texture that makes cracks harder to see, and edge protection that signals a sound structure. In an online 2 (visible degradation) × 3 (design) between-subjects experiment (N = 917), each respondent evaluated one of six color-matched images of a PLA smartphone case. Visible damage raised perceived degradation and structural-defect attribution, and the attribution carried part of the loss of durability trust and, in turn, of purchase intention (serial indirect effect β = −0.14, 95% confidence interval [−0.18, −0.11]). The micro-texture reduced how degraded the damaged case looked, and edge protection made the damage less likely to be attributed to a structural defect. Because all cases were presented as biodegradable, whether these effects extend to conventional plastics requires further research.",
+   "authors": [
+    "Tong Zhou",
+    "Jungsik Jang"
+   ],
+   "date": "2026-11-13",
+   "url": "https://doi.org/10.3390/su182211578",
+   "venue": "Sustainability",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 3,
+   "q": "ひび割れた生分解性プラは壊れて見える？",
+   "summary": "生分解性プラスチックの製品にひびが見えると、消費者は欠陥と受け取り、耐久性への信頼と購入意欲が下がると仮定した。ひびを目立たなくする2つの設計の工夫も検証する。"
+  },
+  {
+   "id": "openalex:W7246523148",
+   "title": "The Relationship of Operating Cash Flow on the Financial Performance of Listed Companies in Vietnam",
+   "abstract": "This study examines the impact of operating cash flow on the financial performance of 358 listed companies in Vietnam during 2017-2025, using a balanced panel dataset of 3,222 firm-year observations. Financial performance is measured by return on assets (ROA) and return on equity (ROE), while operating cash flow is measured primarily as net cash flow from operating activities divided by average total assets (CFO_AT). The study employs pooled ordinary least squares (Pooled OLS), fixed effects (FEM), random effects (REM), and feasible generalized least squares (FGLS). The results show that CFO_AT is positively and statistically significantly associated with both ROA and ROE. This finding remains consistent when FGLS is applied to account for heteroskedasticity across firms and a common first-order autoregressive process, AR(1). Robustness checks using an alternative operating cash flow measure, CFO_SALES, and one-period-lagged CFO_AT also produce positive and statistically significant coefficients for both performance measures. These findings indicate that cash generated from operating activities is an important indicator associated with corporate profitability, in addition to accounting earnings and other financial factors.",
+   "authors": [
+    "Thi Kim Ngan Nguyen"
+   ],
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.59324/ejsmt.2026.2(6).11",
+   "venue": "EJSMT",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "営業キャッシュフローは企業の利益率に効く？",
+   "summary": "ベトナムの上場358社・2017〜2025年（3,222件）のデータで、営業キャッシュフローと収益性（ROAとROE）の関係を複数の回帰手法で調べた研究。"
+  },
+  {
+   "id": "openalex:W7242007727",
+   "title": "Differentiated Universities in Regional Green Transitions: Archetypes, Roles, and Helix-Based Alliances",
+   "abstract": "Universities are widely recognised as important actors in regional green transitions. Yet sustainability-transition and helix-based innovation research often treats them as if they were broadly similar institutions. This paper develops a conceptual typology that differentiates universities within helix-based frameworks. By linking transition ontologies to university archetypes, it shows that universities vary not only by mission, status or institutional profile, but also by their assumptions about change and by how they organise responses to transition demands. The paper examines how these archetypes are associated with five roles: technical support, skills diffusion, ecosystem brokerage, civic legitimacy-building and living-lab experimentation. It also introduces relational configurations to analyse how alliances organise authority, knowledge practices and justice claims, rather than focusing only on actor inclusion. Finally, it identifies four mechanisms – policy–resource selection, legitimacy activation, brokerage mediation and organisational credibility – that shape role–configuration patterns in regional green transitions.",
+   "authors": [
+    "Yuzhuo Cai",
+    "Debananda Misra",
+    "Rómulo Miguel Pinheiro"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1163/21971927-bja10086",
+   "venue": "Triple Helix Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "大学は地域の脱炭素でどう違う役割を持つ？",
+   "summary": "地域のグリーン転換で、大学を一括りにせず、変化の捉え方や対応の違いで型に分ける概念的な分類を提案する。産官学の連携の組み方への示唆も扱う。"
+  },
+  {
+   "id": "openalex:W7241997825",
+   "title": "High Selectivity Flow Synthesis of the PEEK Precursor 4,4-Difluorodiphenylmethane with Improved Environmental Metrics",
+   "abstract": "Polyetheretherketone (PEEK), formed from the 4,4′-difluorobenzophenone (BDF) monomer, is a high-performance, high-stability thermoplastic polymer produced at a scale of > 10,000 tonnes per annum and used in aerospace, biomedical, and analytical applications. Currently, monomer production routes contribute significantly to the environmental impact of PEEK manufacture. For example, HBF4-mediated Balz−Schiemann chemistry, used to form the precursor to BDF, difluorodiphenylmethane (DFDPM), has several drawbacks: high energy use, the use of boron, a critical mineral in the UK/EU, and production of large volumes of acidic boron-containing waste. However, any proposed replacement process must produce the difluorinated compound with very high levels of selectivity (>99.5%) to avoid impurities forming in the subsequent polymerization; existing batch processes report lower selectivities. Here, we demonstrate that replacing HBF4 with Olah’s reagent (70% hydrofluoric acid (HF) and 30% pyridine) and using a continuous flow Balz−Schiemann process delivers 99.56% selectivity to the desired difluorinated product in over 90% isolated yield, while also using less energy. Following optimization in batch and flow, the equivalents of HF/pyridine were reduced from 35 to 8, while maintaining reaction performance, providing an improved basis for future scale-up. Finally, a life-cycle assessment (LCA) of the flow process highlighted the major contributors to its improved environmental impact, and suggested changes to work-up procedures to further improve sustainability metrics.",
+   "authors": [
+    "Liqun Guo",
+    "Moreshwar B. Chaudhari",
+    "Filippo Campana",
+    "Alex C. Padgham"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1021/acssuschemeng.6c09645",
+   "venue": "ACS Sustainable Chemistry & Engineering",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "高性能プラスチックの原料を環境に優しく作れる？",
+   "summary": "航空宇宙にも使われるPEEKの原料の前段階を、フロー合成という連続反応で選択的に作る方法を示した。従来法はエネルギーを多く使い、ホウ素も要るため、環境面を改善した。"
+  },
+  {
+   "id": "openalex:W7239728498",
+   "title": "Photosensitized Intermolecular Transposed TTEnT-Single-Electron Transfer Paternò-Büchi Reaction between Densely Substituted Styrenes and Aryl Aldehydes",
+   "abstract": "Over the past decade, significant advances have been made in the photochemistry of triplet styrenes. Radical addition of these reactive intermediates to various acceptors, triggering photocyclization reactions, has attracted considerable attention. Herein, we report a visible-light-induced photocatalytic system that enables the intermolecular transposed triplet-triplet-energy-transfer (TTEnt) with single-electron transfer (SET) Paternò-Büchi (PB) cycloaddition of per-substituted styrenes for the first time. This strategy fully takes advantage of inherently strong reducing properties of the triplet-state per-substituted styrene intermediate, conferred by the planar geometry. Subsequent SET between the highly reducing intermediate and aromatic aldehydes enables the facile construction of highly substituted oxetanes with excellent chemoselectivity. Complementing the established PB-type cycloaddition, this study not only opens new avenues for the photochemical utilization of sterically hindered alkenes but also enriches the reaction mode and versatility of photochemical activation in constructing complex heterocycles.",
+   "authors": [
+    "Ting Wu",
+    "Wenbin Wu",
+    "Kai Chen",
+    "Yu Zheng"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1021/acs.orglett.6c04034",
+   "venue": "Organic Letters",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "光で4員環の酸素化合物を新しく作れる？",
+   "summary": "可視光の触媒を使い、置換基の多いスチレンとアルデヒドから環状の化合物を作るPaternò-Büchi反応を、初めて実現したと報告する。スチレンの強い還元力を生かす戦略。"
+  },
+  {
+   "id": "openalex:W7248812094",
+   "title": "Green Chemistry Approach Using a Black Cardamom-Derived, Phytochemical-Anchored Platform for Electrocatalytic Oxidation of Ascorbic Acid",
+   "abstract": "Integrating redox mediators into electrocatalytic interfaces portrays a potent strategy for expediting interfacial electron shuttling while alleviating the kinetic limitations of direct charge transfer reactions. While the most commonly reported and utilized redox mediators are chemically synthesized moieties, leveraging biogenic redox-active compounds enables a renewable and environmentally benign alternative. Hence, the present study introduces one-step electrochemical deposition of a black cardamom-derived phytochemical (denoted as BC-ECR = Black-Cardamom-Electrochemical Reaction) onto the graphitized mesoporous carbon (GMC)/glassy carbon electrode (GC) in an aqueous neutral buffer. The modified electrode (GC/GMC@BC-ECR) showcased a strong redox signal at E0' = 0.28 V vs Ag/AgCl with a ΔEp of ∼56 mV, substantiating a rapidly reversible electron transfer. The SEM, optical profilometry, Raman, and FTIR analyses confirmed the successful anchoring of BC-ECR onto the GC/GMC surface, exhibiting dense and continuous clusters of phytomolecule deposition with nonuniform surface protrusions, oxygen-containing surface functionalities, and strong electrochemical features. The electrode demonstrated excellent response toward electro-oxidation of ascorbic acid (AA) at physiological pH conditions, mediated by the BC-ECR electroactive centers. Electrochemical investigations unveiled highly sensitive (0.16 μA μM-1) analytical performance with an impressive detection limit (DL) of 0.487 μM, a quantification limit (QL) of 1.62 μM, and a wide dynamic window of 20-240 μM observed using the Amp i-t technique. The intrinsic redox activity of BC-ECR facilitates competent catalytic ability, fast electron exchange, and superior selectivity toward AA oxidation. These observations emphasize the promising electrocatalytic ability of phytochemical interfaces, while laying the foundation for further exploring such modifiers in electrochemical energy applications.",
+   "authors": [
+    "Sariga",
+    "Mansi Gandhi",
+    "Anitha Varghese"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1021/acs.langmuir.6c06400",
+   "venue": "Langmuir",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "スパイスでビタミンCセンサーが作れる？",
+   "summary": "ブラックカルダモン由来の植物成分を電極に電気化学的に付け、アスコルビン酸（ビタミンC）の酸化を助ける仕組みを作った。合成物でなく植物由来を使う環境配慮の方法。"
+  },
+  {
+   "id": "openalex:W7234812374",
+   "title": "Jupiter's Brown Barges: A Cyclonic Vortex Size, Spin and Lifetime Budget Against Published Observations",
+   "abstract": "Brown barges are the dark cyclonic vortices of Jupiter's north equatorial belt, smaller and shorter-lived than the great anticyclones but persistent enough to be tracked for months. This paper builds their budget. A typical barge covers 1.18e+13 square metres, turns in 9.42e+04 seconds, and lives 120 days, completing 110.0 rotations. Its kinetic energy is 4.712e+20 joules and its Rossby number is 0.3438. The barges are cyclonic, nearly stationary, and destroyed by the belt's shear after dozens of turns.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.5281/zenodo.24307383",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "木星の茶色い渦はどれくらい持つ？",
+   "summary": "木星の北赤道帯にある暗い低気圧の渦「ブラウンバージ」を概算した。典型例は寿命約120日、約110回転、ロスビー数0.3438で、帯の流れの差で壊れるとする。"
+  },
+  {
+   "id": "openalex:W7242029936",
+   "title": "Investigating the Impact of Extreme Geomagnetic Storms Using SWASTi-MagPIE Framework",
+   "abstract": "Data-driven, physics-based modeling of Coronal Mass Ejections from their solar origin to geospace impact is crucial for understanding the Sun-Earth connection. This study evaluates a combined Magnetohydrodynamics (MHD) framework for heliospheric and magnetosphere-ionosphere (MI) modeling. We adopt this framework to study the May 2024 and November 2025 storms, which produced intense geomagnetic disturbances and auroral activity. We perform ensemble simulations using the Space Weather Adaptive SimulaTion Framework (SWASTi), demonstrating the framework's sensitivity to variations in input CME parameters and leveraging its multi-vantage-point capability. This approach constrains the modeled CME evolution using in situ observations from multiple spacecraft across the inner heliosphere. To capture storm impacts on global magnetospheric dynamics and variations in the morphology and intensity of ionospheric field-aligned currents (FACs), we use the Magnetosphere of Planets with Ionospheric Electrostatics (MagPIE) module. Aditya-L1 observations are translated to the upstream MagPIE boundary using the propagation delay estimated from the best-matching SWASTi ensemble run, while the ensemble spread provides an estimate of the associated timing uncertainty. This combined approach enables assessment of how varying upstream conditions drive ionospheric electrodynamics. We observe significant FAC enhancements during both storms and find evidence of Bursty Bulk Flows (BBFs) that produce periodic modulation of nightside FACs. Because of differences in the pre-existing magnetospheric configuration and incoming solar-wind conditions, BBFs are more prominent during the May storm than during the November storm. These results demonstrate the capability of the combined SWASTi-MagPIE framework to capture extreme geomagnetic-storm dynamics.",
+   "authors": [
+    "Sirsha Nandy",
+    "Jithu J. Athalathil",
+    "Bhargav Vaidya",
+    "Aveek Sarkar"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.48550/arxiv.2612.00220",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "太陽嵐の影響を数値でどこまで再現できる？",
+   "summary": "太陽風から地球の磁気圏までを一貫して計算する枠組みで、2024年5月と2025年11月の強い磁気嵐を再現した。入力の太陽噴出物の条件の違いへの感度も調べた。"
+  },
+  {
+   "id": "openalex:W7236856200",
+   "title": "Adsorption and Fractionation of Rare Earth Elements on Kaolinite: A Molecular Dynamics Study",
+   "abstract": "Regolith-hosted ion-adsorption deposits (IADs) are the world’s most important source of heavy rare earth elements (HREE), yet REE adsorption and fractionation mechanisms remain debated. In this study, by using molecular dynamics (MD) simulations, we investigate the adsorption behavior of three representative REEs, Pr3+, Gd3+, and Lu3+, spanning the light to heavy lanthanoid series, on the Al–OH and Si–O surfaces of kaolinite with different layer charges. It was found that REEs predominantly form outer-sphere complexes on the Al–OH surface of kaolinite, whereas adsorption on the Si–O surface is weak. The standard adsorption constants increase systematically with layer charge of kaolinite, reflecting progressively stronger electrostatic attraction. A clear preference for HREEs is observed, with Lu3+ showing a higher adsorption constant than Pr3+ and Gd3+ across all layer charges. REE fractionation is driven by the combined effects of electrostatics and H-bonding. This study indicates that the basal surfaces of kaolinite can be selective toward HREEs, offering new mechanistic insights into REE enrichment and fractionation in regolith-hosted IADs.",
+   "authors": [
+    "Caorui Wang",
+    "Yingchun Zhang",
+    "Xiandong Liu",
+    "Xiancai Lu"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1021/acsearthspacechem.6c00219",
+   "venue": "ACS Earth and Space Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "レアアースは粘土にどう吸着する？",
+   "summary": "分子動力学で、プラセオジムなど3種のレアアースが粘土鉱物カオリナイトの表面にどう吸着するかを調べた。Al-OH面では外圏型の錯体を作ると分かった。"
+  },
+  {
+   "id": "openalex:W7226024822",
+   "title": "Computational Dynamics of Endogenous Pension Returns: Market Feedback, Cohort Risk, and Fiscal Backstops",
+   "abstract": "Large funded-pension reforms are usually evaluated under exogenous asset returns. This paper develops a quarterly computational system-dynamics model in which predictable pension contributions and withdrawals alter the market prices used to value pension assets. The model integrates pension accounting, endogenous price formation, price-insensitive ownership, cohort-specific retirement outcomes, and a finite fiscal backstop. It is implemented for 2026–2080 and evaluated through nested model variants, alternative functional forms, common-shock Monte Carlo simulations, Latin-hypercube sensitivity analysis, and regime maps. Under elastic market absorption, the funded expansion raises the 2080 replacement-rate index from about 45% to 58.3%. With the benchmark flow-price feedback, the index reaches 50.2%, and the cohort retiring in 2052 receives roughly 30% less funded income than under elastic absorption. A state backstop reduces the initial drawdown but shifts adjustment into public financing and exit risk; in the benchmark stochastic experiment, all 500 paths reach the financing trigger. Across a broader prespecified parameter sample, the trigger occurs in 57% of configurations, indicating a regime-dependent mechanism rather than a universal prediction. Wider diversification, gradual rollout, flexible payouts, countercyclical buffers, and a larger price-sensitive investor base weaken the feedback. The contribution is a reproducible computational framework for identifying the market-capacity conditions under which pension reform can endogenize its own returns. JEL classification: C63, D84, G12, G18, G41, H55, J32",
+   "authors": [
+    "Martin Prause"
+   ],
+   "date": "2026-11-13",
+   "url": "https://doi.org/10.21203/rs.3.rs-10604729/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "年金の売買が市場価格を動かすとどうなる？",
+   "summary": "年金の拠出と引き出しが予測しやすいため資産価格を動かす効果を、2026〜2080年の四半期モデルに入れた。世代ごとのリスクや財政の下支えも含め、感度を調べた。"
+  },
+  {
+   "id": "openalex:W7243867212",
+   "title": "Economics: original open-data analyses, E055 to E059 (5 short papers)",
+   "abstract": "ORIGINAL ANALYSES. These short papers are original analyses of public open data (World Bank World Development Indicators). Each PDF states its data, method, results and limits. Analysis written with AI assistance; counts, means, correlations, slopes and test statistics were recomputed by separate code from a second data download. Papers are released under CC BY 4.0; the source data keep their own CC BY licences. E055 exports share and income, 2024. E056 imports share and income, 2024. E057 agriculture share and income, 2024. E058 industry share and income, 2024. E059 industry jobs and income, 2024.",
+   "authors": [
+    "Open Data Analyses"
+   ],
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.5281/zenodo.24855690",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 1,
+   "q": "輸出の割合は所得と関係する？",
+   "summary": "世界銀行の公開データを使い、輸出・輸入・農業・工業の割合と所得の関係を調べた5本の短い分析をまとめたもの。AIの助けで書かれ、別コードで数値を再計算している。"
+  },
+  {
+   "id": "openalex:W7240054198",
+   "title": "Mutual Funds in India: SIP vs. Lump-Sum Investment - A Comparative Study of Investment Methods, Risk, Return and Investor Behaviour",
+   "abstract": "Mutual funds have become one of the main ways Indian families put their savings into the financial markets. When it comes to investing in a fund, people usually choose between two routes: a Systematic Investment Plan (SIP), where you invest a set amount of money at regular intervals, or a lump-sum investment, where you put in a larger amount all at once. People often debate which option makes more money, but in my view, the real answer depends on your personal cash flow, market conditions, how long you plan to invest, your risk tolerance, and whether you can stick to your plan. In this paper, I use a descriptive and comparative approach based on secondary sources—including SEBI investor-education materials, Association of Mutual Funds in India (AMFI) reports, financial studies, and business news. I break down how both SIPs and lump-sum investments work, weighing the pros and cons of each, and use a clear, hypothetical example to show how different market movements shape investor outcomes. Recent data from AMFI shows that monthly SIP contributions hit ₹32,490 crore in September 2026. While that massive number shows just how popular SIPs have become, it doesn’t mean SIPs will beat a lump-sum strategy every single time. My takeaway is simple: neither option is universally better than the other. Putting in a lump sum can help your money grow faster if it spends more time in a rising market. On the other hand, SIPs are great for building a regular savings habit, taking away the stress of market timing, and making investing easy for monthly salary earners. Either way, picking the right fund, staying diversified, keeping costs low, and maintaining personal discipline are what really matter.",
+   "authors": [
+    "Disha Rawool"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.63680/ijsate112642.38",
+   "venue": "International Journal of Science Architecture Technology and Environment",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 1,
+   "q": "積立投資と一括投資はどちらが得？",
+   "summary": "インドの投資信託で、毎月一定額を積み立てる方法と、まとめて投じる方法を、収益・リスク・投資家の行動の面から比べた研究。どちらが良いかは状況による、という立場。"
+  },
+  {
+   "id": "openalex:W7248814564",
+   "title": "Defect‐Regulated Amorphous InO x /Crystalline ZnO Interfaces Enable Efficient Photocatalytic Redox Reactions and Antibacterial Activity",
+   "abstract": "Photocatalysts for interfacial redox reactions have significant potential in solar-hydrogen production and reactive oxygen species (ROS)-mediated antibacterial processes, but economically viable photocatalysts with high performance are still urgently needed. Commercial ZnO is low-cost and easy to prepare; however, rapid photogenerated-carrier recombination and low interfacial charge-transfer efficiency limit its performance. Here, an amorphous InOx coating was constructed on crystalline ZnO, while atmosphere-controlled heat treatment synergistically regulated surface In species, oxygen-vacancy concentration, and interfacial electronic structure. ZnO@InOx-Ar obtained under Ar treatment possessed a continuous amorphous InOx layer and an appropriate oxygen-vacancy concentration. The crystalline/amorphous interface and oxygen-vacancy-induced In-5s-related electronic states synergistically modulate the local electronic structure and charge distribution, contributing to improved interfacial charge transfer and suppressed carrier recombination. Consequently, ZnO@InOx-Ar achieved a hydrogen evolution rate of 679.47 µmol g-1 h-1, together with enhanced ROS generation, antibacterial activity, and preliminary anti-infection efficacy in infected wound models. This work provides a strategy for simultaneously regulating crystalline/amorphous interfaces and defect concentration, extending ZnO-based photocatalysts from hydrogen evolution to ROS-mediated antibacterial therapy.",
+   "authors": [
+    "Boyao Lu",
+    "Changxue Dong",
+    "Xiaofeng Huang",
+    "Jinwei Chen"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1002/smll.77129",
+   "venue": "Small",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "酸化亜鉛に非晶質層で光触媒が強くなる？",
+   "summary": "酸化亜鉛に非晶質の酸化インジウムを被せ、熱処理で欠陥を調整した。電荷の再結合が減り、水素生成と活性酸素による抗菌の両方で性能が上がると報告する。"
+  },
+  {
+   "id": "openalex:W7226934439",
+   "title": "Soft computing evaluation of luffa oil epoxide development using luffa fiber catalyst",
+   "abstract": "Epoxidation of luffa oil was performed using a heterogeneous catalyst developed from calcined luffa fibres. Although luffa oil has previously been epoxidized for biopolymer and polyol production, no study has reported the use of luffa fibre as a catalyst for epoxidation reactions, presenting a clear research gap. Additionally, existing studies lack comprehensive comparative modeling using soft-computing techniques. The fibres were initially washed, dried, pulverized with a ball mill, and sieved to a particle size of 300 μm. They were then treated with 0.5 M sulphuric acid and calcined at 700 °C for four hours to introduce active sites. Characterization using FTIR, SEM, XRD, BET surface analysis, and XRF confirmed that --SO₃H functional groups were successfully incorporated onto the catalyst surface. Process optimization was carried out using catalyst loading, reaction duration, and temperature as the key input factors, while the oxirane value was taken as the output response. Increasing these operational variables led to a notable rise in oxirane yield. Response Surface Methodology (RSM) was used to identify the best reaction conditions, and the resulting quadratic model was validated through ANOVA, which produced R² = 0.9927, adjusted R² = 0.9833, and predicted R² = 0.8828 indicating strong model performance. Three-dimensional surface plots further highlighted the significant effects of the variables on oxirane formation. Model accuracy was assessed using R² and mean square error (MSE). The highest oxirane yield (3.34 mol) was obtained at a catalyst loading of 1.62 wt%, reaction time of 6.81 h, and temperature of 57.34 °C. Additional predictive analyses using Artificial Neural Networks (ANN) and Adaptive Neuro-Fuzzy Inference Systems (ANFIS) showed that ANFIS provided superior predictive reliability, achieving R² = 0.9969 and MSE = 6.7 × 10⁻⁷, compared with ANN results (R² = 0.9378, MSE = 0.060991). FTIR and GC-MS examination of the resulting epoxide confirmed the formation of oxirane functional groups. The dual utilization of the luffa plant—employing its oil as feedstock and its fibre as catalyst—represents a novel, sustainable approach that enhances the industrial value of this non-edible crop. The findings demonstrate that soft-computing techniques, particularly ANFIS, offer robust predictive capabilities for optimizing bioepoxide production, providing a framework for developing cost-effective, environmentally benign catalysts and reducing dependence ",
+   "authors": [
+    "Prince Chinaemeze Iroabueke",
+    "Kenechi Nwosu‐Obieogu"
+   ],
+   "date": "2026-11-14",
+   "url": "https://doi.org/10.1007/s44371-026-01050-4",
+   "venue": "Discover Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 1,
+   "q": "ヘチマの繊維が触媒になる？",
+   "summary": "ヘチマの繊維を焼いた固体触媒で、ヘチマ油をエポキシ化した。この触媒の利用は初めてとし、機械学習などでの比較モデリングも行った。"
+  },
+  {
+   "id": "openalex:W7241602361",
+   "title": "Evaluasi Waterflooding Terhadap Peningkatan Produksi Pada Sumur A Lapangan B",
+   "abstract": "Waterflooding merupakan salah satu metode secondary recovery yang diterapkan untuk mempertahankan tekanan reservoir dan meningkatkan perolehan minyak pada lapangan yang telah memasuki tahap mature field. Penelitian ini bertujuan mengevaluasi pengaruh penerapan waterflooding terhadap peningkatan water cut serta dampaknya terhadap kinerja produksi minyak pada Sumur A Lapangan B. Analisis dilakukan menggunakan data historis produksi dan injeksi periode 1961–2025 yang meliputi oil rate, water rate, gross rate, water cut, Water Oil Ratio (WOR), water injection rate, dan Voidage Replacement Ratio (VRR). Selain itu, digunakan metode Decline Curve Analysis (DCA) dan perhitungan kumulatif produksi-injeksi untuk mengevaluasi efektivitas injeksi air dalam mempertahankan performa reservoir. Hasil penelitian menunjukkan bahwa penerapan waterflooding mampu menjaga tekanan reservoir sehingga laju produksi minyak dapat dipertahankan dalam jangka waktu yang lebih panjang. Namun demikian, peningkatan nilai water cut dan WOR mengindikasikan semakin dominannya produksi air seiring bertambahnya umur lapangan. Evaluasi nilai VRR menunjukkan hubungan antara keseimbangan volume injeksi dan produksi terhadap keberhasilan program waterflooding. Hasil penelitian ini dapat menjadi dasar dalam mengevaluasi efektivitas waterflooding serta sebagai acuan untuk menyusun strategi optimasi pengelolaan reservoir pada lapangan minyak yang telah memasuki tahap mature field.",
+   "authors": [
+    "Muhammad Rifda Hasandra",
+    "Eko Prastio",
+    "Aulia Huda Pinandita"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.31599/2fzmq528",
+   "venue": "JURNAL BHARA PETRO ENERGI",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 1,
+   "q": "水攻法で油井の産出量は増えた？",
+   "summary": "インドネシアのある油井で、1961〜2025年の生産・注水データから、水を注入して油を押し出す方法が含水率や産油量にどう影響したかを評価した。"
+  },
+  {
+   "id": "openalex:W7233826395",
+   "title": "Indian Monsoon Withdrawal: Retreating Rainfall, Season-End Moisture and Timing Budget",
+   "abstract": "Withdrawal begins from western Rajasthan in mid-September in the current climatology, later than the early-September dates used in older normals, and the monsoon typically clears the whole country by mid-October. The retreat is not a mirror of onset: it is slower, drier, punctuated by post-monsoon cyclones in the Bay of Bengal, and it sets the soil moisture and reservoir state with which India enters the dry season. The budget closes the seasonal account from the withdrawal side: onset and final withdrawal dates fix the full span including the retreat, the late-season mean rate converts the closing weeks into their rainfall share and water volume, and the humidity and jet entries quantify how thoroughly the moisture supply has been dismantled by the time the last districts dry out. Headline values are samwith season duration days samwith = 136; samwith area million km2 samwith = 3.3; samwith rain rate mm per day samwith = 5.1; samwith seasonal total mm samwith = 693.6; samwith water volume km3 samwith = 2289; samwith latent heating w m2 samwith = 147.6. The climatological span is carried explicitly because withdrawal anomalies are meaningless without the normal they reference, and the recent revision of that normal is itself one of the results a timing budget must respect.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.5281/zenodo.24274230",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "インドのモンスーンはいつ引き始める？",
+   "summary": "インドのモンスーンの撤退は、現在の平年では9月中旬に西部ラージャスターンから始まり、10月中旬ごろまでに全土から消える。撤退は到来より遅く乾いていると整理する。"
+  },
+  {
+   "id": "openalex:W7244685501",
+   "title": "A practice-based perspective on niche learning: insights from communities of practice for understanding learning across transition experiments",
+   "abstract": "• Applies Communities of Practice insights to learning across experiments. • Develops a practice-based perspective on learning in socio-technical niches. • Unpacks learning through negotiation of meaning and knowing in practice. • Explains limits to transferring tacit and context-specific knowing. • Shows how innovation programs facilitate learning across experiments. Although learning is considered crucial for realizing socio-technical transformation, the Sustainability Transitions literature provides limited theoretical insight into how learning processes unfold. Studies focused on learning within individual experiments, conceptualized learning primarily in terms of knowledge flows, and provided limited understanding of how tacit and context-specific knowledge travels across experiments. This study addresses these issues through a review of Communities of Practice (CoP) literature, exploring the who, what, how, and results of learning. This highlighted the importance of negotiation of meaning, knowing in practice, facilitation, and boundaries. These insights weresubsequently applied to four Dutch innovation programs in regional energy transitions. The findings show that learning across experiments emerged through situated experimentation, interaction, reflection, and development of shared understanding between actors engaged in related practices. Learning was not primarily about transferring codified knowledge or best practices, but about collectively interpreting experiences and developing situated competences and practical knowing how. Practical insights only became meaningful once actors tested and adapted them within local contexts. Effective learning also depended on sustained interaction, active facilitation and brokering, organizational embedding, and opportunities for collective experimentation and reflection. This study suggests that transition-oriented innovation programs are best understood as hybrid learning arrangements combining practice-based learning with deliberate facilitation aimed at organizational and systemic change. Additionally, it suggests that practice-based approaches provide valuable insights for studying learning in sustainability transitions by unpacking learning as a situated, social, and interactive process through which actors collectively develop shared understanding, situated competences, and tacit knowing through participation in practice.",
+   "authors": [
+    "Luc F.M. van Summeren",
+    "Jasper G.W. van Dijk",
+    "Mieke M.A. van de Veerdonk"
+   ],
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1016/j.eist.2026.101242",
+   "venue": "Environmental Innovation and Societal Transitions",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 1,
+   "q": "実験を重ねる中で学びはどう広がる？",
+   "summary": "持続可能な社会への転換を目指す小さな実験の間で、学びがどう生まれ伝わるかを、実践共同体の考え方で説明する。暗黙の知識は文脈を越えて移しにくい点も論じる。"
+  },
+  {
+   "id": "openalex:W7249880090",
+   "title": "In operando 3D visualization of reverse osmosis fouling: Development and validation of a high-pressure flow cell for in situ confocal microscopy",
+   "abstract": "This study presents the design and validation of the MFS-Opticell, a high-pressure flow cell developed for in operando three-dimensional (3D) visualization of reverse osmosis (RO) fouling by confocal laser scanning microscopy (CLSM) at pressures up to 60 bar. The MFS-Opticell was benchmarked against a commercial laboratory flow cell using colloidal silica in model brackish water to evaluate how closely it reproduces the reference cell's hydrodynamic and fouling behavior. Both modules exhibited comparable normalized flux decline when analyzed as a function of specific permeated volume, while SEM-EDX characterization showed comparable fouling layer morphologies, crystal dimensions and elemental signatures. Following this validation, the MFS-Opticell was used for in situ and in operando CLSM monitoring of fluorescent colloidal silica fouling. 3D imaging was successfully performed under brackish water RO (BWRO) conditions at 15 bar and seawater RO (SWRO) conditions at 60 bar. The obtained images enabled direct visualization of the spatial and temporal development of the fouling layer and provided access to its apparent thickness and 3D structure. Overall, the MFS-Opticell provides a complementary approach to conventional macroscopic fouling monitoring by enabling the structural evolution of fouling layers to be observed directly under representative RO operating conditions.",
+   "authors": [
+    "Louise Ratel",
+    "Noshin Karim",
+    "Nitish Sarker",
+    "Amira Renane"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.desal.2026.121130",
+   "venue": "Desalination",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "ろ過膜の汚れを加圧下で3次元に見られる？",
+   "summary": "海水淡水化の逆浸透膜の汚れを、最大60気圧のまま共焦点顕微鏡で立体的に観察できる試験セルを作った。市販セルと同程度の流量低下を示し、妥当性を確かめた。"
+  },
+  {
+   "id": "openalex:W7236067382",
+   "title": "Among major extraintestinal pathogenic Escherichia coli lineages, ST69 shows temporal virulence escalation through clinical convergence and independent chromosomal events",
+   "abstract": "Extraintestinal pathogenic Escherichia coli (ExPEC) is a leading cause of bloodstream and urinary tract infections worldwide. Whether major ExPEC lineages increase their virulence gene content over time and whether such changes translate into greater clinical relevance remains unclear. We profiled virulence and antimicrobial resistance genes across five major ExPEC STs (ST10, ST69, ST73, ST95 and ST131; 2016-2025) using VFDB, VirulenceFinder, CARD and ResFinder. Mann-Kendall trend analysis identified significant virulence increases in ST69 (VFDB τ=+0.867, P<0.001) and ST10 (VirulenceFinder τ=+0.956, P<0.001). ST69 showed no significant change in antimicrobial resistance gene burden, whereas ST10 showed significant resistance-gene decline in both ResFinder and CARD. Focused pangenome analysis of ST69 (2,272 genomes from 64 countries) revealed 4 accessory-genome clusters. Temporal decomposition showed that the ST69 virulence increase was driven primarily by increasing gene content within existing clusters rather than by expansion of higher-burden clusters. Cluster 3 contributed the largest within-cluster effect (+2.16 VFDB units; 48.3% of positive contributions), and its mean VFDB burden increased by 7.6 genes/genome between 2016 and 2025. The increase remained significant after adjustment for source niche and country (slope=+0.52 genes/year, P=0.004). Gene-level analysis showed increases in capsule-associated genes, P-fimbrial genes and the sat gene, which were also strongly enriched among clinically derived ST69 isolates. The group 2 capsule-associated repertoire increased in Cluster 3, including G2-unknown types (+22.2% points), K1 (+6.9% points) and K5 (+3.6% points), while the K54/K96 group 3 category declined by 38.1% points. Plasmid profiling and genomic plasticity analysis supported physically independent chromosomal events involving capsule and pap/sat loci. ST10 showed a contrasting mechanism: its virulence increase was driven primarily by expansion of a high-virulence cluster, while its resistance-gene decline was explained by regional sampling shifts rather than a biological trend. These findings demonstrate that ExPEC lineages can acquire greater clinical relevance through distinct evolutionary mechanisms, highlighting the need for lineage-specific surveillance that considers virulence alongside antimicrobial resistance and population structure.",
+   "authors": [
+    "Ayman Bin Abdul Mannan",
+    "M. Anwar Hossain",
+    "Munawar Sultana"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1099/mgen.0.001864",
+   "venue": "Microbial Genomics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "It is demonstrated that ExPEC lineages can acquire greater clinical relevance through distinct evolutionary mechanisms, highlighting the need for lineage-specific surveillance that considers virulence alongside antimicrobial resistance and population structure.",
+   "score": 3,
+   "q": "大腸菌の系統で毒性遺伝子は増えている？",
+   "summary": "2016〜2025年の5系統を調べ、ST69とST10で毒性に関わる遺伝子が有意に増えていた。系統ごとに異なる進化の道筋で、臨床での重要性が高まりうると示す。"
+  },
+  {
+   "id": "openalex:W7168168321",
+   "title": "Engineering a dual-VL antibody fragment with neutralizing and RNA-hydrolyzing activities enhances in vitro antiviral activity against hepatitis A virus",
+   "abstract": "Neutralizing antibodies play a critical role in blocking viral infections through various mechanisms. However, reduced binding or viral mutation can limit their effectiveness, highlighting the need for alternative antibody-engineering strategies. Engineered recombinant antibodies provide opportunities to combine distinct antiviral functions within a single molecular structure. Hepatitis A virus (HAV) remains an important human pathogen, and alternative antiviral approaches against HAV are still limited. In this study, a human single-chain variable fragment (scFv) library was screened by biopanning to identify HAV-specific scFv candidates. Among the selected candidates, F11 exhibited the highest ELISA binding reactivity toward HAV and the antigen peptide. Neutralizing activity reduced HAV infection by approximately 50% following a 1 h neutralization treatment. To enhance antiviral activity, the variable light (VL) domains of the HAV-specific F11 and the RNA-hydrolyzing 3D8 scFv were recombined to generate an engineered dual-VL fragment (EscFv). Six domain arrangements were evaluated by molecular modeling, and the VL::VL configuration was selected based on its predicted structural properties and binding energy score. EscFv exhibited RNA-hydrolyzing activity in abzyme assay and was detected intracellularly following exogenous treatment of BSC-1 cells. EscFv treatment reduced HAV RNA and protein levels and decreased viral spread in BSC-1 cells, with inhibition of viral infection by approximately 80% under the tested conditions (estimated IC50 23.6 μg/mL). These findings demonstrate that combining the VL domains of neutralizing and RNA-hydrolyzing scFvs can produce an engineered antibody fragment with enhanced viral inhibition. These findings provide an in vitro proof-of-concept that VL-domain rearrangement can generate multifunctional antibody fragments, and a basis for further mechanistic and in vivo investigation.",
+   "authors": [
+    "Ika Agus Rini",
+    "Mario Marweslie",
+    "Misae Kiba",
+    "Min-Jeong Kim"
+   ],
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1016/j.bbrep.2026.102902",
+   "venue": "Biochemistry and Biophysics Reports",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "It is demonstrated that combining the VL domains of neutralizing and RNA-hydrolyzing scFvs can produce an engineered antibody fragment with enhanced viral inhibition, providing an in vitro proof-of-concept that VL-domain rearrangement can generate multifunctional antibody fragments, and a basis for further mechanistic and in vivo investigation.",
+   "score": 3,
+   "q": "抗体にウイルスのRNA分解力も足せる？",
+   "summary": "A型肝炎ウイルスに対し、ウイルスを中和する抗体断片と、RNAを分解する抗体断片の部品を組み合わせた。培養細胞での抗ウイルス効果が高まったと報告する。"
+  },
+  {
+   "id": "openalex:W7241666712",
+   "title": "Atypical Fascioliasis; Retreatment Considerations and Feasibility of Structured Remote Follow-Up: A Case Report",
+   "abstract": "This case report describes an atypical presentation of fascioliasis in a left-behind child from Yunnan, China in April 2025. The case highlights the combination of atypical hepatic imaging findings, persistent post-treatment eosinophilia, and structured remote follow-up in a single pediatric patient. The child presented with intermittent right-upper-quadrant pain. Abdominal computed tomography revealed multiple patchy low-density lesions in the right hepatic lobe without the characteristic “tunnel sign” but with biliary dilation, a pattern consistent with chronic-stage pediatric fascioliasis reported previously. A clear history of drinking untreated stream water and consuming uncooked wild vegetables was documented. Laboratory tests showed marked eosinophilia (33%), and the diagnosis was confirmed by stool examination and serology. After standard initial treatment with triclabendazole, symptoms persisted with an eosinophil count of 17%. Based on the combination of persistent symptoms and sustained eosinophilia, a decision for retreatment was made. An eosinophil proportion >10% was used as a clinical reference in this case, but this is only a preliminary observation and not a validated criterion. Retreatment was administered, and the patient was monitored through a structured telephone follow-up schedule. Following retreatment, symptoms resolved rapidly, eosinophil levels normalized, imaging lesions resolved by 3 months, and clinical cure was achieved by 6 months. This report illustrates the diagnostic and therapeutic challenges of atypical pediatric fascioliasis and provides preliminary, case-based observations on the possible role of eosinophil-guided retreatment and remote follow-up. These findings should be interpreted cautiously and are not intended to establish a standardized management strategy.",
+   "authors": [
+    "Wei Liu",
+    "Zhiyun Yang"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.18502/ijpa.v21i4.23348",
+   "venue": "Iranian Journal of Parasitology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "The case highlights the combination of atypical hepatic imaging findings, persistent post-treatment eosinophilia, and structured remote follow-up in a single pediatric patient with atypical fascioliasis from Yunnan, China in April 2025.",
+   "score": 2,
+   "q": "寄生虫の肝臓感染は子どもでどう見える？",
+   "summary": "中国・雲南の子どもに見つかった肝蛭症の症例報告。画像に典型的な所見がなく、標準治療の後も好酸球（白血球の一種）が17%と高いままで、再治療を決めた。遠隔での経過観察も試みている。"
+  },
+  {
+   "id": "openalex:W7242588088",
+   "title": "Optogenetic Tools in Osteoarthritis-Relevant Joint Biology: Mechanistic Insights into Neural Regulation and In Vitro Chondrogenic Signalling",
+   "abstract": "In osteoarthritis research, optogenetic tools either drive defined neuronal populations communicating with joint tissues or actuate selected receptors inside chondrogenic cells. Both branches confront a shared question: when does a timed biological input yield cartilage that still performs under load? We examined five core neural studies in mice and rats alongside five in vitro chondrogenic articles evaluating optically controlled bone morphogenetic protein signalling (optoBMP), transforming growth factor β (optoTGFβ) and fibroblast growth factor receptor 3 (optoFGFR3) platforms in human pluripotent, mesenchymal stromal and primary osteoarthritic cells. Only one in vivo osteoarthritis study paired optogenetic stimulation with cartilage assessment: hypothalamic stimulation raised synovial firing and chondrocyte-adjacent norepinephrine exposure in separate assays, whereas histological repair and indentation gains arose from complementary chemogenetic, genetic or pharmacological interventions rather than direct optical perturbation. Outside osteoarthritis, optical sensory stimulation enhanced tibial implant osseointegration, whereas separate behavioural assays showed mechanical hypersensitivity and place aversion. Engineered receptors delivered timed induction, patterned superficial matrix or post-induction transcriptional shifts, with no direct in vivo optical repair of articular cartilage demonstrated. We propose a four-domain interpretive framework (cell identity, matrix organisation, mechanical performance and persistence, alongside separate nociception assessment) and position optogenetics primarily for near-term mechanistic discovery and assay design.",
+   "authors": [
+    "Peisen Dai",
+    "Lingling Jiang",
+    "Jialiang Bai",
+    "Longyao Zhang"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.3390/biomedicines14122860",
+   "venue": "Biomedicines",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "A four-domain interpretive framework is proposed (cell identity, matrix organisation, mechanical performance and persistence, alongside separate nociception assessment) and position optogenetics primarily for near-term mechanistic discovery and assay design.",
+   "score": 2,
+   "q": "光で操る遺伝子技術は関節炎に使える？",
+   "summary": "光で神経や軟骨細胞の働きを操る手法を変形性関節症の研究で整理した総説。マウス・ラットの神経研究5本と培養細胞の研究5本を調べ、評価の枠組みを提案し、当面は仕組みの解明に向くとした。"
+  },
+  {
+   "id": "openalex:W7238838375",
+   "title": "Self-reported use and perceived helpfulness of low-cost ginger sugar tea in managing menstrual pain",
+   "abstract": "OBJECTIVE: Menstrual pain is a common complaint among women of reproductive age, particularly those under 25 years. Conventional management strategies include bed rest, heat therapy, and pain relief medications. Ginger sugar tea, a traditional Chinese herbal remedy, has been suggested to have a potential positive effect on managing menstrual pain. However, the benefits of ginger sugar tea on managing menstrual pain have not been fully investigated. In this online survey study, we evaluated the self-reported utilization and perceived helpfulness of ginger sugar tea in managing menstrual pain. METHODS: A total of 838 women aged between 20 and 50 years participated in this online survey. RESULTS: 632 (75%) reported on their experience of menstrual pain. Among them, 249 (40%) women chose to drink ginger sugar tea as their preferred method for managing menstrual pain. A paired ordinal analysis of these 249 women demonstrated a statistically significant downward shift in reported pain categories from before to after drinking ginger sugar tea (Wilcoxon signed-rank test, p < 0.001). Among those with a baseline of moderate or severe menstrual pain (n = 99), 65 (66%) reported a reduction of at least 2 points on the numerical rating scale after drinking ginger sugar tea. After adjusting for age and childbirth history, the observed improvement by ginger sugar tea was statistically independent of these factors. CONCLUSION: Our findings indicate a strong association between drinking ginger sugar tea and self-reported improvements in menstrual pain severity, particularly for those with moderate to severe symptoms. Due to the descriptive, single-arm nature of this online survey, these perceived improvements cannot be causally attributed to the ginger sugar tea. Future prospective and randomized controlled trials are required to evaluate efficacy.",
+   "authors": [
+    "Yunhui Tang",
+    "Qianlan Zhang",
+    "Ruzi Li",
+    "Fang Zeng"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1016/j.ctim.2026.103495",
+   "venue": "Complementary Therapies in Medicine",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "There is a strong association between drinking ginger sugar tea and self-reported improvements in menstrual pain severity, particularly for those with moderate to severe symptoms, particularly for those with moderate to severe symptoms.",
+   "score": 2,
+   "q": "生姜の砂糖茶は生理痛に効く？",
+   "summary": "生姜の砂糖茶を飲む人は、生理痛が和らいだと答える傾向が強かった。特に中等度から重度の痛みの人で目立つ。オンライン調査の自己申告なので、因果までは言えない。"
+  },
+  {
+   "id": "openalex:W7242470505",
+   "title": "Hypoxia‐Induced Mitochondrial Translocation of DNMT3A Promotes mtDNA Methylation and Blood–Brain Barrier Disruption in High‐Altitude Cerebral Edema",
+   "abstract": "High-altitude cerebral edema (HACE) is a severe and potentially fatal complication of high-altitude exposure. Disruption of the blood-brain barrier (BBB) is a key feature of HACE, although the epigenetic changes involved in this process are still not well defined. Male C57BL/6 mice were exposed to hypobaric hypoxia to establish an HACE model. Human umbilical vein endothelial cells (HUVECs) were subjected to hypoxia with or without HIF-1α or DNMT3A silencing, or treatment with the DNA methylation inhibitor 5-Aza. BBB integrity, mitochondrial function, DNMT3A expression and localization, mtDNA D-loop methylation, mt-CO1/2/3 expression, and tight junction proteins were assessed. HACE mice exhibited significant BBB disruption evidenced by increased brain water content and Evans blue extravasation, reduced ZO-1 and Occludin expression, and pronounced mitochondrial dysfunction characterized by elevated mtROS, loss of membrane potential, and decreased ATP production and Na+/K+-ATPase activity. Mechanistically, HACE promoted DNMT3A translocation to mitochondria, increased mtDNA D-loop methylation, and suppressed mt-CO1/2/3 expression in brain microvascular endothelial cells. In vitro, hypoxia upregulated HIF-1α and DNMT3A, induced DNMT3A mitochondrial translocation, elevated mtDNA methylation, impaired mitochondrial function, and disrupted tight junctions in HUVECs, all of which were reversed by HIF-1α or DNMT3A silencing. DNMT3A overexpression alone under normoxia did not affect mtDNA methylation, whereas hypoxia triggered its mitochondrial translocation and subsequent epigenetic suppression. 5-Aza reduced the increase in mtDNA methylation caused by hypoxia and DNMT3A overexpression. It also restored mt-CO1/2/3 expression and improved mitochondrial function. Hypoxia increased DNMT3A expression through HIF-1α and drove DNMT3A into mitochondria, where it was associated with higher methylation of the mtDNA D-loop. This change was accompanied by reduced expression of Complex IV subunits, impaired mitochondrial function, and disruption of the blood-brain barrier in HACE. These findings also suggested that DNMT3A-dependent mtDNA methylation may be a useful target for further therapeutic investigation.",
+   "authors": [
+    "Shiwang Li",
+    "Taijian Cao",
+    "Qiang Zhang"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/ccs3.70126",
+   "venue": "Journal of Cell Communication and Signaling",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "Hypoxia increased DNMT3A expression through HIF‐1α and drove DNMT3A into mitochondria, where it was associated with higher methylation of the mtDNA D‐loop, which suggested that DNMT3A‐dependent mtDNA methylation may be a useful target for further therapeutic investigation.",
+   "score": 3,
+   "q": "高地の脳のむくみは、ミトコンドリアで起きる？",
+   "summary": "高山病の重い脳浮腫で、低酸素により酵素DNMT3Aが細胞内のミトコンドリアに入り、そのDNAの目印（メチル化）が増えて脳の関所（血液脳関門）が壊れることが、マウスと培養細胞で示された。"
+  },
+  {
+   "id": "openalex:W7250219158",
+   "title": "Dorsal hippocampal oxytocin receptors and neuronal ensembles differentially support the formation and expression of social affiliation",
+   "abstract": "Animals often show stronger affiliation toward familiar conspecifics than toward strangers, but how social experience establishes this preference remains unclear. Using transgenic rat models and a behavioral assay of affiliative allogrooming toward distressed conspecifics, we investigate how cagemate-specific affiliative responses are formed and expressed. We find that cagemate-directed affiliation can be dissociated from social recognition. Ablation of oxytocin receptor (OXTR)-expressing neurons or conditional deletion of Oxtr in the dorsal hippocampus (dHPC) impairs the formation of affiliative responses toward new cagemates. Neuronal ensembles activated during interaction with an established cagemate are required for affiliation toward that individual. After ensemble ablation, additional co-housing with the same cagemate fails to restore affiliation, whereas oxytocin infusion into the dHPC increases affiliative responses toward that cagemate. These findings identify distinct dorsal hippocampal mechanisms for the formation and expression of partner-specific affiliation.",
+   "authors": [
+    "Huijie Liu",
+    "Yufei Hu",
+    "Ying Liu",
+    "Wensi Li"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.celrep.2026.118467",
+   "venue": "Cell Reports",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "It is found that cagemate-directed affiliation can be dissociated from social recognition, and distinct dorsal hippocampal mechanisms for the formation and expression of partner-specific affiliation are identified.",
+   "score": 4,
+   "q": "仲良しの相手を選ぶ脳の仕組みは？",
+   "summary": "ラットで、飼育仲間への思いやり行動（毛づくろい）は、相手を見分ける力とは別物と分かった。海馬の背側にあるオキシトシン受容体の細胞が、仲間への親しみの形成と表現に別々に関わる。"
+  },
+  {
+   "id": "openalex:W7241670924",
+   "title": "Ocular motor abnormalities and Head Impulse Test interpretation: An unresolved diagnostic question",
+   "abstract": "The Head Impulse Test (HIT) is central to vestibular assessment, yet interpretation of corrective saccades may be complicated by non-vestibular eye movements. Neurological studies demonstrate that abnormal saccadic activity can occur during video HIT despite normal vestibulo-ocular reflex gain, while binocular recordings reveal physiological interocular differences. Whether pre-existing strabismus or other ocular motor disorders introduce comparable interpretative uncertainty remains unknown. We highlight the distinction between vestibular corrective saccades and potentially confounding ocular motor phenomena and propose targeted binocular investigations to determine whether specific ocular motor abnormalities affect HIT interpretation.",
+   "authors": [
+    "Pasquale Viola",
+    "Maura Mancini",
+    "Alessandra Mancini",
+    "Adriano Carnevali"
+   ],
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.1177/09574271261514281",
+   "venue": "Journal of Vestibular Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "The distinction between vestibular corrective saccades and potentially confounding ocular motor phenomena is highlighted and targeted binocular investigations are proposed to determine whether specific ocular motor abnormalities affect HIT interpretation.",
+   "score": 2,
+   "q": "めまい検査は目の癖で誤診される？",
+   "summary": "頭を素早く振るめまい検査（HIT）では、斜視など目の動きの異常が結果の読みを狂わせる可能性がある。前庭由来の補正の動きとそれ以外を区別する必要があるとし、両目の記録での検証を提案する短い論考。"
+  },
+  {
+   "id": "openalex:W7236849454",
+   "title": "Archaeological expertise shapes the visual exploration and recognition of Palaeolithic art",
+   "abstract": "Much of Europe’s Upper Palaeolithic art consists of faint, fragmentary engravings entangled with the natural relief of the rock, so recognising it is a perceptual problem as much as an interpretive one. We asked whether expertise in this tradition changes how people look at it. Fourteen specialists in Palaeolithic art and 14 non-experts viewed ten photographs of predominantly engraved Upper Palaeolithic motifs while their eye movements were recorded, then reported what they saw. Experts fixated a larger share of archaeologically defined areas of interest, reached them about one second sooner and fixated them more often, differences that held after accounting for area size and across sensitivity analyses. Experts also correctly identified the depicted animals nearly four times as often (50.9% versus 13.7%). Recognising Palaeolithic imagery thus relies on learned perceptual skill, suggesting that seeing these images, not only making them, was perhaps part of what Palaeolithic visual traditions transmitted.",
+   "authors": [
+    "Olivia Rivero",
+    "María Soledad Beato",
+    "Mar Suarez",
+    "Ana María Mateo-Pellitero"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.21203/rs.3.rs-11772932/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 5,
+   "q": "専門家は先史時代の壁画をどう見ている？",
+   "summary": "旧石器時代の岩絵の専門家14人と一般14人に写真を見せ視線を記録した。専門家は考古学的に重要な部分をより多く見ていた。経験が、かすかな線刻の見つけ方を変えるらしい。"
+  },
+  {
+   "id": "openalex:W7250392092",
+   "title": "Microscopic Foundations of Euclidean Condensate Theory: Selection and Tests of an Ordered Branch",
+   "abstract": "What properties of a four-dimensional Euclidean medium can support an ordered state in which one direction plays a distinct physical role? This preprint studies that question for Euclidean Condensate Theory (ECT). It starts with a single real scalar field, identifies limits on the formation of an ordered gradient, and investigates a local extension with an independent orientation. The analysis tests how matter and medium wavefronts propagate inside a neutral body and how many internal beats the body registers during one cycle of the surrounding field. Explicit examples give a common characteristic cone while assigning different beat counts to the same preparations. Further sections examine the assumptions needed for gravitational tensor response, reflection positivity, quantum reconstruction, and physical measurement. A technical supplement collects the derivations and counterexamples. The results are conditional on the specified models and preparations. The related effective ECT preprint develops consequences of an adopted ordered branch. The edition cited here is https://doi.org/10.5281/zenodo.24980998. The version-independent DOI for the effective series is https://doi.org/10.5281/zenodo.18917929.",
+   "authors": [
+    "Valeriy Blagovidov"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.5281/zenodo.25097012",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 1,
+   "q": "宇宙を満たす媒質で秩序は生まれる？",
+   "summary": "「ユークリッド凝縮理論」という仮説的な枠組みで、4次元の媒質に特定の向きをもつ秩序状態が成り立つ条件を調べたプレプリント。スカラー場の解析から、向きを持つ拡張を検討している。"
+  },
+  {
+   "id": "openalex:W7247340514",
+   "title": "On the Maxwell charge relaxation in conductive 3D(2D) media",
+   "abstract": "Relaxation of non-equilibrium charge in a wide class of conducting systems was studied. In the case of sufficiently low conductivity, a Maxwellian relaxation regime is realized, accelerated by the diffusion spreading of the initial inhomogeneity. The enhancement of charge relaxation in 2D electron gas due to retardation effects for is discussed. For high-density and(or) low dissipation of 3D/2D carriers, the charge relaxation is only possible via damping of plasma excitations.",
+   "authors": [
+    "M. V. Cheremisin",
+    "A. P. Dmitriev"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.48550/arxiv.2612.07337",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 2,
+   "q": "電荷のばらつきはどれだけ速く消える？",
+   "summary": "導体の中で偏った電荷が消える速さ（マクスウェル緩和）を調べた。伝導度が低いと拡散で速まり、2次元電子ガスでも速まる。高密度や低損失では、プラズマの振動が減衰して初めて緩和する。"
+  },
+  {
+   "id": "openalex:W7242115325",
+   "title": "4D SU(2) Lattice Yang-Mills Closed-Surface Polymer Contraction: Pushing the Strong-Coupling Mass-Gap Radius from beta_DS = 0.35 to 0.79",
+   "abstract": "I push the formally certified 4D SU(2) lattice Yang-Mills strong-coupling mass-gap radius beta_DS strictly past my prior Paper #85 boundary (0.35) to 0.67 (Tier A, 5^(A-2) tail, 1.91x #85), 0.72 (Tier B, 5^(A-3) tail, 2.06x #85), and 0.79 (Tier C, 4*5^(A-6) tail, 2.26x #85, 4.39x prior T4 0.18), with explicit positive glueball mass-gap lower bounds Delta_G > 7.0, 6.8, and 6.5. Verified in standalone zero-Mathlib Lean 4.36.0 (32 theorems, 8 broken-model negative controls, 0 sorry, 0 native_decide, standard core axioms only, zero Wolfram) and a 3-node bit-exact CPU-only pure-OM-2 verifier (omega-inspector CLEAN + verify-capsule PASS, x0=0xdb12fabc35905176, root=0x5ff3080ccc342a18). Proving 4D continuum Yang-Mills existence and mass gap as a -> 0 remains the open Clay Millennium Problem (Part II).",
+   "authors": [
+    "Drake Stapleton"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.5281/zenodo.24737809",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 1,
+   "account": "physics",
+   "score": 2,
+   "q": "素粒子の質量の壁を、計算機で証明できる？",
+   "summary": "格子上のSU(2)ヤン・ミルズ理論で、結合が強い領域のグルーボール質量が正になる範囲を、結合パラメータで0.35から0.79まで広げたと主張する。Lean 4で形式検証したとするが、独立の査読はまだない。"
+  },
+  {
+   "id": "openalex:W7233615408",
+   "title": "THE EFFECT OF PERFECTIONISM ON LOCUS OF CONTROL WITH THE MEDIATING ROLE OF COPING STYLES: the Case of Primary School Teachers",
+   "abstract": "The present study aimed to examine the effect of perfectionism on locus of control with the mediating role of coping styles among primary school teachers. A descriptive-correlational design using structural equation modeling (SEM) was employed to analyze the data. The statistical population consisted of 3,252 primary school teachers in Zahedan, Iran, during the 2025-2026 academic year. A sample of 355 teachers (102 males and 253 females) was selected using stratified and convenience sampling methods. The research instruments included the Perfectionism Inventory (Hill et al., 2004), the Locus of Control Questionnaire (NHS England, 2012), and the Coping Styles Questionnaire (Carver, 1997). Data analysis was performed using SPSS and R software. The results revealed that perfectionism had a significant negative effect on coping strategies (β = −0.679), and coping strategies, in turn, had a significant negative effect on locus of control (β = −0.806). Additionally, the indirect effect of perfectionism on locus of control through coping strategies was statistically significant (β = 0.548). These findings indicate coping styles serve as a full mediator in the relationship between perfectionism and locus of control. The study highlights the importance of coping strategies in the psychological processes linking perfectionism to teachers' perceptions of control over their work and personal outcomes. The results suggest that interventions targeting the enhancement of adaptive coping strategies may help mitigate the negative effects of perfectionism on teachers' psychological well-being. Future research should explore the role of other potential mediators and longitudinal designs to better understand the dynamics between these constructs.",
+   "authors": [
+    "Vali Mehdınezhad",
+    "Umm al-Baneen Herati"
+   ],
+   "date": "2026-11-14",
+   "url": "https://periodicos.unemat.br/recs/article/view/14899",
+   "venue": "Revista Educação Cultura e Sociedade",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 2,
+   "q": "完璧主義の先生は、運命を自分で決めると思う？",
+   "summary": "イランの小学校教師355人への調査。完璧主義が、対処のしかたを介して「物事を自分で制御できる感覚」に影響するかを、構造方程式モデリングで調べた。概要には結果の数値が出ていない。"
+  },
+  {
+   "id": "openalex:W7240552997",
+   "title": "KEPUTUSAN KARIER BERDASARKAN EFIKASI DIRI STUDI KASUS : PADA FRESH GRADUATES BIMBINGAN DAN KONSELING UNIVERSITAS JAMBI",
+   "abstract": "This study aims to describe the career decision-making process, identify the forms of self-efficacy, and explore the factors that contribute to career decision-making difficulties among fresh graduates of the Guidance and Counseling Study Program at Jambi University. This study employed a qualitative research method with a case study approach. The research subjects consisted of three fresh graduates, namely KP, ARP, and JRG, with supporting informants comprising each subject’s friends (BP, FHP, and RRG). Data were collected through observation, interviews, and documentation. Data analysis was conducted through data reduction, data presentation, and conclusion drawing. Data validity was established through source triangulation and method triangulation. The findings indicate that career decision-making among fresh graduates is a dynamic process involving self-understanding, career exploration, career consideration, decision-making, and work readiness. The three subjects demonstrated different forms of self-efficacy: KP was prominent in the strength dimension, particularly in perseverance in pursuing goals; ARP demonstrated strengths in adaptability and willingness to learn new things; while JRG was prominent in the generality dimension, particularly in applying competencies across various fields. The difficulties encountered included limited practical work experience, an uncertain career direction, uncertainty regarding employment opportunities, and doubts about adapting to new work situations.",
+   "authors": [
+    "Muhammad Ilham Habibi",
+    "Muhammad Ferdiansyah",
+    "Sri Rahmah Ramadhoni"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.23969/jp.v11i04.73975",
+   "venue": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "自信のなさは新卒の進路選びを難しくする？",
+   "summary": "インドネシア・ジャンビ大学の指導・相談学科を出たばかりの3人への事例研究。観察や聞き取りで、進路決定の過程、自己効力感（自分にできるという感覚）、迷いの要因を調べた。"
+  },
+  {
+   "id": "openalex:W7242172382",
+   "title": "Mindfulness meditation for anxiety reduction among healthcare workers: a Satipaṭṭhāna perspective",
+   "abstract": "Healthcare workers experience many factors, such as large workloads, emotional demands, uncertainty about the diagnosis, pain, and organizational pressure, which can lead to anxiety, stress, depression, and burnout. Mindfulness-based interventions are often employed to promote mental health among healthcare workers. Nevertheless, evidence is inconsistent across different interventions and occupational groups and very few papers consider mindfulness within the context of the Satipaṭṭhāna Sutta paradigm. In the present narrative review, the effect of mindfulness- and meditation-based interventions on anxiety among healthcare workers and related psychological distress was analyzed and interpreted in terms of the four foundations of mindfulness: bodily, feeling, cognitive, and mental phenomena. The working hypothesis was that mindfulness-based interventions are associated with lower levels of anxiety, and the Satipaṭṭhāna paradigm can be viewed as a proper theoretical framework. Most often there is found a decrease in anxiety, stress, depression, and psychological distress. The influence of meditation on burnout and work performance is somewhat ambiguous. There are still many variations in methodology. Four pillars provide a good scheme for analyzing awareness of physiological arousal, affective experience, anxious mind states, and patterns of psychological reactivity. Nonetheless, modern meditations cannot be equated with Satipaṭṭhāna meditation. It is therefore necessary to conduct an empirical examination of Satipaṭṭhāna-based interventions.",
+   "authors": [
+    "Khagendra Neupane"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.3126/ijosh.v16i3.99741",
+   "venue": "International Journal of Occupational Safety and Health",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "tldr": "In the present narrative review, the effect of mindfulness- and meditation-based interventions on anxiety among healthcare workers and related psychological distress was analyzed and interpreted in terms of the four foundations of mindfulness: bodily, feeling, cognitive, and mental phenomena.",
+   "score": 2,
+   "q": "仏教の瞑想は医療者の不安を減らせる？",
+   "summary": "医療従事者の不安に対するマインドフルネスや瞑想の効果を、仏教経典の四念処（身体・感受・心・法の観察）の視点で整理した総説。これまでの研究結果は一貫していないと述べる。"
+  },
+  {
+   "id": "openalex:W7238869634",
+   "title": "Helicopter Parenting, Self-Efficacy, and Attitudes Toward Becoming NEET: A Cultural Comparison Between the United States and China",
+   "abstract": "NEET (Not in Education, Employment, or Training) status is associated with poorer mental health and reduced long-term well-being. Because university students are not NEET by definition, this study examined NEET-related motivations among 1,686 students in the United States and China. A new NEET Tendencies scale demonstrated a two-factor structure reflecting expectations of receiving versus providing support when returning home after graduation. Across countries, lower self-efficacy and higher helicopter parenting predicted stronger NEET-related tendencies. Depression showed small bivariate associations, whereas anxiety was unrelated. Cultural differences were pronounced: U.S. students scored higher on the NEET-Proneness subscale, while Chinese students scored higher on the NEET-Mutual Aid subscale. These findings highlight distinct psychological and cultural pathways underlying expectations about returning home and suggest that early interventions targeting self-efficacy and autonomy may help reduce future NEET risk.",
+   "authors": [
+    "Molly Frothingham",
+    "Jill M. Norvilitis",
+    "Liu Mingli"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1177/21676968261512422",
+   "venue": "Emerging Adulthood",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 3,
+   "q": "過保護な親だと、実家に戻る気持ちが強まる？",
+   "summary": "米中の大学生1,686人の調査。自己効力感が低く、親が過保護なほど、卒業後に実家の支援を当てにするなど、ニートになりやすい意識が強かった。この意識を測る新しい尺度も作った。"
+  },
+  {
+   "id": "openalex:W7225991981",
+   "title": "Reading Korean historical trauma in China: A qualitative content analysis of Douban reviews of Han Kang’s Human Acts and We Do Not Part",
+   "abstract": "Using 1,704 public Douban reviews, this study examines how Chinese readers respond to Korean historical trauma represented in Han Kang's Human Acts and We Do Not Part. We developed a 39-code binary coding frame from a 200-review development subset and froze it before formal corpus-wide coding. Two researchers independently coded a separate 400-review validation set, and a third adjudicated 893 disagreement code-cells to create the Human Reference. DeepSeek-V4-Pro then provided preliminary codes for the remaining 1,304 reviews. One researcher verified all 1,304 reviews, a different researcher independently audited 261 reviews under a prespecified blinded audit, and the third adjudicated 534 audit disagreement code-cells. The final 1,704 × 39 matrix shows that readers most often discuss literary form and aesthetics, ethical and memory-oriented reflection, overall evaluation and reading behavior, and affective or embodied response. Reviews of We Do Not Part discuss translation, editions, and reading difficulty more often, whereas reviews of Human Acts more often mention sadness, memory and witnessing, state violence, and broader ethical or political concerns. The strongest co-occurrence relationships included translation evaluation with translation-induced reading/comprehension difficulty, memory-oriented ethical reflection with literary witnessing, and language of heaviness or despair with embodied response. These pairwise results show that mediation-related, mnemonic, and affective responses each co-occur with closely related reception patterns within individual reviews. The findings show that Chinese reception of Korean historical-trauma fiction cannot be reduced to overall approval or disapproval. It also varies by work and by the ways readers connect literary form, translation, memory ethics, and affect in their responses.",
+   "authors": [
+    "Jiazhao Geng",
+    "Delu Kong",
+    "B.C. Li"
+   ],
+   "date": "2026-11-13",
+   "url": "https://doi.org/10.1371/journal.pone.0361034",
+   "venue": "PLoS ONE",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 3,
+   "q": "中国の読者は韓国の歴史の傷をどう読む？",
+   "summary": "ハン・ガンの2作品への中国の書評サイト豆瓣のレビュー1,704件を分析。人手で作った基準をもとにAI（DeepSeek）が下書きの分類をつけ、研究者が確認する流れで読者の反応を整理した。"
+  },
+  {
+   "id": "openalex:W7240535454",
+   "title": "PERAN SEKOLAH DALAM MENANAMKAN NILAI BUDAYA LOKAL KEPADA PESERTA DIDIK DI SMP NEGERI 7 MANDREHE",
+   "abstract": "The preservation of local culture in schools faces several challenges, including the influence of social media and external cultures, the declining use of regional languages, and the lack of regular cultural activities. These conditions require schools to play an active role in instilling local cultural values among younger generations. This study aims to analyze the role of schools in instilling local cultural values, identify supporting and inhibiting factors, and describe the efforts undertaken to overcome these obstacles at SMP Negeri 7 Mandrehe. The study employed a descriptive qualitative approach. The informants consisted of the principal, Civics Education teacher, Indonesian Language teacher, and students. Data were collected through observation, interviews, and documentation, then analyzed through data collection, reduction, presentation, and conclusion drawing. The findings reveal that the school promotes local cultural values by integrating Nias culture into classroom instruction, daily habituation, teacher role modeling, and school activities, including the introduction of the Tari Maena traditional dance. These efforts are supported by the commitment of school personnel, families, the community, and the surrounding cultural environment. However, several obstacles remain, including external cultural influences, differences in students’ interests, declining regional language use, limited learning resources, and irregular cultural activities. The school addresses these challenges through cultural awareness, community-based assignments, cultural activities, and family and community involvement. The findings emphasize that preserving local culture requires sustained school initiatives and support from the surrounding social environment. ABSTRAK Pelestarian budaya lokal di sekolah menghadapi tantangan berupa pengaruh media sosial dan budaya luar, berkurangnya penggunaan bahasa daerah, serta belum rutinnya kegiatan pengenalan budaya. Kondisi tersebut menuntut sekolah berperan aktif menanamkan nilai budaya lokal kepada generasi muda. Penelitian ini bertujuan menganalisis peran sekolah dalam menanamkan nilai budaya lokal, mengidentifikasi faktor pendukung dan penghambat, serta menguraikan upaya mengatasi hambatan tersebut di SMP Negeri 7 Mandrehe. Penelitian menggunakan pendekatan kualitatif deskriptif. Informan meliputi kepala sekolah, guru PPKn, guru Bahasa Indonesia, dan peserta didik. Data dikumpulkan melalui observasi, wawancara, dan dokumentasi, ",
+   "authors": [
+    "Fertin Sri Zuwita Zai",
+    "Fatiani Lase",
+    "Berkat Persada Lase",
+    "Amstrong Harefa"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.51878/secondary.v7i1.17038",
+   "venue": "SECONDARY Jurnal Inovasi Pendidikan Menengah",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 1,
+   "q": "学校は地域の文化をどう子どもに伝える？",
+   "summary": "インドネシアの中学校で、地域文化の価値を子どもに教える学校の役割と、助けになる点・妨げになる点、対策を調べた。SNSや外来文化の影響、地域語の衰えが背景にある。"
+  },
+  {
+   "id": "openalex:W7250272901",
+   "title": "Transcriptome-Supported In Silico Prioritization of siRNA Candidates Targeting the MMP9–VEGFA–CXCR4 Axis in Canine Mammary Tumors",
+   "abstract": "Canine mammary tumors are common neoplasms in veterinary oncology and provide a comparative model for human breast cancer. This study used transcriptomic data to prioritize small interfering RNA (siRNA) candidates targeting MMP9, VEGFA and CXCR4 in silico. These genes were selected for their roles in extracellular matrix remodeling, angiogenesis and chemokine-associated cell migration, respectively. The public RNA-seq dataset GSE119810 included 158 tumor and 64 normal mammary tissue samples. Expression values were transformed as log₂(FPKM + 1). Tumor–normal differences were assessed with the Mann–Whitney U test, and effect sizes were estimated using Cliff’s delta. A sensitivity analysis of 64 matched tumor–normal pairs used the Wilcoxon signed-rank test. Both analyses applied Benjamini–Hochberg false discovery rate correction across a panel of 13 genes. Expression of all three targets was higher in tumors in both analyses (q < 0.05). In the full sample comparison, VEGFA showed the largest effect size, followed by CXCR4 and MMP9 (Cliff’s δ values of 0.563, 0.393 and 0.205, respectively). A fixed panel of 21 candidates was screened using predefined sequence criteria, exact RefSeq mapping, target complementarity verification and RNAfold predictions in uniform windows of 121 nucleotides. RNAfold predicted 14, 17 and 13 unpaired nucleotides within the 21-nucleotide target regions of the primary candidates MMP9-siR-02, VEGFA-siR-07 and CXCR4-siR-06, respectively. VEGFA-siR-07 mapped to a region shared by all three VEGFA transcript variants examined. Experimental studies are needed to validate gene silencing, target specificity and functional effects in vitro.",
+   "authors": [
+    "Sinan Vicil",
+    "Kudret Yenilmez"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.35229/jaes.1981988",
+   "venue": "Journal of Anatolian Environmental and Animal Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 2,
+   "q": "犬の乳腺腫瘍に効く遺伝子の候補を計算で絞れる？",
+   "summary": "公開の遺伝子発現データ（腫瘍158、正常64）を使い、犬の乳腺腫瘍で働く3遺伝子を狙うsiRNA（遺伝子の働きを止める短いRNA）の候補を計算機上で絞った。実験での確認はしていない。"
+  },
+  {
+   "id": "openalex:W7250166104",
+   "title": "Surgical Correction of Third Eyelid Gland Prolapse and Cartilage Eversion in Dogs",
+   "abstract": "Third eyelid gland prolapse and cartilage eversion may occur separately or in combination. Surgical correction should preserve glandular tissue, restore anatomical position, and account for ocular surface health. This clinical perspective examines the rationale for gland preservation, assessment of cartilage deformity, selection of pocket and anchoring procedures, and interpretation of published surgical outcomes. The author’s clinical experience includes the Morgan pocket technique and partial resection of deformed T-shaped cartilage in a dog with combined disease. Nine original photographs illustrate gland prolapse, isolated cartilage eversion, combined disease, and postoperative appearance. These include three views of one dog with combined abnormalities and preoperative and postoperative views of a three-month-old puppy with isolated eversion. The clinical illustrations are not an efficacy study. Outcome assessment includes gland and third eyelid position, tear production, corneal health, and the need for additional treatment.",
+   "authors": [
+    "Trufanov Ivan"
+   ],
+   "date": "2026-12-08",
+   "url": "https://scientifictrends.org/index.php/ijst/article/view/964",
+   "venue": "International Journal of Scientific Trends",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 2,
+   "q": "犬の第三のまぶたの腺の脱出はどう直す？",
+   "summary": "犬の第三眼瞼（瞬膜）の腺が飛び出す病気と軟骨の反転の手術を整理した臨床の解説。腺を残して位置を戻す考え方を述べ、モルガン法のポケット術と変形軟骨の部分切除の経験を紹介する。"
+  },
+  {
+   "id": "openalex:W7238724961",
+   "title": "Effects of Perioperative Gabapentin on Pain Scores, Sedation, and Anaesthetic Requirements in Dogs Undergoing Ulnar Osteotomy: A Prospective, Randomized, Placebo-Controlled, Crossover Study",
+   "abstract": "Perioperative gabapentin is increasingly used as an adjunct to multimodal analgesia in dogs, although its effects during orthopaedic surgery remain uncertain. This prospective, randomized, placebo-controlled two-period crossover study evaluated perioperative oral gabapentin in 11 dogs undergoing bilateral ulnar osteotomy. Dogs received gabapentin or placebo within a standardized multimodal anaesthetic and analgesic protocol. Anaesthetic and analgesic requirements, pain and sedation scores, rescue analgesia, cardiopulmonary variables, adverse effects, and recovery quality were evaluated. Gabapentin was associated with lower postoperative CMPS-SF scores (median treatment difference, −0.75 points; 95% CI, −1.07 to −0.43; p < 0.001), although unadjusted paired comparisons showed no significant differences at individual timepoints. This association persisted, although attenuated, after adjustment for concurrent sedation and other covariates (difference, −0.51 points; 95% CI, −0.98 to −0.047; p = 0.031). Rescue analgesia requirements did not differ significantly between treatments. Gabapentin increased sedation scores (median treatment effect, +1.19 points; 95% CI, 0.66–1.73; p < 0.001) and reduced propofol induction requirements (mean reduction, 0.59 mg/kg; 95% CI, 0.26–0.92; p < 0.001). Lower ETISO was observed at one late intraoperative timepoint. No consistent pattern of clinically important haemodynamic effects was evident. Increased perioperative sedation was the most consistent treatment-related finding. The clinical significance of the pain-score differences remains uncertain, particularly given the potential influence of sedation on behavioural pain assessment. These preliminary findings do not establish a clinically meaningful analgesic benefit and require confirmation in prospective clinical studies.",
+   "authors": [
+    "Stefanos G. Georgiou",
+    "Vassilis Skampardonis",
+    "Eugenia S. Flouraki",
+    "Chrysoula Margeti"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.3390/vetsci13121270",
+   "venue": "Veterinary Sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "The preliminary findings do not establish a clinically meaningful analgesic benefit and require confirmation in prospective clinical studies, but increased perioperative sedation was the most consistent treatment-related finding.",
+   "score": 2,
+   "q": "手術の犬にガバペンチンは痛み止めとして効く？",
+   "summary": "11頭の犬の尺骨切り手術で、ガバペンチンと偽薬を入れ替えて比べた。痛み止めとして臨床的に意味のある効果は示せず、最も一貫していたのは鎮静が強まることだった。確認が必要な予備的結果。"
+  },
+  {
+   "id": "epmc:MED:43173164",
+   "title": "Mechanistic insights into oxidosqualene cyclases for unusual iridane, malabaricane, and fernane triterpenes in Belamcanda chinensis.",
+   "abstract": "2,3-Oxidosqualene cyclases (OSCs) generate triterpene skeletal diversity, yet unusual scaffold-forming OSCs remain poorly characterized in monocots. We therefore investigated OSCs from Belamcanda chinensis (= Iris domestica), an Iridaceae species with diverse triterpenoids, to identify enzymes responsible for rare triterpene formation. Through transcriptome mining followed by heterologous expression and product characterization, we identified seven BcOSCs producing 13 triterpenes spanning mono- to pentacyclic scaffolds. Among these, BcOSC3, the first characterized monocot iridane-type OSC, yielded marnerol as the detected product in yeast; BcOSC8 predominantly produced the malabaricane-type (3S,13S)-malabarica-17,21-diene-3β,14-diol; and BcOSC1 produced fernenol, a fernane-type triterpene. Sequence comparison and structural modeling guided site-directed mutagenesis of BcOSC1, BcOSC3, and BcOSC8, altering product profiles and yielding four additional triterpenes from BcOSC1 and BcOSC3 mutants. Classical MD simulations suggested structural explanations for altered selectivity in BcOSC1 mutants, while QM/MM simulations supported plausible fragmentation and hydration pathways in BcOSC3 and BcOSC8, respectively. These findings expand the characterized functional repertoire of B. chinensis OSCs and advance our understanding of enzyme structure-function relationships underlying unusual triterpene cyclization.",
+   "authors": [
+    "Huang R",
+    "Yan Z",
+    "She Y",
+    "Molnár I"
+   ],
+   "date": "2026-12-11",
+   "venue": "The New phytologist",
+   "url": "https://doi.org/10.1111/nph.71818",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 2,
+   "q": "アヤメの仲間はどうやって珍しい分子を作る？",
+   "summary": "アヤメ科のヒオウギから、珍しい骨格のトリテルペン（植物の分子）を作る酵素を7種見つけた。酵母などで発現させ、合計13種の産物を確認した。単子葉植物では詳しく調べられていなかった。"
+  },
+  {
+   "id": "epmc:MED:43173332",
+   "title": "Automated Cortical-Medullary Morphometry of the Proximal Femur Using Routine Radiographs.",
+   "abstract": "We developed an artificial intelligence framework for cortical-medullary segmentation and medullary-to-cortical area ratio (MCAR) measurement on hip radiographs. The study included 524 radiographs: Datasets A (development; n = 176), B (hospital external evaluation; n = 140), and C (public external evaluation; n = 208). Segmentation was evaluated on 27 held-out A images, all B images, and 40 C images. Standard U-Net was compared with the proposed model on C. Agreement with manual cortical thickness index (CTI), Dorr ratios and MCAR was evaluated using intraclass correlation coefficients (ICCs). MCAR increased from 0.84 to 1.37 across four sections (adjacent comparisons, P < 0.001). Cortical and medullary Dice were 0.9582 and 0.9735 in A, 0.96 and 0.98 in B, and 0.8446 and 0.8015 in C, respectively. Compared with U-Net, cortical and medullary Dice in C increased by 0.0250 and 0.0500, respectively (Holm-adjusted P < 0.001). Shared-region MCAR ICCs were lower in C (0.638-0.824) than B (0.878-0.934). CTI ICCs were 0.9679 in B and 0.9165 in C; corresponding Dorr ratio ICCs were 0.9650 and 0.9626. Dorr accuracy was 130/140 (92.86%) in B and 189/200 (94.50%) among valid C outputs; eight of 208 C images had no output. The framework supported segmentation and sectional morphometry. External measurement agreement varied; complete-workflow and clinical validation remain necessary.",
+   "authors": [
+    "Wang X",
+    "Li Y",
+    "Zhou Q",
+    "Xiu Z"
+   ],
+   "date": "2026-12-11",
+   "venue": "Journal of imaging informatics in medicine",
+   "url": "https://doi.org/10.1007/s10278-026-02623-6",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 2,
+   "q": "レントゲンから骨の強さの手がかりを自動で測れる？",
+   "summary": "股関節のレントゲン524枚で、大腿骨の皮質と髄腔をAIで分け、その面積比を測る手法を作った。外部のデータでも評価し、標準的なU-Netと比べ、手作業の指標との一致を調べた。"
+  },
+  {
+   "id": "epmc:MED:43173362",
+   "title": "Conserved local sequence associations with CpG and non-CpG methylation across human methylomes.",
+   "abstract": "To evaluate the reproducibility of local DNA sequence-methylation associations across human CpG and non-CpG methylomes and explore their behavior in a small matched liver cancer cohort. Public whole-genome bisulfite and oxidative-bisulfite datasets from H1 embryonic stem cells, adult liver, pancreas and sigmoid colon, HepG2 cells, motor neurons, and four matched liver normal-tumor pairs were reanalyzed. Flanking-nucleotide effects, complete NNCGNN or seven-nucleotide context hierarchies, genomic compartments, coverage strata, and tumor-context interactions were evaluated. CpG context rankings were reproducible across independent libraries and tissues and remained evident in compartment- and coverage-stratified analyses. H1 CHG and motor-neuron CpH profiles showed distinct, internally reproducible context preferences. In four matched liver normal-tumor pairs, motif-specific differences were heterogeneous across patients; exploratory compartment-adjusted analyses identified context-dependent patterns requiring independent validation. In internal leave-one-patient-out evaluation, adding NNCGNN context modestly reduced absolute CpG methylation prediction error in all four held-out patients, but did not improve prediction of motif-specific tumor-normal changes. Short-range sequence context is consistently associated with human methylation patterns, but observational associations do not establish causation, individual-locus predictive performance, or clinically generalizable tumor biomarkers.",
+   "authors": [
+    "Kovalchuk I"
+   ],
+   "date": "2026-12-11",
+   "venue": "Epigenomics",
+   "url": "https://doi.org/10.1080/17501911.2026.2777064",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 2,
+   "q": "DNAの並びはメチル化のされやすさを決める？",
+   "summary": "公開されている複数のヒトの組織・細胞のデータを解析し、DNAの並びとメチル化（遺伝子の目印）の関係が、CpGと非CpGの両方で再現されるか調べた。肝がん4組での挙動も探っている。"
+  },
+  {
+   "id": "epmc:MED:43173310",
+   "title": "Association between altered glucose/lipid metabolism-regulating hormones, neurometabolism, and cognitive impairment in unmedicated atypical depression.",
+   "abstract": "Major depressive disorder (MDD) is highly heterogeneous. This study aimed to explore the subtype- specific pathophysiological characteristics of major depressive disorder with atypical features (MDD-AF) by analyzing metabolic hormones, neurometabolic indices, and cognitive function, laying a foundation for subsequent research. A total of 101 drug-naive participants were enrolled, including 31 MDD-AF patients, 37 MDD patients without atypical features (MDD-NA), and 33 healthy controls (HCs). Serum levels of insulin, ghrelin, leptin, and adiponectin were measured. Proton magnetic resonance spectroscopy (¹H-MRS) was used to detect neurometabolic indices, including the N-acetylaspartate / phosphocreatine + creatine (NAA/PCr + Cr) ratio and the glycerophosphocholine + phosphocholine / phosphocreatine + creatine (GPC + PC/PCr + Cr) ratio, in the bilateral prefrontal cortex, anterior cingulate cortex (ACC), and thalamus. Cognitive function was evaluated using the Chinese version of the MATRICS Consensus Cognitive Battery. MDD-AF patients showed elevated insulin levels (vs. HCs) and relatively reduced ghrelin levels (vs. MDD-NA). MDD-AF also exhibited increased GPC + PC/PCr + Cr ratio in the right thalamus (vs. HCs), which was positively correlated with age of onset and negatively correlated with Hamilton Depression Scale scores, but showed no associations with metabolic hormones or cognitive domains. MDD-NA showed a significantly higher GPC + PC/PCr + Cr ratio in the right ACC compared with HCs. Cognitively, MDD-AF had more severe impairments than MDD-NA in most domains, especially in attention/vigilance and social cognition, with milder reasoning/problem-solving deficits. MDD-AF exhibits distinct characteristics: elevated insulin, relative ghrelin reduction, and subtype-specific cognitive deficits. After correction, the neurometabolic finding was elevated right ACC GPC + PC/PCr + Cr in MDD-NA. The right thalamic finding in MDD-AF was exploratory.",
+   "authors": [
+    "Zhong Q",
+    "Wu Y",
+    "Song X",
+    "Wang Y"
+   ],
+   "date": "2026-12-12",
+   "venue": "European archives of psychiatry and clinical neuroscience",
+   "url": "https://doi.org/10.1007/s00406-026-02442-4",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "tldr": "Cognitively, MDD-AF had more severe impairments than MDD-NA in most domains, especially in attention/vigilance and social cognition, with milder reasoning/problem-solving deficits, with milder reasoning/problem-solving deficits.",
+   "cites": 0,
+   "score": 3,
+   "q": "食欲のホルモンは、非定型うつ病で違う？",
+   "summary": "薬を飲んでいない非定型のうつ病31人、通常のうつ病37人、健常33人を比べた。非定型は通常型より、注意や社会的認知など多くの認知機能の障害が重かった。代謝ホルモンも測っている。"
+  },
+  {
+   "id": "epmc:MED:43172882",
+   "title": "Selective Lanthanide Coordination Enables Ligand-Directed Isolation of Tumor-Derived Extracellular Vesicles.",
+   "abstract": "Tumor-derived extracellular vesicles (TEVs) serve as theranostic agents in cancer diagnosis and immunotherapy, yet their clinical application is limited by the lack of methods that can isolate disease-relevant subpopulations with ligand-directed selectivity. Here, we report a chemically defined europium (Eu3+)-tagging strategy that enables the selective capture of TEVs through Eu3+-sialic acid (SA) coordination. Exploiting aberrantly elevated sialylation on the TEV surface, a bimetallic cobalt (Co2+)/Eu3+ complex undergoes SA-triggered partial Eu3+ displacement, generating a Eu3+-glycan chelate as a chemical recognition handle for TEV isolation. Spectroscopic characterization, density functional theory calculations, and molecular dynamics simulations delineate the energetics and structural basis of the coordination process, revealing fluorescence activation upon glycan binding and supporting the nature of Eu3+-selective coordination in complex biological environments. This chemical isolation method enables antibody-free isolation of TEVs that retain membrane integrity and intact surface proteins by using conventional benchtop centrifugation. The resulting Eu3+-tagged TEVs, termed antigenically active extracellular vesicles (aEVs), exhibit enhanced homotypic tumor targeting and surface protein-dependent immunomodulatory properties, allowing glycan-level profiling and inducing innate and inflammatory activation with delayed tumor growth in triple-negative breast cancer. This work establishes Eu3+-glycan coordination chemistry as a strategy for ligand-directed TEV isolation, integrating molecular profiling with an immunotherapeutic evaluation.",
+   "authors": [
+    "Zhang T",
+    "Zhen X",
+    "Jia L",
+    "Lin Y"
+   ],
+   "date": "2026-12-12",
+   "venue": "ACS nano",
+   "url": "https://doi.org/10.1021/acsnano.6c14356",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "がん由来の小胞を金属で釣り上げられる？",
+   "summary": "がん細胞が出す小さな袋（細胞外小胞）の表面に多い糖（シアル酸）に、ユーロピウム金属が結合する性質を使い、がん由来の小胞だけを選んで捕まえる方法を報告した。"
+  },
+  {
+   "id": "epmc:MED:43173108",
+   "title": "Markers of inflammation and monocyte activation are associated with mid-term mortality in heavy drinkers.",
+   "abstract": "To analyse the association between markers of monocyte activation (sCD163 and sCD14) and of systemic inflammation (Interleukin 6 [IL-6] and IL-10) and mortality in a series of patients with severe Alcohol Use Disorder (AUD). Longitudinal study in patients admitted for treatment of AUD at two teaching hospitals in Barcelona between June 2013 and October 2023. To detect the association between markers of monocyte activation and inflammation in the highest quartile and mortality we performed adjusted Cox regression analyses. We included 463 patients (23% women) with a median age of 49.5 years (interquartile range (IQR): 43-56). The median of alcohol intake before admission was 150 grams per day (IQR: 100-225) and the median duration of AUD was 20 years (IQR: 10-28). The median levels of sCD163, sCD14, IL-6 and IL-10 were 732 ng/mL (IQR: 460-1000), 1.73 × 106 ng/mL (IQR: 1.36-2.24), 3.28 pg/mL (IQR: 1.07-7.76) and 0.56 pg/mL (IQR: 0.02-2.01), respectively. As of October 2023, 60 patients (13%) had died. The median follow-up was 3.80 years (IQR: 2.89-4.96) and the mortality rate was 3.1 per 100 patient-years. Patients with levels of sCD163, sCD14 and IL-6 in the highest quartile, but not of IL-10, had a greater risk of death [hazard ratios of 3.08 (95% Confidence Interval [CI]: 1.68-5.63), 1.83 (95% CI: 1.02-3.25), 1.90 (95% CI: 1.05-3.42) and 0.80 (95% CI: 0.42-1.50), respectively]. In this series of AUD patients, those with levels of sCD163, sCD14 and IL-6 in the highest quartile had a higher risk of death.",
+   "authors": [
+    "Casado-Carbajo J",
+    "Zuluaga P",
+    "Leis A",
+    "Garcia-Calvo X"
+   ],
+   "date": "2026-12-12",
+   "venue": "European journal of internal medicine",
+   "url": "https://doi.org/10.1016/j.ejim.2026.107332",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "炎症の血液マーカーで大酒飲みの余命が分かる？",
+   "summary": "重いアルコール依存症の患者463人を追跡し、単球の活性化や炎症を示す血液マーカーが高い人ほど、中期の死亡が多いかを分析した。上位4分の1での死亡との関連を調べている。"
+  },
+  {
+   "id": "doi:10.2964/jsik_2026_025",
+   "title": "コプト語グノーシス主義文書の TEI XMLコーパス化 －ユダの福音書を中心に－",
+   "title_en": "Building a TEI XML Corpus of Coptic Gnostic Texts: Focusing on the Gospel of Judas",
+   "abstract": "本稿では，コプト語グノーシス主義文書の動詞・目的語構文研究を目的として，ユダの福音書（チャコス写本収録）を中心とした初期コプト語写本の TEI XMLコーパス構築の方法論と成果を報告する．TEI P5ガイドラインに基づく符号化スキーマを設計し，サイード方言の形態統語的特性に対応した動詞・項構造のアノテーション体系を構築した．具体的には，他動詞・自動詞の区別，直接目的語の標示形式，および名詞句・不定詞句を目的語とする構造的交替を精密に記述可能なタグセットを提案する．本コーパスは Coptic SCRIPTORIUMとの互換性を考慮しつつ，グノーシス主義文書に特有の神学語彙を含む動詞・目的語の共起パターンの体系的検索・定量分析を可能にする基盤を提供する．本稿ではコーパス設計の原則および符号化事例を示したうえで，今後の言語学的分析・文体統計学的分析への展望を述べる．",
+   "authors": [
+    "生田目 心愛",
+    "宮川 創"
+   ],
+   "date": "2026",
+   "venue": "情報知識学会誌",
+   "url": "https://www.jstage.jst.go.jp/article/jsik/36/2/36_2026_025/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "方言",
+   "account": "jstage",
+   "score": 2,
+   "q": "古代の福音書を、検索できるデータにするには？",
+   "summary": "グノーシス主義の「ユダの福音書」など初期コプト語の写本を、TEI XML形式のコーパスにする方法を報告。動詞と目的語の構造を細かく記述するタグを設計し、今後の言語分析の土台にする。"
+  },
+  {
+   "id": "doi:10.3330/hikakuseiriseika.43.93-2",
+   "title": "動物界にみられる睡眠の多様性と進化（訂正版）",
+   "title_en": "Diversity and Evolution of Sleep Across the Animal Kingdom (Revised Version)",
+   "abstract": "本総説では, 脊椎動物から無脊椎動物に至るまでの幅広い動物群における睡眠の構造・機能とその進化的多様性について比較生物学的に整理した。哺乳類と多くの鳥類ではREM睡眠（REM : rapid eye movement）とnon-REM睡眠からなる二種類の睡眠がみられ, その機能については未解明な部分も多いが、記憶固定や身体回復、脳発達、認知機能との関連が指摘されている。哺乳類では陸生種で、REM睡眠とnon-REM睡眠の二種類の睡眠が保存される一方, 水生種では半球睡眠やREM睡眠抑制など生活様式に応じた適応的変化がみられ, 単孔類ではREM/non-REM睡眠の区別が不明瞭な睡眠が報告される。鳥類も同様に二種類の睡眠を有し, 半球睡眠や強固な睡眠恒常性制御を示す。爬虫類では特徴の異なる２つの睡眠段階を周期的に繰り返す特徴的な睡眠構造がみられ、REM睡眠を含む睡眠構造の祖先型である可能性が指摘されている。両生類や魚類は明確なREM睡眠とnon-REM睡眠は示さないが, 睡眠様の行動・生理状態が観察される。さらに脊椎動物の祖先型とされる円口類や無脊椎動物においても, 睡眠が確認されており, 頭足類のタコではactive/quietの二種類の睡眠に分類されることが報告されている。これらの比較は, 睡眠の機能が系統を超えてどのように保持され, 変容してきたのかを理解する上で重要である。",
+   "authors": [
+    "大川 晴斗",
+    "田中 拳斗",
+    "林 悠"
+   ],
+   "date": "2026",
+   "venue": "比較生理生化学",
+   "url": "https://www.jstage.jst.go.jp/article/hikakuseiriseika/43/2/43_93_2/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "睡眠",
+   "account": "jstage",
+   "score": 4,
+   "q": "タコも眠る？動物の睡眠はどこまで進化した？",
+   "summary": "哺乳類・鳥類から爬虫類、魚類、タコなどの無脊椎動物まで、睡眠の多様性を整理した総説。哺乳類と鳥類にはレム睡眠と非レム睡眠があり、タコにも活動と静止の2種の睡眠が報告されている。"
+  },
+  {
+   "id": "doi:10.2186/ajps.18.269",
+   "title": "高齢者の睡眠歯科医学",
+   "title_en": "Focus of dental sleep medicine on obstructive sleep apnea in older adults: A narrative review",
+   "abstract": "PURPOSE: To review dental sleep medicine in older adults based on the literature. STUDY SELECTION: This narrative review focuses on sleep physiology, common sleep disorders, and obstructive sleep apnea (OSA) in older adults and their management. RESULTS: Sleep physiology differs between older and younger adults, with sleep disturbances occurring more frequently in older adults. The prevalence of insomnia increases in older adults due to age-related changes in sleep physiology. Insomnia, sleep-disordered breathing, periodic limb movement disorder, restless legs syndrome, and rapid eye movement (REM) sleep behavior disorder are common sleep disorders in older adults. OSA is more prevalent in older adults, and its effects on them are considered more substantial than those on younger adults. The treatment of older patients with mandibular advancement devices may be less effective and more complex owing to potential impairments in oral and dental health. Furthermore, the prevalence of edentulism in older adults is decreasing while life expectancy is increasing. CONCLUSIONS: As older adults have comorbidities that affect sleep quality, dentists should consider the effects of sleep physiology and sleep disorders in these patients. OSA may decrease the quality of life and increase the risk of developing other diseases. Therefore, dentists proposing treatment with mandibular advancement devices need to inform patients of their potential lack of efficacy and the requirement for careful follow-up owing to known and unknown side effects.",
+   "authors": [
+    "奥野 健太郎",
+    "王 麗欽",
+    "Almeida Fernanda R."
+   ],
+   "date": "2026",
+   "venue": "日本補綴歯科学会誌",
+   "url": "https://www.jstage.jst.go.jp/article/ajps/18/3/18_269/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "睡眠",
+   "account": "jstage",
+   "score": 2,
+   "q": "お年寄りの眠りと歯科はどう関わる？",
+   "summary": "高齢者の睡眠の変化、不眠や睡眠時無呼吸などの睡眠障害と、その対処を歯科の立場から整理した総説。高齢になると睡眠の質が変わり、不眠が増えると述べている。"
+  },
+  {
+   "id": "doi:10.3130/aije.91.72",
+   "title": "暑熱環境における手掌冷却が睡眠時の生理・心理反応に及ぼす影響",
+   "title_en": "EFFECTS OF PALMS COOLING ON PHYSIOLOGICAL AND PSYCHOLOGICAL RESPONSES DURING SLEEP IN A HOT ENVIRONMENT",
+   "abstract": "A study examining the effects of palms cooling (PC) using Phase-Change Materials (PCM) in a hot environment on the sleep of young men found that the duration of nighttime awakenings was significantly reduced by 21 min, resulting in a 7.8% improvement in sleep efficiency. Skin temperature and sweat loss were also lower due to PC, and the sensation of falling asleep and maintaining sleep improved significantly, along with an increase in comfort. It was presumed that the PC utilized the cooling through the arteriovenous anastomoses (AVA) in the palms, which are peripheral parts of the body.",
+   "authors": [
+    "飯原 遼太",
+    "都築 和代"
+   ],
+   "date": "2026",
+   "venue": "日本建築学会環境系論文集",
+   "url": "https://www.jstage.jst.go.jp/article/aije/91/840/91_72/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "睡眠",
+   "account": "jstage",
+   "score": 4,
+   "q": "手のひらを冷やすと、暑い夜によく眠れる？",
+   "summary": "暑い環境で若い男性が相変化材料で手のひらを冷やすと、夜中に目覚める時間が21分減り、睡眠効率が7.8%上がった。皮膚温や発汗も下がり、寝つきと快適さも改善した。"
+  },
+  {
+   "id": "doi:10.1254/fpj.25096",
+   "title": "新規オレキシン受容体拮抗薬ボルノレキサント（ボルズィ<sup>®</sup>錠2.5 mg，5 mg，10 mg）の薬理学的特徴と臨床試験成績",
+   "title_en": "The preclinical profiles and the clinical efficacy and safety of vornorexant (Vorzzz<sup>®</sup> tablets), a new orexin receptor antagonist",
+   "abstract": "Traditionally, benzodiazepines and non-benzodiazepines have been primary pharmacological treatments for insomnia. The introduction of orexin receptor antagonists has provided safer alternatives. Orexin is a neuropeptide involved in maintaining wakefulness, and blockade of its receptors OX1 and OX2 is considered to promote sleep with minimal disruption to the natural sleep. Vornorexant (Vorzzz® tablets 2.5 mg, 5 mg, 10 mg) is a dual orexin receptor antagonist developed in Japan and approved in August 2025 for insomnia. Designed with a short elimination half-life, vornorexant aims to minimize next-day residual effects-a common limitation of conventional hypnotics. In rat electroencephalogram studies, vornorexant increased both non-REM and REM sleep. Phase I trials confirmed rapid absorption and elimination in healthy volunteers. In Phase III trials, vornorexant improved sleep onset, sleep maintenance, and daytime functioning in both short- and long-term use. In a Phase II trial, improvements in both sleep onset latency and sleep maintenance were observed through polysomnographic assessment, confirming efficacy of the intervention based on objective measures. Regarding safety, an increase in the incidence of somnolence with increasing dose was observed, but no adverse events of major clinical concern were identified. No events of dependence, withdrawal, rebound insomnia, or suicidal ideation/behavior were observed. Consistent with its short elimination half-life, findings from clinical trials indicated that vornorexant at doses up to 10 mg did not impair next-day functioning including driving performance, suggesting minimal residual effects. These findings support vornorexant as a promising new therapeutic option for insomnia, offering both efficacy and safety.",
+   "authors": [
+    "横田 遥",
+    "地野 之浩",
+    "柴山 加世子",
+    "茶木 茂之"
+   ],
+   "date": "2026",
+   "venue": "日本薬理学雑誌",
+   "url": "https://www.jstage.jst.go.jp/article/fpj/161/3/161_25096/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "睡眠",
+   "account": "jstage",
+   "score": 2,
+   "q": "新しい睡眠薬ボルノレキサントはどんな薬？",
+   "summary": "覚醒を保つ物質オレキシンの受容体を遮って眠りを促す新薬、ボルノレキサントの特徴と臨床試験の成績の解説。従来の睡眠薬より安全な選択肢で、2025年8月に日本で承認された。"
+  }
+ ]
+}
