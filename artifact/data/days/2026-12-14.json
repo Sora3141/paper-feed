@@ -1,0 +1,1139 @@
+{
+ "v": 1,
+ "date": "2026-12-14",
+ "posts": [
+  {
+   "id": "openalex:W7242443294",
+   "title": "Phosphate-Solubilizing Pantoea wallisii NVC-DR2 Enhances Baby Corn Yield Under Contrasting P2O5 Application Rates",
+   "abstract": "Phosphate-solubilizing bacteria may improve phosphorus availability and reduce dependence on mineral phosphorus fertilizers. This study aimed to isolate and characterize the indigenous phosphate-solubilizing bacterium Pantoea wallisii NVC-DR2 and evaluate its effects on the soil properties, growth, yield, and nutritional quality of baby corn under different P2O5 application rates. P. wallisii NVC-DR2 was isolated from baby corn roots in An Giang, Vietnam, characterized morphologically and biochemically, and identified by 16S rRNA gene sequencing. Phosphate-solubilizing activity was assessed using qualitative and quantitative assays, followed by a two-factor field experiment combining bacterial inoculation with four P2O5 application rates (0, 200, 300, and 400 kg P2O5 ha−1). P. wallisii NVC-DR2 produced a clear phosphate-solubilization halo and increased soluble P to 234 mg L−1 after 7 days of incubation, compared with 5.6 mg L−1 initially. Under field conditions, bacterial inoculation increased post-harvest soil total N and available P and improved plant growth at 30 days after sowing. Inoculation also affected fresh ear weight, cob weight, aboveground biomass, and the lipid, protein, N, P, and K concentrations of baby corn. Significant interactions between bacterial inoculation and P2O5 application rate were observed for fresh ear weight, cob weight, leaf number, and P concentration, indicating that some responses to inoculation depended on the level of P2O5 applied. These findings demonstrate the potential of indigenous P. wallisii NVC-DR2 to improve baby corn performance and support more efficient phosphorus fertilization under field conditions.",
+   "authors": [
+    "Nguyen Van Chuong",
+    "Tri Huu Nguyen",
+    "Nguyen Trung Chinh",
+    "Tran Thanh Liem"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.3390/bacteria5040080",
+   "venue": "Bacteria",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 2,
+   "q": "根に住む菌でリン肥料を減らせる？",
+   "summary": "ベトナムのベビーコーンの根から取った、土のリンを溶かす菌を畑で試した。菌をまくと土の窒素や有効リン、穂の重さなどが変わり、一部はリン肥料の量しだいだった。"
+  },
+  {
+   "id": "openalex:W7242598669",
+   "title": "Lettuce in trays: the 25.09 cm³ cell wins in the nursery, but the measured recommendation is the 200-cell tray",
+   "abstract": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24684743. Comparison of trays of 128, 200 and 288 cells for lettuce seedlings verified in the full reading of Marques et al. (2003): the 25.09 cm³ cell produces the best seedlings in the nursery, those of 12.39 cm³ equal in the field the largest ones at 30 days from transplant and those of 7.93 cm³ come last in both phases, with the printed precision that the authors' recommendation is the 200-cell tray and that the primary source carries an internal discrepancy of 26 versus 28 days. Article derived from Book 22 of this publishing house, with which it is cited in network (§23); piece VIV-A126 of the harvest of Book 22, corresponding to chapter 30 of the parent book. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+   "authors": [
+    "Lucas Mateo Tabares Franco",
+    "Julián Andrés Jaramillo Ospina",
+    "Juan Carlos Velásquez Franco"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.5281/zenodo.24824890",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 1,
+   "q": "レタスの苗箱は何穴が最適？",
+   "summary": "レタス苗の128・200・288穴のトレーを比べた既存研究の再読。苗には25.09cm³の穴が最良だが、著者の推奨は200穴トレーだと整理している。"
+  },
+  {
+   "id": "openalex:W7237330764",
+   "title": "EFFECT OF DIFFERENT LEVELS OF A GROWTH REGULATOR ON MORPHOLOGICAL INDICATORS AND BIOMASS OF SPROUTED BARLEY",
+   "abstract": "Objective: The research was conducted in the laboratories of the Department of Life Sciences/ /College of Education for Women/University of Tikrit to study the response of sprouted barley Hordeum vulgare L. to 4 concentrations of the commercial plant growth regulator Atonik. The treatments included a control T1(with no additive), T2 (0.25 ml/L), T3 (0.50 ml/L), and T4 (0.75 ml/L). Method: The experiment followed a Completely Randomized Design (CRD) with 3 replicates / treatment. Growth was monitored on days 3, 6, 9, 12, and 15, assessing the following parameters: shoot length, root length, number of leaves, fresh weight, and dry weight. Results: The results, analyzed using the Least Significant Difference (LSD) test, revealed significant differences (P≤0.05) in favor of treatment T3. In 14th day the T3 record highest growth rates in shoot length of 17.50 cm and a root length of 14.20 cm also 2.60 leaves /plant compare with control which recorded 11.20 and 8.40 cm and 1.10 leaves / plant respectively. That morphological superiority is significant reflecte in the biomass. Significant higher in fresh weight and dry weight record in T3 comper to the control. Novelty: The application of growth regulator Atonik at concentration of 0.50 ml/L is the optimal dosage to stimulating vegetative and root growth as well as enhancing biomass productivity in sprout barley.",
+   "authors": [
+    "Shaymaa Ali Hassan"
+   ],
+   "date": "2026-11-17",
+   "url": "http://eprints.umsida.ac.id/17570/1/IJMI_SHAYMAA_Effect%2Bof%2BDifferent%2BLevels.pdf",
+   "venue": "Umsida Repository (Universitas Muhammadiyah Sidoarjo)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 1,
+   "q": "麦もやしに生長促進剤は効く？",
+   "summary": "発芽させた大麦に市販の生長促進剤アトニックを4段階の濃度で与えた。0.50ml/Lで芽と根の長さや重さがいちばん伸びた。"
+  },
+  {
+   "id": "openalex:W7221624762",
+   "title": "Political Power and State Authority in Shakespeare’s Hamlet",
+   "abstract": "William Shakespeare’s Hamlet explores in depth the moral consequences of political corruption, governmental power, legitimacy and surveillance. The play is often described as a tragedy of revenge, psychological ambiguity and existential crisis, but the political portions of the play provide a comprehensive depiction of the link between ethical obligation and sovereign authority. The drama is set in the Danish court and depicts a polity destabilised by the illegal seizure of the throne, secret murder of a king and exercise of authority over the political institutions for personal gain. Hamlet’s resistance exposes the tensions between the desire for justice, political loyalty and moral conscience. Claudius's taking power brings up fundamental questions concerning the legitimacy of power. Shakespeare describes the state as a political system which can be corrupted when power is removed from moral ideals. This is seen in the themes of eavesdropping in the court, lying in diplomacy, use of the military to control the populace and the silencing of any dissenting voice. In this dissertation I investigate the establishment, preservation and dissolution of political authority in Hamlet through the political theories of sovereignty, Machiavellian statecraft and Foucauldian surveillance. It believes that the tragedy is not simply a judgement of individual political misbehaviour but an indictment of the institutional and moral basis of democratic government. Finally, the play implies that political power cannot survive when it is based on lying, violence and suppression of truth.",
+   "authors": [
+    "Md. Atiqur Rahman Mamun",
+    "Mohammad Shah Alam Chowdhury",
+    "Mohammad Mehedi Hasan"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.70945/jsld.v06i02.0018",
+   "venue": "Journal of Sustainable Learning and Development",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "ハムレットは権力をどう描く？",
+   "summary": "シェイクスピアのハムレットを、主権論やマキャベリ流の政治術、監視の理論で読む論考。嘘と暴力の上に立つ権力は続かない、と読み解く。"
+  },
+  {
+   "id": "openalex:W7241965763",
+   "title": "Gordofobia, dismorfia y crimen en la saga criminal de Mercedes Rosende",
+   "abstract": "This article analyzes the crime saga by Mercedes Rosende, a Uruguayan writer based in Spain. The study focuses on its protagonist, Úrsula López, an apparently ordinary woman whose normality is, in fact, entirely disruptive. The saga is structured around three central axes—fatphobia, dysmorphia, and female corporeality—which act as drivers of the protagonist’s decisions and actions. Consequently, the article examines the relationship between corporeality and power, and how this interaction becomes intertwined with the exercise of crime.",
+   "authors": [
+    "Paula Cabrera Castro"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.24310/ertci.18.2026.24545",
+   "venue": "Entreculturas Revista de traducción y comunicación intercultural",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "太った体は犯罪小説で何を語る？",
+   "summary": "ウルグアイ出身の作家ロセンデの犯罪小説の連作を分析する。太ることへの偏見、体への違和感、女性の身体の3点が主人公の行動を動かすと論じる。"
+  },
+  {
+   "id": "openalex:W7240231466",
+   "title": "DEVELOPING COMMUNICATIVE COMPETENCE IN ENGLISH THROUGH PROFESSION-ORIENTED TEACHING IN VOCATIONAL EDUCATION",
+   "abstract": "In the context of globalization and the increasing internationalization of professional activities, English language competence has become an important component of vocational education. Students are expected not only to acquire general language knowledge but also to use English effectively in situations related to their future occupations. This paper examines the role of communicative competence and profession-oriented language teaching in developing students' practical English skills in vocational institutions. The study is based on a theoretical and analytical review of communicative language teaching principles, the Common European Framework of Reference for Languages (CEFR), and approaches to English for Specific Purposes (ESP). Particular attention is paid to the integration of professional vocabulary, authentic communication tasks, collaborative learning and digital resources into English lessons. A practical teaching framework is proposed to connect language objectives with occupational contexts. The paper argues that combining general English with profession-oriented communication activities can make language learning more meaningful and relevant to students' future careers.",
+   "authors": [
+    "Turan Zeyniyeva"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.5281/zenodo.24578422",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 1,
+   "q": "職業に合わせた英語教育は効く？",
+   "summary": "職業教育で英語を教えるとき、将来の仕事に合わせた教え方が役立つと論じる文献の整理。仕事の語彙や実際の会話課題を授業に入れる枠組みを示す。"
+  },
+  {
+   "id": "openalex:W7242415985",
+   "title": "Comparison of the Efficacy of Targeted 311-nm Narrowband Ultraviolet B and 308-nm Excimer Light Phototherapy in Vitiligo Patients Using Objective Measurement - A Single-Blind Randomized Controlled Trial",
+   "abstract": "Background: Vitiligo affects quality of life and mental health despite being non-life-threatening. Treatment remains challenging. Narrowband ultraviolet B (NB-UVB) phototherapy is effective but requires prolonged treatment. The 308-nm excimer light offers greater efficacy, although no studies have objectively compared it with NB-UVB. Purpose: To compare the efficacy of targeted 308-nm excimer light and 311-nm NB-UVB in the treatment of vitiligo lesions using objective measurement. Methods: In the same anatomical region, 20 vitiligo lesions that were symmetrically matched were included. Targeted 311-nm NB-UVB was delivered to one side of the symmetrical lesion, while 308-nm excimer light was applied to the other side using simple randomization. Each lesion was treated two to three times per week for 48 sessions. Repigmentation after 12, 24, 36, and 48 sessions was evaluated using ImageJ software by two independent investigators. Result: Twenty symmetrically paired vitiligo lesions were treated randomly. Eighteen pairs were assessed up to 48 sessions, and two pairs were assessed up to 24 sessions due to enlargement of the lesions. Repigmentation was higher in the 308-nm excimer light group than in the 311-nm targeted NB-UVB group, and was significantly higher after 36 and 48 sessions (p<0.05). The calculated cumulative UV dose of 308-nm excimer light and targeted 311-nm NB-UVB necessary to achieve 50% repigmentation was 25728.67 mJ/cm2 and 41535.4 mJ/cm2, respectively. Conclusion: The 308-nm excimer light demonstrated superior efficacy in lesion repigmentation compared with targeted 311-nm NB-UVB phototherapy, while requiring a lower cumulative ultraviolet dose. Larger-scale studies are warranted to confirm these findings.",
+   "authors": [
+    "Arief Budiyanto",
+    "Viensa Ryoto",
+    "Alessandro Alfieri",
+    "Sri Awalia Febriana"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.20473/bikkk.v38.3.2026.186-193",
+   "venue": "Berkala Ilmu Kesehatan Kulit dan Kelamin",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "The 308-nm excimer light demonstrated superior efficacy in lesion repigmentation compared with targeted 311-nm NB-UVB phototherapy, while requiring a lower cumulative ultraviolet dose.",
+   "score": 2,
+   "q": "白斑にはどの紫外線がよく効く？",
+   "summary": "白斑の20か所で、左右の同じ部位に2種類の紫外線を当てて比べた。308nmのエキシマ光のほうが色が戻り、必要な紫外線の量も少なかった。"
+  },
+  {
+   "id": "openalex:W7250226919",
+   "title": "Polymorphisms in the Klotho gene cause early myocardial infarction",
+   "abstract": "INTRODUCTION AND OBJECTIVES: Klotho gene polymorphisms are known to be involved in kidney diseases, osteoporosis, neurological diseases, hypertension, and cardiovascular (CV) diseases, such as coronary artery disease. Klotho gene polymorphisms rs9536314 and rs9527025 co-segregate and related with a variety of diseases but not investigated in early acute myocardial infarction (MI). In our study, we aimed to investigate the roles of KL rs9536314 and KL rs9527025 polymorphisms in the development of early MI. METHODS: This article is a case-control study in a Turkish population. The study performed genotyping using the polymerase chain reaction (PCR) hybridization method on blood samples from 102 volunteers, aged 40 years, and younger, who did not have CV diseases and 102 volunteers who had MI. Genotyping was performed using the real time PCR. Haplotype analyses were performed to evaluate co-segregation risk analysis together with odds ratio to evaluate the effects of each SNPs. We investigated the association of KL rs9536314 and rs9527025 polymorphisms with early MI and compared individuals with MI with the control group. RESULTS: The dominant and recessive models identified the KL rs9536314 polymorphism as a risk factor for early-age acute MI, whereas the additive model did not show this association (OR-dominant: 2.727, 95% CI: [1.40-5.28], p: 0.0029; OR-recessive: 5.335, 95% CI: [1.933-14.72], p: 0.0012; OR-additive: 3.77, 95% CI: [1.0914-13.03], p: 0.035). Early acute MI risk was significantly decreased among individuals carrying the KL-VS haplotype [OR: 1.96 (1.18-3.24), p: 0.01]. CONCLUSION: We concluded that KL rs9536314 polymorphism is a risk factor for early MI and the KL-VS haplotype also increased the risk.",
+   "authors": [
+    "Meliha Merve Cicekliyurt",
+    "Alkame Akgümüş",
+    "Ümit Karadeli",
+    "Ahmet Balun"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.repc.2026.06.010",
+   "venue": "Revista Portuguesa de Cardiologia",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "It is concluded that KL rs9536314 polymorphism is a risk factor for early MI and the KL-VS haplotype also increased the risk.",
+   "score": 2,
+   "q": "一つの遺伝子型が若い心筋梗塞を招く？",
+   "summary": "トルコの若い心筋梗塞の患者102人と対照102人で、クロトー遺伝子の型を比べた。rs9536314が若い発症の危険因子で、KL-VSという型の組も危険を高めていた。"
+  },
+  {
+   "id": "openalex:W7237245994",
+   "title": "Shared genetic architecture between digestive infectious diseases and cardiovascular diseases: a genome-wide cross-trait analysis",
+   "abstract": "Background Digestive infectious diseases and cardiovascular diseases may share common genetic, inflammatory and immune-related mechanisms. However, the shared genetic architecture between these disease groups, the specific pleiotropic loci involved and the potential contribution of intestinal infectious diseases (IID) to cardiovascular risk remain incompletely understood. Methods We analysed publicly available genome-wide association study summary statistics for 36 binary traits of European ancestry, including 16 digestive infectious disease traits and 20 cardiovascular traits. Univariate linkage disequilibrium score regression was used to estimate SNP-based heritability and prioritise traits. Global and local genetic sharing were evaluated using cross-trait LDSC and SUPERGNOVA. Multi-trait analysis of GWAS, cross-trait sensitivity analyses, FM-summary fine-mapping and Bayesian colocalisation were used to identify and refine pleiotropic loci. Candidate genes and biological functions were investigated using MAGMA, tissue- and cell-type-specific enrichment analyses, transcriptome-wide association analysis and protein-wide association analysis. Bidirectional two-sample Mendelian randomisation and two-step mediation analyses using three independent gut microbiome GWAS resources were subsequently performed. Results Sixteen traits passed heritability quality control, yielding 39 trait pairs with significant global genetic correlations after Bonferroni correction. MTAG identified 41 candidate SNP records and 14 trait-pair-specific lead-SNP records representing eight unique SNPs; 39 candidate records and 12 lead records involved IID. Fine-mapping and colocalisation prioritised eight records representing four unique variants. Locus-based gene prioritisation retained 24 candidate genes across four pairs. Gene-set enrichment identified 43 significant trait-pair-GO term associations, and tissue enrichment identified seven significant associations. Transcriptome-wide analyses implicated 21 candidate genes, and proteome-wide analyses identified four associations involving three proteins. After false discovery rate (FDR) correction, forward MR supported associations of IID liability with cardiac arrhythmias, myocardial infarction, atrial fibrillation and flutter, and ischaemic heart disease; reverse MR supported only cardiac arrhythmias to IID. Five positive exploratory microbiota-IID-cardiovascular mediation patterns were described. Only the Oxalobacter -IID-cardiac arr",
+   "authors": [
+    "Jinpei Ni",
+    "Jianbo Pan",
+    "Chen Yunqing"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.64898/2026.11.17.26368334",
+   "venue": "medRxiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "Integrative genetic analyses identified recurrent pleiotropic loci, candidate genes and putative microbiome-mediated pathways linking IID with cardiovascular outcomes, and provide testable hypotheses for further functional validation and clinical investigation.",
+   "score": 2,
+   "q": "腸の感染症と心臓病は遺伝子を共有する？",
+   "summary": "消化管の感染症16種と心血管病20種の公開データを比べた。共通して関わる遺伝子の場所や候補遺伝子を見つけ、腸内細菌が仲立ちする経路を仮説として挙げた。"
+  },
+  {
+   "id": "openalex:W7235444275",
+   "title": "Tinjauan Siyasah Maliyah terhadap Pasal 23 Ayat (1) Undang-Undang Nomor 7 Tahun 2011 tentang Mata Uang dalam Praktik Pembayaran Non-Tunai",
+   "abstract": "Transaction patterns in commerce have undergone significant changes; where cash was once the standard, mobile payments or debit cards are now commonly used. This shift from cash to cashless payments is recognized under Bank Indonesia Regulations (PBI). However, in practice, this transition can lead to legal issues when businesses exclusively accept cashless payments while refusing cash. This conflicts with Article 23, paragraph (1) of Law Number 7 of 2011 concerning Currency, which prohibits anyone from refusing the Indonesian Rupiah as a legal tender for any transaction. This study employs a descriptive method with a juridical-empirical approach. The findings indicate that some business operators favor cashless systems, viewing them as more effective, practical, and efficient, while also minimizing the risk of monetary loss. Within the framework of Siyasah Maliyah (Islamic public finance/policy), cashless payment systems can be analyzed through the principles of maslahah (public interest), justice, and the protection of property. While cashless payments offer convenience for both businesses and consumers, the implementation must account for consumers who lack access to digital payment methods, ensuring that no harm (darar) is inflicted upon them.",
+   "authors": [
+    "Ai Norma Yunita",
+    "Beni Ahmad Saebani",
+    "Yana Sutiana"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.38035/rrj.v9i1.2358",
+   "venue": "Ranah Research Journal of Multidisciplinary Research and Development",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 2,
+   "q": "現金お断りの店はイスラム法で許される？",
+   "summary": "インドネシアで現金を断りキャッシュレスだけの店が出ている。法律の禁止とぶつかるため、イスラム財政の考え方で、使えない人への配慮が必要と論じた。"
+  },
+  {
+   "id": "openalex:W7242560217",
+   "title": "The Influence of Artificial Intelligence Use on the Decision-Making Patterns of Generation Z Family Couples in Household Shopping Preferences",
+   "abstract": "This study is motivated by the rapid development of Artificial Intelligence (AI) integrated into digital platforms such as TikTok, which shapes the consumption behavior of society, particularly Generation Z family couples. As digital natives, this generation is highly exposed to personalized recommendations, so that household purchasing decisions that were once discursive and experience-based are increasingly mediated by algorithmic systems. The study aims to analyze the influence of AI use on decision-making patterns, household shopping preferences, and couples’ interactional adaptation in the digital context. The method used is a qualitative approach with a netnographic (digital ethnography) design, with primary data obtained through observation of content, comments, and user interactions on TikTok, supported by documentation and literature study as secondary data. The data were analyzed using the interactive model of Miles and Huberman, comprising data reduction, data display, and conclusion drawing, and their validity was checked through source and time triangulation. The results show that AI, through personalization algorithms, is able to shift decision-making patterns toward becoming faster and based on digital recommendations; shapes shopping preferences that tend to follow trends, live shopping, and the “racun TikTok” phenomenon; and encourages changes in couples’ interaction in which content creators become a reference in decision discussions. Nevertheless, couples do not accept recommendations wholesale: they still compare prices, read additional reviews, and discuss the matter again before purchasing, so that AI functions as a collaborative aid rather than a replacement for human judgment. The conclusion of this study affirms that AI influences not only individual decisions but also the social dynamics within Generation Z families, so that critical awareness is needed in using technology in order to maintain the quality and independence of household decision-making",
+   "authors": [
+    "Lailan Irsyad"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.52029/jis.v7i2.562",
+   "venue": "Al Mashaadir Jurnal Ilmu Syariah",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "tldr": "The conclusion of this study affirms that AI influences not only individual decisions but also the social dynamics within Generation Z families, so that critical awareness is needed in using technology in order to maintain the quality and independence of household decision-making.",
+   "score": 3,
+   "q": "TikTokのAIは夫婦の買い物を変える？",
+   "summary": "TikTokを観察した調査で、AIのおすすめにより、Z世代の夫婦の買い物は速く、流行に沿うようになった。ただし夫婦は価格を比べ、話し合って決めていた。"
+  },
+  {
+   "id": "openalex:W7242069298",
+   "title": "From Control to Prevention: The Transformative Role of Internal Control Systems in Combating Corporate Misconduct",
+   "abstract": "This article investigates the transformation of the Internal Control System (ICS) from a traditional oversight tool into a proactive mechanism for preventing corporate misconduct, particularly fraud and abuse. In a dynamically changing market environment and with increasing internal and external risks, classic approaches to internal control demonstrate their limitations. The article analyzes the reasons for these limitations, examines the evolution of ICS concepts, from classical models to modern risk-oriented frameworks, and substantiates the key aspects of this transformation. Special attention is paid to practical mechanisms for implementing changes, including the integration of ICS with risk management, the application of technology, and the formation of an appropriate corporate culture. The study emphasizes that such a transformation is critically important for ensuring the economic security and sustainable development of modern organizations.",
+   "authors": [
+    "Заугарова Е. В.",
+    "Резников Н. М."
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.21779/2500-1930-2026-41-4-35-40",
+   "venue": "Herald of Dagestan State University",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "内部統制は不正を防ぐ道具になれる？",
+   "summary": "企業の内部統制が、事後のチェックから不正を前もって防ぐ仕組みに変わる流れを論じる。リスク管理との統合や技術、企業文化の役割を扱う。"
+  },
+  {
+   "id": "openalex:W7220734139",
+   "title": "Oleanolic acid-derived triterpenoids with dual TGR5 agonistic and RORγ inverse agonistic activity",
+   "abstract": "The Takeda G protein-coupled receptor 5 (TGR5) and the retinoid-related orphan receptor γ (RORγ) are key regulators of metabolic and immune pathways. This makes them attractive targets for developing anti-inflammatory and metabolic therapeutics. In this study, we designed and synthesised a series of oleanolic acid-derived triterpenoid derivatives to explore their potential as dual modulators of these receptors. The focus of the structural modifications was on the double bond, C-3 substitution, and A-ring rearrangements in order to investigate their impact on biological activity and establish structure-activity relationships within the pentacyclic triterpene scaffold. Biological evaluation using CRE-luciferase reporter assays identified oleanolic acid (1), oleanonic acid (5), and compounds 7 and 8 as TGR5 agonists with concentration-dependent activities. Oleanolic acid (1) and the newly identified seco-derivative 8 displayed the most favourable potency and efficacy profiles. Gal4-RORγ reporter assays demonstrated inverse agonistic activity for oleanolic acid (1) and compounds 7 and 8. Although 7 and 8 exhibited lower potency than 1, both retained pronounced inhibitory efficacy, indicating that substantial scaffold rearrangement remains compatible with RORγ modulation. A resazurin conversion assay showed no evidence of cytotoxicity under the conditions tested, supporting that the observed receptor effects were not attributable to general cytotoxicity. Molecular modelling and Nwat-MMGBSA calculations supported the experimental findings and emphasized the role of conserved buried water molecules in stabilising ligand-receptor interactions in both targets. Overall, these findings identify oleanolic acid-derived triterpenoids as promising scaffolds for dual TGR5/RORγ modulation and provide valuable insights for the future development of multitarget-directed ligands targeting inflammatory and metabolic disorders.",
+   "authors": [
+    "Panagiota Stamou",
+    "Alexander F. Perhal",
+    "Patrik F. Schwarz",
+    "Jorge Enrique Hernández González"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1039/d6md00471g",
+   "venue": "RSC Medicinal Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "tldr": "Oleanolic acid-derived triterpenoids are identified as promising scaffolds for dual TGR5/RORγ modulation and provide valuable insights for the future development of multitarget-directed ligands targeting inflammatory and metabolic disorders.",
+   "score": 2,
+   "q": "一つの化合物で二つの受容体を狙える？",
+   "summary": "オレアノール酸から作った化合物が、代謝と免疫に関わる2つの受容体TGR5とRORγに同時に働くかを細胞実験で調べた。一部の誘導体が両方に効いた。"
+  },
+  {
+   "id": "openalex:W7234594501",
+   "title": "Geometric constraint enables Z-type indylene ligand character",
+   "abstract": "Triylenes, group 13 element(I) ligands, are isolobal to carbon monoxide, and therefore typically behave as strong L-type donor ligands. Here we show that employing geometric constraint through chelation allows for Z-type ligand character at InI, in a T-shaped Ni0-indylene complex. Related Al chemistry is described, in addition to DFT-derived electronic insights.",
+   "authors": [
+    "Till L. Kalkuhl",
+    "Jonas Gilch",
+    "Terrance J. Hadlington"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1039/d6cc05563j",
+   "venue": "Chemical Communications",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "インジウムが電子を受け取る配位子になる？",
+   "summary": "13族のインジウム(I)は普通、電子を与える側の配位子になる。ニッケルを挟む形に固定すると、電子を受け取る側としても働くことを示した。"
+  },
+  {
+   "id": "openalex:W7242085534",
+   "title": "Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane",
+   "abstract": "The 1H-NMR relaxation rates of molecular systems can be computed from all-atom molecular dynamics simulations, providing essential support for experimental measurements. In a previous publication, we showed that these rates can also be obtained from coarse-grained simulations, provided that the positions of the spin carriers are reconstructed before the calculation. However, reconstructed trajectories often exhibit limitations, such as the omission of high-frequency motions and modified interatomic distances, whose impact on NMR observables remains poorly quantified. Here, we address this gap by applying an analytical reverse coarse- graining scheme based on the equilibrium configuration of a single propane molecule to reconstruct atomistic details from a united-atom model. The resulting NMR relaxation rates are compared to a reference all-atom model, and the signal is decomposed into intra- and intermolecular contributions to isolate reconstruction effects. We find that the error in the total R1 induced by reverse coarse-graining is at most a few percent for the propane systems considered here, owing to a partial cancellation between intra- and intermolecular contributions; the individual components deviate more strongly, up to 15 % for the intramolecular contribution at 100 K. This error arises from two combined effects: changes in typical interatomic distances due to the reconstructed structure, and slight shifts in the characteristic correlation times of the molecular dynamics. Our findings suggest that reverse coarse-graining provides a reliable route to NMR relaxation rates for small molecules and motivate future work on larger, more complex systems where reconstruction errors are expected to increase.",
+   "authors": [
+    "Simon Gravelle",
+    "David Beyer",
+    "Mariano Brito",
+    "Alexander Schlaich"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.48550/arxiv.2612.02037",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 1,
+   "q": "粗い分子模型から核磁気共鳴を出せる？",
+   "summary": "原子をまとめた粗い模型のプロパン計算から、核磁気共鳴の緩和速度を再現した。全体の誤差は多くて数%で、成分ごとには最大15%ずれた。"
+  },
+  {
+   "id": "openalex:W7233849259",
+   "title": "Reykjanes Ridge: Oblique Spreading Components, V-Shaped Ridges and Plume-Driven Thickening Budget",
+   "abstract": "Southwest of Iceland the ridge does something no other axis does at this scale: it climbs two kilometres in depth toward the island, spreads obliquely without transform faults, and carries on its flanks a set of V-shaped ridges that record pulses of hotter mantle flowing outward from the plume. The opening vector resolves into ridge-perpendicular and ridge-parallel components through the obliquity angle; the depth climb divided by its along-axis distance gives the shallowing gradient; crustal production per kilometre uses the local thickness at each end of the climb; and V-shaped ridge geometry converts the angle of the flank Vs into the ratio between along-axis pulse propagation speed and half spreading rate. Headline values are rey full rate mm per year rey = 20; rey obliquity degrees rey = 30; rey perpendicular rate mm per year rey = 17.32; rey parallel rate mm per year rey = 10; rey depth far m rey = 2500; rey depth near iceland m rey = 400. Production at the near end beside production at the far end is the starkest single contrast in this budget, and it is a temperature contrast wearing a rate's clothing.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.5281/zenodo.24279192",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "アイスランド沖の海嶺はなぜ浅くなる？",
+   "summary": "アイスランド南西の海嶺は斜めに開き、約2kmも浅くなる。開く速さの分解や地殻の厚さで、マントルの熱い上昇流の影響を数値で整理している。"
+  },
+  {
+   "id": "openalex:W7242400092",
+   "title": "Adaptive Anisotropic Gaussian Reparameterization for Ground-Penetrating Radar Full-Waveform Inversion",
+   "abstract": "Full-waveform inversion (FWI) of ground-penetrating radar (GPR) data can estimate high-resolution subsurface relative permittivity, yet restricted surface aperture, single-offset recording, and uncertain starting models frequently cause cycle skipping or short-wavelength artifacts. Combining an implicit neural representation with multiresolution feature grids helps recover finer detail, but the grid nodes remain fixed during inversion. In this work, we propose Gaussian-Reparameterized FWI, which represents perturbations to the starting permittivity model as a sum of anisotropic Gaussian basis functions. The inversion updates the amplitude of each Gaussian and also changes its center, principal-axis scales, and orientation. This allows the basis functions to adapt to subsurface interfaces during waveform fitting. Gradient-guided densification adds smaller Gaussians in regions of high accumulated gradient energy. We use the analytic Jacobian to examine how each group of parameters shapes local permittivity updates. In the Overthrust ablation, learning the basis geometry lowers reconstruction error relative to a fixed Gaussian basis with the same number of trainable parameters, and densification lowers it further under the tested schedule. In synthetic benchmarks, the proposed method performs comparably to the neural-grid hybrid under enclosing acquisition and achieves the lowest permittivity root mean square error among the tested methods under both surface multioffset and surface common-offset acquisition. At Yuelu Mountain, our method recovers consistent shallow interfaces near the fault from 11 uniform starting models with relative permittivities from 5 to 15, indicating that imaging these interfaces was not sensitive to the background permittivity.",
+   "authors": [
+    "Yuxin Liu",
+    "Pu Yang",
+    "Deshan Feng",
+    "Zhengyang Fang"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.48550/arxiv.2612.03670",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "地中レーダー画像をガウス関数で描く？",
+   "summary": "地中レーダーの波形から地下の誘電率を推定する方法で、位置と形を動かせるガウス関数の和を使った。合成データと実地データで誤差が小さくなった。"
+  },
+  {
+   "id": "openalex:W7222238774",
+   "title": "Quaternary evolution of the main Tyrrhenian coastal plains of Campanian region (Southern Italy): an overview of the interactions between climate and tectonics",
+   "abstract": "This study provides a general overview of geomorphological, sedimentological, and tectonic processes which affected the principal peri-Tyrrhenian coastal plains of the Campania Region: the Garigliano, Volturno, and Sele Plains. The primary objective is to compare the long-term evolution of these three alluvial systems by using the Unconformity-Bounded Stratigraphic Units (UBSU) method. Although these depressions originated from synchronous, eastward-migrating back-arc extension and crustal thinning, they are governed by distinct processes. The Garigliano and Volturno Plains exemplify prolonged Quaternary subsidence, where stratigraphic architecture was significantly shaped by large-scale explosive volcanism. In contrast, the Sele Plain exhibits a more complex history, marked by a critical Middle Pleistocene tectonic reversal from a subsiding to a slightly uplifting domain. This comparative analysis, supported by a vast subsurface dataset (approximately 1,200 boreholes), and field mapping, demonstrates how differing evolutionary paths result from the interplay between regional tectonics, eustatic oscillations and sedimentary inputs.",
+   "authors": [
+    "Giuseppe Corrado",
+    "Sabrina Amodio",
+    "Pietro P. C. Aucelli",
+    "Vincenzo Amato"
+   ],
+   "date": "2027-07-01",
+   "url": "https://doi.org/10.3301/rol.2026.45",
+   "venue": "Rendiconti online della Società Geologica Italiana",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "イタリアの海岸平野は気候と地殻で決まる？",
+   "summary": "イタリア南部の3つの海岸平野を、約1200本のボーリングと現地調査で比べた。いずれも沈降が続いたが、セレ平野だけ中期更新世に隆起へ転じた。"
+  },
+  {
+   "id": "openalex:W7250725136",
+   "title": "Social Return on Investment (SROI) Research in Malaysia: Current Landscape, Practical Challenges, and the Way Forward",
+   "abstract": "Standard financial statements in Malaysia record Ringgit spent and physical outputs delivered, yet they rarely capture the wider social, environmental, and economic value created by public welfare programs, corporate sustainability projects, social enterprises, and Islamic social finance. Social Return on Investment (SROI) addresses this blind spot by listening to affected communities and translating qualitative life changes into a clear monetary ratio. Even though national agendas such as the Twelfth Malaysia Plan, Malaysia MADANI, Bursa Malaysia sustainability reporting rules, and Social Enterprise Accreditation standards encourage outcome measurement, academic SROI research in Malaysia remains thin. This review examines where Malaysian SROI scholarship and practice currently stand, identifies the practical hurdles facing local teams, and sets out a realistic path forward. Searches across Scopus, Web of Science, Malaysian academic repositories, and institutional policy records located seven refereed Malaysian publications, only one of which is a Scopus empirical SROI ratio study. These seven papers focus mainly on flood mitigation, flood recovery housing, affordable public housing, grant governance, prison higher education, and waqf accountability. Institutional and corporate practice has moved faster, marked by central bank backing for Islamic social finance evaluation and Malaysia's first independently assured banking SROI report. Comparing both tracks bring four core obstacles into focus: missing Malaysian financial proxies, overlapping welfare agencies that complicate attribution, heavy resource demands on smaller community groups, and a habit of evaluating programs only after completion. To strengthen social value accounting nationwide, this paper recommends a publicly hosted Malaysian Financial Proxy Bank with tiered licensing, an Islamic social finance indicator matrix grounded in Maqasid principles, early Forecast SROI in public grant approvals, and practical evaluation toolkits for grassroots organizations",
+   "authors": [
+    "Nazimah Hussin",
+    "Brahim Daoulhadj",
+    "Suhal Kusairi"
+   ],
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.47772/ijriss.2026.101100781",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "事業の社会的価値をお金にできる？",
+   "summary": "事業の社会的な価値を金額の比にして測るSROIの、マレーシアでの研究を調べた。査読論文は7本だけで、代理指標の不足などの4つの壁を挙げ提案した。"
+  },
+  {
+   "id": "openalex:W7134287614",
+   "title": "The widening gap in tax attitudes: Role of government trust in the post COVID‐19 period",
+   "abstract": "We examine the relationship between individual‐level government trust and a cost‐based measure of redistributive commitment. Using repeated cross‐sectional surveys from Japan, redistributive inclination is measured as the maximum percentage of personal income for which respondents are willing to pay taxes under a specified transfer scenario where tax revenue is directly allocated to lower‐income individuals. This continuous tax‐rate measure captures the willingness to incur a concrete financial cost isolated from individual appraisals of government performance. We find that the association between individual government trust and acceptable tax rates is stronger in the survey waves conducted after 2018, particularly among higher‐income respondents.",
+   "authors": [
+    "Eiji Yamamura",
+    "Fumio Ohtake"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1111/coep.70062",
+   "venue": "Contemporary Economic Policy",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 3,
+   "q": "政府を信じる人ほど高い税を払う？",
+   "summary": "日本の調査で、低所得層に配るなら所得の何%まで払うかを尋ねた。政府への信頼との関係は2018年以降の調査で強まり、高所得層で特に目立った。"
+  },
+  {
+   "id": "openalex:W7250240734",
+   "title": "Market Risk Measurement of Islamic Banking Stock Using GJR-GARCH and Extreme Value Theory Approach",
+   "abstract": "Indonesia's Islamic capital market, particularly the banking sector, has expanded significantly over the past decade. Nevertheless, these financial instruments exhibit complex statistical properties, including high return volatility, asymmetric market responses to shocks (leverage effect), and return distributions with heavier tails than the normal distribution (fat tails). A critical challenge arises when conventional risk measurement approaches, most notably Value at Risk (VaR), under the normality assumption, fail to capture these extreme distributional behaviors. This limitation can systematically underestimate downside risk, with severe consequences for investors and portfolio managers. To address this gap, this study develops a more robust risk analysis framework by integrating the GJR-GARCH model with Extreme Value Theory (EVT) in a web-based analytical platform. This study uses daily return data for PT Bank Syariah Indonesia Tbk (BRIS), with the analytical pipeline including log-return transformation, stationarity testing, and asymmetric volatility estimation via GJR-GARCH. Tail risk modeling then uses the Peaks Over Threshold (POT) approach on standardized residuals, with model accuracy validated through rigorous backtesting. All computational outputs are integrated into an interactive Streamlit application that enables dynamic data visualization and automated risk calculation. This study contributes a comprehensive risk management framework that overcomes the limitations of conventional models while delivering a practical analytical tool accessible to investors and practitioners in the Islamic financial ecosystem.",
+   "authors": [
+    "Fernando Hadi Wijaya",
+    "Amri Muhaimin",
+    "Shindi Shella May Wara"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.32877/bt.v9i2.4200",
+   "venue": "bit-Tech",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "イスラム銀行株の暴落リスクを測れる？",
+   "summary": "インドネシアのイスラム銀行株の日々の収益率に、変動を表す模型と極端な値の理論を組み合わせた。結果を動かして使えるWebアプリにまとめた。"
+  },
+  {
+   "id": "openalex:W7239389607",
+   "title": "Zr–Ti Dual Modulation in NiFeCoZrTi Multimetallic Electrocatalysts for Enhanced Alkaline Oxygen Evolution",
+   "abstract": "The oxygen evolution reaction (OER) is hindered by sluggish kinetics, motivating the development of multimetallic catalysts with tailored metal-oxygen environments. Here, NiFeCoZrTi and three controls (NiFeCoZr, NiFeCoTi, and NiFeCo) were prepared through microfluidic-assisted precursor formation and H2/Ar thermal treatment. XRD and HRTEM revealed local crystalline ordering, while EDS confirmed the presence of five elements within the examined regions but did not establish atomic-scale homogeneity or single-phase solid-solution formation. XPS identified oxidized Zr- and Ti-containing species near the surface. In 1 M KOH, NiFeCoZrTi required an overpotential of 270 mV at 10 mA cm-2, lower than NiFeCoZr (283 mV), NiFeCoTi (291 mV), and NiFeCo (296 mV). Its Tafel slope was 49.3 mV dec-1, compared with 65.4, 76.8, and 88.6 mV dec-1 for the respective controls. NiFeCoZrTi also exhibited the highest double-layer capacitance (3.09 mF cm-2) and the smallest impedance arc. During approximately 200 h of operation at 500 mA cm-2, the potential showed limited variation, although ICP-OES revealed element-dependent metal dissolution and changes in composition. These findings demonstrate improved apparent OER performance and sustained operation alongside measurable compositional evolution, without establishing intrinsic activity enhancement or complete structural stability.",
+   "authors": [
+    "Jiahui Wang",
+    "Peihan Yan",
+    "Yuan Cong",
+    "Zhen Zhang"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.3390/nano16231525",
+   "venue": "Nanomaterials",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "5種の金属混合で水の電気分解が進む？",
+   "summary": "ニッケル、鉄、コバルトにジルコニウムとチタンを加えた触媒は、アルカリ中の酸素発生で過電圧270mVと、比較した3種より低かった。約200時間動いた。"
+  },
+  {
+   "id": "openalex:W7241628783",
+   "title": "CARBOFLUID (Polymer Waste-to-Carbon-Black Conversion)",
+   "abstract": "CARBOFLUID converts plastic waste, end-of-life tires and composite materials into high-purity carbon black and synthetic gas. The decisive figure is yield: 30–35 % carbon black recovery against the industry-standard 8–9 %, three to four times better. Part of the synthetic gas fuels the process itself; the remainder is captured for electricity, heat or CO₂ credits. The system is modular, scaling from compact units serving a hospital, school or condominium up to large industrial installations. Every output — carbon black, synthetic fuel, thermal and electrical energy — is marketable, which is what makes the process economically viable where conventional waste-to-carbon is not.",
+   "authors": [
+    "Michael Vischmidt",
+    "D. B. Ponomarenko"
+   ],
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24661506",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "廃プラからカーボンブラックを3倍採れる？",
+   "summary": "プラごみやタイヤから、カーボンブラックと合成ガスを作る装置の紹介。業界標準の8〜9%に対し30〜35%の回収を主張している。"
+  },
+  {
+   "id": "openalex:W7250045269",
+   "title": "Novel AI-assisted well test interpretation of nonlinear flow in fractured reservoirs using genetic algorithm",
+   "abstract": "The typical production characteristics of fractured reservoirs include low production pressure differential, high single-well production and high productivity index. Such reservoirs belong to dual-porosity media, featuring the coupled coexistence of matrix rock systems and fracture network systems. Fracture systems supply fluids to wellbores and act as dominant seepage channels for reservoir fluids. Benefiting from high fracture permeability, fluids flow with low resistance and high velocity in fractures, resulting in a piecewise correlation between flow velocity and pressure gradient that combines linear and nonlinear behaviors. Better fracture development corresponds to stronger reservoir heterogeneity, greater impacts of fractures on fluid seepage behaviors, and more prominent nonlinear flow characteristics. According to literature review, existing studies rarely discuss nonlinear seepage laws and mathematical solutions for well test interpretation in fractured reservoirs, and mostly focus on the effects of fracture systems on seepage pressure and physical modeling. Based on fundamental seepage theories of fractured reservoirs, this paper conducts in-depth research on nonlinear seepage motion equations, and proposes two novel numerical methods: simplified solution and accurate solution for nonlinear segments of motion equations. The simplified method adopts least-square linear regression to fit the nonlinear velocity-pressure gradient relationship, thereby obtaining an equivalent linear correlation. The accurate method directly substitutes nonlinear relational expressions into seepage equations and dynamically updates fluid velocity during calculation. Given numerous well test parameters of fractured reservoirs and weak linear correlations among them, this paper introduces artificial intelligence assistance based on adaptive genetic algorithms. The algorithm is fully integrated into the entire well test interpretation workflow. It iteratively searches and optimizes parameter combinations until high-precision matching between theoretical calculation data and field measured data is achieved. Finally, well test interpretation analysis is successfully applied to a fractured reservoir case in the Middle East, with high-quality matching results obtained for both log-log pressure curves and pressure derivative curves. Rigorous theoretical derivation and reliable field applicability make the proposed method referable for relevant researchers.",
+   "authors": [
+    "Weihua Dai",
+    "Weichao Li",
+    "Yikai Zhang",
+    "Xiaoxun Wan"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s12145-026-02210-x",
+   "venue": "Earth Science Informatics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "割れ目だらけの油層の流れをAIで読む？",
+   "summary": "割れ目の多い油層の坑井試験を解釈するため、流れの式の2つの解き方と遺伝的アルゴリズムによる自動探索を提案した。実際の坑井データに適用できた。"
+  },
+  {
+   "id": "openalex:W7238071766",
+   "title": "Integrating cultural heritage into Earth system governance: Rethinking institutions for illegal wildlife trade",
+   "abstract": "Despite decades of international agreements and criminal enforcement, illegal wildlife trade (IWT) remains one of the world's largest illicit markets. Existing governance architectures have struggled to address the socio-cultural and institutional drivers that sustain both wildlife supply and demand, particularly in Southeast Asia. This paper argues that cultural heritage law represents an underexplored governance resource capable of complementing existing wildlife trade institutions. Drawing on international legal instruments, environmental economics, and behavioral theory, the paper examines how UNESCO cultural heritage frameworks can strengthen institutional fit by influencing norms, identities, and community stewardship alongside conventional regulatory approaches, broadening the existing repertoire of Earth system governance by integrating biodiversity conservation with locally embedded cultural values and practices. The paper contributes to ESG scholarship by demonstrating how biodiversity governance architectures can be strengthened through greater integration of normative, cultural, and environmental institutions, offering a complementary pathway toward protecting biosphere integrity in the Anthropocene.",
+   "authors": [
+    "Chad Patrick Osorio"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.1016/j.esg.2026.100372",
+   "venue": "Earth System Governance",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "文化遺産の考え方で密猟を減らせる？",
+   "summary": "野生生物の違法取引が止まらない。ユネスコの文化遺産の枠組みで、人々の規範や地域の守る意識に働きかければ、今の規制を補えると論じる。"
+  },
+  {
+   "id": "openalex:W7242571810",
+   "title": "Artificial intelligence-driven root-zone soil moisture prediction for drought monitoring and agricultural water management",
+   "abstract": "Meteorological variability and root-zone soil moisture (RZSM) are critical for drought assessment in semi-arid, monsoon-dependent regions. This study developed a machine-learning framework for monthly RZSM estimation and integrated it with meteorological drought information to investigate seasonal moisture variability across Bundelkhand, India, during 2000–2023. Five algorithms, including XGBoost, Random Forest, LightGBM, Support Vector Regression, and Multiple Linear Regression, were evaluated using climatic, vegetation, thermal, and geographical predictors. XGBoost demonstrated superior performance (R2 = 0.915, RMSE = 0.026 m3/m3, MAE = 0.019 m3/m3). Estimated RZSM was compared with SPI-3 using seasonal and lagged correlations. Strongest correlations occurred during post-monsoon (ERA5: r = 0.624; GLDAS: r = 0.701), followed by monsoon. Correlations declined with increasing temporal lag. Block-specific seasonal percentile thresholds identified spatial variations in moisture conditions and recurrent low-moisture areas. The integrated framework supports spatially explicit soil-moisture assessment, drought monitoring, and agricultural water-management planning in data-limited semi-arid regions.",
+   "authors": [
+    "Yogeshwar Singh",
+    "Rahul Kumar",
+    "Manoj Kumar",
+    "Shiv Vendra Singh"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1080/10106049.2026.2765616",
+   "venue": "Geocarto International",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "AIで根の土の水分を当てて干ばつを見る？",
+   "summary": "インドのブンデルカンドで、機械学習により根の周りの土の水分を月ごとに推定した。XGBoostが最良でR2は0.915、干ばつ指標とは収穫後の季節で相関が強かった。"
+  },
+  {
+   "id": "openalex:W7239381074",
+   "title": "Understanding Human and Environmental Hazards: An activity for undergraduate chemistry students",
+   "abstract": "Understanding what makes a molecule hazardous to the environment or toxic to humans is a key piece to green chemistry design. However, what do we mean when we use the terms “hazardous” or “toxic”? There are many toxicological and environmental endpoints that determine whether or not a molecule will have human an environmental impact. This activity helps students to understand more about the various endpoints and how to assess whether or not a molecule poses human and environmental risks.",
+   "authors": [],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.59877/pzwg5806",
+   "venue": "",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 1,
+   "q": "分子の有害さは何で決まる？",
+   "summary": "化学を学ぶ大学生向けに、分子が人や環境にとって有害かを決める複数の指標を学ぶ授業活動の紹介。"
+  },
+  {
+   "id": "openalex:W7170061650",
+   "title": "Increased Expression of Cd74 and MHC II Genes By Aortic Macrophages Overlaps Between Atherosclerosis and Aging in Mice",
+   "abstract": "Atherosclerosis is a chronic inflammatory condition of the arteries leading to myocardial infarction, ischemic stroke and peripheral arterial diseases. Atherosclerotic plaques, which obstruct blood flow contain functionally diverse macrophage populations including pro-atherogenic and atheroprotective subsets. Aging is a major risk factor of atherosclerosis, but the mechanism underlying aging associated risk of atherosclerosis is unclear. Here, using integrated single-cell RNA sequencing data analysis, we demonstrate that specific monocyte and macrophage subsets are enriched in atherosclerotic plaques and the aging aorta of mice. We also show that Cd74 and MHCII genes such as H2-Aa , H2-Ab1 , H2-Eb1 , and H2-DMb1 are consistently upregulated in the monocytes and macrophages from atherosclerotic plaques, the aging aorta, and the aging bone marrow of mice. Our experimental data also show increased expression of CD74 surface protein by aortic macrophages and bone marrow monocytes from aged mice. In addition, we show increased CD74 expression by primary mouse macrophages, RAW264.7 mouse macrophages and THP1 human monocytes following ox-LDL stimulation in vitro. Finally, we demonstrate that monocytes from aged mice adhere more to aortic endothelial cells in co-cultures. Thus, increased monocyte adhesion to endothelial cells may explain the enhanced proportion of specific monocyte and macrophage subsets in the aging aorta, inducing a pre-atherosclerotic condition.",
+   "authors": [
+    "Adyasha Mishra",
+    "Inderjit S Dhami",
+    "S Krishna Kumari",
+    "Supriya Borah"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1007/s10753-026-02645-w",
+   "venue": "Inflammation",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 3,
+   "q": "老化と動脈硬化は同じ免疫細胞で起きる？",
+   "summary": "マウスの血管で、動脈硬化と老化のどちらでも、免疫細胞のCd74などの遺伝子が増えていた。老いた単球は血管の内側の細胞にくっつきやすかった。"
+  },
+  {
+   "id": "openalex:W7249794165",
+   "title": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
+   "abstract": "Phosphoinositide signalling is frequently dysregulated in cancer, and genes encoding components of PI3K pathways are among the most commonly mutated genes in cancer1. Although PI3K inhibitors have been clinically approved, their efficacy remains limited, motivating the exploration of alternative nodes within the phosphoinositide networks2. Type 2 phosphatidylinositol-5-phosphate 4-kinases are a family of understudied lipid kinases that regulate phosphoinositide dynamics with a poorly defined role in tumour immunity. Here we use novel genetic and pharmacological tools to identify a critical role for PI5P4Kγ (encoded by Pip4k2c) in regulating anti-tumour immunity. Specific deletion of Pip4k2c in dendritic cells (DCs) resulted in a significant reduction in tumour burden, concomitant with an increased frequency of intratumoural DCs and expansion of highly functional CD4+ and CD8+ effector T cells. To explore the therapeutic potential of targeting PI5P4Kγ, we generated a highly selective small-molecule degrader and demonstrate that degradation of endogenous PI5P4Kγ alone delays tumour growth and enhances anti-tumour immunity. Together, our results show that DC-specific loss of Pip4k2c profoundly increases anti-tumour immunity, and that targeting endogenous PI5P4Kγ may be a promising strategy to increase anti-tumour immune responses.",
+   "authors": [
+    "Karen Olivia Dixon",
+    "Markus A. Schramm",
+    "Johannes Mofors",
+    "Xiaokai Ding"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1038/s41586-026-11130-1",
+   "venue": "Nature",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "The results show that DC-specific loss of Pip4k2c profoundly increases anti-tumour immunity, and that targeting endogenous PI5P4Kγ may be a promising strategy to increase anti-tumour immune responses.",
+   "score": 3,
+   "q": "免疫の司令塔の酵素を消すとがんに強い？",
+   "summary": "樹状細胞でPI5P4Kγという酵素の遺伝子を欠くと、マウスの腫瘍が減りT細胞が増えた。この酵素を分解する薬でも腫瘍の成長が遅れた。"
+  },
+  {
+   "id": "openalex:W7242585816",
+   "title": "The AHR–CAPN10–CDH1 axis links inflammatory stress to adherens junction disruption and barrier dysfunction in psoriasis",
+   "abstract": "BACKGROUND AND PURPOSE: Psoriasis is a chronic inflammatory skin disease characterised by epidermal hyperplasia, immune infiltration and barrier dysfunction. Although inflammatory signalling is central to its pathogenesis, the mechanisms linking inflammation to adherens junction disruption and barrier failure remain unclear. This study investigated the role of the aryl hydrocarbon receptor (AhR) signalling in regulating epidermal differentiation, junctional integrity, and barrier homeostasis in psoriasis. EXPERIMENTAL APPROACH: Human transcriptomic datasets were analysed to assess associations between the AhR and genes related to epithelial differentiation and cell junctions. These findings were validated in normal and psoriatic skin using immunohistochemistry, immunofluorescence, cytokine analysis and a serum AhR/DRE reporter assay. Functional roles of the AhR were evaluated in an imiquimod-induced psoriasiform dermatitis model using wild-type and AhR knockout mice, with hyperspectral imaging to characterise skin water-associated spectral properties and direct transepidermal water loss (TEWL) measurements to assess epidermal barrier function. Mechanistic studies in keratinocytes included barrier assays, calpain activity analysis, CAPN10 knockdown and pharmacological calpain inhibition, and promoter-binding assays. KEY RESULTS: AhR expression positively correlated with CDH1 and involucrin (IVL) in normal skin but was reduced in psoriatic lesions, which showed enhanced inflammation and suppression of junctional gene expression. Psoriatic skin exhibited reduced AhR expression, disrupted E-cadherin/β-catenin localisation and increased IL-17 levels, while serum AhR/DRE-activating capacity was decreased. AhR-deficient mice developed more severe psoriasiform dermatitis with impaired barrier function. In keratinocytes, inflammatory stress induced calpain-10-dependent AhR degradation, reducing CDH1 transcription and disrupting adherens junctions. CAPN10 silencing or calpain inhibition preserved AhR signalling and junctional integrity, while pharmacological enhancement of AhR signalling improved barrier-associated function and attenuated inflammation. CONCLUSIONS AND IMPLICATIONS: AhR deficiency exacerbates epidermal barrier dysfunction and inflammation in psoriasis. An AhR-CAPN10-CDH1 axis links inflammatory stress to adherens junction disruption, highlighting AhR signalling as a potential therapeutic target.",
+   "authors": [
+    "Chien‐Shan Chiu",
+    "Hsiang‐Yuan Hsing",
+    "Hsian‐Min Chen",
+    "Yi‐Ming Chen"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1111/bph.70748",
+   "venue": "British Journal of Pharmacology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "An AhR-CAPN10-CDH1 axis links inflammatory stress to adherens junction disruption, highlighting AhR signalling as a potential therapeutic target.",
+   "score": 2,
+   "q": "皮膚のバリアはなぜ乾癬で壊れる？",
+   "summary": "乾癬の皮膚ではAhRという受容体が減っていた。炎症でカルパイン10がAhRを壊し、細胞同士の接着が崩れる流れをマウスと細胞で示した。"
+  },
+  {
+   "id": "openalex:W7240249416",
+   "title": "Endoscopic approaches to dilation in patients with eosinophilic esophagitis",
+   "abstract": "PURPOSE OF REVIEW: Eosinophilic esophagitis (EoE) is a chronic, immune-mediated esophageal disease, that when untreated, can lead to fibrostenosis resulting in dysphagia and food impaction. When fibrostenosis and strictures occur, they often require treatment with endoscopic dilation, as anti-inflammatory medical or dietary therapy may not be sufficient alone. This review summarizes the techniques and strategies endoscopists should consider when performing dilation in patients with EoE. RECENT FINDINGS: Both balloon and bougie dilation offer well tolerated and effective treatment for strictures in EoE. The decision on which dilator type to choose is often based on several patient-level and endoscopist-level factors. A conservative and stepwise approach to dilation is advised. Endoscopists should estimate the esophageal luminal diameter prior to dilation and then select an initial dilator slightly smaller in size than this diameter. The endoscopic endpoint for dilation should be to achieve mild to moderate mucosal disruption at each session. A goal diameter of 16 mm or greater is associated with symptom relief, and empiric dilation can be considered in patients with persistent dysphagia despite histologic response. Barium esophagography and EndoFLIP measurement may provide adjunctive information to guide dilation. SUMMARY: While there are many medical and dietary treatments for EoE, endoscopic dilation is the mainstay to manage fibrostenositic strictures. A careful approach to dilation can help treat fibrostenosis and improve patient dysphagia symptoms while minimizing risk of complications.",
+   "authors": [
+    "Amrit K. Kamboj",
+    "Jared Fehlman",
+    "David A. Katzka"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1097/mog.0000000000001193",
+   "venue": "Current Opinion in Gastroenterology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "Endoscopic dilation is the mainstay to manage fibrostenositic strictures in patients with EoE and can help treat fibrostenosis and improve patient dysphagia symptoms while minimizing risk of complications.",
+   "score": 1,
+   "q": "食道が狭くなる病気はどう広げる？",
+   "summary": "好酸球性食道炎で食道が狭くなったとき、内視鏡で広げる方法の総説。少しずつ広げ、16mm以上を目標にすると症状が楽になるという。"
+  },
+  {
+   "id": "openalex:W7239630574",
+   "title": "PKM PEMBERDAYAAN IBU HAMIL MELALUI SMART-FLIPBOOK GENTLE BIRTH SEBAGAI SOLUSI NON-FARMAKOLOGIS MEREDUKSI ANXIETY DAN MANAJEMEN NYERI PERSALINAN SECARA MANDIRI DI DESA TONASA KEC SANROBONE KABUPATEN TAKALAR",
+   "abstract": "Persiapan persalinan tidak hanya mencakup aspek fisik, tetapi juga kesiapan psikologis ibu hamil. Di lingkungan masyarakat pedesaan, budaya tutur dari mulut ke mulut yang menonjolkan pengalaman persalinan menyakitkan berpotensi membentuk persepsi negatif, meningkatkan ketakutan, dan memperberat kecemasan ibu dalam menghadapi persalinan. Kondisi ini menunjukkan pentingnya edukasi kesehatan maternal yang mudah dipahami, menarik, dan dapat diakses secara mandiri. Oleh karena itu, pemanfaatan Smart-Flipbook Gentle Birth menjadi salah satu inovasi edukasi untuk meningkatkan pengetahuan ibu hamil mengenai persiapan persalinan, pengelolaan kecemasan, serta penerapan metode non-farmakologis untuk membantu meningkatkan kenyamanan selama proses persalinan. Tujuan: Kegiatan pengabdian kepada masyarakat ini bertujuan untuk memberdayakan ibu hamil di Desa Tonasa, Kecamatan Sanrobone, Kabupaten Takalar, melalui pemanfaatan Smart-Flipbook Gentle Birth guna meningkatkan pengetahuan, kesiapan psikologis, dan keterampilan dalam mengelola kecemasan serta nyeri persalinan secara mandiri. Kegiatan ini juga bertujuan memperkenalkan konsep Gentle Birth, meningkatkan pemahaman mengenai siklus Fear–Tension–Pain, serta mendorong keterlibatan keluarga dan lingkungan sosial dalam memberikan dukungan positif kepada ibu hamil. Metode: Kegiatan dilaksanakan melalui pendekatan edukatif dan partisipatif yang meliputi identifikasi kebutuhan mitra, penyuluhan tentang persiapan persalinan dan konsep Gentle Birth, pengenalan serta penggunaan Smart-Flipbook Gentle Birth, demonstrasi dan praktik teknik pernapasan, relaksasi, serta afirmasi positif. Kegiatan juga diarahkan pada pelibatan keluarga dan kader kesehatan untuk memperkuat dukungan sosial bagi ibu hamil. Evaluasi program dapat dilakukan melalui pengukuran pengetahuan dan kecemasan sebelum dan sesudah edukasi, observasi keterampilan, serta penilaian kemampuan peserta dalam menggunakan media edukasi digital. Hasil: Kegiatan yang dilaksanakan di desa Tonasa Kecamatan Sanrobone Kabupaen Takalar menghasilkan peningkatan literasi kesehatan maternal dan memberdayakan ibu hamil, lebih siap menghadapi persalinan. Pemanfaatan Smart-Flipbook Gentle Birth membantu ibu memahami proses persalinan secara lebih positif, mengenali hubungan antara ketakutan, ketegangan, dan persepsi nyeri, serta mempelajari strategi non-farmakologis untuk membantu mengelola kecemasan dan meningkatkan kenyamanan. Selain itu, program ini diharapkan memperkuat peran keluar",
+   "authors": [
+    "Sundari",
+    "Samsualam",
+    "Sitti Nurana",
+    "Sasa Hayun"
+   ],
+   "date": "2026-11-22",
+   "url": "https://ijocs.rcipublisher.org/index.php/ijocs/article/view/389",
+   "venue": "Indonesian Journal Of Community Service",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 1,
+   "q": "絵本アプリでお産の不安は減る？",
+   "summary": "インドネシアの村で、デジタル絵本を使い妊婦にお産の準備と不安への対処を教える地域活動の報告。知識と準備が進んだとしている。"
+  },
+  {
+   "id": "openalex:W7160896021",
+   "title": "Liver sinusoidal endothelial cells integrate metabolic and immune signals for MAPK-dependent BMP6 regulation and hepcidin induction",
+   "abstract": "Liver sinusoidal endothelial cells (LSECs) separate the blood from the hepatic parenchyma and thus are at the frontline as scavengers of blood-borne waste, pathogens and metabolic stimuli. LSECs are also critical for sensing systemic iron availability by controlling the synthesis of bone morphogenetic protein (BMP) 6, which is essential for hepcidin expression in hepatocytes. Hepcidin maintains systemic iron homeostasis by inhibiting dietary iron uptake and iron release from iron recycling macrophages. Hepcidin is also an acute-phase protein and its activation by inflammation requires active BMP signaling. It is incompletely understood how signals derived from inflammation, cellular damage and iron are integrated by the liver to assure adequate hepcidin expression. Here, we show that Bmp6 expression is activated in primary LSEC cultures upon their exposure to damage-associated molecular patterns (DAMPs), such as heme and myoglobin, pathogen-associated molecular patterns (PAMPs), such as lipopolysaccharide (LPS) and Fibroblast-Stimulating Lipopeptide-1 (FSL1), or oxidative stress inducers (H2O2). All regulatory cues converge at the MAPK signaling pathway, although the specific signaling branches involved are stimulus-specific. Notably, Bmp6 upregulation in LSECs in response to all signals tested is strongly enhanced by the hepatocyte secretome. As hepatocytes critically depend on active BMP/SMAD signaling to control hepcidin activation, our results reveal that multiple sources of signaling input activating Bmp6 in LSECs and hepcidin in hepatocytes serve to determine BMP/SMAD signaling strength. Furthermore, our findings suggest that hypoferremia may represent a convergent response to inflammation, oxidative stress and cellular damage, resulting from high hepcidin levels driven by elevated Bmp6 expression.",
+   "authors": [
+    "Ruiyue Qiu",
+    "Stefania Cucinelli",
+    "Christina Mertens",
+    "Ana Catarina Pêgo"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.3324/haematol.2026.301393",
+   "venue": "Haematologica",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 2,
+   "account": "medicine",
+   "score": 2,
+   "q": "肝臓の血管の細胞が鉄の量を決める？",
+   "summary": "肝臓の血管の内側の細胞は、傷や感染の信号を受けるとBmp6を出す。これが肝細胞のヘプシジン産生を強め、炎症時の血中の鉄の低下を説明しうる。"
+  },
+  {
+   "id": "openalex:W7240066735",
+   "title": "Rare Epithelial Sentinel Cells Establish Functional Domains of the Airway",
+   "abstract": "Organs exposed to the environment must sense threats in order to evoke protective physiologic responses. Recent single-cell sequencing studies of the airway epithelium have led to the identification of a suite of rare epithelial cells, many of which are unified by their ability to sense stimuli1,2. Herein, we explore how organized networks of epithelial sentinel cells transduce distinct stimuli to alter tissue function by employing a combination of cell type-specific calcium indicators, optogenetics, chemogenetics, cell ablation, and live ACh and ATP sensors. We define a new diversity of functional sentinel cells including 3 new subtypes of chemosensory tuft cells. We further show that solitary neuroendocrine cells, like their tuft cell counterparts, generate stimulus-induced waves of calcium activation. These waves originate from a central sentinel cell and expand outwards to encompass a circular domain of surrounding epithelial cells. We demonstrate that basolateral secretion and diffusion of neurotransmitters cause the activation of the surrounding epithelial effector cells including basal stem cells which were not previously known to be participants in sentinel cell-induced calcium waves. We show that these diffusion-limited domains (DLDs) are generated by specific patterns of ACh and ATP secretion characteristic of specific sentinel cell populations. The speed, intensity, and domain size of DLDs are dictated by the degree of stimulus-triggered neurotransmitter secretion. Thus, DLDs represent a unified mechanism for specifying functional domains within the airway epithelium. Triggered sentinel cells generate surrounding circular domains of increased mucociliary transport and enhance stem cell replication. Insulated sentinel cell networks are tuned to distinct stimuli. Sentinel cells are distributed in sufficient numbers to ensure comprehensive epithelial coverage. However, the amplitude and number of DLDs scale with stimulus intensity, permitting both local and global physiologic activation of the epithelium. Additionally, the distribution of sentinel cells can vary with organ anatomy, resulting in compartmentalized physiologic responses. Furthermore, cytokines modulate DLD responses. IL-1β amplifies ciliary action by generating larger and more intense DLDs, while IFN-γ reduces the density of DLDs by directly depleting sentinel cells. Finally, we show that a fungal metabolite triggers DLDs. In aggregate, we reveal a sophisticated collective of diverse ",
+   "authors": [
+    "Jiajie Xu",
+    "Matthew Ho",
+    "Regina V. Oliveira",
+    "Ella Jacobs"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.64898/2026.11.20.768192",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "How organized networks of epithelial sentinel cells transduce distinct stimuli to alter tissue function is explored by employing a combination of cell type-specific calcium indicators, optogenetics, chemogenetics, cell ablation, and live ACh and ATP sensors.",
+   "score": 4,
+   "q": "気道にまれな見張り細胞がいる？",
+   "summary": "気道に少数だけ散らばる見張り役の細胞が刺激を感じると、周りの細胞にカルシウムの波が円形に広がる。これで粘液の輸送が速まり、幹細胞も増える。"
+  },
+  {
+   "id": "openalex:W7241618832",
+   "title": "Gain effects of plantar tactile cueing using pressure and kinesiology taping during the active straight leg raise: A single-cohort study",
+   "abstract": "Plantar cutaneous input may provide tactile \"gain\" that facilitates sensorimotor integration. Whether it improves lumbopelvic control during the active straight leg raise (ASLR) and modulates task-related cortical networks remains unclear. This study aimed to determine the effects of plantar tactile cueing delivered by pressure and kinesiology taping (KT) on ASLR kinematics, trunk/hip muscle behavior, and functional near-infrared spectroscopy (fNIRS) measures. In a single-cohort, within-subject repeated-measures study, 46 healthy young adults performed unilateral ASLR under baseline and tactile conditions. Interventions included plantar pressure applied to the forefoot or heel at 5 N and 10 N, and plantar KT. Participants completed ASLR, an ASLR static hold, and ASLR horizontal displacement. Vicon 3D motion capture provided the prespecified primary endpoint (trajectory deviation). Surface electromyography quantified percentage of maximum voluntary isometric contraction (%MVIC) and onset timing of rectus abdominis, external oblique, internal oblique, and rectus femoris. fNIRS assessed task-related oxygenated hemoglobin responses and functional connectivity across prefrontal, premotor, supplementary motor, primary motor, primary somatosensory, and parietal association regions. Compared with baseline, plantar tactile cueing reduced trajectory deviation across all ASLR-related tasks (P < .05), indicating improved movement stability. Plantar pressure generally increased abdominal muscle recruitment, with comparatively limited effects under 5 N forefoot stimulation in selected contrasts. Rectus femoris onset during left ASLR occurred earlier relative to trial start under plantar pressure, while the pre-movement lead interval shortened; right-ASLR RF onset showed no significant condition effect. KT was also associated with increased rectus abdominis engagement. fNIRS showed condition-dependent increases in sensorimotor-related activation and higher functional connectivity strength indices, with larger changes during left ASLR. Nonselective plantar tactile cueing via pressure and KT was associated with improved ASLR movement stability and greater trunk muscle recruitment, accompanied by increased cortical activation and connectivity, consistent with involvement of mixed low-threshold cutaneous mechanoreceptive afferent input.",
+   "authors": [
+    "Yide Wang",
+    "Rong Bian",
+    "Jun Liao",
+    "Yide Wang"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1097/md.0000000000051715",
+   "venue": "Medicine",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "tldr": "Nonselective plantar tactile cueing via pressure and KT was associated with improved ASLR movement stability and greater trunk muscle recruitment, accompanied by increased cortical activation and connectivity, consistent with involvement of mixed low-threshold cutaneous mechanoreceptive afferent input.",
+   "score": 2,
+   "q": "足裏への刺激で体幹が安定する？",
+   "summary": "健康な46人で、足裏に圧力やテープで刺激を与えて足上げ動作を調べた。動きのぶれが減り、腹筋の働きと脳の活動が増えた。"
+  },
+  {
+   "id": "openalex:W7250742974",
+   "title": "Therapeutic Communication Strategies of Special Education Teachers in Facilitating the Social Adaptation of Autistic Students at SKH Elmyra Shanum",
+   "abstract": "Children with Autism Spectrum Disorder (ASD) experience communication barriers that hinder their social adaptation. This study aims to explore the therapeutic communication strategies of Special Education Teachers in facilitating the social adaptation of autistic students at SKH Elmyra Shanum. Using a qualitative approach with a descriptive case study design, data were collected through in-depth interviews, passive participant observation, and documentation. The results show that therapeutic communication strategies are implemented through four phases: pre-interaction, orientation, working phase, and termination synergizing with parents. These interventions significantly impact the stabilization of children's psychological resilience, reduction of social segregation, improvement of Activity of Daily Living (ADL) independence, and facilitate student transitions to regular inclusive education.",
+   "authors": [
+    "Artika Sari",
+    "Samian Hadisaputra",
+    "Ayatullah Humaeni"
+   ],
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.62159/dawuh.v8i1.3172",
+   "venue": "DAWUH Islamic Communication Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 1,
+   "q": "自閉症の子の学校適応を先生はどう助ける？",
+   "summary": "インドネシアの特別支援学校で、自閉症の子の社会適応を助ける先生の対話の工夫を聞き取った。4つの段階で進め、親とも連携していた。"
+  },
+  {
+   "id": "openalex:W7155160172",
+   "title": "Directional scattering induced optical forces on a Mie particle near a metal interface",
+   "abstract": "Optical manipulation of Mie-resonant dielectric nanoparticles is strongly influenced by their enhanced scattering and multipolar response, which fundamentally modify the balance of optical forces. In this work, we study the optical forces acting on a resonant dielectric nanoparticle placed near a metal interface, where scattering occurs into both free-space and surface plasmon-polariton (SPP) channels. We show that the interference of the induced multipoles leads to highly directional scattering in these channels, and the direction and magnitude of the scattering-induced force are directly linked to the angular directivity of the corresponding radiation channels. An analytical model based on resonant electric and magnetic dipoles allows us to decompose the scattering contributions while reproducing the results of full-wave simulations. The full Mie solution confirms that this recoil mechanism extends to particles with higher-order multipole resonances. We show that in a cross-beam configuration, where the radiation-pressure contribution is suppressed, the direction of the optical force can be changed over almost 2 π in a wide range of particle sizes, providing a route toward optical sorting of resonant nanoparticles.",
+   "authors": [
+    "Semyon Borodulin",
+    "Natalia Kostina",
+    "Mihail Petrov"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1103/l5q1-yckm",
+   "venue": "Physical review. B./Physical review. B",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 3,
+   "q": "金属の近くの粒子は光で向きを変える？",
+   "summary": "金属表面の近くにある誘電体の微粒子に光を当てると、散乱の向きに応じて力が生じる。ほぼ2πの範囲で力の向きを変えられ、粒子の選別に使えそうだ。"
+  },
+  {
+   "id": "openalex:W7223453908",
+   "title": "Physics-informed neural network for temperature field prediction and multi-parameter inversion of early-age concrete",
+   "abstract": "Predicting concrete temperature is critical for controlling thermal cracking. However, traditional finite element (FE) models rely heavily on empirical parameters and boundary assumptions, which often deviate significantly from actual site conditions. To address this issue, this paper proposes a physics-informed neural network (PINN) framework for early-age temperature field prediction and parameter inversion. First, we establish a thermal-humidity coupling multiphysics FE model. Second, the heat conduction equation, equivalent age evolution, and moisture evaporation mechanisms are embedded as physical constraints into the loss function, constructing a PINN driven by on-site monitoring data. To address the severe ill-posedness of multi-parameter joint inversion, introduce the Fisher Information Matrix (FIM) and profile likelihood for identifiability analysis. This reveals strong parameter collinearity and motivates a dimension-reduction strategy that focuses inversion on core hydration parameters, with uncertainties quantified via Markov Chain Monte Carlo (MCMC). Results show that the inverted parameters differ significantly from empirical values (21.1% and 6.5%). When fed back into an independent COMSOL model, the calibrated FE model reduces the early-stage (0- 48 h) temperature prediction MAE at key observation points by an average of 41.3%. Furthermore, temporal hold-out tests demonstrate the model's generalization capability by predicting unseen time windows (train 96 h) with an RMSE of 3.434°C, and spatial cross-validation yields robust predictions on unseen sensors. The model also maintains parameter stability under artificially injected sensor noise. This study provides a reliable data-physics fusion approach for rapid model calibration and early curing decision-making in engineering applications.",
+   "authors": [
+    "Dandan Gu",
+    "Dongyan Zhang",
+    "Pengfei Xiao",
+    "Rui Nie"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1016/j.csite.2026.108760",
+   "venue": "Case Studies in Thermal Engineering",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 2,
+   "q": "コンクリートの温度をAIで当てる？",
+   "summary": "固まり始めのコンクリートの温度を、物理法則を組み込んだニューラルネットで予測した。逆に求めた値で、試験点の温度誤差が平均41.3%減った。"
+  },
+  {
+   "id": "openalex:W7242389814",
+   "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
+   "abstract": "We present a single-term recursion relation for tree-level MHV graviton amplitudes. It is obtained from a BCFW-like deformation, analogous to the one that constructs MHV Yang--Mills amplitudes from inverse-soft factors, in which the antiholomorphic spinors of all remaining particles are shifted along a direction that tames the large $z$ behavior. The direction is chosen so that the deformation acts on Hodges' matrix as a row operation, and the recursion is one step of Gaussian elimination. Comparing the exponentiated soft operator associated with this recursion with the one associated with Hodges' earlier recursion, we find an infinite family of differential operators, the central moments of the soft shift operators, that annihilate MHV amplitudes. We also apply the construction to single-trace Einstein--Yang--Mills amplitudes.",
+   "authors": [
+    "Freddy Cachazo",
+    "Hannah Day"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.48550/arxiv.2612.04184",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 2,
+   "q": "重力の散乱の式を一項で書ける？",
+   "summary": "重力子の特定の散乱振幅を、一項だけの漸化式で求める方法を示した。その過程で、この振幅を消す無限個の微分演算子の族も見つかった。"
+  },
+  {
+   "id": "openalex:W7239843824",
+   "title": "Network Estimation and Visualization with Nestimate + cograph",
+   "abstract": "Nestimate (Saqr, López-Pernas, & Misiejuk, 2026) estimates networks from sequence and panel data, and cograph draws them. The two packages divide the work: Nestimate computes the networks, their resampling, comparisons and clusterings, and returns objects that cograph's splot() draws directly. This tutorial follows one dataset through the steps of a transition network analysis (Saqr et al., 2025; Saqr, López-Pernas, & Tikka, 2025), which has been used, for example, to map students' self-regulated learning tactics (Peeters, Saqr, & Viberg, 2020): estimating the network, checking the stability of its edges and centralities, comparing groups, and grouping the states into clusters. HTML version: https://pak.dynasite.org/Nestimate/articles/cograph-tutorial-nestimate.html",
+   "authors": [
+    "Mohammed Saqr",
+    "Sonsoles López‐Pernas",
+    "Kamila Misiejuk"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.5281/zenodo.24528511",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "遷移ネットワーク分析をRで描くには？",
+   "summary": "Rのパッケージ2つで、系列データから遷移ネットワークを推定し、描く手順のチュートリアル。安定性の確認や集団の比較、クラスタ分けを扱う。"
+  },
+  {
+   "id": "openalex:W7233860944",
+   "title": "From Metaphor to Measurement: A Formal Mathematical Framework for Fluctuational Plight Theory",
+   "abstract": "This paper provides a rigorous mathematical companion to the philosophical thesis “Plight as Ontological Emergence and Ethical Opportunity: A Fluctuational Metaphysics.” It addresses the critical need to move from metaphorical equations to a formal, empirically testable framework. We develop a comprehensive mathematical model of Fluctuational Plight Theory, grounded in dynamical systems theory, information theory, and the principles of critical phenomena. The framework defines a high-dimensional ontological state space, specifies a nonlinear stochastic differential equation for its dynamics, and operationalizes key concepts such as Plight Intensity, Emergence Potential, and Ethical Responsiveness. Using a synthetic longitudinal mood-tracking dataset designed to mimic real-world characteristics, we conduct a rigorous empirical validation of the model’s core predictions. Our findings demonstrate that (1) indicators of critical slowing down (autocorrelation and variance) significantly increase prior to phase transitions into depressive states, (2) a formally defined Plight Intensity measure serves as a robust early warning signal for these transitions (AUC = 0.793), and (3) the SINDy (Sparse Identification of Nonlinear Dynamics) algorithm can successfully recover sparse, interpretable governing equations from the time-series data. This work bridges the gap between speculative metaphysics and quantitative science, establishing a new paradigm for the mathematical modeling of suffering, resilience, and ethical interaction. It provides a concrete methodology for analyzing phenomenological time-series data and offers novel, data-driven insights into the nature of psychological distress as a complex, dynamic system.",
+   "authors": [
+    "Kwan Hong Tan"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.5281/zenodo.24270770",
+   "venue": "PhilPapers (PhilPapers Foundation)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 2,
+   "q": "苦しみの数理モデルは気分の急落を予告する？",
+   "summary": "哲学の「苦境」の理論を数式の模型にして、人工の気分データで検証した。急落前に自己相関と分散が増え、早期警告の精度はAUC0.793だった。"
+  },
+  {
+   "id": "openalex:W7250314247",
+   "title": "Asosiasi Peran Orang Tua dan Sekolah dengan Pemilihan Karier Siswa Teknik Otomotif di SMK Negeri 2 Tulungagung",
+   "abstract": "Vocational students’ career choices are shaped by both family and school, yet the two environments are rarely examined in one model for automotive programme students. This study analysed the association of parental and school roles with the career choice of Grade XI automotive engineering students at SMK Negeri 2 Tulungagung. A cross-sectional survey involved 142 students from four classes (population 394), and the data were analysed using multiple linear regression. The model explained 60.9% of the variance in career choice scores (F = 108.342; p < 0.001). School role scores were positively associated with career choice (B = 0.487; 95% CI 0.399 to 0.575), whereas parental role scores were negatively associated (B = −0.922; 95% CI −1.130 to −0.714). The negative direction was already present in the simple correlation and is therefore not a suppression effect. A deviation from linearity (p = 0.030), limited instrument documentation and unmodelled class clustering constrain interpretation. The findings are associational and indicate that the form of parental involvement should be examined before it becomes a target of career guidance.",
+   "authors": [
+    "Muhammad Nurman Surya Allamsyah",
+    "Rico Andhika Putra",
+    "Yelma Dianastiti"
+   ],
+   "date": "2026-12-07",
+   "url": "https://jtpvi.ppj.unp.ac.id/index.php/jtpvi/article/view/452",
+   "venue": "JTPVI Jurnal Teknologi dan Pendidikan Vokasi Indonesia",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 2,
+   "q": "親の関わりが進路選びを妨げる？",
+   "summary": "インドネシアの工業高校生142人の調査。学校の役割は進路選択と正の関連、親の役割は負の関連だった。因果ではなく関連だと断っている。"
+  },
+  {
+   "id": "openalex:W7240062917",
+   "title": "Paralysis of Power: Role of the United Nations Veto in Ongoing Wars",
+   "abstract": "The veto from the five permanent members on the security council make it hard for that group to handle current wars in a really good way, even if they want to. The charter set it up so the big powers would stay united under collective security but that does not seem to happen much anymore because of national interests in this connected world. It stops any joint moves and that hurts the councils standing overall. This can affect humanitarian law and how safe civilians are. Comparisons between conflicts like the one in ukraine and what is happening in gaza point to these problems. India also has a view on reforming the council tied to article 51. The veto has sort of made the Security Council into something that just gets stuck all the time. Changes are needed to keep the un looking like it can help with peace. Widening permanent spots equally might be one step along with cutting back on veto use when there are big violations happening. The council should probably answer more to the General Assembly as well. I am not totally sure how easy that would be to get done.",
+   "authors": [
+    "Nisha Singh",
+    "Anugya Rani"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.92856",
+   "venue": "International Journal For Multidisciplinary Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "国連の拒否権はなぜ戦争を止められない？",
+   "summary": "常任理事国の拒否権で、安保理がウクライナやガザの戦争に動けない問題を論じる。常任席の拡大や拒否権の制限、総会への説明などを提案する。"
+  },
+  {
+   "id": "openalex:W7238852162",
+   "title": "Bringing main-branch library systems to China: Policy innovation diffusion and influencing factors",
+   "abstract": "The introduction of main-branch library systems in mainland China represents an important governance innovation. Rather than creating an entirely new organizational form, main-branch library systems connect existing libraries at different administrative levels through institutional arrangements for resource sharing and coordinated services. In this research, we use event history analysis to identify key factors influencing the adoption of main-branch library systems. The results show that the cumulative adoption curve follows a classic S-shaped progression over time. Diffusion expands from eastern to central and western regions, and is significantly influenced by three factors, including public library resources, the implementation of provincial government policies, and inclusion in demonstration areas.",
+   "authors": [
+    "Peng Xiao",
+    "Jia Li",
+    "Xinran Liu",
+    "Yue Bian"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.1177/09610006261499701",
+   "venue": "Journal of Librarianship and Information Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "図書館の本館・分館制はどう広まった？",
+   "summary": "中国で本館と分館をつなぐ制度の採用がどう広まったかを分析した。採用はS字型に増え、東部から西へ広がり、図書館の資源や省の政策が影響した。"
+  },
+  {
+   "id": "openalex:W7242613902",
+   "title": "Leveraging Remittance Inflows to Alleviate Poverty in West Africa: Empirical Evidence and Policy Implications",
+   "abstract": "This study examines the impact of remittances on poverty across sixteen West African countries from 2000 to 2022. Household consumption expenditure was used as a proxy for poverty and controlling GDP per capita, human capital, institutional quality and unemployment. The analysis employs panel Estimated Generalized Least Squares (EGLS) and Dynamic Ordinary Least Squares (DOLS). The results show that remittance inflows significantly reduce poverty while GDP per capita and unemployment worsened poverty. Furthermore, human capital and institutional quality mitigated it. The findings support the optimistic view that remittances alleviate poverty by boosting consumption. Policy recommendations include lowering transfer costs via digital solutions and bilateral agreements, promoting formal remittance channels, and improving governance.",
+   "authors": [
+    "Eghosa Sylvester Igbinosa",
+    "Clement A. U. Ighodaro"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.47772/ijriss.2026.101100229",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "出稼ぎの仕送りは貧困を減らす？",
+   "summary": "西アフリカ16か国の2000〜2022年のデータで、海外からの仕送りが増えると貧困が大きく減るとの結果。手数料を下げる施策などを提言している。"
+  },
+  {
+   "id": "openalex:W7241591868",
+   "title": "Transcranial electrical stimulation can be used to assess external anal sphincter function in horses",
+   "abstract": "Objective: To characterize external anal sphincter (EAS) motor-evoked potentials (MEPs) following transcranial electrical stimulation (TES) in sound horses. Methods: Prospective observational study involving 7 horses that underwent recording of multipulse TES-induced MEPs in the EAS. The TES was applied using 3 biphasic constant current pulses at increasing stimulation intensity until supratranscranial threshold levels were reached. At that intensity, multiple stimulations were conducted, and MEP latency times and amplitudes were measured. Results: Two MEPs were observed in recordings from the EAS following TES. The later MEP was observed consistently, and the early MEP was identified in 25% of tracings. Early MEP latency was 35.4 ± 5.0 milliseconds, and the later MEP latency was significantly longer at 50.0 ± 3.6 milliseconds. Early MEP amplitude was 36.6 µV (95% CI, 7.8 to 63.6 µV), and late MEP amplitude was 2.00 mV (95% CI, 0.61 to 3.78 mV). Latencies and amplitudes were not different between sides. Conclusions: We provide normative data for TES external anal sphincter MEPs. MEPs were elicited with relatively weak early synchronized components of presumable transcranial origin and sharp timed startle responses followed by desynchronized wave patterns. The early MEP is consistent with being transcranially induced, whereas the later one exhibits characteristics of an extracranial startle response. Clinical Relevance: TES evokes widespread muscle responses, and evaluation of MEP latency times can be used for functional assessment of the descending motor system. Future research should determine whether evaluation of TES external anal sphincter MEPs is useful for diagnosing central and peripheral neurological conditions affecting the caudal spinal cord, cauda equina, and urogenital structures.",
+   "authors": [
+    "H. Louis Journée",
+    "Holly M Greene",
+    "Hendrik J. Journée",
+    "Yvette S. Nout‐Lomas"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.2460/ajvr.26.09.0411",
+   "venue": "American Journal of Veterinary Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "The early MEP is consistent with being transcranially induced, whereas the later one exhibits characteristics of an extracranial startle response, and evaluation of MEP latency times can be used for functional assessment of the descending motor system.",
+   "score": 3,
+   "q": "馬の肛門の筋肉で脳の信号を測れる？",
+   "summary": "健康な馬7頭で、頭に電気刺激を与えて肛門括約筋の反応を記録した。早い反応は脳由来らしく、遅い反応は驚き反射らしかった。"
+  },
+  {
+   "id": "openalex:W7237350456",
+   "title": "Pandemics, epidemics, nonhuman primates and Europe's preparedness – an interview with Jonathan Ewbank",
+   "abstract": "I first met Jonathan in Marseille.I am a member of the independent advisory board of ERINHA, the European research infrastructure dedicated to highly pathogenic agents, and he was about to take over as its Director General. Knowing that we would both be there, he made a point of meeting me in person. That is always a good sign. We talked a little about ERINHA, but mostly about the ethical challenges of research involving highly pathogenic agents, in the aftermath of a pandemic that had swept across the world. He immediately struck me as someone keenly aware of both the ethical questions, including those surrounding animal research, and the public health risks at stake. So, when I thought of interviewing someone about research on highly pathogenic agents, I could think of no one better. And I knew he would not shy away from answering questions about even the most sensitive issues, such as the use of non-human primates, but also broader topics, including Open Science, a subject particularly close to his heart. Jonathan, much of your scientific career was devoted to studying innate immunity, particularly using C. elegans. What led you to ERINHA, and what does this European research infrastructure offer that individual institutions or national research programmes cannot achieve alone?",
+   "authors": [
+    "Nuno Henrique Franco"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.69027/nklk8669",
+   "venue": "",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 2,
+   "q": "危険な病原体の研究と倫理はどう両立する？",
+   "summary": "高病原性の病原体を扱う欧州の研究基盤の所長へのインタビュー。霊長類を使う研究の倫理やオープンサイエンスなどを語り合う。"
+  },
+  {
+   "id": "openalex:W7125489473",
+   "title": "Evaluating canine hip analysis: NANet model for norberg angle prediction",
+   "abstract": "The Norberg angle (NA) plays a crucial role in evaluating hip joint conformation in canines by quantifying femoral head subluxation within the hip joint. It is a key metric for assessing hip joint quality and diagnosing canine hip dysplasia (CHD), a multifactorial orthopedic disease influenced by both genetic and environmental factors. While contemporary tools offer automated NA quantification, they still rely on substantial manual labeling and verification by trained veterinarians. Rather than focusing on workflow efficiency, the objective of this study is to develop a fully automated system capable of predicting the NA directly from radiographs, thereby reducing dependence on manual annotation and enabling consistent and reproducible assessment. To address the limited availability of diverse, high-quality annotated radiographs, our previous work incorporated diffusion-based generative models to augment the training dataset from 1,168 images to 2,693 images. Training with this expanded dataset resulted in substantial performance gains, with an average improvement of 35.3% across evaluation metrics. Our proposed NANet model outperformed state-of-the-art alternatives, demonstrating superior predictive accuracy. In particular, the predicted Norberg angle fell within 5 degrees of the reference measurement in 81.30% of test cases, approaching or surpassing the consistency observed among human annotators.",
+   "authors": [
+    "Yuxiao Yao",
+    "Jialu Li",
+    "George Hansen",
+    "Sheng-Han Yueh"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1038/s41598-026-68330-y",
+   "venue": "Scientific Reports",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "The objective of this study is to develop a fully automated system capable of predicting the Norberg angle directly from radiographs, thereby reducing dependence on manual annotation and enabling consistent and reproducible assessment.",
+   "score": 2,
+   "q": "犬の股関節をAIでレントゲンから測れる？",
+   "summary": "犬の股関節の診断に使うノルベリ角を、レントゲンから自動で予測するモデルを作った。81.30%の症例で基準との差が5度以内に収まった。"
+  },
+  {
+   "id": "epmc:MED:43170813",
+   "title": "Associations of indoor air pollution and residential environmental exposures with arthritis-related outcomes: a systematic review and meta-analysis.",
+   "abstract": "Introduction Evidence linking indoor and residential exposures with arthritis spans heterogeneous observational studies. Content Nine English- and Chinese-language databases were searched from inception to May 26, 2026. Estimates were organized by exposure contrast, outcome, design and effect measure. Comparable estimates were synthesized using restricted maximum likelihood (REML) random-effects models with modified Knapp-Hartung (mKH) confidence intervals. ORs and HRs were analysed separately. Risk of bias was appraised using NOS/JBI; no formal certainty grading was undertaken. Thirteen reports contributed 73 estimates: 59 ORs and 14 HRs. Overlapping samples prevented a verified total of unique participants. Two cross-sectional studies of damp/dark housing and knee osteoarthritis yielded OR 7.52 (95 % CI, 0.0026-21,832; I²=73.1 %). An exploratory expanded cooking-fuel comparison of two cohorts yielded HR 1.27 (95 % CI, 0.44-3.69; I²=0.0 %). The latter included kerosene exposure and non-cooking participants in one study's reference group. Other comparisons were presented separately. Inference was sensitive to the confidence-interval method. Summary Point estimates suggested positive associations, but the available evidence was sparse and pooled estimates were imprecise. The findings do not establish a common association across indoor and residential exposures or arthritis-related outcomes. Outlook Standardized prospective studies incorporating objective exposure assessment, clearly defined arthritis subtypes and mechanistic measurements are needed to clarify the potential associations between indoor and residential exposures and arthritis-related outcomes. Prospero registration CRD420261415298.",
+   "authors": [
+    "Zhou S",
+    "Zhu X",
+    "Chen R",
+    "Qian W"
+   ],
+   "date": "2026-12-14",
+   "venue": "Reviews on environmental health",
+   "url": "https://doi.org/10.1515/reveh-2026-0126",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "cites": 0,
+   "score": 2,
+   "q": "室内の空気は関節炎と関係する？",
+   "summary": "室内や住環境の曝露と関節炎の研究13件を統合した。数値は不確かで幅が広く、共通する関連があるとは言えないと結論している。"
+  },
+  {
+   "id": "epmc:MED:42993977",
+   "title": "Individualized Mean Arterial Pressure during Cardiac Surgery: The OPTIPAM Randomized Clinical Trial.",
+   "abstract": "Background Whether targeting an individualized mean arterial pressure (MAP) during cardiac surgery improves outcomes remains uncertain. The balance between improved perfusion and vasopressor-driven blood pressure augmentation is unclear. Methods In this single-blind, multicenter randomized clinical trial conducted in 10 tertiary centers in France, adult patients undergoing elective cardiac surgery with cardiopulmonary bypass were assigned to either individualized MAP management (target within ±10% of preoperative baseline during surgery and for 24 h postoperatively) or standard management (target MAP greater than or equal to 65 mmHg). The primary outcome was a composite of all-cause death, acute kidney injury, or prespecified neurologic complications within 7 days. Safety outcomes included hemorrhagic complications and transfusion requirements. Results A total of 172 patients were enrolled before the trial was stopped early by the data and safety monitoring board because of increased bleeding in the individualized group. Mean intraoperative MAP was higher with individualized management (80.6 vs. 75.6 mmHg; P Conclusions In patients undergoing cardiac surgery, it was not possible to determine whether an individualized MAP strategy reduced major postoperative complications. More bleeding complications were observed in the individualized group. Future studies should further investigate this safety signal when evaluating individualized blood pressure targets.",
+   "authors": [
+    "Descamps R",
+    "Mertes PM",
+    "Charvin M",
+    "Desebbe O"
+   ],
+   "date": "2026-12-14",
+   "venue": "Anesthesiology",
+   "url": "https://doi.org/10.1097/aln.0000000000006471",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "tldr": "In patients undergoing cardiac surgery, it was not possible to determine whether an individualized MAP strategy reduced major postoperative complications, and more bleeding complications were observed in the individualized group.",
+   "cites": 0,
+   "score": 2,
+   "q": "血圧を人ごとに合わせると心臓手術は安全？",
+   "summary": "心臓手術で血圧を術前に合わせる管理を標準と比べた試験。出血が増えて172人で早期に中止され、合併症が減るかは判断できなかった。"
+  },
+  {
+   "id": "epmc:MED:43179330",
+   "title": "Coupling Reactive Hydrogen Supply with Nitrate Hydrogenation in a Bimetallic Metal-Organic Framework.",
+   "abstract": "Efficient electrochemical nitrate reduction to ammonia (NO3RR) requires coupling nitrate activation with active hydrogen (*H) supply, functions that are difficult to integrate at a single catalytic site. Herein, a bimetallic copper-cobalt metal-organic framework (CuCo-MOF) was constructed using mixed nitrogen/oxygen-donor ligands to spatially differentiate Cu and Co centers while enabling ligand-mediated electronic communication. Co incorporation induces electronic redistribution that enriches the Cu centers, while Co-associated sites exhibit more favorable *H adsorption thermodynamics. CuCo-MOF delivers an NH3 production rate of 663.8 ± 31.0 μmol h-1 cm-2 with a Faradaic efficiency (FE) of 97.6 ± 2.5% at -0.7 V versus the reversible hydrogen electrode (RHE). Under continuous-flow conditions, it achieves approximately 85% nitrate conversion and over 95% NH3 selectivity. Combined electrochemical impedance analysis, spin-trapping electron paramagnetic resonance (EPR), H2O/D2O kinetic isotope effect (KIE) measurements, and in situ attenuated total reflectance Fourier-transform infrared (ATR-FTIR) spectroscopy support a bifunctional mechanism that couples Co-associated *H supply with Cu-mediated hydrogenation of nitrate-derived intermediates. Density functional theory (DFT) calculations further reveal a substantially more favorable *H adsorption free energy at Co sites (0.26 eV) than at Cu sites (1.12 eV), together with distinct nitrate-reduction energetics at the two metal centers. This work establishes ligand-mediated electronic communication as a strategy for coupling hydrogen supply and substrate hydrogenation at spatially differentiated metal sites, offering a design principle for multistep electrocatalysis.",
+   "authors": [
+    "Guo J",
+    "Zhang W",
+    "Liu X",
+    "Yang D"
+   ],
+   "date": "2026-12-14",
+   "venue": "ACS applied materials & interfaces",
+   "url": "https://doi.org/10.1021/acsami.6c20460",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "MOFでナイトレートからアンモニアを作る？",
+   "summary": "銅とコバルトの金属有機構造体で、硝酸をアンモニアに変える。コバルトが水素を、銅が水素化を受け持つ分担で、ファラデー効率97.6%を得た。"
+  },
+  {
+   "id": "epmc:MED:43170168",
+   "title": "Relationship Between Quadriceps Depth as a Surrogate Measure of Frailty and Outcome After Traumatic Brain Injury: A Prospective Observational Study.",
+   "abstract": "Background Quadriceps depth (QD), a possible surrogate marker of frailty, remains unstudied in patients with traumatic brain injury (TBI). Our study aimed to assess the relationships between QD measurement, frailty, and clinical outcome in patients with TBI. Methods This prospective observational study included adults aged 18 years or older of either sex with isolated moderate-to-severe TBI (Glasgow Coma Scale [GCS] 3 to 12) admitted within 24 hours of injury. Demographic and injury-related data were collected. Frailty on admission was assessed using the Collaborative European NeuroTrauma Effectiveness Research in TBI (CENTER-TBI) frailty index, and QD measurement was assessed by point-of-care ultrasound. Hospital length of stay, in-hospital mortality, and 3-month neurological outcome were assessed using the extended Glasgow Outcome Scale score. Results During the 12-month study period, 97 patients were enrolled in the study. Most patients (86.6%) were aged 18 to 65 years, and the median admission GCS was 7 (IQR=5 to 9). None of the patients were frail using the CENTER-TBI frailty index. Thirty patients (30.9%) had a QD below the 2.3 cm cutoff, which showed a negative correlation with a good outcome (r=-0.31, P Conclusions These exploratory findings suggest that greater QD may be associated with lower in-hospital mortality and better functional recovery at 3 months in patients with moderate-to-severe TBI.",
+   "authors": [
+    "Gupta N",
+    "Mahajan C",
+    "Kumar N",
+    "Roy H"
+   ],
+   "date": "2026-12-14",
+   "venue": "Journal of neurosurgical anesthesiology",
+   "url": "https://doi.org/10.1097/ana.0000000000001186",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "tldr": "It is suggested that greater QD may be associated with lower in-hospital mortality and better functional recovery at 3 months in patients with moderate-to-severe TBI.",
+   "cites": 0,
+   "score": 2,
+   "q": "太ももの厚みは頭部外傷の予後を占う？",
+   "summary": "重い頭部外傷の97人で、超音波で測った大腿四頭筋の厚みを調べた。厚いほど院内死亡が少なく、3か月後の回復も良い傾向だったが探索的な結果だ。"
+  },
+  {
+   "id": "epmc:MED:43179259",
+   "title": "Ga-Cu Interfaces Tune Oxygenated C2-Intermediate Stabilization for Selective C2+ Formation in CO2 Electroreduction.",
+   "abstract": "Steering C2+ hydrocarbon selectivity in electrochemical CO2 reduction (CO2RR) requires coordinated regulation of C-C coupling and oxygenated C2-intermediate stabilization. Here, we report a Ga-modulated Cu2O catalyst in which Ga-Cu interfacial structures correlate with oxygenated C2-intermediate stabilization and enhanced C2+ formation. Moderate Ga incorporation is associated with greater retention of Cu2O sites and the formation of a balanced Ga-Cu interfacial environment. The optimized Ga0.05-Cu2O catalyst delivers a C2+ Faradaic efficiency of 86.0% at -0.6 V vs RHE and sustains C2+ production over 240 h of flow-cell electrolysis. In contrast, excessive Ga loading induces Ga2O3 segregation, disturbs the balanced Ga-Cu interfacial environment, and shifts the reaction toward CH4-dominated C1 products. Operando spectroscopy and density functional theory calculations support an interfacial model in which Ga sites favor O-end anchoring of oxygenated C2 intermediates while adjacent Cu sites retain C-end binding. These results reveal how composition-dependent Ga-Cu interfacial environments correlate with intermediate binding and product selectivity, providing a framework for regulating multicarbon formation on Cu-based CO2RR catalysts.",
+   "authors": [
+    "Liu H",
+    "Yang C",
+    "Bian T",
+    "Yu H"
+   ],
+   "date": "2026-12-14",
+   "venue": "ACS applied materials & interfaces",
+   "url": "https://doi.org/10.1021/acsami.6c18422",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "ガリウムで二酸化炭素を燃料に変える？",
+   "summary": "酸化銅にガリウムを少量加えた触媒で、二酸化炭素から炭素2個以上の物質を効率86.0%で作った。240時間の流通実験でも続いた。"
+  },
+  {
+   "id": "epmc:MED:43180920",
+   "title": "Is Self-Reported Ankle Instability Associated With Dynamic Balance and Jump Performance in Athletes With Chronic Ankle Instability?",
+   "abstract": "Chronic ankle instability (CAI) causes recurrent sprains, perceived instability, and functional deficits. This study investigated the relationship between perceived instability and dynamic balance and jump performance in competitive athletes with CAI. This cross-sectional study included 45 competitive basketball and volleyball athletes with CAI (28 females, 17 males). Perceived ankle instability was assessed using the Cumberland Ankle Instability Tool (CAIT), dynamic balance via the Y-Balance Test (YBT), and functional performance using vertical jump height and single-leg hop tests. Correlations between CAIT scores and performance measures were examined using Spearman rank correlation analysis, and athletes were compared according to the number of previous ankle sprains. With the numbers available, no significant correlation could be detected between CAIT scores and YBT composite scores (ρ = -0.148, 95% CI: -0.427 to 0.169, P = .333), vertical jump height (ρ = 0.158, 95% CI: -0.149 to 0.439, P = .300) or single-leg hop distance (ρ = 0.068, 95% CI: -0.202 to 0.341, P = .655). Single-leg hop distance was moderately correlated with vertical jump height (ρ = 0.534, 95% CI: 0.276-0.719, P 2 previous ankle sprains had significantly poorer YBT performance (median [Q1-Q3]: 81.6% [74.6%-87.5%] vs 95.0% [84.9%-99.7%], P = .009) and shorter single-leg hop distance (163.5 [140.8-176.0] cm vs 196.0 [170.0-200.5] cm, P = .007) than those with exactly 2 previous sprains. With the available sample size, no statistically significant between-group differences were detected in CAIT scores or vertical jump height (P = .966 and P = .551, respectively). No statistically significant associations were detected between perceived ankle instability and objective measures of dynamic balance or jump performance in athletes with CAI. More than 2 previous ankle sprains were associated with poorer functional performance, but with the numbers available, no significant difference in perceived instability could be detected between groups. Level IV, prognostic/observational, cross-sectional (single group).",
+   "authors": [
+    "Yazgan EA",
+    "Atli E",
+    "Tamgüç B"
+   ],
+   "date": "2026-12-13",
+   "venue": "Foot & ankle international",
+   "url": "https://doi.org/10.1177/10711007261511950",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 2,
+   "q": "足首の不安感は運動の成績に出る？",
+   "summary": "足首が不安定な運動選手45人で、不安感の自己評価とバランスやジャンプの成績を比べた。有意な相関は検出できなかった。"
+  },
+  {
+   "id": "doi:10.5632/jjla.19.2_25",
+   "title": "近畿圏における火祭りの空間分布と文化的な特徴に関する研究",
+   "title_en": "A study on the space distribution and cultural characteristics of fire festivals in the Kinki region",
+   "abstract": "Fire festivals are among the most widespread and distinctive forms of ritual practice across Japan. This study examines 156 cases of fire festivals in the Kinki region that draw on local plant resources, with the aim of clarifying their spatial distribution and cultural characteristics. Drawing on existing literature and online sources, the survey identified the locations and spatial settings of the festivals, their associated beliefs, the forms of fire presentation, and the status of cultural property designation. The results show that fire festivals are especially concentrated in the eastern part of Shiga Prefecture and the mountainous northern area of Kyoto City, while they are relatively scarce in the southern Kinki region and major urban centers. The spatial contexts in which these festivals take place display considerable diversity, and their timing is concentrated in April and August. In total, 32 types of associated beliefs were identified, including Ujigami worship, Spring worship, and Atago worship. Significant differences were also observed in the institutional structures of cultural property designation at the prefectural and municipal levels, with many festivals remaining undesignated. Taken together, these findings underscore the need to investigate fire festivals from a broader regional perspective, while also highlighting the importance of developing initiatives that build on the distinctive cultural features of each festival.",
+   "authors": [
+    "劉 大可",
+    "深町 加津枝"
+   ],
+   "date": "2026",
+   "venue": "ランドスケープ論文集",
+   "url": "https://www.jstage.jst.go.jp/article/jjla/19/2/19_25/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "祭り",
+   "account": "jstage",
+   "score": 3,
+   "q": "近畿の火祭りはどこに集まっている？",
+   "summary": "近畿の火祭り156件の分布を調べた。滋賀県東部と京都市北部の山間に集中し、時期は4月と8月に偏る。信仰は32種で、文化財指定は少なかった。"
+  },
+  {
+   "id": "doi:10.4157/ejgeo.21.200",
+   "title": "農山村における地域祭りの創出と発展要因―神奈川県松田町の寄ロウバイまつりを事例として―",
+   "title_en": "Factors Influencing the Development of a Local Festival in a Rural Area:A Case Study of the Yadoriki Wintersweet Festival in Matsuda Town, Kanagawa Prefecture",
+   "abstract": "本稿では，神奈川県松田町寄地区における寄ロウバイまつりを事例として，行政，地域住民，祭りの出店者への聞き取り調査や広報冊子の分析から，農山村における地域祭りの創出とその発展要因を明らかにした．寄地区では，荒廃地対策と地域振興を目的としたロウバイの植栽を契機として，2012年からロウバイまつりが開催されている．来場者は年々増加傾向にある．その発展要因としては，広報効果と主催者の対応の2点が挙げられる．広報効果としては，ロウバイのディスプレイ展示，ポスターやチラシの配布，マスメディアによる取材，主催者の対応としては，出店数の増加やイベント内容の充実が重要であった．",
+   "authors": [
+    "宍野 亜唯",
+    "岡村 宰",
+    "岩嵜 優波",
+    "小林 新拓"
+   ],
+   "date": "2026",
+   "venue": "E-journal GEO",
+   "url": "https://www.jstage.jst.go.jp/article/ejgeo/21/1/21_200/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "祭り",
+   "account": "jstage",
+   "score": 2,
+   "q": "山里の小さな祭りはどう育った？",
+   "summary": "神奈川県松田町のロウバイまつりは、荒れ地対策に植えた花から2012年に始まり、来場者が増えた。発展の鍵は広報と主催者の対応だった。"
+  }
+ ]
+}
