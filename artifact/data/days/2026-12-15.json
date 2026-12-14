@@ -1,0 +1,1577 @@
+{
+ "v": 1,
+ "date": "2026-12-15",
+ "posts": [
+  {
+   "id": "arxiv:2612.19038",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+   "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+   "authors": [
+    "Dingkang Liang",
+    "Sifan Tu",
+    "Yilin Zhao",
+    "Luofei Tan"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19038",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cs",
+   "tldr": "ArcheOne-3D is presented, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding, demonstrating strong instruction understanding and spatial localization capabilities.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "画像の中の物体を3Dで指さしできる？",
+   "summary": "言葉の指示から画像内の物体を3Dの箱で示すAI、ArcheOne-3Dを提案した。85.8万枚の画像と469万個の3D箱のデータを作り、既存の専用モデルより良い結果が出た。"
+  },
+  {
+   "id": "arxiv:2612.19037",
+   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+   "abstract": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
+   "authors": [
+    "Qinpei Luo",
+    "Ruichun Ma",
+    "Xinyu Zhang",
+    "Lili Qiu"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19037",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cs",
+   "tldr": "This work introduces SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs and shows that even the strongest models struggle to reproduce circuit connectivity faithfully.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.19037.png",
+   "image_src": "https://arxiv.org/html/2612.19037v1/overview.png",
+   "score": 3,
+   "q": "AIは回路図を画像から正しく再現できる？",
+   "summary": "実在の基板設計2171件から、画像を回路図に再構成するAIの試験を作った。13のモデルを比べると、配線のつながりの一致度は最強でも51.9%だった。"
+  },
+  {
+   "id": "arxiv:2612.18997",
+   "title": "Characterization of the NAPA-p2 Timing Pixel Prototype",
+   "abstract": "Future $e^+e^-$ colliders require low-mass tracking detectors and highly granular electromagnetic calorimeters, motivating pixel sensors with fine spatial resolution, low power consumption, and timing capabilities. Monolithic active pixel sensors (MAPS) integrate the sensing volume and front-end electronics in the same CMOS process, enabling thin, finely segmented detectors with a low material budget. Timing information on the $\\mathcal{O}(20~\\mathrm{ns})$ scale can support bunch-crossing association, while finer timing in MAPS remains a forward-looking target. The NAPA (NAnosecond timing Pixel for large Area sensors) program studies compact timing pixel front-ends, targeting $\\mathcal{O}(\\mathrm{ns})$ timing with low-power operation compatible with large-area, air-cooled detectors. This paper presents laboratory measurements of the NAPA-p2 prototype using calibrated internal charge injection and a pulsed 1080 nm laser. At the nominal operating point of $700~\\mathrm{nW}$ per pixel, corresponding to an active analog pixel power density of $112~\\mathrm{mW/cm^2}$, the $24\\times24$ pixel matrix with $25~μ\\mathrm{m}$ pitch has a mean threshold of $112.5~e^-$ with a pixel-to-pixel RMS spread of $3.6~e^-$, and a mean Equivalent Noise Charge (ENC) of $7.7~e^-$ with an RMS spread of $1.2~e^-$. Three front-end power configurations are studied, spanning an active analog power density of 32-224 $\\mathrm{mW/cm^2}$. At an input charge of $550~e^-$, the measured jitter improves from $560~\\mathrm{ps}$ at the lowest power configuration to $280~\\mathrm{ps}$ at the highest, approaching the $240~\\mathrm{ps}$ instrumental timing floor. Together, these measurements quantify the NAPA-p2 power-timing trade-off and establish operating points for future design iterations and test-beam studies.",
+   "authors": [
+    "Christos Bakalis",
+    "James E. Brau",
+    "Szymon Bugiel",
+    "Martin Breidenbach"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18997",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-physics",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "低消費電力の時間測定ピクセルはどこまで正確？",
+   "summary": "次世代の電子・陽電子衝突型加速器向けの試作ピクセルセンサーを実験室で測った。1ピクセル700nWの標準設定でノイズは7.7電子、時間のばらつきは電力を上げると560psから280psに改善した。"
+  },
+  {
+   "id": "arxiv:2612.18995",
+   "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
+   "abstract": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
+   "authors": [
+    "Juan E. Arias-Martinez",
+    "Mi'Kayla Word",
+    "Patrick J. Skrodzki",
+    "Pamela Bowlan"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18995",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-physics",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.18995.png",
+   "image_src": "https://arxiv.org/html/2612.18995v1/Fig1.png",
+   "score": 4,
+   "q": "レーザーでウランの同位体を見分けられる？",
+   "summary": "ウラニルイオンで235と238の同位体を、形を整えた赤外レーザーで選んで振動させる方法を計算で探した。振動させてから選択的に戻すと、残る励起の量が同位体で大きく違う。"
+  },
+  {
+   "id": "arxiv:2612.19019",
+   "title": "Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age",
+   "abstract": "Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. Nevertheless, massive binaries has so far been constrained by small samples, in particular for periods longer than ~100 d. Gaia DR4 epoch astrometry now enables the analysis of a large, homogenous sample in this period range. We aim to constrain the binary fraction and orbital period distribution of OB stars as a function of primary mass and age, using a large homogenous sample characterized by SDSS-V and Gaia DR4. We fit astrometric orbital solutions to the Gaia DR4 epoch astrometry and combine them with masses and ages from an SDSS-V catalogue of OB stars. We derive our four-dimensional selection function by deploying our binary detection and orbital fitting approach on 10^6 simulated binaries covering the parameter space that we investigate. This allows us to constrain the intrinsic binary fraction and orbital parameter distribution as a function of the stellar masses, orbital periods and sample distances. We search for mass and age dependence of the period distributions with a Kuiper test. Within 100 and ~2 000 d, we obtain bias corrected binary fractions of 21.9--25.4% for primary masses between 2.8 and 47 Msun. Our sample contains ~5 500 characterized binaries, substantially extending the number of massive binaries at long periods and complementing spectroscopic samples at shorter periods. When combined with the short period constraints of previous studies, the period distribution is not well described by a single power law over $\\log P \\in [0.15, 3.5]$; an additional exponential cutoff is required. We find a hint of age dependence in the period distribution and binary fraction of our highest mass bin (15--47 Msun), however, no statistically significant dependence on age, neither at 2--6~Myr for the high mass stars nor up to ~400 Myr for the intermediate mass stars.",
+   "authors": [
+    "Jasmine Vrancken",
+    "Hugues Sana"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19019",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-astro",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.19019.png",
+   "image_src": "https://arxiv.org/html/2612.19019v1/comparison_SDSS_vs_NSS_reliable.png",
+   "score": 3,
+   "q": "重い星の連星は長周期だとどれくらい？",
+   "summary": "ガイア衛星の位置観測から、重い星の連星約5500組を調べた。周期およそ100〜2000日の連星の割合は、質量2.8〜47太陽質量で21.9〜25.4%だった。年齢による有意な差は見えなかった。"
+  },
+  {
+   "id": "arxiv:2612.19004",
+   "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+   "abstract": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and a peak near $20\\,M_\\odot$, each with a posterior probability of at least 92%, with remarkably consistent locations. We find that the power-law prescription of the GWTC-5.0 Default model is not sufficiently flexible to describe these features. We also find support for additional structure near $60\\,M_\\odot$ beyond the steep power-law decline of the Default model, particularly when we model the $\\sim30\\,M_\\odot$ feature parametrically, although the morphology of the $\\sim60\\,M_\\odot$ feature remains uncertain. Taken together, our results show that the GWTC-5.0 dataset is sufficiently informative to make robust, data-driven statements about the structure of the BBH mass distribution and to explore its astrophysical origin. In particular, the additional mass structure in the continuum, together with its broad effective-spin distribution and support for unequal-mass binaries, is consistent with a contribution from hierarchical mergers to the BBH population.",
+   "authors": [
+    "Sofia Alvarez-Lopez",
+    "Ivan Juarez Reyes",
+    "Salvatore Vitale",
+    "Ben Farr"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19004",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-astro",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 4,
+   "q": "ブラックホール連星の質量に隠れた山があるのか？",
+   "summary": "重力波で見つかった合体ブラックホールの質量分布を、2通りの柔軟な手法で解析した。13太陽質量付近の谷と20太陽質量付近の山が、どちらも92%以上の確率で見えた。60太陽質量付近にも構造の兆候があり、ブラックホール同士の再合体と矛盾しない。"
+  },
+  {
+   "id": "arxiv:2612.19028",
+   "title": "Nonlinear Relaxation Clocks and the Mpemba Effect",
+   "abstract": "The Mpemba effect, in which a system prepared farther from its steady state relaxes toward it faster than one prepared closer, has emerged as a ubiquitous feature of anomalous relaxation. Many systems of interest are nonlinear, yet an exact theory of the effect has so far been available only for linear dynamics. Here we derive an exact necessary-and-sufficient criterion for the thermomajorization Mpemba effect in fully nonlinear master equations, for relaxation to equilibrium and nonequilibrium steady states alike, subsuming known criteria as limiting cases. The criterion reveals a competition between two relaxation features: a nonlinear clock and phase assigned to each preparation by a Koopman eigenfunction, and a geometric cost set by the steady state and the orientation of its slowest relaxation mode. This competition determines whether the initial ordering is reversed simultaneously in every monotone. For driven spiral steady states, the rotating phase gives rise to recurrent Mpemba windows with no equilibrium counterpart. An exactly solvable chemical reaction network shows how catalyst memory produces nonequilibrium Mpemba effects that linear theory misses.",
+   "authors": [
+    "Jonas Berx",
+    "Tan Van Vu",
+    "Carlos E. Fiore"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19028",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cond",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 4,
+   "q": "熱いほうが先に冷める現象は一般に成り立つ？",
+   "summary": "遠い状態から始めたほうが速く落ち着くムペンバ効果を、非線形な系でも判定できる厳密な条件を導いた。回る定常状態では効果が繰り返し現れ、線形理論では見逃す例も示した。"
+  },
+  {
+   "id": "arxiv:2612.19025",
+   "title": "Multifractality meets Quantum Designs",
+   "abstract": "Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity. In this work, we ask whether multifractal (MF) states can be Haar-like, and show that the answer is controlled by their fractal dimensions $D_k$. First, we derive a general lower bound on the frame potential in terms of the inverse participation ratios of the ensemble, which shows that ensembles with $D_k < 1/2$ can never form approximate $k$-designs in the frame-potential sense. Then, we compute at leading order the frame potential of two ensembles of fractal states: sparse random states and generic MF states. Both saturate the bound for $D_k < 1/2$ and become approximate $k$-designs for $D_k > 1/2$, with a sharp threshold at $D_k = 1/2$, even though they are non-ergodic and, for sparse states, supported on a vanishing fraction of the Hilbert space. Finally, we apply our theory to a disordered Floquet model of many-body localization. We show that the frame potential provides a basis-independent probe of the transition, and that our numerical results are consistent with a jump of the fractal dimensions across it.",
+   "authors": [
+    "Giuseppe De Tomasi",
+    "Ivan M. Khaymovich"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19025",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cond",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "偏った量子状態でもランダムといえる？",
+   "summary": "広がり方が偏った量子状態の集まりが、完全ランダムな状態の統計を再現できるかを調べた。フラクタル次元が1/2を境に、下回ると再現できず、上回ると近似的に再現する。"
+  },
+  {
+   "id": "arxiv:2612.19024",
+   "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+   "abstract": "We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes. For PI codes which encode a logical system of dimension $K$ into qudits of local dimension $q$ and correct $t$ deletions, we derive a lower bound on the blocklength in terms of all three parameters and prove the existence of PI codes whose blocklength is within a constant factor of this bound. The minimum blocklength satisfies $n_{\\min}(K,q,t)=Θ\\left(\\left(1+\\frac{t}{q-1}\\right)S_q(K,t)\\right)$ where $S_q(K,t)$ is the smallest blocklength allowed by the symmetric quantum Singleton bound, a version of the quantum Singleton bound adapted to the symmetric subspace. Through the correspondence with fixed-excitation bosonic codes, our result determines, up to constant factors, the minimum total excitation number required to encode a logical system of dimension $K$ in $q$ bosonic modes and correct $t$ losses.",
+   "authors": [
+    "Thomas van Meer",
+    "Vladyslav Visnevskyi",
+    "Liam J. Bond",
+    "Jiří Minář"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19024",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-quant",
+   "tldr": "This work proves an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes and derives a lower bound on the blocklength in terms of all three parameters and proves the existence of PI codes whose blocklength is within a constant factor of this bound.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "score": 2,
+   "q": "量子符号は最短で何量子ビット要るの？",
+   "summary": "並べ替えても変わらない量子誤り訂正符号について、必要な最小の長さの増え方を定数倍の範囲で決めた。下からの限界と、それに近い符号が実在することの両方を示した。ボソンモードの励起数の最小値にも対応する。"
+  },
+  {
+   "id": "arxiv:2612.19000",
+   "title": "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes",
+   "abstract": "We establish a new framework for nonergodic quantum dynamics: many-body chiral pinning. We motivate two organizing principles behind this phenomenon: (P1) the presence of zero modes protected by chiral symmetries and (P2) the emergence of structured mobility in Krylov space in certain parameter regimes of the considered models, which enhances the overlap of certain initial configurations with the zero-mode subspace. We demonstrate this phenomenology in three families of spin models: Hamiltonian XY and scalar chiral ladders, as well as XY Floquet circuits. We numerically demonstrate that both the Loschmidt echo and the local magnetization retain an order-one memory of certain initial states, and show that this is robust to (local) disorder. Deep Krylov-space calculations reveal a core-halo structure that explains the exceptionally long-lived memory. Finally, we show that the effect persists for very large systems, and rigorous variational lower bounds establish that an order-one memory survives to very long times even in the thermodynamic limit, where its infinite-time fate remains open.",
+   "authors": [
+    "Pavel Kos",
+    "Kristian Knakkergaard Nielsen"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19000",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-quant",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "量子系が初期状態を忘れない仕組みは？",
+   "summary": "特定のスピン模型で、ゼロモードという守られた状態のおかげで初期状態の記憶が長く残ることを示した。数値計算と下限の評価で、大きな系でも記憶が残る。無限時間の行方は未解決。"
+  },
+  {
+   "id": "arxiv:2612.18790",
+   "title": "Molly.jl: flexible, fast and differentiable molecular simulation",
+   "abstract": "Molecular dynamics (MD) is a computational technique to explore the movement and interaction of atoms, from noble gases to biological macromolecules. Molly.jl is a pure Julia package for MD. It implements many features used for MD simulations, particularly those of biomolecules, and shows performance competitive with mature alternatives across a variety of backends. What sets it apart is its flexibility, with users able to combine components and define performant new ones in a high-level language. It is differentiable, meaning that it can be used to train force fields by taking gradients through various functions. It is well-suited for both methods development and production runs and is available under a permissive licence.",
+   "authors": [
+    "Joe G Greener",
+    "Alexandre Blanco-González",
+    "Ethan J Meitz",
+    "Richard Y Geng"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18790",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qbio",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 2,
+   "q": "微分できる分子シミュレーションとは？",
+   "summary": "原子の動きを計算する分子動力学のためのJulia製ソフト、Molly.jlの紹介。既存ソフトに並ぶ速度で、部品を組み合わせて自作でき、勾配を取って力場を学習できる。"
+  },
+  {
+   "id": "arxiv:2612.18652",
+   "title": "Unraveling the fractional SIS epidemic process",
+   "abstract": "Fractional calculus allows us to extend any continuous-time Markov process to a broader class in the fractional order $α$, with a highly attractive exact solution, where the exponential eigenfunctions are replaced by Mittag-Leffler eigenfunctions. The mathematical elegance raises the question of the physical meaning of the $α$-fractional extension. While confining to simple SIS epidemics on small graphs, we unravel here some of its underlying mechanisms. Although a complete and precise understanding is not yet achieved, our results on time-varying epidemic rates (that occur in real epidemics over its entire course) seem to point towards a physically correct interpretation of the $α$-fractional extension of Markov processes.",
+   "authors": [
+    "Brian L. Chang",
+    "Matteo D'Alessandro",
+    "Piet Van Mieghem"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18652",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qbio",
+   "tldr": "The results on time-varying epidemic rates seem to point towards a physically correct interpretation of the $\\alpha$-fractional extension of Markov processes.",
+   "cites": 1,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "分数階の感染モデルは何を意味するの？",
+   "summary": "時間の変化を分数階微積分に拡張した感染モデル（SIS）を、小さなネットワーク上で調べた。感染率が時間で変わる場合の結果から、この拡張には物理的に妥当な解釈がありそうだと示唆された。ただし完全な理解には至っていない。"
+  },
+  {
+   "id": "arxiv:2612.18482",
+   "title": "Feynman-Kac forward-backward interference for quantum option pricing",
+   "abstract": "We study quantum option pricing using the forward and backward forms of the Feynman-Kac formula. By conditioning at an intermediate date, the option value can be expressed as a pairing between a discounted forward distribution and a backward continuation value. We construct a quantum circuit that retains both evolutions in superposition and estimates their pairing by interference. For European puts and calls, put-call parity allows us to work with the common time value, which vanishes as the spot tends to zero or infinity. Subtracting intrinsic value introduces a Dirac source, which we remove by a Green-function correction. We approximate the remaining pricing equation by a Fourier series and apply Schrödingerization to solve it using a quantum circuit. We show that, with a continuous auxiliary coordinate and exact propagation, the interference measurement recovers the option price given by the Fourier approximation for any choice of intermediate date. For a Black-Scholes put, we compare the prices obtained from Qrisp statevector simulations with those obtained by solving the same equations directly on the auxiliary grid, by solving the Fourier pricing equation without the auxiliary coordinate, and by the Black-Scholes formula. This separates errors due to the circuit, the auxiliary grid and the Fourier approximation.",
+   "authors": [
+    "Boualem Djehiche",
+    "Björn Löfdahl"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18482",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qfin",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "量子回路でオプションの値段を測れる？",
+   "summary": "オプション価格を、前向きと後ろ向きの2つの計算の干渉で求める量子回路を作った。ブラック・ショールズのプット価格で、回路や格子や近似による誤差を分けて比べた。"
+  },
+  {
+   "id": "arxiv:2612.18365",
+   "title": "Market Making and Informed Trading: Leakage of Information and Adverse Selection",
+   "abstract": "We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the orders of price-sensitive uninformed traders. The informed trader has private information about the drift of the asset's fundamental value, which we call the signal, and responds optimally to the quotes. The market maker anticipates this response when she sets her quotes and decides how much to pay for the signal. In equilibrium, she mitigates adverse selection costs without the signal when she skews her quotes with respect to her inventory. When she uses the signal, her quotes leak her information to the informed trader. The leak can improve his estimate and increase the market maker's adverse selection costs, and, in some cases, the cost of the leak exceeds the benefit of better-informed quotes, so she prefers not to use the signal.",
+   "authors": [
+    "Álvaro Cartea",
+    "Adrien Mathieu",
+    "Leandro Sánchez-Betancourt"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18365",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qfin",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "有利な情報を買うと、かえって損する？",
+   "summary": "情報を持つ投資家と、売買の値を示す業者の均衡を理論的に調べた。業者が情報を使うと、示した値から情報が相手に漏れる。漏れる損が得を上回り、使わない方がよい場合もある。"
+  },
+  {
+   "id": "arxiv:2612.19021",
+   "title": "Individualized predictive uncertainty via distributional random forests",
+   "abstract": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predictions are accurate, or both. Pretrained foundation models offer distributional predictions but lack calibration guarantees and are black boxes, preventing users from inspecting, assessing, or tuning uncertainty estimates. We propose distributional random forest prediction intervals (DRF-PI), a method for constructing prediction intervals around any base model without parametric distributional assumptions. DRF-PI fits a single forest to construct and locally recalibrate intervals, requiring no additional data splitting or model fitting. Our construction uses scalar-valued forest weights that capture similarity in conditional residual distributions between test points and observed data points, revealing subgroups with similar uncertainty. Our theory guarantees asymptotic conditional coverage at any given test point, uniformly over miscoverage levels. Across simulations, real-world benchmarks, and a large pan-cancer study, DRF-PI adapts to unknown heterogeneity, achieving more reliable coverage across test points than competing methods while consistently producing narrower intervals where the base model predicts accurately.",
+   "authors": [
+    "Erin Craig",
+    "Jeffrey Näf",
+    "Snigdha Panigrahi"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19021",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-stat",
+   "tldr": "Distributional random forest prediction intervals (DRF-PI), a method for constructing prediction intervals around any base model without parametric distributional assumptions, is proposed, achieving more reliable coverage across test points than competing methods while consistently producing narrower intervals where the base model predicts accurately.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "予測の当たりやすさを個々の点ごとに測れる？",
+   "summary": "どんな予測モデルにも使える、各データ点ごとに信頼区間を作る方法（DRF-PI）を提案した。ランダムフォレストを1つ使うだけで区間を局所的に補正する。他の方法より、点ごとの的中率が安定し、予測が正確な所では区間が狭くなった。"
+  },
+  {
+   "id": "arxiv:2612.19006",
+   "title": "Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data",
+   "abstract": "Characterizing mechanical properties and their variability across manufacturing and processing conditions is critical for robust design and qualification, yet conventional tensile testing is destructive, material-intensive, and too slow to scale to the many specimens that manufacturing-induced variability demands. We propose a stochastic data-consistent inverse (SDCI) approach that accelerates this characterization by recovering distributions of elastoplastic properties (Young's modulus, yield strength, and strain hardening exponent) from instrumented indentation data. The approach treats local properties as random variables and accounts for measurement noise, so within-condition and between-condition variability are recovered, not just averages. We validate it on synthetic data with known reference distributions and on Al-6061 under five aging conditions, and benchmark it against six alternative inverse methods. In the synthetic study, Kullback-Leibler divergence remains below 0.62 for all three properties under 10% noise. In the experiments, recovered mean properties deviate from tensile results by 3.1%, 2.3%, and 1.7% for Young's modulus, yield strength, and hardening exponent, and the recovered distributions capture the aging-induced loss of yield strength and of its site-to-site spread. Because indentation is minimally destructive and the inversion is computationally efficient, SDCI makes high-throughput characterization of variable materials practical.",
+   "authors": [
+    "Ridwan Olabiyi",
+    "Jordan Weaver",
+    "Patxi Fernandez-Zelaia",
+    "Ashif Iquebal"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.19006",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-stat",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "押し込み試験で金属の強さのばらつきが分かる？",
+   "summary": "硬さ試験のデータから、ヤング率・降伏強度・加工硬化指数の分布を推定する方法を作った。Al-6061の実験で、平均は引張試験との差が3.1%、2.3%、1.7%だった。"
+  },
+  {
+   "id": "arxiv:2612.18953",
+   "title": "Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications",
+   "abstract": "Online emergency-response missions necessitate heterogeneous robot teams to adapt to dynamic task arrivals and deletions under stringent temporal constraints while ensuring safety. However, directly solving the coupled task-allocation and trajectory-optimization problem is computationally intractable due to its inherent combinatorial complexity. This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications. We propose a hierarchical two-layer framework: at the mission level, a task planner updates robot queues by lexicographically minimizing temporal-relaxation (TR) metrics for bounded dwell-window shrinkage; at the execution level, a path planner guarantees inter-robot safety via a control barrier function (CBF)-based safety filter. The synergy between these layers enables real-time adaptation to safety-induced delays and dynamic mission updates. Simulation results demonstrate the efficacy and resilience of the proposed framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
+   "authors": [
+    "Yibo Zhang",
+    "Naifu Zhang",
+    "Jinting Guan",
+    "Xiao Yu"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18953",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-eess",
+   "tldr": "This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications with a hierarchical two-layer framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "ロボット隊は任務の変更に耐えられる？",
+   "summary": "任務が途中で増減する状況で、種類の違うロボット隊を動かす二層の計画法を提案した。上の層が仕事の割り当てを、下の層が衝突回避を担う。シミュレーションで高い完了率と衝突なしを示した。"
+  },
+  {
+   "id": "arxiv:2612.18882",
+   "title": "Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems",
+   "abstract": "Despite extensive research and strong experimental results, AI has not reached widespread deployment in power-system operations. Its appropriate role cannot be determined uniformly across the grid: the autonomy assigned to AI should reflect the consequences of its possible failures, with stronger safeguards and human oversight in safety-critical applications. However, even where substantial autonomy could already be justified, deployment remains limited. We argue that this is no longer primarily an algorithmic problem, but the result of three mutually reinforcing barriers: (i) practitioners lack credible real-world evidence on which to base trust; (ii) AI expertise and power-system practice remain insufficiently integrated; and (iii) current market and regulatory designs often fail to make AI-enabled services economically viable. We argue that long-term, operator-embedded projects on real assets should become a central research priority rather than a final implementation step. Such projects can demonstrate whether AI systems remain reliable and valuable under actual operating conditions, build the interdisciplinary capabilities needed for their integration and maintenance, and establish a viable path from experimental pilots to sustained operation. Progress in power-system AI should therefore be measured not only by improvements on simulated benchmarks, but by whether AI systems can be trusted, integrated, and sustained in practice.",
+   "authors": [
+    "Fabio Pavirani",
+    "Jonas Van Gompel",
+    "Gargya Gokhale",
+    "Seyed Soroush Karimi Madahi"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18882",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-eess",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "電力網のAI活用はなぜ広まらないの？",
+   "summary": "電力システムでAIが普及しない主因は、アルゴリズムではなく3つの壁だと論じる。現場が信頼できる実証が足りないこと、AIと電力の専門知識の分断、市場や規制がAIサービスを成り立たせにくいことだ。実設備での長期プロジェクトを重視すべきとする。"
+  },
+  {
+   "id": "arxiv:2612.18999",
+   "title": "Integration of a two-component system for dispersive shock waves in the Korteweg--de Vries equation",
+   "abstract": "We study a two-component system of ordinary differential equations for the slowly varying parameters of an elliptic wave profile. The system arises in the asymptotic description of dispersive shock waves in the Korteweg--de Vries equation. We use the roots of the cubic polynomial that defines the profile and an Abelian integral of the second kind to reduce the system to a linear hypergeometric equation. We construct the general local solution with two essential constants and find two functionally independent first integrals. We also study invariant surfaces and degenerate solution curves. On one of these surfaces, the system reduces to a scalar equation that is locally equivalent to the Kudashev equation by an explicit algebraic change of variables.",
+   "authors": [
+    "R. N. Garifullin"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18999",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-nlin",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 1,
+   "q": "波の衝撃を解く式は簡単な形になる？",
+   "summary": "KdV方程式の分散型衝撃波を表す2成分の方程式を、超幾何方程式に帰着させて解いた。一般解と2つの保存量を見つけ、ある面ではクダシェフ方程式と同等になることも示した。"
+  },
+  {
+   "id": "arxiv:2612.18816",
+   "title": "Fundamental Site-Centered DNLS States in Two- and Three-Dimensional Lattices: A Comparative Study",
+   "abstract": "We examine fundamental, site-centered standing waves of the focusing cubic discrete nonlinear Schrödinger (DNLS) equation on two- and three-dimensional lattices. The two-dimensional geometries are square, triangular, honeycomb, Kagome, and Lieb; in three dimensions we consider simple cubic, body-centered cubic, face-centered cubic, diamond, and pyrochlore lattices. We normalize the dispersion and power to enable a comparison in common continuum units. An anti-continuum expansion relates the power to the frequency and establishes spectral stability near that limit. Newton continuation, together with computations of the power-frequency derivative, identifies Vakhitov--Kolokolov (VK) turning points on large finite lattices. For most branches we observe a single power minimum, with representative spectral calculations consistent with stability on the large-frequency side and instability on the small-frequency side. In the Lieb lattice, whose graph Laplacian includes a degree-dependent onsite term, the two inequivalent site types give distinct solitary-wave families. The hub-centered branch exhibits three VK extrema and additional eigenvalue crossings, yielding five changes between spectral stability and instability in the investigated range. The rim-centered branch displays one stability switch and an additional crossing that increases the number of unstable modes. These results illustrate how lattice geometry, including the coordination-dependent onsite term in the graph-Laplacian model, affects the stability of fundamental localized modes between the highly discrete and long-wavelength regimes.",
+   "authors": [
+    "P. G. Kevrekidis",
+    "Su Yang"
+   ],
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18816",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-nlin",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 1,
+   "q": "格子の形で波の安定性は変わる？",
+   "summary": "2次元と3次元の様々な格子で、局在した波の定常解の安定性を比べた。多くは周波数が大きい側で安定、小さい側で不安定だった。リーブ格子では安定と不安定が5回入れ替わる枝があった。"
+  },
+  {
+   "id": "openalex:W7239426147",
+   "title": "Stability versus evolutionary diversification of labial morphology in planthoppers (Hemiptera: Fulgoromorpha) in a phylogenetic context",
+   "abstract": "Background The planthopper labium represents one of the most conservative yet mechanically adaptable feeding structures in Hemiptera. Based on scanning electron and light microscopy of representatives from 15 extant and four fossil families, this study provides the first comparative synthesis of labial architecture in Fulgoromorpha. Results All examined taxa exhibit a stable three-segmented organization, consistent with the retention of an ancestral hemipteran condition, despite secondary modifications in the structural organization of the labium. Structural disparity is mainly expressed in the ventral wall of the first segment, where variable patterns of membranization define three principal configurations: (I) uniform ventrodistal sclerotization forming a continuous rigid wall; (II) partial ventrodistal membranization introducing localized flexion zones; and (III) proximo-distal pseudosegmentation with paired sclerotized plates separated by membranes. These configurations, unevenly distributed among families, illustrate a continuum of mechanical strategies balancing rigidity and flexibility. Conclusions No consistent phylogenetic signal emerges from this disparity, which instead reflects recurrent, functionally equivalent solutions that evolved in parallel across unrelated lineages. The planthopper labium thus exemplifies the coexistence of deep structural stability and localized mechanical innovation, a combination that has preserved its functional design through more than 315 million years of hemipteran evolution.",
+   "authors": [
+    "Jolanta Brożek",
+    "Thierry Bourgoin",
+    "Jacek Szwedo",
+    "Adam Stroiński"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1186/s40851-026-00277-4",
+   "venue": "Zoological Letters",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "tldr": "The planthopper labium thus exemplifies the coexistence of deep structural stability and localized mechanical innovation, a combination that has preserved its functional design through more than 315 million years of hemipteran evolution.",
+   "score": 2,
+   "q": "ウンカの口器は3億年も変わらないの？",
+   "summary": "ウンカの仲間の吸う口（下唇）を、現生15科と化石4科で電子顕微鏡などで比べた。全て3節の基本形は保たれ、第1節の腹側の硬さや膜の入り方に3型があった。系統との明確な対応はなく、別々の系統で似た工夫が並行して進化したとみる。"
+  },
+  {
+   "id": "openalex:W7214482795",
+   "title": "Cadmium in the rooting medium reduces soybean nodulation through root growth: A dose–response study in nitrogen-free sand culture",
+   "abstract": "Cadmium (Cd) reaching the rooting medium acts first on the root system, and in legumes a decline in nodulation may simply follow a smaller root system. We quantified the dose-response of soybean ( Glycine max ) to Cd and tested whether nodulation changes beyond what root growth explains, using an allometric analysis that needs no measurement beyond the biomass data already collected. Plants grown in nitrogen-free sand culture received one application of 0.21 L of nutrient solution per pot with 0 to 16 mg Cd L −1 and were harvested after 40 days. Root dry mass declined with an EC 50 of 5.2 mg L −1 (95% CI 2.5 to 7.6), close to nodule dry mass, 5.5 (3.7 to 8.0), and shoot dry mass, 6.4 (5.1 to 7.9); 74% of the shoot biomass loss at 16 mg L −1 was already present at 4 mg L −1 . Nodule dry mass scaled isometrically with root dry mass (exponent 1.12), and Cd level explained no further variation in nodule dry mass ( p = 0.57) or nodule number ( p = 0.20), so changes in nodulation were accounted for by root biomass; the conditional test is imprecise and nitrogen fixation was not measured. Roots held four to five times the shoot Cd concentration, and uptake per pot stabilised near 264 μg above 4 mg L −1 , where growth also levelled off, so the recovered fraction of the Cd supplied fell from 68.7% to 7.9%.",
+   "authors": [
+    "Rafaella Oliveira Willinghoefer",
+    "Veridiana Cardozo Gonçalves Cantão",
+    "L. A. Souza",
+    "A. M. Oliveira"
+   ],
+   "date": "2026-11-21",
+   "url": "https://doi.org/10.1016/j.rhisph.2026.101528",
+   "venue": "Rhizosphere",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 2,
+   "q": "カドミウムで大豆の根粒が減るのは根のせい？",
+   "summary": "ダイズに0〜16mg/Lのカドミウムを与えて育てた。根粒の減少は根の成長の減少でほぼ説明でき、カドミウムの濃度は根粒の量に追加の影響を示さなかった。窒素固定は測っていない。"
+  },
+  {
+   "id": "openalex:W7237236828",
+   "title": "Securing Qurbani Livestock and Building Waqf Capability: An objectives-led assessment of Agriculture 4.0 for a proposed sheep-dairy pilot",
+   "abstract": "Awqaf New Zealand identifies reliable access to suitable livestock as a central constraint in Qurbani provision. Its interest in sheep dairying is motivated by the possibility of combining dependable animal supply with productive income and lasting social benefit. This paper assesses Agriculture 4.0 against six institutional objectives: livestock security; dependable and affordable charitable provision; viable dairy income; working-capital resilience; women's agricultural vocational training and inclusive capability; and accountable, adaptable waqf development. A targeted scoping review identifies existing Qurbani applications of animal sensing, digital procurement and farm records, including an adjacent dairy-goat case. It does not verify an independently evaluated, economically validated integration of Qurbani supply, dairy sheep and Agriculture 4.0 under New Zealand conditions. The assessment therefore separates enterprise viability from the incremental value of technology. Three pathways are proposed for comparison: planned contracted supply, a hosted dairy flock supplying suitable animals directly, and dairy production combined with separately documented procurement. Early work can improve supply visibility without farm ownership. Awqaf NZ's existing Google for Nonprofits environment offers a proposed near-zero-cost digital foundation for a small records pilot, subject to entitlement, workload and full-cost checks. Dairy integration should proceed only where a credible operator, milk route, biological plan and full-cost budget support it. Proposed evaluation measures distinguish animals forecast, reserved, verified and fulfilled; reconcile milk contribution and charitable allocation; and assess processing readiness, staff burden, welfare and cash exposure. The contribution is an objectives-led research framework, not an operating model or a demonstrated return. Agriculture 4.0 is potentially useful when it strengthens decisions and institutional capability at an acceptable full cost. Published in English (original) with full Arabic, French and German translations; where meanings differ, the English text governs. Working paper, not peer reviewed, not a financial offer, a fatwa or legal advice. No farm, flock, capital deployment or public collection is assumed. Awqaf New Zealand, registered charity CC46694.",
+   "authors": [
+    "Husain Benyounis"
+   ],
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.5281/zenodo.24394095",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 1,
+   "account": "agri",
+   "score": 2,
+   "q": "寄付用の家畜の確保にITは役立つ？",
+   "summary": "ニュージーランドの慈善団体が、供犠用の家畜の確保と羊の酪農に、デジタル農業が役立つかを整理した。実証された先行例は確認できず、比較する三つの進め方と評価指標を提案する。"
+  },
+  {
+   "id": "openalex:W7250186141",
+   "title": "ANALYSIS OF GRAMMATICAL MEANING OF MR. NADIEM MAKARIM’S SPEECH",
+   "abstract": "Grammatical meaning is the meaning of the word changes because undergoes the process of affixing, repetition, fusion which adjusted according to language signs and bound by context (place, time, and environment). The research problem is to describe the types of grammatical meaning used in Mr. Nadiem Makarim's speech and find its grammatical meaning. It should be defined on syntactic criteria: for example, inflected nouns for number, gender, and case and use articles as modifiers; verbs are inflected for form and aspect, etc. The relationship with semantics is considered unsystematic. Recently, the question of the semantic basis of grammatical categories grammatical categories has been raised once again. Certain types of meaning are typically carried by grammatical elements inflections, clitics, or markers. The most important of these are: tense, Aspect, voice, functional roles. Speech is a technique of using words or language effectively which means skill or proficiency in choosing words that can influence the communicant",
+   "authors": [
+    "Rifqi Friirmansyah",
+    "Mohammad Rudiyanto"
+   ],
+   "date": "2026-12-08",
+   "url": "https://ejournal.unira.ac.id/index.php/jurnal_elitte/article/view/3224",
+   "venue": "The Ellite of Unira",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 1,
+   "q": "大臣の演説に文法の意味はどう現れる？",
+   "summary": "インドネシアの教育文化大臣ナディム・マカリムの演説で使われた、語形変化による「文法的意味」の種類を記述する研究。概要からは、具体的にどんな結果が得られたかは読み取れない。"
+  },
+  {
+   "id": "openalex:W7242018652",
+   "title": "Temporalities That Matter in the Anthropocene: Ecology and Narrative in Liliana Colanzi",
+   "abstract": "Bolivian writer Liliana Colanzi creates narratives in which the multiple temporalities of the Anthropocene enfold, alternate and scale in surprising ways. Her storytelling strategies interrupt single chronologies of traditional Western narratives and ontologies, offering insights into other modes of thinking and telling time. This article discusses the narrative strategies deployed by Colanzi to disrupt reductive timeframes, while emphasising the role and significance of postcolonial settings in her short stories published that appear in two of her books, Nuestro mundo muerto (2016) and Ustedes brillan en lo oscuro (2022).",
+   "authors": [
+    "Axel Pérez Trujillo"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1111/blar.70138",
+   "venue": "Bulletin of Latin American Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "物語は人新世の時間をどう描くのか？",
+   "summary": "ボリビアの作家コランシの短編が、西洋的な単一の時間の流れをどう崩しているかを論じた。人新世の複数の時間が重なり合う語りの工夫を、2冊の作品集から読み解く。"
+  },
+  {
+   "id": "openalex:W7247675111",
+   "title": "Alam sebagai Bukti Kewujudan Tuhan: Kajian Perbandingan antara Kosmologi Fakhr Al-Dīn Al-Rāzī dan Kosmologi Ibn Taymiyyah : The Cosmos as Evidence for the Existence of God: A Comparative Study of the Cosmologies of Fakhr Al-Dīn Al-Rāzī and Ibn Taymiyyah",
+   "abstract": "The discourse on proving the existence of God through the universe has occupied a central place in the intellectual history of Islam and has been developed by scholars representing diverse theological traditions. Among the most influential figures are Fakhr al-Dīn al-Rāzī (d. 606/1210) and Ibn Taymiyyah (d. 726/1328). Both employed the universe as evidence for the existence of Allah, yet they differed significantly in their methodological approaches. Ibn Taymiyyah explicitly argued that al-Rāzī's method was neither valid nor sufficient to establish God's existence. This disagreement raises an important theological question: how can two Muslim scholars, both claiming that their respective methods are grounded in the Qur'an, arrive at fundamentally different conclusions regarding the validity of proving God's existence? Accordingly, this study aims to identify and compare the methods employed by al-Rāzī and Ibn Taymiyyah in demonstrating the existence of God through reflection on the universe. This research adopts a qualitative library-based approach, employing documentation as the primary method of data collection and content and document analysis for data interpretation. The study yields three principal findings. First, the two scholars differ in their epistemological understanding of the role and authority of rational judgment (ḥukm al-ʿaql). Second, they hold distinct conceptions of the process of the universe's creation. Third, they differ in their application of the argument from the contingency (or possibility) of the universe (dalīl imkān al-ʿālam) as evidence for God's existence. The study concludes that al-Rāzī's method is more rigorous, critical, and philosophically sophisticated in its logical and rational structure, while simultaneously providing a more comprehensive framework for understanding the Qur'anic proofs of God's existence. In contrast, Ibn Taymiyyah's method is found to encounter several epistemological and theological difficulties.",
+   "authors": [
+    "Mohd Saiful Aqil Naim Saful Amin",
+    "Wan Adli Wan Ramli",
+    "Syed Mohammad Hilmi Syed Abdul Rahman"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.22452/afkar.vol28.2.9",
+   "venue": "Jurnal Akidah & Pemikiran Islam",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "宇宙から神の存在を示す方法は割れる？",
+   "summary": "宇宙の存在を根拠に神の存在を示す方法を、イスラムの学者ラーズィーとイブン・タイミーヤで比べた。理性の権威や宇宙創造の捉え方などに違いがあった。著者はラーズィーの方法がより厳密だと結論する。"
+  },
+  {
+   "id": "openalex:W7117535316",
+   "title": "Metagenomic gut flagellin signatures associate with sugar-sweetened beverage intake, age, and metabolic dysfunction-associated steatotic liver disease",
+   "abstract": "Gut flagellins are classified as stimulators, silent variants, or evaders based on their interactions with Toll-like receptor 5 (TLR5). We quantified the genes encoding 122 characterised flagellins in 229 Korean metagenomes with dietary records (179 controls; 50 with metabolic dysfunction-associated steatotic liver disease, MASLD) and assayed faecal TLR5 activity in 175 controls. MASLD was associated with lower flagellin diversity (47/49 associated genes were depleted); gene-level effect estimates were correlated between cohorts ( r = 0.53), whereas total abundance did not differ. Among the controls, flagellin abundance increased with age, without compositional shifts in the TLR5-response class. Of 58 variables, sugar-sweetened beverage (SSB) intake showed the strongest association with silent class (β = −0.224, Benjamini–Hochberg q = 0.104 across 232 tests), with a dose–response decline and a more negative coefficient than other ultra-processed foods. Faecal TLR5 activity was positively associated with total flagellin-gene abundance but not with TLR5-response-class composition. These findings demonstrate how distinct gut flagellomes are associated with human age, SSB intake, and MASLD and provide a framework for investigating how diet relates to the TLR5-stimulating potential of the gut microbiome.",
+   "authors": [
+    "Boram Seo",
+    "Eun‐Ji Song",
+    "Ji‐Hee Shin",
+    "Yong-Soo Park"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1038/s41538-026-01251-2",
+   "venue": "npj Science of Food",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "score": 3,
+   "q": "甘い飲み物は腸内細菌の信号を変えるの？",
+   "summary": "韓国人229人の腸内メタゲノムで、細菌のべん毛遺伝子を調べた。脂肪肝の人ではべん毛遺伝子の多様性が低く、甘い飲料の摂取は免疫を刺激しにくいタイプの減少と最も強く関連した。ただし多重検定の補正後q値は0.104で、関連の示唆にとどまる。"
+  },
+  {
+   "id": "openalex:W7236237236",
+   "title": "Identification and Characterization of a Novel Priestia aryabhattai Phenolic Acid Decarboxylase for 4‍‐‍Vinylphenol Derivatives Production",
+   "abstract": "Phenolic acid decarboxylases (PADs) catalyze the nonoxidative decarboxylation of hydroxycinnamic acids into vinyl derivatives. In this study, a PAD cofactor-independent from Priestia aryabhattai (PaPAD) was identified using the basic alignment search tool (BLAST) with the DNA sequence of the PAD from Bacillus subtilis as parent sequence. Sequence analysis revealed a high identity with PADs from B. subtilis (89%) and Bacillus licheniformis (84%), consistent with the phylogenetic affiliation of Priestia within the Bacillus genus. Key catalytic residues were found to be highly conserved, suggesting functional conservation of the decarboxylation mechanism. The corresponding enzyme was heterologously expressed and Michaelis-Menten kinetic parameters were determined using fluorescence spectroscopy indicating, in the conditions tested, Vmax values for p-coumaric acid, ferulic acid, and caffeic acid were respectively 0.129, 0.077 and 0.023 µM.s-1 and Km values were respectively 0.162, 0.109 and 0.206 mM. The enzyme showed optimal activity at pH 5.4 and 45 °C, and retained up to 80% of its activity over 7 days under mild conditions (pH 6.5, 25 °C). Coupled with a good overexpression yield (200 ± 25 mg.L-1), these results highlight the application potential of PaPAD for the biosynthesis of renewable vinylphenol derivatives.",
+   "authors": [
+    "Boris A. Tran",
+    "Justine Chau",
+    "Florent Allais",
+    "Nabila Imatoukene"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1002/cbic.70607",
+   "venue": "ChemBioChem",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "Key catalytic residues were found to be highly conserved, suggesting functional conservation of the decarboxylation mechanism, and highlight the application potential of PaPAD for the biosynthesis of renewable vinylphenol derivatives.",
+   "score": 2,
+   "q": "新しい酵素でバニラ風の原料を作れる？",
+   "summary": "バチルス属に近い細菌から、ヒドロキシ桂皮酸をビニル誘導体に変える酵素を見つけた。pH5.4・45℃で最も働き、穏やかな条件で7日後も活性の約80%を保った。"
+  },
+  {
+   "id": "openalex:W7241627273",
+   "title": "Targeted Lipidomic Profiling of Plasma-Derived Large Extracellular-Vesicle-Enriched Fractions in Lung Cancer",
+   "abstract": "Background/Objectives: Circulating extracellular-vesicle-enriched fractions may provide insight into cancer-associated metabolic alterations, but their lipid composition in non-small cell lung cancer remains insufficiently characterized. We aimed to identify lipid alterations in plasma-derived large extracellular vesicle (lEV)-enriched fractions from patients with non-small cell lung cancer, compare them with healthy controls and small cell lung cancer, and explore associations with clinicopathological characteristics and overall survival. Methods: lEV-enriched fractions were isolated from plasma samples of patients with non-small cell lung cancer (NSCLC, 74 enrolled; 73 included in lipidomic analyses), small cell lung cancer (SCLC, n = 29), and healthy controls (n = 32) by differential centrifugation. Lipids were quantified using targeted mass spectrometry. Group differences were assessed using multivariate analysis, differential abundance testing with false discovery rate correction, receiver operating characteristic analysis, survival analysis, and pathway enrichment. Results: NSCLC samples showed a distinct lipid pattern compared with controls, with 39 differentially abundant lipid species (31 increased, 8 decreased), including increased ceramides and triglycerides and decreased fatty acids. Cer(d18:2/16:0) (fold change 15.49; false discovery rate (FDR)-adjusted p = 2.41 × 10-33) and several triglycerides showed strong within-cohort separation between non-small cell lung cancer and controls (area under the curve (AUC) 0.973 for Cer(d18:2/16:0)). Selected lipids were associated with overall survival in exploratory analyses (hazard ratio (HR) 2.39; 95% confidence interval (CI) 1.08-5.31 for Cer(d18:2/16:0)). Lipid profiles differed markedly between NSCLC and SCLC, whereas adenocarcinoma and squamous cell carcinoma showed broadly overlapping patterns. Sphingolipid-related pathways were enriched in NSCLC. Conclusions: Plasma-derived lEV-enriched fractions contain distinct lung-cancer-associated lipid patterns. These findings support further validation of selected lipids as candidate markers of lung cancer subtype and clinical outcome.",
+   "authors": [
+    "Said Naser",
+    "Matthias Schulz",
+    "Alexander Casimir Angleitner",
+    "Sven Schuchardt"
+   ],
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.3390/cancers18233823",
+   "venue": "Cancers",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "The lipid composition of blood fractions enriched for large extracellular vesicles from patients with non-small cell lung cancer, patients with small cell lung cancer, and healthy individuals are analyzed to provide new insight into lipid changes linked to lung cancer.",
+   "score": 3,
+   "q": "血液中の小胞の脂質で肺がんが分かる？",
+   "summary": "非小細胞肺がん患者73人と健常者32人の血液から、大きな細胞外小胞を含む画分の脂質を調べた。39種が違い、セラミド1種の区別の指標AUCは0.973だった。同じ集団内の結果で、検証が必要。"
+  },
+  {
+   "id": "openalex:W7240926311",
+   "title": "The Role of People Analytics in Improving Employee Performance and Organizational Productivity",
+   "abstract": "People analytics helps organizations improve employee performance and organizational productivity only when workforce data is turned into better decisions; owning the technology is not enough. This conceptual, literature-based paper synthesizes peer-reviewed and scholarly work on people analytics (also called HR or workforce analytics) to explain how it affects performance and productivity. The review shows a recurring chain: access to HR technology and quality data enables analytics capability; analytics capability supports evidence-based decisions in recruitment, performance management, retention and development; and these decisions raise employee performance, job satisfaction and, ultimately, organizational productivity. The review also finds that this chain depends on four conditions: data quality, analytical skills in HR, top-management support, and ethical data governance. Building on these findings, the paper proposes an integrated conceptual framework and five testable hypotheses that link individual-level outcomes (performance, satisfaction) with organization-level productivity. It also outlines a survey-based design for future empirical testing. The paper does not report primary data; it offers a structured synthesis, a framework, and practical guidance for HR managers.",
+   "authors": [
+    "Sakshi Mishra"
+   ],
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.33774/coe-2026-s73ms",
+   "venue": "",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "人事データ分析は本当に生産性を上げる？",
+   "summary": "人事データ分析（ピープルアナリティクス）が従業員の成果や生産性に与える影響を、文献からまとめた概念的な論文。データの質、分析力、経営層の支援、倫理的な管理の4条件に左右されると整理し、枠組みと5つの検証可能な仮説を示した。"
+  },
+  {
+   "id": "openalex:W7241622106",
+   "title": "The Role of Financial Aptitude in Shaping Financial Management Practices",
+   "abstract": "Financial aptitude, encompassing financial literacy, financial knowledge, and financial attitude, plays a crucial role in shaping people’s financial management practices. It helps them manage their income, expenses, and savings effectively while making informed financial decisions. Moreover, it promotes financial stability and independence by improving budgeting, debt management, and long-term planning skills. In coastal communities where livelihood security is often challenged by unpredictable income and external shocks, understanding financial aptitude and its influence on the financial management practices of fisherfolk becomes particularly important. Financial literacy, financial knowledge, and positive financial attitude have been found to have a significant effect on financial management behavior. In the fishing industry, this is important because having strong financial capabilities enables fisherfolk to develop more effective budgeting practices. These skills allow them to identify essential expenditures, minimize unnecessary spending, and allocate resources efficiently to critical needs such as boat and equipment maintenance, as well as sustainability-related initiatives (Agusalim et al., 2025; Loppies, 2023). Moreover, individuals with better budgeting and saving habits tend to be more financially resilient and less reliant on informal lenders that often charge high interest rates. Furthermore, having good financial management practices help fisherfolk cope with lean seasons without having to go into debt, increase their financial security, and strengthen the economic stability of their households (Fiona et al., 2024; Garcia, 2025; Masradin et al., 2025; Pravina et al., 2024). Despite numerous studies on financial aptitude and its components, limited research has examined how these factors collectively influence the financial management practices of small-scale fisherfolk. Previous studies have shown that economic behavior influences accounting and recordkeeping practices among fisherfolk (Onsay et al., 2022), while financial literacy, financial inclusion, and sound financial management strategies contribute to their economic resilience (Pomeroy et al., 2020; Garcia, 2025). However, these studies did not comprehensively examine the relationship between financial aptitude and financial management practices. Moreover, these studies were conducted in other provinces in the Philippines. In Surigao del Sur, fisherfolk also face unstable incomes, depen",
+   "authors": [
+    "Raiya Jocella Pingol",
+    "Gretchen Yarra Lamela- Erno"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.47772/ijriss.2026.101100532",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "お金の知識は漁師の家計管理を変える？",
+   "summary": "金融の知識や態度などの金融力が、漁業者のお金の管理にどう影響するかを扱った研究。概要では、知識と前向きな態度が家計管理行動に有意な影響を与えるとされている。"
+  },
+  {
+   "id": "openalex:W7241972540",
+   "title": "Heritage Tourism in Vigan City: Examining Commercialization and Cultural Authenticity",
+   "abstract": "Heritage tourism drives economic growth in historic destinations but often creates tension between commercialization and cultural authenticity. This study examined the relationship between commercialization and tourists’ perceived cultural authenticity in Vigan City, Ilocos Sur, a UNESCO World Heritage Site. Using a descriptive-correlational design approach, 386 local and international tourists were selected through systematic sampling at four heritage sites and surveyed with a four-point Likert scale questionnaire. Data were analyzed using descriptive statistics and Pearson product-moment correlation. Tourists perceived commercialization at a high level (M = 3.66), with marketing and promotion as the lowest-rated dimension (M = 3.51). Cultural authenticity was also perceived at a high level (M = 3.62), led by existential authenticity (M = 3.67). Infrastructure development showed the strongest positive correlations with objective (r = 0.665) and constructive authenticity (r = 0.640), followed by marketing and promotion. Tourism-related businesses showed weak positive correlations with objective and constructive authenticity, while commercial establishments correlated negatively with existential authenticity (r = -0.142). The findings suggest that wellmanaged commercialization can reinforce authenticity, whereas unregulated retail activity may weaken tourists’ personal experiences. The study proposes the Cultural Authenticity Preservation Program (CAPP), comprising five initiatives: Pamana, Diwa, Lakbay, Tatak Vigan, and Bayanihan.",
+   "authors": [
+    "Claire Ann Angcao",
+    "Chris Lorenz Baldovino",
+    "Carla Janelle Mowaje",
+    "Rushiell May Oasay"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.65521/jmb.v4i1s.105",
+   "venue": "Journal of Multidisciplinary Bulletin",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 2,
+   "q": "観光地の商業化は本物らしさを損なう？",
+   "summary": "世界遺産ビガン市で観光客386人に調査した。商業化も本物らしさも高く評価され、インフラ整備は客観的な本物らしさと強い正の相関(r=0.665)だった。商業施設は体験的な本物らしさと弱い負の相関(r=-0.142)だった。"
+  },
+  {
+   "id": "openalex:W7236502927",
+   "title": "Bench top NMR Spectroscopy for Detecting Fraud and Adulteration in the Food Industry",
+   "abstract": "Food fraud presents significant challenges to the global food industry, impacting consumer confidence, public health, and economic stability. Nuclear Magnetic Resonance (NMR) spectroscopy has emerged as a powerful tool for detecting food fraud due to its non-destructive nature, rapid analysis, and ability to provide detailed chemical fingerprints. This review focuses on benchtop NMR spectroscopy as a practical and cost-effective alternative to traditional high-field NMR systems for routine fraud detection. We discuss its applications in food authentication, advantages of this analytical technique, and its potential role in advancing food safety and quality assurance.",
+   "authors": [
+    "Flaviana Coelho Pacheco",
+    "Ana Flávia Coelho Pacheco",
+    "Paulo Henrique Costa Paiva"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1007/s12161-026-03375-3",
+   "venue": "Food Analytical Methods",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "小型のNMRで食品偽装は見抜ける？",
+   "summary": "食品偽装の検出に、小型で安価な卓上NMR（核磁気共鳴）分光を使う利点と応用をまとめた総説。壊さずに素早く、化学的な指紋を得られる。従来の高磁場装置の実用的な代替として位置づけている。"
+  },
+  {
+   "id": "openalex:W7236718066",
+   "title": "Syntheses and Applications of Sulfur-Containing Polymers",
+   "abstract": "With unique chemical and physical properties imparted by sulfur-containing functional groups, great opportunities have been brought to polymeric materials. Significant progress has been made recently in the synthetic approaches, polymer structures, functionalities, and applications of sulfur-containing polymers. This perspective provides a comprehensive discussion of versatile sulfur-containing polymer structures and their advanced functionalities. An overview of different categories of sulfur-containing polymers is provided based on their functional groups, including (1) polythioethers, poly(disulfide)s, and poly(trisulfide)s; (2) poly(dithioacetal)s and poly(tetrathioorthocarbonate)s; (3) polythioesters and polythiocarbonates; (4) polythioamides, polythioureas, and polythiourethanes; (5) polysulfoxides, polysulfones, polysulfates, polysulfamides, poly(N-sulfonyl amidine)s, and poly(N-sulfonyl amide)s; (6) sulfur-containing heterocyclic polymers, such as polythiophenes and poly(thiazole-2-thione)s; and (7) sulfur-containing polymers synthesized by postpolymerization modification. Their synthetic approaches, reaction mechanisms, polymer structures, physical and chemical properties are introduced. Furthermore, their promising applications in optical materials, adhesives, photo-curing 3D printing, self-healing materials, energy storage materials, metal adsorption materials, and biomaterials are introduced with up-to-date research progress. These recent works about sulfur-containing polymers represent a significant advance in polymer chemistry and polymer materials.",
+   "authors": [
+    "Guanfei Yao",
+    "Aomen Hu",
+    "Chenyue Zhang",
+    "Ben Zhong Tang"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1021/acs.macromol.6c00382",
+   "venue": "Macromolecules",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "硫黄入りの高分子はどこまで役に立つ？",
+   "summary": "硫黄を含む高分子の合成法や構造を、官能基ごとに7種類に分けて整理した総説。光学材料、接着剤、3Dプリント、自己修復材料、電池材料などへの応用も紹介している。"
+  },
+  {
+   "id": "openalex:W7238787225",
+   "title": "Spectroscopic characterization of PH4● radical and PH4+ cation: A matrix isolation and CCSD(T) study",
+   "abstract": "The simplest species with tetracoordinated phosphorus, PH4● radical and PH4+ cation, can be relevant to the processes occurring in the radiation-induced and photochemical transformations of the various media containing phosphine molecules, particularly, in astrochemistry and atmospheric chemistry. To our knowledge, the vibrational spectrum of PH4● radical is still unavailable, either experimentally or theoretically, while the infrared (IR) spectrum of PH4+ cation is known only in strongly interacting media. In this work, we generated the PH4● radical by reactions of thermally mobilized hydrogen atoms in a krypton matrix. Based on comparison with the electron paramagnetic resonance data and quantum chemical calculations at the CCSD(T) level of theory with anharmonic corrections, we have assigned for the first time six vibrational fundamentals in the IR spectra of this radical (assignment of the two strongest modes was confirmed by deuteration). The isolated PH4+ cation was produced in different noble-gas matrices (Ne, Ar, and Kr) under prolonged x-ray radiolysis of the PH3-Ng systems and identified by IR spectroscopy based on comparison with the CCSD(T) calculations. Both fundamentals of PH4+ were observed in the IR spectra. To confirm the assignment, a two-step experiment was performed in krypton: first, the PH4● radical was generated by vacuum ultraviolet photolysis followed by annealing the photolyzed sample at 35-40 K, and then the PH4+ cation was produced by ionization of PH4● using x rays. The mechanism of formation of PH4+ upon x-ray irradiation of isolated phosphine molecules in noble gas matrices without preliminary generation of PH4● and possible role of proton mobility are discussed.",
+   "authors": [
+    "Oleg D. Panfutov",
+    "Ekaterina S. Shiryaeva",
+    "Daniil A. Tyurin",
+    "Vladimir I. Feldman"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1063/5.0353539",
+   "venue": "The Journal of Chemical Physics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 2,
+   "q": "リンに水素4つの分子は観測できる？",
+   "summary": "ホスフィンから生じるPH4ラジカルとPH4+陽イオンの赤外スペクトルを、希ガスの固体中に閉じ込めて測った。ラジカルの振動6つを初めて帰属し、陽イオンの2つの振動も観測した。"
+  },
+  {
+   "id": "openalex:W7240057096",
+   "title": "Effects of Surface Skin Formation on Thermal Radiation From Lava Domes Based on a Viscoplastic Model",
+   "abstract": "Radiant energy density, defined as radiated heat energy per unit erupted volume, is widely used to estimate erupted volume from thermal observations of lava domes, but its marked decrease with silica content remains poorly understood. Conventional radiation models assume vertically uniform temperatures and steady thermal conditions, yet cannot explain the observed low radiant energy density, indicating that transient surface cooling must be considered. Air cooling forms a cooled thermal boundary layer at the upper lava surface, referred to here as a surface skin, while the interior remains hot. We develop a shallow‐layer model that couples unsteady surface‐skin growth with viscoplastic spreading and computes radiative heat flux across ranges of silica content and thermal conductivity. The model identifies two regimes: high thermal conductivity, in which conduction homogenizes temperature across the dome thickness, and low thermal conductivity, in which cooling remains confined to the thin surface skin. In the low‐conductivity regime, total radiative heat loss is primarily controlled by radiating surface area. Silica‐rich lava has greater yield strength and spreads over a smaller area, resulting in lower radiant energy density. Timescale comparisons indicate that natural lava domes typically fall within the low‐conductivity regime, and the observed decrease in radiant energy density for silica‐rich lava aligns with model predictions. These results demonstrate that accounting for surface‐skin formation and yield‐strength‐governed spreading is essential for estimating lava volume from thermal observations.",
+   "authors": [
+    "Takafumi Maruishi",
+    "Tomofumi Kozono",
+    "Hiroyuki A. Shimizu"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1029/2026jb034721",
+   "venue": "Journal of Geophysical Research Solid Earth",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 4,
+   "q": "溶岩ドームの熱はなぜシリカで減るの？",
+   "summary": "溶岩ドームの表面に冷えた皮ができる過程と、粘り気をもつ流れの広がりを組み合わせたモデルを作った。実際の溶岩ドームは熱が伝わりにくい領域にあり、放熱量は表面積で決まる。シリカが多い溶岩は広がりにくく、体積あたりの放射エネルギーが低くなる。"
+  },
+  {
+   "id": "openalex:W7238872050",
+   "title": "Remote Sensing and Geographic Information Systems Techniques for Measuring and Tracking Sand Dune Dynamics in the Farafra Sand Sea, Western Desert, Egypt",
+   "abstract": "Sand dunes in the Farafra Sand Sea and surrounding depressions in the Western Desert of Egypt exhibit diverse morphological forms shaped by prevailing wind regimes, sand supply, and local topography. While uncontrolled sand drifts pose pervasive hazards to infrastructure and land use, individual dunes migrate along identifiable paths at measurable rates. This study integrates field measurements, Normalized Difference Sand Index (NDSI) mapping from 2022 imagery, and multi-temporal Landsat 7 ETM+ analysis (2000–2020) in ENVI and GIS to track sand dune dynamics. Quarterly field monitoring of ten stakes (June 2021–July 2022) recorded a mean annual dune advancement of 8.07 m, whereas GIS centroid tracking of 60 barchan dunes between 2000 and 2020 revealed total displacements of 43.5–179.4 m (mean: 124.2 m) and annual migration rates of 2.2–9.0 m/yr (mean: 6.2 m/yr) toward the south-southeast (mean azimuth: 149.8°). Migration rates are higher on flat-to-gently sloping surfaces, where dune spacing is wider, and under drier conditions, providing a spatial baseline for mitigating aeolian hazards in arid landscapes.",
+   "authors": [
+    "Ahmed Khalaf"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.31223/x5651c",
+   "venue": "EarthArXiv (California Digital Library)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "砂漠の砂丘は年に何メートル動く？",
+   "summary": "エジプトのファラフラ砂海で、衛星画像（2000〜2020年）と現地の杭で砂丘の動きを調べた。60個の砂丘の移動は年2.2〜9.0m（平均6.2m）で、南南東へ進む。"
+  },
+  {
+   "id": "openalex:W7242616659",
+   "title": "The chronicles of a Siberian diamictite: terminal Neoproterozoic pre-glacial Karapchetui Breccia, Eastern Sayan Ranges, southwest Siberia",
+   "abstract": "At the southwestern margin of the Siberian Platform, the terminal Neoproterozoic Ulyakha Member diamictite rests on a peculiar facies association, the Karapchetui Member, previously interpreted as a permafrost-thermokarst complex. Geological features include a thick breccia deposit (thought to be a product of frost weathering) hosting rounded pebble- and cobble-sized siltstone bodies (regarded as evidence of seasonal meltwater flows) and infilling a steep-walled basin (seen as a thermokarst lake). Other features are represented by sheet-like bodies penetrating the host strata adjacent to the basin and reconstructed as periglacial sand wedges. Importantly, the rounded siltstone bodies have concentric structure, often with exfoliating outer surfaces, and are predominantly prolate, occasionally dumbbell-shaped (laterally joined) or compound (enclosed or enveloped aggregates) (Aleksandrov, 2022). A previously overlooked feature is vertical displacement of the basement rock along the flank of the steep-walled basin. Here, we bring forward an alternative interpretation of the pre-glacial strata, where the rounded siltstone bodies are interpreted as redeposited concretions, whereas the steep-walled basin is considered to be tectonic in origin. Under closer inspection the sheet-like bodies appear to be zones of silicification that can be interpreted as fault-related fractures. The Karapchetui Member is reconstructed as a fault-bounded depositional basin pointing out complicated tectonic history that facilitated preservation of the Ulyakha Member diamictite in the geological record.",
+   "authors": [
+    "Dmitrii Aleksandrov",
+    "Dmitriy V. Grazhdankin"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.jop.2026.100451",
+   "venue": "Journal of Palaeogeography",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "氷河期前の地層は凍土でなく断層由来？",
+   "summary": "シベリアの原生代末の地層で、従来は凍土の湖と解釈された岩体を、再堆積した団塊と見直した。盆地も断層に囲まれたもので、複雑な地殻変動があったと主張する。"
+  },
+  {
+   "id": "openalex:W7242287576",
+   "title": "Spatiotemporal Evolution and Spatial Spillover Effects of Carbon Emission Intensity in China’s Five Major Urban Agglomerations",
+   "abstract": "Understanding the spatiotemporal dynamics and spatial spillover effects of carbon emission intensity (CEI) is essential for China to meet its dual carbon goals. Using a city-level emission dataset derived from nighttime light inversion, this study examines five major urban agglomerations from 2001 to 2020 through spatial autocorrelation tests, spatiotemporal transition matrices, and the spatial Durbin model. Three findings emerge. (1) Total CEI fell from 2.54 to 0.85 t/10,000 yuan, with a compound annual growth rate of −5.60%, yet absolute regional disparity widened, as the overall Theil index rose from 0.0725 to 0.1328. (2) CEI shows persistent positive spatial autocorrelation, with Global Moran's I ranging from 0.308 to 0.421, and both clustering and path dependence remain stable. (3) Economic development and population concentration reduce local emissions, but their spillovers are strongly heterogeneous. The Pearl River Delta generates positive cross-boundary externalities, whereas the Middle Yangtze River exhibits a pronounced agglomeration shadow, in which the indirect effect of population concentration (1.422) far exceeds its direct effect (−0.181). Fragmented governance therefore risks spatial carbon leakage, and differentiated metropolitan-scale co-governance is needed to deliver precise dual control.",
+   "authors": [
+    "Haixu Qin",
+    "Ziyan Lai",
+    "Qingke Yang",
+    "丁琳琳"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.3390/land15122340",
+   "venue": "Land",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "中国の都市群で炭素排出は隣へ漏れるの？",
+   "summary": "中国の5大都市群の2001〜2020年を分析した。排出強度は2.54から0.85へ下がったが格差は広がった。長江中流では人口集中の間接効果が1.422で、直接効果−0.181を大きく上回った。"
+  },
+  {
+   "id": "openalex:W7250719706",
+   "title": "Dancing with Wolves: Customer Strategic Alliance and Firms’ Cash Dividend Payouts",
+   "abstract": ": Using hand-collected data that match strategic alliance announcements with information on the top five customers of Chinese listed firms from 2013 to 2023, we examine the association between customer strategic alliance (CSA) and firms’ cash dividend payouts. We find that CSA is significantly associated with lower cash dividend payouts, and this finding persists after controlling for other categories of strategic alliances. Channel tests suggest that a stronger bullwhip effect, greater earnings volatility, and weaker financial performance may help explain this relationship. The sales proportion of strategically allied customers and the number of these customers disclosed by name are negatively associated with dividend payouts. The negative association between CSA and dividend payouts weakens as these customers account for a larger share of sales, but is stronger among state-owned firms, firms providing more trade credit, and firms with higher inventory turnover. Our findings highlight the operating risks associated with customer strategic alliances and extend the literature on corporate dividend policy by examining strategic ties with major customers.",
+   "authors": [
+    "Yujing Ma",
+    "Xiaocheng Sun",
+    "Jinbo Luo"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.iref.2026.106239",
+   "venue": "International Review of Economics & Finance",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "大口顧客と提携すると配当は減る？",
+   "summary": "中国の上場企業で2013〜2023年の顧客との戦略提携と配当を調べた。提携があると現金配当が少なく、在庫の波及的な変動や業績の不安定さが理由の一部と考えられる。"
+  },
+  {
+   "id": "openalex:W7248807844",
+   "title": "Australia's Inflation Dilemma – Addendum 4: The Case for Monetary Policy and Legislative Reform",
+   "abstract": "This publication constitutes Addendum 4 to Australia’s Inflation Dilemma, an ongoing independent economic policy research programme undertaken by Murelli Advisory. The paper examines the limitations of conventional monetary policy, the historical evolution of Australia’s central banking legislation, fiscal accountability, government expenditure and national productivity. It considers the case for legislative and structural reform to complement monetary policy in addressing inflation and supporting sustainable economic prosperity. Following the submission of earlier research publications to the Governor of the Reserve Bank of Australia, the RBA’s Communications Department responded on 29 October 2026: “Dear Mr Murelli, Thank you for your email and extensive research on independent economic policies. This email is to advise the Governor has acknowledged this email.” — Reserve Bank of Australia, Communications Department, 29 October 2026",
+   "authors": [
+    "B. Murelli"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.5281/zenodo.24987295",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 1,
+   "q": "金融政策だけでインフレは抑えられる？",
+   "summary": "独立した研究者によるオーストラリアのインフレ研究の追補。従来の金融政策の限界、中央銀行法の歴史、財政の説明責任などを検討し、金融政策を補う法制度の改革の是非を論じる。"
+  },
+  {
+   "id": "openalex:W7233598023",
+   "title": "Savonius Drag Rotor Wind Power: Drag Torque, Low Power Coefficient and Small-Load Budgets",
+   "abstract": "This paper presents a computed Savonius rotor design, rated at 3.08 kilowatts, on a single stated operating principle: two or three curved scoops catch the wind by drag rather than lift: pressure on the concave face of the advancing scoop exceeds the drag on the convex returning scoop, and the difference turns the shaft slowly with high torque at a power coefficient far below lift machines. The system studied is a two-scoop rotor 6 metres in diameter and 9 metres tall at a rated wind speed of 9 metres per second, with power coefficient 0.16, tip-speed ratio near unity and an overlap ratio of 0.18. The target quantity is net electrical output from the computed swept area and stream power at the drag rotor's characteristic low coefficient, with starting torque printed because reliable self-starting at any wind angle is the reason this machine exists. For the Savonius rotor, the net output is 3.08 kilowatts, and the annual yield is 5.13 megawatt-hours, at a capacity factor of 0.19. Stream power through the swept area is 24.1 kilowatts. Rotor thrust is 2.41 kilonewtons. Estimated starting torque is 1143 newton metres. Scoop overlap ratio is 0.18. Its purpose is civilian energy supply only, with no targeting or weapon application of any kind, and all of its figures are simulated, not measured.",
+   "authors": [
+    "William Alexander Aldred"
+   ],
+   "date": "2026-11-15",
+   "url": "https://doi.org/10.5281/zenodo.24239759",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 1,
+   "q": "ごみ箱型風車の3kWは本当に出るの？",
+   "summary": "直径6m・高さ9mの2枚羽根サボニウス型風車を計算で設計した。風速9m/sで出力係数0.16、出力3.08kW、年間発電量5.13MWh、設備利用率0.19となる。数値はすべてシミュレーションで、実測ではない。"
+  },
+  {
+   "id": "openalex:W7242015409",
+   "title": "Long‐Range Electronic Coupling Enables Catalytic Cooperativity beyond Metal‐Metal Bonds in Non‐Local Dual‐Atom Catalysts",
+   "abstract": "Dual-atom catalysts provide a powerful platform for synergistic catalysis, but their cooperative behavior is commonly engineered through direct metal-metal bonding, making strong intermetallic coupling an implicit design principle. However, excessively strong intermetallic coupling can lead to suboptimal intermediate adsorption and compromised durability. Here, we introduce a non-local dual-atom catalyst (NLDAC) concept, in which catalytic cooperativity is achieved through long-range electronic coupling rather than direct intermetallic bonding. As a model system, atomically dispersed Fe and Sn sites are spatially separated on a C5N2-type aza-fused conjugated framework, enabling support-mediated Fe─Sn electronic communication through the π-conjugated network without Fe─Sn bond formation. This non-local interaction modifies the Fe coordination environment, optimizes oxygen-intermediate adsorption, and enhances catalytic durability. The Fe─Sn NLDAC achieves a half-wave potential of 0.89 V vs. RHE, and a mass activity 10 times higher than that of Pt/C, while enabling stable cycling for over 1350 h in rechargeable Zn-air batteries. Operando X-ray absorption spectroscopy reveals a dynamic active-regulatory mechanism, in which Fe behaves as the redox-active center while Sn remains stable and acts as an electronically coupled regulator. This work demonstrates that catalytic cooperativity can emerge without direct metal-metal bonding, establishing long-range electronic coupling as a design principle for synergistic catalysis.",
+   "authors": [
+    "Ren He",
+    "Linlin Yang",
+    "Oleg Usoltsev",
+    "Qian Xue"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75889",
+   "venue": "Advanced Materials",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 3,
+   "q": "金属どうしが離れていても協力できる？",
+   "summary": "鉄とスズを結合させず離して置き、電子のやり取りだけで協力させる触媒を作った。酸素の反応で半波電位0.89V、白金炭素の10倍の質量活性、亜鉛空気電池で1350時間超の安定動作。"
+  },
+  {
+   "id": "openalex:W7222697035",
+   "title": "Deep Eutectic Green Solvent-Mediated Design of Irregular-Shape Palladium Nanostructure: A Potent Photocatalyst",
+   "abstract": "Our work presents an integrated green nanotechnology for fabrication of Pd nanostructure (NS) utilizing the most environmentally benign and cost-effective green solvent, deep eutectic solvent (DES), of choline chloride and citric acid. The DES acts as a stabilizing agent during the reduction of Pd (IV) to Pd (0) particles by NaBH 4. Characterization of the as-tailored particles via transmission electron microscopy revealed the formation of intricate, irregular, branched-shaped Pd NS owing to the fusion of smaller Pd spherical particles of size 15–40[Formula: see text]nm. The ensuing Pd particles were perfectly crystalline with high purity. These appealing irregular-shaped Pd NS were competent to photodegrade 85% of [Formula: see text][Formula: see text]ppm toxic fungicide hexaconazole during 21[Formula: see text]h and 71.86% of [Formula: see text][Formula: see text]M methylene blue (MB) dye in just 2[Formula: see text]h in aqueous medium. The photocatalytic feature of the Pd NS was attributed mainly to its efficient potential to generate hydroxyl reactive species upon irradiation with light.",
+   "authors": [
+    "Lamabam Rebika Devi",
+    "Hodam Dushila",
+    "Henam Premananda Singh"
+   ],
+   "date": "2026-11-16",
+   "url": "https://doi.org/10.1142/s0219581x26500341",
+   "venue": "International Journal of Nanoscience",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "環境にやさしい溶媒で染料を分解する粒？",
+   "summary": "塩化コリンとクエン酸の環境にやさしい溶媒で、枝分かれしたパラジウムの微粒子を作った。光で、メチレンブルー染料の71.86%を2時間で、殺菌剤ヘキサコナゾールの85%を21時間で分解した。"
+  },
+  {
+   "id": "openalex:W7233516410",
+   "title": "Effects of Surface Coating and pH on Arsenic and Nickel Removal by Maghemite Nanoparticles",
+   "abstract": "We evaluated how surface functionalization and pH affect arsenic (As) and nickel (Ni) removal by maghemite nanoparticles. Aminopropyltriethoxysilane (APTS) and humic acids (HA) were compared in single-solute batch tests at pH 5–9 and a nominal initial concentration of 5 mg L−1. APTS-coated maghemite achieved its highest As removal at pH 5 (approximately 55%), whereas removal by HA-coated maghemite remained close to the loss observed in adsorbent-free controls. HA-coated maghemite removed approximately 79% of Ni at pH 8 and 80% at pH 9. APTS-coated maghemite removed approximately 48% at pH 8 and 80% at pH 9. The coating-dependent electrophoretic mobility was consistent with an electrostatic contribution, although the batch measurements could not resolve the removal mechanisms. These results identify coating and pH combinations for further evaluation in more complex water matrices.",
+   "authors": [
+    "Ana Funes",
+    "Inmaculada Marín",
+    "María Gómez-Pozuelos",
+    "Juan de Vicente"
+   ],
+   "date": "2026-11-21",
+   "url": "https://doi.org/10.3390/su182311847",
+   "venue": "Sustainability",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 2,
+   "q": "ナノ粒子の被覆でヒ素やニッケルは除けるの？",
+   "summary": "磁性ナノ粒子（マグヘマイト）の表面被覆とpHが、ヒ素とニッケルの除去に与える影響を調べた。ヒ素はAPTS被覆のpH5で約55%除去、ニッケルは腐植酸被覆のpH9で約80%除去した。除去の仕組みまでは、この実験では分からなかった。"
+  },
+  {
+   "id": "openalex:W7242210234",
+   "title": "Mapping Urban Vitality Using Nighttime Light Data: A Comparative Analysis with POI Data",
+   "abstract": "Data sources that directly reflect human activity, such as location and mobile phone data, are not always accessible for measuring urban vitality. This limitation highlights openly accessible and regularly produced nighttime light (NTL) data as an alternative indicator. However, the extent to which NTL represents urban vitality and spatially overlaps with other indicators remains insufficiently examined. This study investigated the extent to which NTL can be used to identify vibrant places when point of interest (POI) data are unavailable or unusable. VIIRS and POI data were compared using 500 m × 500 m grid cells within Antalya’s urban built-up area. Spearman’s correlation was used to measure the direction and strength of the relationship between the two indicators, Global Moran’s I to examine overall spatial clustering tendencies, and Anselin’s Local Moran’s I to identify local clusters and spatial outliers. The degree of spatial overlap between the high–high (HH) clusters of the two indicators was also assessed. A moderate-to-strong positive relationship was found between the indicators (ρ = 0.617; p < 0.001), and spatial clustering was stronger for NTL (Moran’s I: NTL: 0.78; POI: 0.58). NTL overlapped with approximately half (49%) of the POI-based high-vitality areas. The findings indicate that NTL can identify the principal focus of urban vitality but delineates high-vitality areas more broadly towards residential areas and has limited capacity to distinguish small-scale functional centers. The results suggest that NTL can be used as a preliminary assessment tool for identifying potential vitality hotspots in cities with data constraints, rather than as an equivalent indicator to POI.",
+   "authors": [
+    "Şerife Betül Çetinkaya",
+    "Ziya Gençel"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-91-2026",
+   "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 3,
+   "q": "夜の光で街のにぎわいは測れる？",
+   "summary": "トルコのアンタルヤで、夜間光の衛星データと店などの位置データを500m格子で比べた。相関は中〜強（0.617）で、にぎわう場所の49%が重なる。ただ住宅地まで広めに出る。"
+  },
+  {
+   "id": "openalex:W7241676260",
+   "title": "GIS-BASED INTEGRATED MORPHOMETRIC AND STATISTICAL ASSESSMENT OF THE GURARA RIVER BASIN FOR HYDROLOGICAL CHARACTERISATION",
+   "abstract": "Quantitative morphometric analysis offers a data-efficient means of characterising basin hydrology where streamflow records are limited. Gurara River Basin despite hosting a multipurpose dam central to water supply, irrigation, and hydropower in north-central Nigeria has not previously been characterised through an integrated morphometric, statistical, and hypsometric framework. This study addresses that gap, combining GIS-based morphometric extraction using QGIS 3.40.15, GRASS/SAGA modules with Pearson correlation, principal component analysis (PCA), and hypsometric evaluation to establish the basin's first quantitative, factor-reduced hydrological baseline. The basin covers 14,900.04 km², reaches 5th-order streams, and shows low drainage density (0.22 km km⁻²), long overland flow paths (2.23 km), and an elongated form (Re = 0.55; Ff = 0.24), consistent with gradual runoff concentration. Hypsometric analysis classified 47 of 76 sub-basins as geomorphologically old (HI < 0.35) and 29 as mature, indicating reduced erosion in specific sub-basins rather than basin-wide. PCA reduced twenty correlated parameters to four uncorrelated (orthogonal) components explaining (88.2%) of variance, basin size and geometry configuration (42.4%), topographic control (18.2%), basin shape and drainage organization (14.3%), and drainage network efficiency and hydraulic characteristics (13.3%), showing that runoff generation and routing, not relief-driven erosion, dominate basin response.",
+   "authors": [
+    "Sheriff Mohammed Bawa",
+    "Chidozie Charles Nnaji"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.67358/njt.2026.6419",
+   "venue": "Nigerian Journal of Technology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 1,
+   "q": "川の形から流域の水の性質が分かる？",
+   "summary": "ナイジェリアのグララ川流域(14,900km²)を地形データで分析した。排水密度が低く細長い形で、雨水はゆっくり集まる傾向だった。20の指標は4つの成分で分散の88.2%を説明した。"
+  },
+  {
+   "id": "openalex:W7242240630",
+   "title": "LC-MS-based study of the association between differential serum metabolites and disease progression in patients with psoriasis",
+   "abstract": "Background Psoriasis is a chronic inflammatory skin disease involving multiple factors, including genetic, immune, and environmental influences, and its onset and progression are accompanied by metabolic reprogramming across multiple pathways. Previous studies have suggested that abnormalities in lipid metabolism, oxidative stress, and related processes are closely associated with the development and severity of psoriasis. However, the differences in metabolic characteristics among patients with different levels of disease severity remain insufficiently studied. Therefore, characterizing metabolic features associated with disease severity is of great significance for elucidating the “metabolism–immunity–inflammation” interplay in psoriasis and for identifying candidate differential metabolites related to the disease. Methods A total of 15 healthy controls and 22 patients with psoriasis were enrolled in this study. According to disease severity, the patients were divided into a mild group (n=11) and a moderate-to-severe group (n=11). Fasting serum samples were collected and analyzed using liquid chromatography–mass spectrometry (LC–MS)-based untargeted metabolomics. Principal component analysis (PCA), partial least squares discriminant analysis (PLS-DA), differential metabolite screening, and KEGG pathway enrichment analysis were performed to systematically compare metabolic differences among psoriasis patients with different disease severities. In addition, serum levels of Taurine, Sphingosine 1-phosphate (S1P), and the inflammatory cytokines IL-17A, TNF-α, and IL-22 were measured by ELISA, and their correlations with PASI scores were analyzed. Results A total of 1,463 metabolites were identified. Multivariate statistical analyses showed clear metabolic profile separation among the healthy control, mild psoriasis, and moderate-to-severe psoriasis groups in both positive and negative ion modes. Eight candidate differential metabolites associated with disease severity were screened, among which Sphinganine 1-phosphate, Sphingosine 1-phosphate, PC(O-38:5), LysoPC(17:0/0:0), N-palmitoyl-phosphoethanolamine, and Taurine showed an upward trend with increasing disease severity, whereas p-Cresol glucuronide and Glycohyocholic acid exhibited stage-related changes. Pathway enrichment analysis further indicated that these differential metabolites were mainly involved in sphingolipid metabolism, lipid metabolism, organic acid and derivative metabolism, and organic oxy",
+   "authors": [
+    "Xin Zhou",
+    "Bo Sun",
+    "Kun Guo",
+    "Qinglu Wang"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.3389/fimmu.2026.1880373",
+   "venue": "Frontiers in Immunology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "The serum metabolomic profiles of healthy controls and patients with mild and moderate-to-severe psoriasis are characterized, revealing that disease severity is accompanied by significant metabolic reprogramming and is closely related to sphingolipid metabolism, lipid metabolism, and organic acid and related compound metabolic pathways.",
+   "score": 2,
+   "q": "乾癬の重さは血中の脂質に表れるの？",
+   "summary": "健常15人と乾癬患者22人（軽症11、中等症〜重症11）の血清を、LC-MSで網羅的に調べた。1,463種の代謝物のうち8種が重症度と関連し、スフィンゴ脂質などの経路に集中した。人数が少ない探索的な研究だ。"
+  },
+  {
+   "id": "openalex:W7239434564",
+   "title": "An Integrated Tick Management (ITM) protocol combining strategic acaricide treatments and pasture management for cattle tick control",
+   "abstract": "The cattle tick Rhipicephalus microplus remains as a challenge for cattle production in tropical and subtropical regions. To date, R. microplus control has relied mainly on chemical acaricides. However, the widespread acaricide resistance has highlighted the need for alternative approaches for sustainable tick control. In this sense, Integrated Tick Management (ITM) is an approach that combines more than one strategy, aiming at long-term control with delayed resistance selection. Here, we evaluated, under field conditions, management practices that combine strategic acaricide treatments with pasture spelling. The approach was based on alternating cattle between infested and presumed tick-free (non-cattle-grazed) paddocks after defined strategic acaricide treatments, thereby allowing a pasture spelling period. Four groups of 20 animals were formed: two managed under ITM conditions, one using only chemical acaricides, and an untreated control group. At the beginning of the spring, the two groups selected for ITM received two successive acaricide treatments. After that, two groups were temporarily moved during summer to presumed tick-free paddocks for 49 days, allowing this time of pasture spelling. One of these paddocks had been previously used for rice cultivation, and the other one for sheep grazing. After this period, cattle returned to the original paddocks. The group treated only with acaricides remained on the same paddock during the entire study period, and received five acaricide treatments during the year. Tick counts were followed for 210 days. Low tick burdens were maintained for prolonged periods in both groups managed under ITM conditions, with overall efficacy values of 93% and 88% during the study period. The group receiving only acaricide treatments showed an overall efficacy of 89%. Additionally, the use of these management practices was followed in three commercial farms for one year. In all three cases, ITM allowed a marked reduction in the number of acaricide treatments per year in comparison with previous years. The present study provides field evidence that integrating strategic chemical treatments with pasture management may be an alternative for tick control in cattle herds in Southern Brazil.",
+   "authors": [
+    "José Reck",
+    "Fiori Gabriel",
+    "Diego Rita Vaz",
+    "Guilherme Klafke"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1007/s11250-026-05503-x",
+   "venue": "Tropical Animal Health and Production",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 2,
+   "q": "牛のダニは薬を減らして抑えられる？",
+   "summary": "牛を夏に49日間ダニのいない牧草地へ移す方法と、薬の散布を組み合わせて試した。20頭ずつ4群で比べた実地試験で、薬だけの群は同じ牧草地で5回処理を受けた。"
+  },
+  {
+   "id": "openalex:W4415487238",
+   "title": "Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2, 6-diaminopurine biosynthesis pathway",
+   "abstract": "Advances in next-generation sequencing and bioinformatics have expanded the potential of metagenomic studies, particularly for unculturable organisms such as phages with heavily modified genomes. In the evolutionary arms race between phages and their hosts, some phages develop a strategy to fully modify their DNAs to evade host-encoded antiphage defenses. Here, we developed a restriction-enzyme based method to selectively enrich all phages containing 2, 6-diaminopurine (dZ) directly from metagenomic DNA extracted from environmental samples. Applying our previously established metagenomic genome-phenome association pipeline, we identified 116 protein domains significantly associated with our enzymatic selection. The top candidate domains fully recapitulated the phage-encoded dZ biosynthetic pathway. Additionally, we identified and validated two novel DNA polymerases with enhanced dZ incorporation activity through preference for dZTP over dATP. These polymerases also show preferred activity on dZ- over dA-containing templates. Nucleoside 2-deoxyribosyltransferase domain was also found to be associated with the dZ biosynthetic pathway and purified enzymes exhibit substrate specificity favoring formation of dZ nucleoside and nucleotide phosphates. Collectively, these findings refine current models of the dZ biosynthesis pathway, potentially reveal previously unrecognized enzymatic components, and expand the understanding of phage biology with implications for synthetic biology and DNA engineering.",
+   "authors": [
+    "Weiwei Yang",
+    "Shuang Xu",
+    "Yan-Jiun Lee",
+    "Nan Dai"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1093/nar/gkag1293",
+   "venue": "Nucleic Acids Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "A restriction-enzyme based method is developed to selectively enrich all phages containing 2-aminoadenine (diaminopurine or dZ) directly from purified metagenomic DNA from environmental samples, refine current models of the dZ biosynthesis pathway, potentially reveal previously unrecognized enzymatic components, and expand the understanding of phage biology.",
+   "score": 3,
+   "q": "ウイルスの変わったDNAの作り方を発見？",
+   "summary": "DNAの塩基Aを別の塩基dZに置き換える細菌のウイルスを、環境サンプルから酵素で選び出した。関連するタンパク質領域116個を見つけ、dZを取り込みやすい新しいポリメラーゼ2種を確認した。"
+  },
+  {
+   "id": "openalex:W7250729361",
+   "title": "Post-traumatic left diaphragmatic hernia following blunt trauma: A case report",
+   "abstract": "Post-traumatic diaphragmatic rupture is an uncommon but potentially life-threatening complication of blunt thoracoabdominal trauma. Early recognition is essential to prevent serious complications. We report the case of a 30-year-old man admitted following a motorcycle collision with a car, presenting with dyspnea, chest pain, and abdominal pain. Initial chest radiography revealed a left basal intrathoracic gastric bubble, raising suspicion of diaphragmatic hernia. Thoracoabdominal computed tomography (CT) confirmed a left diaphragmatic rupture with intrathoracic herniation of the stomach, associated with bilateral hemopneumothorax, multiple rib fractures, and extensive subcutaneous emphysema. No other abdominal viscera were herniated. Following initial stabilization and chest tube drainage, surgical exploration confirmed a 5cm linear rupture of the left hemidiaphragm. The stomach was reduced into the abdominal cavity, and the diaphragmatic defect was repaired using sutures. The postoperative course was uneventful. This case highlights the complementary roles of chest radiography and CT in diagnosing traumatic diaphragmatic rupture and emphasizes the importance of systematically assessing the diaphragm in patients with high-energy thoracoabdominal trauma.",
+   "authors": [
+    "Mehdi El Azouzi",
+    "Ola Messaoud",
+    "Zineb Labbi",
+    "Soukaina Allioui"
+   ],
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.1016/j.radcr.2026.11.038",
+   "venue": "Radiology Case Reports",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 1,
+   "q": "事故で胃が胸に入り込むことがあるの？",
+   "summary": "バイクと車の衝突で、30歳男性の横隔膜が裂けて胃が胸の中に入り込んだ症例の報告。胸部X線で疑い、CTで確定し、手術で5cmの裂け目を縫って経過は良好だった。外傷では横隔膜を必ず確認すべきと述べる。"
+  },
+  {
+   "id": "openalex:W7241574333",
+   "title": "Ebola's Hidden Death Toll: Why Outbreak Control Must Go Beyond Ebola",
+   "abstract": "The world rightly measures Ebola outbreaks in cases and deaths. Yet the largest health impact of Ebola may arise not from the virus itself, but from the collapse of essential services that communities depend on to survive [1]. In eastern Democratic Republic of the Congo (DRC), the current outbreak is producing a secondary humanitarian emergency marked by collapsing healthcare utilization, worsening food insecurity, interrupted vaccination services, and rising maternal and child health risks. If response efforts remain narrowly focused on Ebola transmission, we risk preventing Ebola deaths while allowing preventable deaths from malaria, measles, obstetric complications, and acute malnutrition to rise. Data from Ituri Province are alarming. Between April and June 2026, utilization of essential health services fell by 42% in the outbreak hotspots of Bunia, Mongbwalu, Nizi, and Rwampara. Routine childhood immunization coverage declined by more than half in some areas, while antenatal care attendance and facility-based deliveries dropped sharply. At the same time, nutrition services weakened, with substantial declines in child consultations and treatment for severe acute malnutrition. Fear of infection, stigma, movement restrictions, and mistrust of the health system are driving families away from care [2].",
+   "authors": [
+    "Gabriele Rossi",
+    "W Dyment"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1111/tmi.70266",
+   "venue": "Tropical Medicine & International Health",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 3,
+   "q": "エボラの本当の死者は別の病気なのか？",
+   "summary": "コンゴ東部のエボラ流行で、医療の利用が崩れる二次被害を訴える論考。イトゥリ州の流行地では2026年4〜6月に必須の保健サービスの利用が42%減り、予防接種も半分以上落ちた地域がある。"
+  },
+  {
+   "id": "openalex:W7242595716",
+   "title": "Cognitive Orientation to daily Occupational Performance versus Motivational Interviewing for Occupational Performance after stroke: a randomized controlled trial",
+   "abstract": "PURPOSE: This study aimed to compare Motivational Interviewing (MI) and Cognitive Orientation to Daily Occupational Performance (CO-OP) on occupational performance among chronic stroke survivors. METHODS: An assessor-blinded randomized controlled trial was conducted with 60 stroke participants. Participants were randomly assigned to three groups: MI, CO-OP, and control, each receiving interventions separately. Each session lasted 60 min, twice a week, for 5 weeks. Primary outcomes were the Canadian Occupational Performance Measure (COPM) and the Performance Quality Rating Scale (PQRS), while secondary outcomes were the Functional Independence Measure (FIM) and the General Self-Efficacy Scale (GSES). Assessments were conducted at baseline, post-intervention, and one-month follow-up. RESULTS: The study found that both CO-OP and MI significantly improved occupational performance, functional independence, and self-efficacy in chronic stroke participants, with no statistically significant differences detected between the two interventions. These approaches enhanced COPM performance and satisfaction scores, as well as PQRS, with marked improvements during the post-intervention and follow-up phases. CONCLUSIONS: MI and CO-OP have their unique strengths and weaknesses when applied to chronic stroke patients. The choice between these approaches may depend on the specific needs of individuals, preferences, cultural context, and available rehabilitation resources. TRIAL REGISTRATION: IRCT20180515039676N1.",
+   "authors": [
+    "Shiva Abedi",
+    "Nazila Akbarfahimi",
+    "Seyed Ali Hosseini",
+    "Soraya Gharebaghi"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1080/09638288.2026.2772525",
+   "venue": "Disability and Rehabilitation",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "score": 2,
+   "q": "脳卒中後の生活動作はどの訓練で戻る？",
+   "summary": "慢性期の脳卒中60人を、動機づけ面接、CO-OP、対照の3群に分けて試験した。2つの訓練とも生活動作・自立度・自己効力感を改善し、両者に有意差はなかった。"
+  },
+  {
+   "id": "openalex:W7242003394",
+   "title": "Differences attributed to bilingualism track population background, not bilingual status",
+   "abstract": "Whether bilingualism reshapes the brain has been debated for over a decade, with studies reporting structural increases, decreases, and null effects. This inconsistency is often attributed to sample and method heterogeneity. We argue it is substantive: an effect is attributable to bilingualism only if it replicates across independent bilingual populations. We scanned English and Mandarin monolinguals and Mandarin–English and Spanish–English bilinguals (N = 115) with anatomical, resting-state, and diffusion-weighted MRI, and examined gray and white matter volume, cortical thickness, white matter integrity and resting-state connectivity. Across univariate contrasts, single-subject pattern analysis, and continuous models of language experience, with Bayesian evidence for the non-replication, no signature of bilingualism generalized across populations. Differences between bilinguals and monolinguals tracked the groups compared, not bilingual status. Bilingualism per se produces no consistent neuroanatomical signature, what has been attributed to it belongs to the languages and populations from which samples are drawn.",
+   "authors": [
+    "Xuanyi Jessica Chen",
+    "Maxwell Salvadore",
+    "Esti Blanco-Elorrieta"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.64898/2026.11.29.769163",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 4,
+   "q": "バイリンガルで脳の形は本当に変わるの？",
+   "summary": "英語・中国語の単一言語話者と、中英・西英のバイリンガル計115人をMRIで調べた。バイリンガルに共通する脳構造の特徴は見つからず、差は比べた集団の違いに沿っていた。バイリンガルであること自体は、一貫した脳の違いを生まないと結論づけた。"
+  },
+  {
+   "id": "openalex:W7237275943",
+   "title": "Detecting Mental Arithmetic Activities Using the Determinant Feature of EEG Signals in the Dynamic Graph Mode Decomposition Domain",
+   "abstract": "The analysis of electroencephalogram (EEG) signals recorded under mental workload supports the identification of learning disorders. In addition, the assessment of mental arithmetic performance is relevant to the design of brain–computer interface (BCI) systems. This paper applies dynamic graph mode decomposition (DGMD), a recently introduced digital signal processing technique, to automatically decompose multichannel EEG data into intrinsic mode functions (IMFs), and introduces an optimized matrix determinant of EEG signals as a discriminative feature for mental workload analysis. Each EEG channel is decomposed into IMFs by DGMD, the determinant is computed for the IMFs of that channel, and the mean determinant value is retained as the representative feature of the channel. Optimization algorithms are then used to select the most informative channels, and the features extracted from the selected channels are supplied to the classification models. Several optimization algorithms are compared in order to recommend the group of channels that contributes most to the mental workload task. Extensive experiments are conducted to identify the brain lobe that is most informative for mental workload and mental arithmetic performance. Two classification models are proposed for these two problems and are evaluated on the Zyma dataset, which defines two classification tasks: mental counting versus mental resting and good counter versus bad counter, representing mental arithmetic workload and mental arithmetic performance, respectively. Accuracies of 99.24% and 100% are obtained for the two tasks when all 19 channels are used, and of 99.24% and 99.77% when 14 and 13 channels selected by particle swarm optimization are used. A ten-fold cross-validation strategy is used to obtain robust estimates. The results further indicate that the frontal lobe is the most informative region for both mental arithmetic workload and performance, whereas the central lobe contributes comparatively little to the identification of mental arithmetic activities. The proposed models may assist physicians and neurologists in detecting learning disorders and in designing effective BCI systems.",
+   "authors": [
+    "Hesam Akbari",
+    "Wael Korani"
+   ],
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.3390/mcb1010003",
+   "venue": "Mathematical and Computational Biology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 2,
+   "q": "脳波から暗算中かどうか見分けられる？",
+   "summary": "脳波を分解して行列式という特徴量を取り、暗算の負荷を見分ける方法を提案した。最適化で有効なチャンネルを選び、Zymaデータで暗算中か安静か、得意か苦手かを分類した。"
+  },
+  {
+   "id": "openalex:W7240238038",
+   "title": "The Psycho-Immunological Shift Theory (PIST): Unexpressed Emotion, Neuroimmune Regulation and the Loss of Immune Tolerance",
+   "abstract": "Independent Theoretical and Methodological Research Monograph (Open Science Preprint) This theoretical research monograph presents The Psycho-Immunological Shift Theory (PIST), a testable conceptual and mechanistic framework investigating chronic emotional suppression as a distinct psychological variable in relation to neuroendocrine regulation, low-grade systemic inflammation, epithelial and blood-brain barrier integrity, and the breakdown of immune tolerance. Drawing on established literature in psychoneuroimmunology (PNI), autonomic neuroscience, stress physiology, and clinical autoimmunity, the work synthesizes evidence across four core mechanistic pillars and defines clear boundary conditions, falsification criteria, a theoretical biomarker panel, and structured observational and longitudinal research protocols for future empirical testing. Disclaimer: This work is an independent theoretical and methodological research monograph published as an open-access preprint. It represents a conceptual framework and research proposal; it has not been submitted for a university degree and does not constitute clinical or medical advice.",
+   "authors": [
+    "Dimitrios Kimoglou"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.5281/zenodo.24591218",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 2,
+   "q": "感情を抑えると免疫が壊れる？",
+   "summary": "感情を抑え込む状態が、炎症や免疫寛容の崩れにつながるという仮説の枠組みを示す理論的な論文。反証の基準、調べる指標、今後の研究の手順を提案する。実証は今後の課題。"
+  },
+  {
+   "id": "openalex:W7240245592",
+   "title": "The Foundations of General Relativity - A Structurally Completed Formulation",
+   "abstract": "This work integrates the Structural Law of Determinate Reality (LP) into general relativity to establish when a geometric description determines a constituted physical whole, its continuation and its identity. Complete Cauchy reconstruction identifies one maximal globally hyperbolic development across unequal instantaneous geometries. Exact witnesses separate local flatness from global constitution, intrinsic boundary geometry from regional energy, marginal tubes from event horizons, and horizon crossing from material cessation. Further results distinguish focusing from cessation, stationary exterior uniqueness from complete constitution, and functional collective failure from material and spacetime continuation. Gravitational tidal loading, regional continuation, relational clocks and code recovery are treated within the same architecture. The joint descent criterion requires constitution, retained history verdicts and actual reduced dynamics to survive a proposed reduction independently. It specifies what a gravitational or unified theory must preserve beyond recovery of the field equations. The established Einstein–matter equations and the relevant physical realization provide the basis for these tests.",
+   "authors": [
+    "Marc Maibom"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.5281/zenodo.24591615",
+   "venue": "PhilPapers (PhilPapers Foundation)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 1,
+   "q": "一般相対論に「存在の同一性」を足すと？",
+   "summary": "「確定した実在の構造法則」という考えを一般相対性理論に組み込み、幾何の記述が物理的な全体や継続、同一性をいつ決めるかを論じる理論的な論文。統一理論が保つべき条件の基準を提案するという。"
+  },
+  {
+   "id": "openalex:W7250332853",
+   "title": "Subparsec free--free absorption in 3C 84: Evidence for the inward extension of the radial emission-measure profile in the circumnuclear disk",
+   "abstract": "Free--free absorption toward the northern counter jet of 3C 84 traces the circumnuclear disk. Previous very long baseline interferometry (VLBI) observations revealed a radial emission-measure (EM) profile of the circumnuclear disk on parsec scales, but whether this EM profile extends inward to subparsec scales remains uncertain. We aim to test whether the radial EM profile of the circumnuclear disk measured on parsec scales extends inward to subparsec scales. We analyzed VLBA data obtained quasi-simultaneously at 23.8 and 43.1 GHz over six epochs in 2010--2011. We measured the counter-jet spectral index from its integrated flux densities at the two frequencies. We adopted the optically thin spectral index of the approaching-jet component C3 as the intrinsic counter-jet spectral index, assuming similar intrinsic spectra for the two jets. We then converted the difference between the observed and intrinsic spectral indices into a representative effective EM assuming external free–free absorption. The counter jet shows a strongly inverted spectrum at all six epochs. We measured a mean spectral excess of łangleΔ =10^4 K, this corresponds to a representative effective EM of 4.9 . The measured value is consistent with the inward extrapolation of the parsec-scale radial EM profiles measured at 4--10 mas in 1995. Further inward extrapolation predicts that the counter-jet transmission falls below 1% at 23.8 GHz within sim1 mas and below 10% at 43.1 GHz at łesssim0.7 mas. Across a comparison sample of AGNs with circumnuclear free--free constraints, the EM tends to decrease with increasing projected radial distance in units of the gravitational radius, although substantial source-to-source scatter is present. at a mean projected distance of 1.77 mas (0.61 pc) from the 43.1 GHz core. For T_ e -6 The agreement between our subparsec EM measurement and the extrapolation of the parsec-scale EM profiles provides evidence that the radial EM profile of the circumnuclear disk in 3C 84 extends inward to subparsec scales.",
+   "authors": [
+    "M. Kam",
+    "K. Asada",
+    "J. Park",
+    "H. Nagai"
+   ],
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1051/0004-6361/202663401",
+   "venue": "Astronomy and Astrophysics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 3,
+   "q": "銀河中心の巨大ブラックホール周りのガスの濃さは？",
+   "summary": "活動銀河3C 84の反対側ジェットが、周りのガス円盤に隠されて見える様子を電波望遠鏡で調べた。測った値は、過去の大きな距離での分布を内側へ延ばした予想と合っていた。"
+  },
+  {
+   "id": "openalex:W7250277407",
+   "title": "Can peculiar flows drive apparent phantom dark energy?",
+   "abstract": "We investigate whether the Hubble tension and the departures from the $Λ$CDM expansion history can be interpreted in terms of peculiar motions. Within linear perturbation theory, we relate the apparent variation in the Hubble constant $H_0$ to the matter density contrast and the radial peculiar velocity monopole and jointly reconstruct them by means of Gaussian process regression and Bézier interpolation, combining DESI baryonic acoustic oscillations, cosmic chronometers, the SH0ES local determination of $H_0$, Cosmicflows-4 radial velocities and K-band luminosity density measurements. Both reconstructions exhibit a narrow peak in the expansion residual at $z\\simeq0.1$ and broader departures at intermediate redshifts. We derive the corresponding cosmographic corrections, finding that peculiar motions leave the present deceleration parameter almost unaltered while reducing the local jerk to $\\simeq0.72$. Interpreting the reconstructed expansion within a homogeneous cosmological picture, we obtain an apparent dark energy equation of state that crosses the phantom divide several times. Thus, we explore a finite episode of energy conversion between a vacuum component and a relativistic dark fluid, showing that apparent phantom regimes can coexist with a physically nonphantom dark sector. We further discuss the thermodynamic interpretation of this process in terms of latent heat, entropy production and specific heat. Although the proposed conversion does not independently alleviate the Hubble tension, our results suggest that peculiar motions may contribute to the inferred departures from the standard cosmological model.",
+   "authors": [
+    "Orlando Luongo",
+    "Marco Muccino"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.48550/arxiv.2612.15859",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 3,
+   "q": "銀河の動きでダークエネルギーが変わって見える？",
+   "summary": "宇宙膨張の見かけのずれが、銀河の特異な運動で説明できるかを調べた。見かけの状態方程式が−1の境界を何度も横切る結果になった。ただしハッブル張力は単独では解消しない。"
+  },
+  {
+   "id": "openalex:W7251407998",
+   "title": "The Impact of Digital Literacy on the Quality of Guidance and Counseling Communication: A Comprehensive Literature Review from an Islamic Perspective",
+   "abstract": "This study presents a comprehensive literature review that examines the impact of digital literacy on the quality of communication in Guidance and Counseling (BK) services, with special emphasis on the online context. The transformation of BK services to digital platforms has changed the dynamics of therapeutic interactions, demanding counselors to integrate traditional communication skills with adaptive and ethical digital skills. Through a systematic synthesis of literature from various scientific databases (Scopus, Web of Science, Google Scholar, PsycINFO, ScienceDirect, DOAJ, SINTA) published between 2015–2025, this study analyzes how digital literacy affects rapport building, empathy expression, message clarity, and miscommunication handling. The results of the thematic analysis show that counselors' digital literacy is a multidimensional construct that includes technical proficiency, understanding of digital ethics and laws, online communicative intelligence, and information literacy. The findings also indicate that the asymmetry of digital literacy between counselors and clients can create communication barriers, but can be bridged through adaptation strategies and client education. In addition, this study integrates an Islamic perspective that emphasizes the principles of adab al-hiwar, maslahah, and maqasid al-shariah as ethical foundations in online counseling interactions. The integration of Islamic values encourages counselors to prioritize a professional attitude, courtesy, and maintaining client privacy as part of their moral trust. The main implication of this study is the need for the comprehensive and value-based integration of digital literacy in the BK education curriculum and professional development programs, in order to ensure relevant, ethical, and dignified counseling services in the digital era.",
+   "authors": [
+    "Amanda Putri Widia",
+    "Sri Hidayati"
+   ],
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.63142/cakrawala.v3i1.508",
+   "venue": "Cakrawala Journal of Religious Studies and Global Society",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "オンライン相談の質はデジタル力で変わる？",
+   "summary": "オンラインの指導・カウンセリングで、相談員のデジタルリテラシーがコミュニケーションの質に与える影響を、2015〜2025年の文献から整理した。相談員と相談者の力の差が壁になりうるとし、イスラムの倫理観を土台に加える視点も示す。"
+  },
+  {
+   "id": "openalex:W7237002262",
+   "title": "'Excessive' or 'inappropriate' care for young carers: a consensus study defining policy terms",
+   "abstract": "Background Local government authorities in England must assess whether young carers provide care that is ‘‘excessive or inappropriate”. We aimed to develop consensus-based definitions for these terms with young carers, parents of young carers, and professionals across health, social care and education in England. Method We conducted a two-stage consensus study between January 2025 and March 2026. In stage 1, we developed a comprehensive longlist of caring tasks, impacts and relevant factors through a rapid scoping review and participant workshops. In stage 2, we refined and prioritised items through workshops and a multi-participant consensus meeting, incorporating structured discussions and voting. Results We identified 263 caring tasks, impacts or contextual factors in stage 1. Sixty participants participated in workshops in at least one stage (young carers n=18, parents n=9, and professionals n=33). Sole responsibility for caring tasks, and detrimental impacts on health, education, or social participation were agreed to be signs of excessive or inappropriate care for children of all ages, regardless of the type of caring tasks. Some specific tasks were agreed to be excessive if they crossed age-appropriate thresholds for frequency and timing (e.g. overnight care). A range of tasks, including medical assistance and personal care, were judged inappropriate for children under 16, and mental health crisis support was judged inappropriate for children under 19. Conclusions Findings highlight the central importance of sole responsibility, beyond tasks and impacts. These definitions of excessive or inappropriate care offer a foundation for more consistent assessment and decision-making in policy and practice.",
+   "authors": [
+    "Lauren Herlitz",
+    "Cassey Muir",
+    "Deborah Smart",
+    "Esther Omotola Ayoola"
+   ],
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.21203/rs.3.rs-11787956/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 3,
+   "q": "子どもの介護の「過剰」とはどこから？",
+   "summary": "イングランドで、ヤングケアラーの「過剰または不適切な」ケアの定義を当事者・親・専門家60人と合意づくりした。1人で担うことや健康・教育への悪影響は年齢を問わず該当とされた。"
+  },
+  {
+   "id": "openalex:W7234826636",
+   "title": "Analysis Of Students' Learning Motivation Through Weekly Quizzes In Social Studies Among Eighth-Grade Students At Smp Negeri 11 Kota Bengkulu",
+   "abstract": "This study aims to analyze the learning motivation of eighth-grade students through weekly quizzes in social studies at SMP Negeri 11 Kota Bengkulu. A descriptive qualitative approach was employed, with data collected through direct observation, in-depth interviews, and documentation. The research subjects were students of class VIII.D, selected purposively as a representative class for measuring learning motivation through weekly quizzes. Data analysis followed the interactive model of Miles, Huberman, and Saldana (2023), encompassing data reduction, data display, and conclusion drawing, supported by source triangulation and technique triangulation to ensure data validity. Results indicate that weekly quizzes effectively build and sustain student learning motivation across all eight indicators examined. These indicators include the desire and will to succeed, drive and need to learn, persistence in completing tasks, tenacity in facing challenges, interest in various learning issues, preference for independent work, consistency in learning beliefs, and enjoyment in seeking and solving problems. The two most dominant indicators are the desire and will to succeed and the drive and need to learn, which serve as the primary foundation driving students’ learning processes. Triangulation with teacher interviews confirmed the consistency of these findings and revealed a high degree of alignment between student and teacher perspectives.",
+   "authors": [
+    "Meirani",
+    "Hilyati Milla",
+    "Mutia Ningrum"
+   ],
+   "date": "2026-11-15",
+   "url": "https://e-journal.citakonsultindo.or.id/index.php/IJBQR/article/view/7564",
+   "venue": "International Journal of Business and Quality Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "毎週の小テストはやる気を育てる？",
+   "summary": "インドネシアの中学2年の社会科で、毎週の小テストと学習意欲を観察と面接で調べた。8つの指標すべてで意欲が育ち、成功したい気持ちと学ぶ必要性が特に強かった。"
+  },
+  {
+   "id": "openalex:W7250395463",
+   "title": "சமூகத்தில் பெண்களை ஒடுக்கும் மூடநம்பிக்கைகளும் சடங்குகளும்: பகுத்தறிவு மற்றும் பெண்ணியத் திறனாய்வுப் பார்வை",
+   "abstract": "Beliefs and rituals play a significant role in the culture of human society. However, when they lose their scientific basis and turn into \"superstitions,\" they function as instruments that oppress women. Many rituals and customs followed since ancient times in the Tamil social context have been structured in ways that restrict women's bodies, minds, finances, and movement in public spaces. This paper examines how notions of impurity/taboo surrounding menstruation, restrictions during pregnancy, fear-mongering around the thali (sacred marriage thread) and fasts, the tendency to view widows as bad omens, and beliefs regarding horoscopes and planetary afflictions (doshas) are used to sustain patriarchal authority. Combining a rationalist perspective—which questions \"Why? For what purpose?\" rather than believing anything blindly—with feminist critical theory, this study brings out the politics of power behind these rituals. Sangam literature, Thirukkural, Bharathiyar's poems, Periyar's writings, contemporary social events, and legal reforms are taken as primary and secondary sources. This paper establishes that women can be freed from such psychological enslavement only through rationalist education and a scientific temper.",
+   "authors": [
+    "செல்வி மு.பிரதீபா",
+    "முனைவர் தெ.கீதா"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.63300/tamilmanam.v12i07.29",
+   "venue": "Tamilmanam International Research Journal of Tamil Studies",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "迷信や儀式はどう女性を縛ってきたの？",
+   "summary": "タミル社会で、月経のけがれ視や妊娠中の制限、寡婦への偏見、星占いなどが家父長的な権力を保つ仕組みとして働くことを、合理主義とフェミニズムの視点で論じる。解放には合理的な教育と科学的な姿勢が必要だと結論づけている。"
+  },
+  {
+   "id": "openalex:W7223069457",
+   "title": "Still trickster after all these years: A commentary on comedy, criticality, and literacy",
+   "abstract": "This invited concluding commentary and capstone synthesis revisits the author’s journey since the publication of 3 influential special issues on comedy a decade ago. This article revisits Gerald Vizenor’s foundational idea of the trickster as a catalyst for change. It also argues that educational scholars and practitioners need to reconceive themselves as tricksters so their teaching and scholarship can serve as sites of advocacy and resistance beyond traditional academic goals. By combining personal insights, historical examples, and the latest research, this special issue provides a strong foundation for understanding how playful chaos and lighthearted disruption can dismantle power imbalances in contemporary education.",
+   "authors": [
+    "Raúl Alberto Mora"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1080/00405841.2026.2750819",
+   "venue": "Theory Into Practice",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 1,
+   "q": "教育者は道化師になるべきなのか？",
+   "summary": "コメディに関する特集号の10年を振り返る解説。教育者は権力の不均衡を崩す道化師のような存在になり、教育を抵抗の場にすべきだと論じる。"
+  },
+  {
+   "id": "openalex:W7235554497",
+   "title": "Community Involvement and Performance of Environmental Project: A Case of Green Amayaga Project in Ruhango District, Rwanda",
+   "abstract": "The general objective of this study was to assess the effect of community involvement on the performance of environmental projects, with specific reference to the Green Amayaga Project in Ruhango District. The reliability of the research instrument was assessed using Cronbach's Alpha, while validity was determined through the Content Validity Index (CVI). Data analysis was conducted using the Statistical Package for the Social Sciences (SPSS), employing descriptive statistics such as frequencies, percentages, means, and standard deviations, as well as inferential statistics including correlation and regression analysis at a significance level of 0.05. Multiple regression analysis revealed that all three phases of community involvement have a statistically significant positive effect on project performance (p = 0.000 < 0.05). The implementation phase emerged as the most influential predictor with an unstandardized coefficient (β=0.415, t = 7.830), followed by the monitoring and evaluation phase (β=0.278, t = 5.451) and the initial phase (β=0.233, t = 5.178). The overall model yielded an R-square of 0.747, indicating that these three dimensions of community involvement explain 74.7% of the variance in the performance of the Green Amayaga Project in Ruhango District. The study concludes that active community involvement throughout all project phases is a primary driver of performance of the Green Amayaga Project in Ruhango District. Project managers should institutionalize clear task-specific coordination and role communication during the implementation phase to maximize the environmental performance and beneficiary satisfaction of the Green Amayaga Project.",
+   "authors": [],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.59765/bxy4",
+   "venue": "Journal of Research Innovation and Implications in Education",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 1,
+   "q": "住民の参加は環境事業の成果を上げる？",
+   "summary": "ルワンダの環境事業で、住民参加が成果に与える影響を回帰分析で調べた。どの段階の参加も正の効果があり、実施段階が最大だった。3要因で成果の分散の74.7%を説明した。"
+  },
+  {
+   "id": "openalex:W7240553806",
+   "title": "Quadratus lumborum block for omphalophlebectomy in neonatal foals: A pilot study",
+   "abstract": "BACKGROUND: Perioperative analgesia is essential in foals undergoing umbilical surgery, yet evidence on the use of regional techniques in this population is scarce. The quadratus lumborum (QL) block has been described successfully in multiple species. To date, no clinical data exist regarding its use in foals. OBJECTIVES: To evaluate the feasibility and efficacy of the QL block in foals undergoing omphalophlebectomy. STUDY DESIGN: Preliminary cadaveric evaluation followed by prospective observational clinical study. METHODS: Ultrasonographic anatomy of the QL region was described in three foals. The ultrasound transducer was positioned caudal and parallel to the last rib. Bilateral injections of methylene blue: lidocaine 2% (1:1) were performed at the level of L1 with the needle advanced in-plane from ventro-lateral to dorso-medial. Dissection was carried out to assess dye distribution. In the clinical phase, two foals undergoing abdominal surgery received bilateral ultrasound-guided QL blocks using 0.5 mL/kg of 0.2% lidocaine (2 mg/kg total dose) per hemiabdomen. Anaesthesia was monitored intraoperatively, and rescue analgesia was given if mean arterial pressure increased >20% from baseline. Post-operatively, methadone was administered if EQUUS-FAP FOAL scores ≥4. RESULTS: The QL muscle was identified ventral to the transverse processes and adjacent to the psoas muscle, with ventral branches of the thoracic and lumbar nerves running between them. Ultrasound examination consistently visualised the QL and psoas muscles. Dye injection spread longitudinally between the QL and psoas muscles, involving the last two thoracic and first three to four lumbar nerves and the sympathetic trunk (Th17-L3). Intraoperatively, both foals required limited rescue analgesia during closure, and recoveries were smooth. Postoperatively, one foal required additional analgesia. MAIN LIMITATIONS: Small sample size. CONCLUSIONS: The QL block was feasible in foals and provided perioperative analgesia for these procedures with minimal rescue analgesia required. Further evaluation of clinical efficacy and safety is warranted.",
+   "authors": [
+    "Francisco Medina-Bautista",
+    "Antonia Sánchez de Medina",
+    "Mercedes Ríos‐Reina",
+    "Setefilla Quirós‐Carmona"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1002/evj.70371",
+   "venue": "Equine Veterinary Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "The QL block was feasible in foals and provided perioperative analgesia for these procedures with minimal rescue analgesia required, and further evaluation of clinical efficacy and safety is warranted.",
+   "score": 2,
+   "q": "子馬の腹の手術に神経ブロックは効くの？",
+   "summary": "生後まもない子馬のへその手術で、腰の筋肉の間に麻酔薬を打つ神経ブロックを試した。解剖用の3頭で薬の広がりを確かめ、臨床の2頭では鎮痛薬の追加がわずかで済んだ。症例は少なく、有効性や安全性は今後の確認が必要。"
+  },
+  {
+   "id": "openalex:W7236246656",
+   "title": "Time to onset differs according to the cause of neurological deterioration after thoracolumbar hemilaminectomy for intervertebral disc extrusion in dogs (65 dogs)",
+   "abstract": "Introduction: The aim of this study was to characterise the clinical presentation and outcomes of surgically treated dogs experiencing post-operative neurological deterioration within 90 days of hemilaminectomy for thoracolumbar intervertebral disc extrusion. Methods: Medical records from two small animal referral hospitals between 2007 and 2024 were retrospectively reviewed. Dogs that experienced post-operative neurological deterioration within 90 days of the initial hemilaminectomy, and underwent repeat MRI followed by a second surgery, were included. Outcomes were considered positive if dogs had a stable or improved neurological grade following the second surgery. Results: Sixty-five dogs met the inclusion criteria. Four main causes of post-operative neurological deterioration were identified: extrusion of nucleus pulposus at the site of the original intervertebral disc extrusion (n = 24), extrusion of nucleus pulposus at an immediately adjacent intervertebral disc (n = 20), extrusion of nucleus pulposus at a non-adjacent intervertebral disc (n = 11), and haematoma at the site of the original surgery (n = 10). The median time between presentations differed significantly between causes (p < 0.0001), being shortest for haematoma (median = 2 days), followed by extrusion at the original disc (median = 8 days), non-adjacent disc (median= 31 days), and adjacent disc (median = 55 days). Dogs with a haematoma were heavier (median body weight, 13.7 kg) than dogs with adjacent or non-adjacent disc extrusion. Following the second surgery, 92% of dogs had a stable or improved neurological grade at discharge, and 48% were ambulatory. Discussion: These findings provide clinically relevant information to identify potential causes, support prognosis, and guide treatment decisions for dogs with post-operative neurological deterioration following hemilaminectomy.",
+   "authors": [
+    "Aashni R. Patel",
+    "Abbe Harper Crawford",
+    "Thomas J. A. Cardy"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.3389/fvets.2026.1974973",
+   "venue": "Frontiers in Veterinary Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "Clinical presentation and outcomes of surgically treated dogs experiencing post-operative neurological deterioration within 90 days of hemilaminectomy for thoracolumbar intervertebral disc extrusion are characterised to identify potential causes, support prognosis, and guide treatment decisions for dogs with post-operative neurological deterioration.",
+   "score": 2,
+   "q": "犬の椎間板の手術後、悪化はいつ起きる？",
+   "summary": "犬65頭の再手術例を調べた。悪化の原因は4種類で、血腫は中央値2日、元の椎間板は8日、離れた椎間板は31日、隣の椎間板は55日と、原因で発症までの日数が違った。"
+  },
+  {
+   "id": "openalex:W7233602186",
+   "title": "Comparison of bezafibrate and fenofibrate efficacy for managing canine hyperlipidemia: A retrospective review",
+   "abstract": "The aim of this retrospective study was to compare the triglyceride- and cholesterol-lowering effects of bezafibrate and fenofibrate in dogs with fasting hyperlipidemia and to evaluate the additional benefit of concurrent low-fat dietary management. To our knowledge, this is the first clinical study to directly compare these two fibrates in dogs treated under comparable clinical conditions. Sixty-five client-owned dogs were classified into six groups according to treatment: bezafibrate monotherapy, bezafibrate with a low-fat diet, fenofibrate monotherapy, fenofibrate with a low-fat diet, low-fat diet alone, and untreated control. Changes in serum triglyceride and total cholesterol concentrations from baseline to the final follow-up were analyzed, and hepatic and renal biochemical markers were assessed to evaluate short-term tolerability. Both bezafibrate and fenofibrate produced marked reductions in serum triglyceride concentrations, with no significant difference between the two fibrates. Dogs receiving low-fat dietary management showed significantly greater triglyceride reduction than those managed without low-fat dietary management, whereas total cholesterol changes did not differ significantly between treatment groups. Treatment duration was not significantly associated with the magnitude of lipid reduction. Hepatic and renal biomarkers remained stable during the follow-up period, and no serious adverse events were recorded. These findings indicate no significant difference in short-term triglyceride reduction between bezafibrate and fenofibrate in the studied population. Concurrent low-fat dietary management was associated with greater triglyceride reduction and should be considered an important component of treatment. Further prospective studies with larger populations and longer follow-up periods are needed to confirm long-term safety and efficacy..",
+   "authors": [
+    "Soo-Yeon Jeong",
+    "SEUNG HAK YEO",
+    "CHUL PARK"
+   ],
+   "date": "2026-11-15",
+   "url": "https://doi.org/10.21521/mw.7206",
+   "venue": "Medycyna Weterynaryjna",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "Findings indicate no significant difference in short-term triglyceride reduction between bezafibrate and fenofibrate in the studied population of dogs with fasting hyperlipidemia, and concurrent low-fat dietary management was associated with greater triglyceride reduction.",
+   "score": 2,
+   "q": "犬の高脂血症はどの薬が効く？",
+   "summary": "高脂血症の犬65頭で、2種類の薬ベザフィブラートとフェノフィブラートの効果を後ろ向きに比べた。中性脂肪の下がり方に差はなく、低脂肪食を併用すると下がり方が大きかった。"
+  },
+  {
+   "id": "epmc:MED:43182709",
+   "title": "A Long-Acting Glucagon Analogue is Effective in Severe Neonatal Congenital Hyperinsulinism.",
+   "abstract": "Severe congenital hyperinsulinism (CHI) causing persistent neonatal hypoglycemia remains a major therapeutic challenge. Current standards of care, including diazoxide and somatostatin analogues, are often limited by inadequate response or adverse effects, frequently mandating consequent pancreatectomy. We report our clinical experience with efpegerglucagon, a novel, once-weekly, long-acting glucagon analogue, in an 8-month-old infant with diffuse diazoxide-unresponsive CHI caused by an ABCC8 mutation. Despite continuous enteral feeding and subcutaneous octreotide, the patient remained metabolically fragile, requiring frequent dextrose boluses. Administration of weekly subcutaneous efpegerglucagon lowered hypoglycemic events from 7% to <1% of time, allowing extension of safe feeding-free intervals from 15 to 115 minutes, successful weaning from octreotide therapy, reduction in enteral modular fortification, and consequently a dramatic reduction in nocturnal Glucose Infusion Rate (GIR) from 8.7 to 0.99 mg/kg/minute with few adverse effects such as a transient increase in hepatic transaminases. Efpegerglucagon is a promising, effective option for infants with severe CHI, potentially mitigating the need for surgery.",
+   "authors": [
+    "Cohen A",
+    "Amitay E",
+    "Schuldenfrei YA",
+    "Slae M"
+   ],
+   "date": "2026-12-14",
+   "venue": "European journal of endocrinology",
+   "url": "https://doi.org/10.1093/ejendo/lvag240",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "週1回の薬で赤ちゃんの低血糖は止まるの？",
+   "summary": "重い先天性高インスリン血症の生後8か月の乳児に、週1回のグルカゴン類似薬を使った。低血糖の時間が7%から1%未満に減り、夜間のブドウ糖投与量も8.7から0.99 mg/kg/分に下がった。1例の報告で、手術を避けられる可能性がある。"
+  },
+  {
+   "id": "epmc:MED:43147024",
+   "title": "Stroke in women: risk factors and emergency department management.",
+   "abstract": "Women have a higher lifetime stroke risk than men, highlighting the need to improve stroke recognition and treatment in acute care. Although acute stroke management recommendations are similar for women and men, women are more frequently misdiagnosed in the emergency department and less likely to receive timely treatment. This review examines stroke risk factors and subtypes that disproportionately affect women and provides guidance on emergency department management, including special considerations for young women and pregnant patients.",
+   "authors": [
+    "Kapadia A",
+    "Chirumbole DL"
+   ],
+   "date": "2026-12-15",
+   "venue": "Emergency medicine practice",
+   "url": "https://europepmc.org/article/MED/43147024",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "女性の脳卒中は救急で見逃されやすい？",
+   "summary": "女性は生涯の脳卒中リスクが男性より高い。救急では誤診されやすく、治療が遅れがちだという。女性に多い危険因子や、若い女性・妊婦への対応を整理した総説。"
+  },
+  {
+   "id": "epmc:MED:43181084",
+   "title": "\"Diffuse hot pleura\" in a case of pleural melanoma on 18F-FDG PET/CT.",
+   "abstract": "Pleural melanoma is an exceptionally rare form of malignancy. Herein, we describe fluorine-18-fluorodeoxyglucose (18F-FDG) positron emission tomography/computed tomography (PET/CT) findings of pleural melanoma in a 14-year-old boy. Fluorine-18-FDG PET/CT showed diffuse right pleural thickening, which had intense 18F-FDG uptake with anmaximum standardized uptake value (SUVmax) of 9.73. Pathology confirmed the diagnosis of pleural melanoma.",
+   "authors": [
+    "Zhou H",
+    "Wang Y",
+    "Li Y",
+    "Li L"
+   ],
+   "date": "2026-12-15",
+   "venue": "Hellenic journal of nuclear medicine",
+   "url": "https://doi.org/10.1967/s002449913037",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 1,
+   "q": "14歳の胸膜に黒色腫が出た？",
+   "summary": "14歳男児に生じた、きわめてまれな胸膜の黒色腫の症例報告。PET/CTで右の胸膜が広く厚くなり、強い取り込み(SUVmax 9.73)を示した。病理で診断が確定した。"
+  },
+  {
+   "id": "epmc:MED:42984733",
+   "title": "&lt;i&gt;Candida auris&lt;/i&gt; colonization or infection in the ear of four patients with chronic otitis externa: A case series and literature review.",
+   "abstract": "Background and purpose Candida auris , a globally emerging multidrug-resistant pathogen, was first isolated from the external ear canal of a Japanese patient. Subsequently, most cases were reported from invasive or non-ear infections; however, in Iran, an increasing number of otologic infections have been reported as the dominant clinical form of C. auris infections. Materials and methods This study described the clinical features, microbiological findings, and outcome of four C. auris otomycotic cases that had been identified during a previous large-scale survey performed by the authors on 1,029 patients/specimens in a single center. It is accompanied by a literature review of C. auris cases reported from Iran up to 2023. Results Six culture-proven C. auris cases were reported, of which four belonged to clade V and two to clade I. Three culture-negative, polymerase chain reaction-identified cases were also documented. The clinical profile of the infection in Iran showed a distribution of C. auris clades distinct from those of other countries, where other clades and other clinical forms, like candidemia, are predominated. No case of candidemia was noted. Although fluconazole resistance was documented in 50% of the isolates, no resistance to echinocandins or amphotericin B was noted. Conclusion This review highlighted the following notable points: (a) C. auris infection is a challenging condition which is usually misdiagnosed or diagnosed untimely; (b) the clinical table and cladal distribution of C. auris in Iran is different from those of other countries; (c) cases with C. auris may provide negative culture, underscoring the importance of using specific direct polymerase chain reaction to rule out or confirm C. auris , particularly in cases with chronic otomycosis; (d) ongoing patient follow-up and antifungal susceptibility testing in patients who do not respond to antifungal drug are recommended; (e) reliance on non-specific, insensitive, and time-consuming approaches, such as culture, may not only postpone the detection, but also lead to misidentification of C. auris in settings where molds are predominated.",
+   "authors": [
+    "Safari F",
+    "Aboutalebian S",
+    "Khaledian T",
+    "Nasri E"
+   ],
+   "date": "2026-12-15",
+   "venue": "Current medical mycology",
+   "url": "https://doi.org/10.22034/cmm.2025.345406.1658",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "tldr": "The clinical features, microbiological findings, and outcome of four C. auris otomycotic cases that had been identified during a previous large-scale survey performed by the authors are described, highlighting the importance of using specific direct polymerase chain reaction to rule out or confirm C. auris infections.",
+   "cites": 0,
+   "score": 2,
+   "q": "耳の中にも多剤耐性カンジダが潜むの？",
+   "summary": "耐性菌カンジダ・アウリスが、慢性の外耳炎の耳から見つかった4例を報告し、イランの文献と比べた。イランでは耳の感染が主で、菌の型の分布も他国と違った。培養で陰性でもPCRで見つかる例があり、培養だけに頼ると見逃す恐れがある。"
+  },
+  {
+   "id": "epmc:MED:43182739",
+   "title": "Breaking the Flooding-Conductivity Trade-Off in CO2 Electrolysis via a Decoupled Gas Diffusion Current Collector.",
+   "abstract": "Electroreduction of CO2 to ethylene could decarbonize chemical manufacturing, but deployment is limited by the gas diffusion electrode: Carbon-based designs conduct current well yet flood during operation, whereas PTFE-based designs resist flooding, but are too resistive to scale. Here, we break this trade-off with a gas diffusion current collector (GDCC) that decouples gas transport from electron conduction-a hydrophobic PTFE membrane delivers CO2, while a woven copper mesh bearing self-grown Cu nanoneedle catalysts collects current with minimal interfacial resistance. In a membrane electrode assembly, it sustains a ∼60% ethylene Faradaic efficiency for 150 h at 300 mA cm-2 and 2.4 V, with a 35% C2+ energy conversion efficiency at 500 mA cm-2. It scales from 1 to 50 cm2 with a 0.8% voltage penalty at 25 A and allows continuous low-cost production. This decoupling principle offers a scalable electrode platform for CO2 electrolysis and other gas-involving energy technologies.",
+   "authors": [
+    "Song J",
+    "Ruan S",
+    "Wang M",
+    "Ma W"
+   ],
+   "date": "2026-12-14",
+   "venue": "Angewandte Chemie (International ed. in English)",
+   "url": "https://doi.org/10.1002/anie.1320063",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 3,
+   "q": "CO2から作るエチレンの電極は詰まりを防げる？",
+   "summary": "ガスを運ぶ膜と電気を集める銅メッシュを分けた電極を作り、水の詰まりと抵抗の両立を解いた。300mA/cm²で約60%の効率を150時間保ち、1〜50cm²まで拡大できた。"
+  },
+  {
+   "id": "epmc:MED:43182721",
+   "title": "The ILO 0/1 Profusion Category: Its Essential Visibility in Research and Limitations in Clinical Reclassification.",
+   "abstract": "The International Labor Organization (ILO) profusion subcategory 0/1 is a borderline radiographic classification that may be overlooked when combined with 0/0 in occupational lung-disease detection and research. Differentiating 0/1 from 0/0 improves descriptive transparency, enables more accurate assessment of imaging performance, and supports analyses of exposure-related early changes. However, the ILO classification is a descriptive tool rather than a disease definition, and automatic clinical or medico-legal reclassification of 0/1 as pneumoconiosis is not appropriate. A dual-track approach is recommended: 0/1 should be retained and reported separately in research, ideally with prespecified high-resolution computed tomography (HRCT) correlation where feasible. In clinical practice, 0/1 should be considered a borderline finding that requires evaluation in the context of exposure, rather than an automatic diagnosis owing to its consequences for fitness judgment and medico-legal implications.",
+   "authors": [
+    "Romano C"
+   ],
+   "date": "2026-12-14",
+   "venue": "La Medicina del lavoro",
+   "url": "https://doi.org/10.23749/mdl.2026.19804",
+   "source": "Europe PMC",
+   "lang": "en",
+   "account": "epmc",
+   "score": 1,
+   "q": "じん肺のX線の境界区分をどう扱う？",
+   "summary": "じん肺のX線分類で境界にあたる0/1区分の扱いを論じた。研究では0/0と分けて報告し、可能ならCTと照らすべきとする。臨床では自動的にじん肺とせず、曝露歴とあわせて評価する。"
+  },
+  {
+   "id": "doi:10.1299/jsmetsd.2025.b24",
+   "title": "鉄道百五十年史の刊行",
+   "title_en": "Publication of the 150-Year History of Railways",
+   "abstract": "In October 2024, Japanese railways marked the 150th anniversary of their commencement of operation. To analyze and document this history from both management and technical perspectives, and to preserve it as an authentic historical record for posterity, a compilation project was undertaken. The author participated in this project as an editorial committee member, and this paper introduces these activities. For the past 50 and 100 years, official histories marking these milestones have been compiled, but these have all been produced by the Japanese National Railways or similar organizations, and none have covered privately operated railways. This 150-year history book was compiled with the distinctive feature of recording the history of all railways, encompassing not only the Japanese National Railways and JR, but also both private and public railways.",
+   "authors": [
+    "松本 陽"
+   ],
+   "date": "2025",
+   "venue": "公開研究会・講演会技術と社会の関連を巡って : 技術史から経営戦略まで : 講演論文集",
+   "url": "https://www.jstage.jst.go.jp/article/jsmetsd/2025/0/2025_B24/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "鉄道",
+   "account": "jstage",
+   "score": 1,
+   "q": "鉄道150年史は民鉄も含めて何が新しい？",
+   "summary": "2024年の鉄道開業150周年に合わせて作られた『鉄道百五十年史』の編纂活動を紹介する報告。過去の50年史・100年史は国鉄系が中心だったが、今回は民鉄や公営を含む全ての鉄道の歴史を記録した点が特徴とする。"
+  },
+  {
+   "id": "doi:10.3130/aija.90.239",
+   "title": "鉄道に携行可能なモビリティの導入が移動圏域に与える影響のネットワーク分析",
+   "title_en": "NETWORK ANALYSIS OF THE IMPACT OF RAILROAD-CARRIABLE MOBILITY VEHICLES ON TRAVEL AREAS",
+   "abstract": "Access time and egress time are still long and weigh heavily on us as travel time. We obtain travel time to a station that will be reduced by using railroad-carriable mobility vehicles compared to walking. In addition, we quantify the areas where accessibility to multiple stations is improved and indicate the areas and stations that are significantly more convenient. After analyzing the stationary area of each station, we calculate the shortened travel time considering the pair of boarding and getting off stations. In the process, we visualize the expansion of people’s travel areas and the convenience of each station.",
+   "authors": [
+    "倉知 直生",
+    "本間 健太郎",
+    "伊藤 昌毅"
+   ],
+   "date": "2025",
+   "venue": "日本建築学会計画系論文集",
+   "url": "https://www.jstage.jst.go.jp/article/aija/90/828/90_239/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "鉄道",
+   "account": "jstage",
+   "score": 2,
+   "q": "持ち運べる乗り物で駅までの時間は縮む？",
+   "summary": "電車に持ち込める移動手段を使うと、駅までの移動時間が歩きより縮むことを、ネットワーク分析で調べた。複数の駅へ行きやすくなる地域や、特に便利になる駅を可視化した。"
+  },
+  {
+   "id": "doi:10.2964/jsik_2026_043",
+   "title": "学術資料データ生成における人機連携型ワークフローに関する考察",
+   "title_en": "A Study on Human-AI Collaborative Workflows for Academic Resource Data Generation",
+   "abstract": "古文書や民具資料など学術資料を対象とした学術資料データの生成については，対象となる資料の調査・目録情報（メタデータ）の生成，資料画像の撮影・データ整理，公開のためのデータ検証・タグ付けなど，学術資料データの生成から公開にいたる複数の過程が存在し，多様な専門的な能力・技術が求められる．一方で，近年の人口減少にともなう学術専門人材の不足や，迅速な学術資料データの公開に対する社会的な要請など，学術資料データ生成における効率化・生成フローの見直しおよび最適化が期待されている．著者らはこれまで，地域資料・学術資料を対象とした調査・データ生成・デジタル・アーカイブ公開に携わってきた．近年の生成AI技術の急速な発展をうけて，学術資料データ生成フローの見直しを新技術の適用に取り組んでいる．本報告では，人間と機械が連携した新たな“人機連携型ワークフロー”について，概要と課題について報告する．",
+   "authors": [
+    "堀井 洋",
+    "小川 歩美",
+    "櫻澤 孝佑",
+    "佐々木 紫帆"
+   ],
+   "date": "2026",
+   "venue": "情報知識学会誌",
+   "url": "https://www.jstage.jst.go.jp/article/jsik/36/2/36_2026_043/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "古文書",
+   "account": "jstage",
+   "score": 2,
+   "q": "古文書のデータ化をAIと人で分担できる？",
+   "summary": "古文書や民具など学術資料のデータ作りで、人手不足と公開の迅速化への要請に応えるため、生成AIを使った人と機械の連携の流れを検討した。その概要と課題を報告する。"
+  },
+  {
+   "id": "doi:10.5026/jgeography.134.261",
+   "title": "歴史記録と地形学的考察に基づく八丈島での慶長九年（1605年）津波の遡上高の再検討",
+   "title_en": "Reevaluation of Run-up Height of the 1605 Keicho Tsunami on Hachijo Island Based on Historical Records and Topographical Survey",
+   "abstract": "The Izu Islands are located south of the Nankai Trough and the Sagami Trough, and are at a different location from mainland Japan with respect to these plate boundaries. Thus, the tsunami history of these islands is important for earthquake and tsunami research along these plate boundaries. Hachijo Island is the only island in the area with a rich historical record. Hachijo Island is known to have been affected by three large tsunamis during the Edo period: the 1605 Keicho, the 1677 Enpo, and the 1703 Genroku events. Runup heights are estimated to have been approximately 8-10 m for the 1677 Enpo tsunami and > 10 m for the 1703 Genroku tsunami. However, the runup height for the 1605 Keicho tsunami is controversial: some studies estimate it to be about 8-10 m, while others suggest it to be between 10 and 20 m. The former interpretation is based on the historic text “Kaisho” in the archive “Hachijo Jikki.” However, it is revealed that the description in this text is most likely unreliable. The runup height referred to in “Hachijo Jikki” was obtained from “Hachijo Nendaiki.” Reference to the original “Hachijo Jikki” indicates that the original description of the tsunami-affected area was probably mistakenly copied in “Hachijo Jikki.” The Kanji character meaning “not” looks similar to that meaning “under,” and it is very likely that the description was altered from “the whole village was damaged” to “the area below the village was damaged.” This part of “Kaisho” in “Hachijo Jikki” is the key source of information for previous research that stated the runup height to be less than 10 m. When the description “the whole village was damaged” is adopted, the runup height needs to be at least 10 m. This interpretation is supported by the geographical characteristics of Hachijo Island, which possesses a sea cliff with an elevation of about 5 m. Furthermore, it is known that the coastal area up to an elevation of about 10 m is frequently damaged by typhoons to the extent that boulders are often washed up. This suggests that land below 10 m in elevation is not suitable for daily settlement, so it is unlikely that there was a village at such a low elevation. From this it is concluded that the runup height caused by the 1605 Keicho tsunami was more than 10 m at west coast of Hachijo Island. This reassessment of runup height is important for understanding the tsunami source of the 1605 Keicho event.",
+   "authors": [
+    "海田 比呂子",
+    "後藤 和久",
+    "石澤 尭史",
+    "林 薫"
+   ],
+   "date": "2025",
+   "venue": "地学雑誌",
+   "url": "https://www.jstage.jst.go.jp/article/jgeography/134/3/134_134.261/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "古文書",
+   "account": "jstage",
+   "score": 3,
+   "q": "八丈島の1605年津波は10m超だったの？",
+   "summary": "八丈島の慶長9年（1605年）津波の遡上高を、史料と地形から再検討した。史料の「村の下が被災」は「村全体が被災」の写し間違いの可能性が高い。標高10m以下は居住に不向きなため、西海岸で10m超だったと結論した。"
+  }
+ ]
+}
