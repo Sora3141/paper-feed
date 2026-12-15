@@ -1,7 +1,428 @@
 {
  "v": 1,
- "updated": "2026-12-14T18:28:19+0900",
+ "updated": "2026-12-16T00:22:04+0900",
  "posts": [
+  {
+   "id": "arxiv:2612.22898",
+   "title": "The unit distance problem in typical $\\ell_p$ norms",
+   "abstract": "For a norm $\\|\\cdot\\|$ on $\\mathbb{R}^2$, let $U_{\\|\\cdot\\|}(n)$ denote the maximum number of unit distances determined by $n$ points. Matoušek asked whether the almost-linear bounds known for a typical planar norm also hold for a typical member of the family of $\\ell_p$ norms. We prove that, for all but countably many real exponents $p>1$, \\[ U_{\\ell_p}(n)\\leq\\left(\\frac12+o(1)\\right)n(\\log_2 n)^2. \\] In the other direction, for every $p>1$ we construct $n$ points determining \\[ Ω\\!\\left(n\\frac{\\log n\\,\\log\\log n}{\\log\\log\\log n}\\right) \\] unit distances, with absolute implied constants. Thus the family of $\\ell_p$ norms differs from a typical planar norm, for which the maximum is $(1-o(1))n\\log_2 n$. The upper bound combines the power-Schanuel theorem of Bays--Kirby--Wilkie with a coordinate-span estimate, a layered-hypercube theorem of Axenovich--Sagdeev, and an independent-direction argument. The lower bound is elementary and has no exceptional exponents.",
+   "authors": [
+    "Karim Adiprasito",
+    "Matija Bucić"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22898",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22893",
+   "title": "Hamilton cycles in tough $(P_1 \\cup P_2 \\cup P_3)$-free graphs",
+   "abstract": "Chvátal's toughness conjecture asserts that there is a constant $t_0$ such that every $t_0$-tough graph on at least three vertices is Hamiltonian. We prove that every $14$-tough $(P_3\\cup P_2\\cup P_1)$-free graph on at least three vertices is Hamiltonian. Since $P_3\\cup P_2$ is an induced subgraph of $P_3\\cup P_2\\cup P_1$, this improves Shan's 2021 bound for $(P_3\\cup P_2)$-free graphs from $15$ to $14$.",
+   "authors": [
+    "Songling Shan",
+    "Zachary Warren"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22893",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22880",
+   "title": "A Constant-Density Gap for Snakes and Coils in the Hypercube",
+   "abstract": "The snake-in-the-box and coil-in-the-box problems ask for the maximum numbers $P_n$ and $S_n$ of vertices in an induced path and an induced cycle, respectively, in the $n$-dimensional hypercube. We prove that $\\limsup_{n\\to\\infty}\\max\\{S_n,P_n\\}/2^{n-1}\\le 5472/5473<1$. Thus both densities stay a fixed distance below one half for all sufficiently large $n$. We count short subpaths by translating them to start in a common set of vertices in the complement. A covering lemma for pairs of opposite corners of squares allows us to bound the number of possible translations after setting aside a controlled number of positions.",
+   "authors": [
+    "Kevin M. Byrnes",
+    "Eric Harley",
+    "Florin Spinu"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22880",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22616",
+   "title": "A Deterministic Polynomial-Time Approximation Scheme for Minimum-Weight Connected Dominating Set on Unit Disk Graphs",
+   "abstract": "We study \\textsc{Minimum-Weight Connected Dominating Set} on unit disk graphs. The goal is to find a minimum-cost vertex set that induces a connected subgraph and contains a neighbor of every vertex outside the set. We give a deterministic polynomial-time approximation scheme, answering a question raised by Ambühl et al. (2006). For a feasible instance with $n$ vertices, rational coordinates, and nonnegative rational vertex costs, our algorithm finds a $(1+\\varepsilon)$-approximate solution in $n^{O(\\varepsilon^{-9})}$ time for every rational $0<\\varepsilon<1$.",
+   "authors": [
+    "Yuxi Liu",
+    "Kangyi Tian",
+    "Mingyu Xiao"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22616",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22594",
+   "title": "The Flood Complex: Sharper Guarantees and Faster Computation",
+   "abstract": "Persistent homology is a versatile tool that describes the topology of data across scales, but its computational cost remains a major obstacle for large point clouds. The recently introduced Flood complex addresses this challenge, as it features a small number of simplices based on a landmark set, and its filtration values, which depend on the full point cloud, can be computed efficiently on GPUs. Despite its practical appeal, its theoretical guarantees remain largely unexplored. In this paper, we substantially improve the theoretical understanding of Flood complexes. In particular, we characterize their persistence diagrams, prove an optimal bound in 3D on how long an $H_1$ class can persist in the Flood complex after it dies in the union of balls centered at the full point cloud, provide bottleneck distance bounds in every dimension and degree that halve the previously known bounds in 2D, and disprove a conjectured homotopy equivalence when every input point is a landmark. Moreover, we develop spatial pruning rules for landmark selection via farthest-point sampling, and for the evaluation of filtration values. These rules accelerate both computations on GPUs while provably leaving their results unchanged. We empirically demonstrate speedups of more than one order of magnitude over the original implementation, enabling Flood persistence computations on 3D point clouds with $10^7$ points in less than one second.",
+   "authors": [
+    "Florian Graf",
+    "Paolo Pellizzoni"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22594",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.21693",
+   "title": "On the Value of Chromatic Information in Persistent Homology",
+   "abstract": "Persistent homology, a central concept in topological data analysis (TDA), provides tools for extracting topological structure from point-cloud data. However, standard constructions in persistent homology largely ignore how different classes or colors of points in a point cloud are arranged relative to one another. This limitation has motivated the development of chromatic persistent homology, within which the six-pack of persistence diagrams or simply the six-pack has recently been proposed. However, whether the inter-color mingling information captured by the six-pack actually improves performance on practical data-analysis tasks beyond what is achieved using classical persistent homology has not yet been systematically investigated. This is the first work to systematically evaluate this question. Namely, this work provides broad empirical evidence that the six-pack can outperform classical persistent homology summaries in data-analysis tasks, including classification, regression, and ranking, on both synthetic and real-world datasets, with the observed improvements supported by statistical significance tests. One of our experiments is to reproduce an experiment that appears from the existing literature, which uses classical persistent homology for bi-chromatic point clouds, and compare the results with those obtained using the six-pack, while keeping all other experimental settings fixed. All code for our experiments is available at this GitHub repository.",
+   "authors": [
+    "Juyoung Cho",
+    "Woojin Kim",
+    "Hanjin Tak"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.21693",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22926",
+   "title": "Exact (Min-Cost) Arborescence Packing and Tree Packing in Almost-Linear Time",
+   "abstract": "We give a randomized algorithm for min-cost exact arborescence packing in $m^{1+o(1)}$ time when the cost is bounded by a polynomially large $W$, which improves previous works [Gab95, BHKP08, Zho26] even when costs are not involved. In undirected graphs, we also give min-cost $k$-tree packing when the graph contains $k$ edge-disjoint spanning trees in $m^{1+o(1)}$ time independent of $k$. The results also extend to the min-cost version of $k$-intersection [Gab95] and forest packing for general graphs, by a simple reduction. Our algorithm extends the novel iterative arborescence sampling procedure discovered in [FLSW26]. We show that, by performing the mixing flow subroutine using min-cost flows, after $O(\\log n)$ rounds of sampling, one can not only recover the directed minimum cut, but also recover the union of all arborescences in the min-cost arborescence packing by looking at the underlying flow. We then use a similar iterative tree sampling procedure to split the underlying undirected graph into spanning trees, and finally use a new and simple combinatorial approach by tree exchange to recover the arborescence packing given the spanning tree packing.",
+   "authors": [
+    "Henry Fleischmann",
+    "Thatchaphol Saranurak",
+    "Benyu Wang",
+    "Zhaienhe Zhou"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22926",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22863",
+   "title": "Improved Approximation Ratio for the (1,2)-TSP via an Asymptotically Tight Analysis of $k$-Opt",
+   "abstract": "The (1,2)-TSP is a special case of the TSP in which each edge has cost either 1 or 2. The best previously known approximation ratio for this problem is $\\frac{8}{7}$. In this paper, we show that the approximation ratio of the $k$-Opt algorithm for the (1,2)-TSP is at most $\\frac{11}{10}+O\\left(\\frac{1}{\\log(k)}\\right)$. This asymptotic bound matches the lower bound of $\\frac{11}{10}$ for every fixed $k$. In particular, for every fixed $ε>0$, the $k$-Opt algorithm with sufficiently large constant $k$ yields a polynomial-time $\\left(\\frac{11}{10}+ε\\right)$-approximation algorithm.",
+   "authors": [
+    "Xianghui Zhong"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22863",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22861",
+   "title": "The Integrality Gap for Path TSP is 3/2",
+   "abstract": "We prove that the integrality gap of the standard Held--Karp linear programming relaxation for metric $s$-$t$ Path TSP is $3/2$. This matches the well-known lower bound and improves the previous upper bound of $1.5273$ by Zhong (2020). The proof is constructive: a deterministic polynomial-time algorithm rounds any feasible solution $x$ of the relaxation into a path from $s$ to $t$ that visits every vertex exactly once and costs at most $\\frac{3}{2} c^\\top x$, where $c$ is the vector of edge costs. For TSP, Wolsey's analysis of Christofides' algorithm bounds the cost of a minimum spanning tree by $c^\\top x$ and the cost of correcting its parity by $\\frac{1}{2} c^\\top x$. For Path TSP, the parity bound can fail only on cuts of $x$-value below $2$, so we raise $x$ on such cuts; the bound then holds with the raised vector in place of $x$. We sample a spanning tree from $x$ and follow the scheme of Sebő and van Zuylen (2019): keep part of the tree as a forest and drop the other tree edges, correct the parity of the forest, and reconnect it. Since the parity correction already provides part of the connectivity, reconnecting the forest can cost less than the dropped tree edges, and this saving can pay for the extra cost of raising $x$. We change how the forest and the parity correction are constructed and analyzed, so that the saving we guarantee exactly offsets this extra cost. A key ingredient behind this connectivity is a strengthened cycle decomposition.",
+   "authors": [
+    "Hong Li"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22861",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22960",
+   "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+   "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally estimated. Both algorithms are independently tuned on training records and evaluated on four held-out realizations per damage and noise condition. All 64 held-out runs complete successfully. Stiffness identification is comparable, while the unscented method reduces the mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise. The Jacobian method performs better in the healthy hysteretic benchmark under baseline noise. These preliminary results demonstrate feasibility and scenario-dependent trade-offs, rather than universal superiority. The detailed derivation distinguishes exact input cancellation from approximate nonlinear statistical moments.",
+   "authors": [
+    "Ibrahim Engin Taze",
+    "Martin Masanes Didyk",
+    "Yashar Eftekhar Azam"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22960",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22953",
+   "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+   "abstract": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents.",
+   "authors": [
+    "Bihe Zhao",
+    "Xun Wang",
+    "Franziska Boenisch",
+    "Adam Dziedzic"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22953",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.22953v1/method.png"
+  },
+  {
+   "id": "arxiv:2612.22929",
+   "title": "The minimax regret of convex bandits on an interval",
+   "abstract": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals.",
+   "authors": [
+    "Andrew Gao",
+    "William Gao"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22929",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22952",
+   "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+   "abstract": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conventions do not settle. Asking solvers to compare two explicit readings restores gap flagging without raising false alarms, and flagging drops away when the alternative reading does not change the physical answer. Asking models to state their assumptions before solving has a different effect: it makes the adopted premise visible in worked solutions far more often, yet raises false alarms on intact problems and does not improve gap detection. Recording assumption disclosure and gap flags alongside accuracy lets physics benchmarks see which physical choices a model makes, instead of grading only whether it shares an unstated convention.",
+   "authors": [
+    "Arkan Kautsar",
+    "Shibo Jin"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22952",
+   "account": "cs.CL",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22939",
+   "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+   "abstract": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such issues emerge. We present the first systematic study of how behavioral and internal signatures of metacognition and MT failures manifest and co-evolve across conversational trajectories. Adapting from established paradigms in psychology, we elicit 8 types of metacognitive judgments from LLMs in MT contexts, and relate these to models' internal representations and to the onset of specific MT failure modes. Across several models and MT tasks spanning 10+ domains, we find that: (a) LLMs' metacognitive judgments are weak and domain-bound from the very first turn, although the outcomes they concern can be linearly decoded from pre-judgment hidden states. Only a small fraction of this signal lies along directions models verbalize, suggesting a bottleneck in expression rather than an absence of monitoring-relevant information. (b) MT failure modes are likewise linearly decodable within domains, and their verbalizable signatures accumulate across post-failure turns. (c) MT failures can be preceded by degradation of the verbalizable metacognitive signal, though such coupling is failure mode-specific. Together, our findings challenge the sufficiency of behavioral evaluation for understanding MT failures and LLM metacognition, and identify internal geometries that present promising targets for improving both.",
+   "authors": [
+    "Gabrielle Kaili-May Liu",
+    "Ben Bogin",
+    "Shawn Xu",
+    "Dror Marcus"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22939",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22901",
+   "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+   "abstract": "Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making up a tiny fraction of their pre-training distribution. How code-switching comes about in language models is not well understood. In this paper, we present the first controlled study of how code-switching emerges in language models during bilingual pre-training. We pre-train English-German bilingual language models on controlled corpora without mixed-language documents, and show that these models can code-switch coherently in outputs and outperform smaller models trained only on code-switched text. We characterize this surprising form of compositional generalization with respect to model size, dataset size, and language imbalance. We find that code-switching performance plateaus more rapidly with more data than with larger model size. Furthermore, more data in a given language consistently improves the performance when switching into that language and has language-dependent effects on switching out of that language. We finally compare bilingual training to introducing code-switched data, which moderately improves modeling ability while allowing models to distinguish human-acceptable code-switching from ablated versions. Overall, these findings provide a comprehensive understanding of how code-switching is learned in language models.",
+   "authors": [
+    "Dries Rooryck",
+    "Sara Kangaslahti",
+    "Nihal V. Nayak",
+    "Wilka Carvalho"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22901",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22894",
+   "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
+   "abstract": "While numerous interpretability pipelines exist to demystify Convolutional Neural Networks (CNNs), they primarily focus on static, post-hoc explanations or class-specific feature visualizations. Consequently, there remains a critical gap in tools that visually and interactively capture how individual convolutional kernels evolve holistically across training epochs, independent of specific target classes. To address this, we present SeeNN Visualizer, an open-source interactive visualization and interpretability pipeline designed to foster intuitive comprehension of CNN training dynamics. Drawing inspiration from established MLP interpretability frameworks, SeeNN Visualizer bridges traditional CNN interpretability techniques with novel temporal tracking. It integrates classic paradigms, enabling users to author custom inputs, witness real-time filter activations, and observe animated dimensionality-reduced representations of the latent space, with visual tracking of evolving kernels throughout training. By synthesizing these approaches, our system provides a comprehensive, dual-perspective experience of both inference and training, offering deeper insights into what a network learns as it learns.",
+   "authors": [
+    "Amina Izbassar",
+    "Luis Vitor Zerkowski"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22894",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22768",
+   "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
+   "abstract": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifacts of skilled labor, which audiences read as evidence of competence. Generative AI (GenAI) makes plausible versions of such artifacts cheap to produce, shifting the burden of proof from the output to the process behind it. Drawing on 120 interviews from 2023 and 2025 with software engineers, UX designers, and journalists, we examine how occupational members respond when artifacts become less reliable signals of expertise. Participants in all three occupations described GenAI as reaching the same point: artifact production. Because artifacts had served as evidence differently in each occupation, members emphasized distinct modes of credentialing to defend their authority. Software engineers emphasized technical credentialing, relocating expertise to verifying and owning AI-assisted work; UX designers emphasized interpretive credentialing, staking claims on problem framing and evaluative judgment; journalists emphasized moral credentialing, grounding claims in public accountability. These are emphases rather than exclusive types. Members tied accountability to the contribution they claimed: who can audit (engineers), justify (designers), or publicly defend (journalists) the work. They saw these claims as provisional, holding only while audiences found the expertise legible. We theorize occupational credentialing as the evidentiary work through which members seek to sustain authority under technological disruption. We argue that an occupation's vulnerability to AI depends on how much its standing rests on artifacts AI can imitate, not only on which tasks AI can perform.",
+   "authors": [
+    "Qing Xiao",
+    "Hancheng Cao",
+    "Arvind Karunakaran"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22768",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22758",
+   "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+   "abstract": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's public code history and observed in its public conversation logs (866,527 conversations, April 2023 to September 2024). The answers changed every time: a text classifier separates replies written before and after a replacement with an AUC of 0.70 to 0.88, against 0.57 at dates without one, while users' requests alone do not separate the two weeks. At single replacements, \"As an AI language model\" openings fell from 5.0% to 0.8% of first replies, and coding requests answered with code free of placeholders rose from 35.0% to 42.9%. Use did not follow. Across the five replacements of the GPT-4 model the share of conversations with a follow-up changed by +0.2 points, with the effect placed between -1.0 and +2.9 points, and experienced and first-time visitors responded alike. Visitors who had met the old model's gaps in code kept asking for complete code, and a search for remarks that the assistant had changed finds 11. Use did follow single answers: conversations that begin with a declining reply are 10.7 points less likely to continue. Use registered the answer at hand, not the model behind it: no visitor had enough conversations to tell the versions apart, and experience with the old model carried over in no way the logs can show. Measures of the answers flag 5 of the 7 silent replacements at a 5% false-alarm budget; measures of engagement flag none.",
+   "authors": [
+    "Zihan Chen",
+    "Di Zhu",
+    "Lei Nico Zheng"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22758",
+   "account": "cs.HC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22643",
+   "title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
+   "abstract": "Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocrystalline easy-axis orientation as the dominant feature for all prediction targets. Consistent with this finding, the maximum energy product without the non-magnetic phase can be described by a function of the volume-weighted easy-axis orientation alone. The maximum energy product of the magnet follows by multiplying with the squared volume fraction of the magnetic grains. Coercivity, by contrast, depends strongly on the microstructure. On larger microstructures outside the training range, the coercivity model still reaches R^2 = 0.82. Predictive uncertainty is quantified using heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles. While both approaches give accurate predictions and reasonable uncertainty estimates within the training distribution, in our setup only deep ensembles reliably predict higher epistemic uncertainty for out-of-distribution microstructures. Finally, the surrogate is applied to grain structures whose grain-size distribution and easy-axis misalignment are not well covered by the training data. It qualitatively reproduces the grain-size dependence of coercivity predicted by the ESW and observed experimentally in sintered NdFeB magnets, but systematically overestimates the coercivity.",
+   "authors": [
+    "Heisam Moustafa",
+    "Sebastian Schaffer",
+    "Claus O. W. Trost",
+    "Alexander Kovacs"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22643",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22539",
+   "title": "Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs",
+   "abstract": "The ultrathin AlN layer at the AlGaN/GaN interface of a high-electron-mobility transistor (HEMT) lies beside the narrow two-dimensional electron channel, whose thermal resistance is dominated by lateral heat spreading rather than one-dimensional (1D) cross-plane conduction. Using harmonic atomistic Green's functions with Buttiker probes that switch phase memory at fixed geometry and force constants, we combine a 1D cross-plane model with a two-dimensional (2D) x-z model in which the interface coupling blocks are taken from first-principles calculations. In 1D, a single AlN cavity drives the coherence indicator from near unity to about 0.3 through destructive Fabry-Perot interference, with little systematic thickness trend beyond the first block. In 2D, the spreading resistance accounts for 26% of the total; removing phase memory lowers it by 47.5% and the total by 10.0% while the 1D term is nearly unchanged. The fields conserve energy at machine precision. A self-consistent anharmonic calculation from the bulk third-order force constants lowers the spreading resistance by less than 2%, so the coherent mechanism survives at the operating temperature. The results identify interface phase memory as a tunable design degree of freedom governing wave-like near-junction heat spreading, fixing the local mechanism and its sign rather than the full device-level temperature drop.",
+   "authors": [
+    "Daosheng Tang",
+    "Rui Hu",
+    "Wenhui Li"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22539",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22218",
+   "title": "GLIMPSE: Representations of gaze and pupil size for decoding and predicting behaviour and individual differences",
+   "abstract": "Eye movements and pupil size reflect tasks, behaviour and individual characteristics. We examine these overlapping influences using GLIMPSE, a self-supervised encoder combining masked reconstruction and latent prediction, in a proprietary cohort of 21,160 quality-filtered recordings from 4,886 participants. GLIMPSE identifies tasks and stages and decodes individual responses. Most notably, a single pre-task ocular recording predicts aggregated performance across a participant's tasks and sessions ($r=0.480$) and performance in the upcoming task across five paradigms ($r=0.225$--$0.496$; 0.221--0.373 after removing age). An exploratory decomposition finds the instruction to close the eyes particularly informative, beyond evaluated closure-latency and sample-validity controls. The same representation ranks age across ages 18--78 (Pearson $r=0.604$; Spearman $ρ=0.432$). Gaze position and pupil dynamics contribute differently across readouts; latent prediction improves age prediction and gives a small aggregate-performance gain over reconstruction in our runs. Although within-person prediction of upcoming responses remains modest, GLIMPSE captures substantial differences between participants, connecting task structure, behaviour and individual characteristics through a shared ocular representation.",
+   "authors": [
+    "Roy Urbach",
+    "Roy Segal",
+    "Tomer Fekete"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22218",
+   "account": "q-bio.NC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.21279",
+   "title": "Umzeit II: The REM Attention Reset",
+   "abstract": "It is postulated that phasic rapid eye movement (REM) sleep recalibrates the timing of a closed visual sensorimotor loop, and that this nightly recalibration restores the precision of attention and also produces dream content. The Reset circuit runs from the superior colliculus through pontine relays, including the nucleus reticularis tegmenti pontis, to cerebellar granule cells and Purkinje cells in oculomotor territories, and from the deep cerebellar nuclei back to the superior colliculus. Output of the loop, together with ponto-geniculo-occipital (PGO) activity, also drives a Dream circuit that passes through the thalamus to cortex and produces visual dreaming. During phasic REM, collicular and PGO activity is proposed to supply a coherent mossy-fiber reference signal while climbing-fiber teaching signals fall silent. Coherent drive without error-driven perturbation allows the granule-cell population to resynchronize, in the manner of coupled oscillators, without overwriting learned timing relationships. Synchronous Purkinje output then drives time-locked deep-nuclear spiking. The hypothesis answers a question left open by the predictive brain state framework: whether sleep restores accurate cerebellar timing. Sleep deprivation increases visual tracking variability, and timing variability and REM sleep follow inverse trajectories across the lifespan. Cortical alpha activity and cortical visual activation are treated as downstream readouts of the recalibrated loop rather than as its mechanism. The hypothesis is distinguished from memory-consolidation and defensive-activation theories of REM sleep, and testable questions are set out at the molecular, circuit, behavioral, developmental, comparative and clinical levels.",
+   "authors": [
+    "Jamshid Ghajar"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.21279",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.21262",
+   "title": "Collective Field Theory of Neural Systems. II. From Collective Order to the Emergence of Cognitive Phenomena",
+   "abstract": "Sensory perception is among the most elementary cognitive phenomena exhibited by biological neural systems, yet the physical nature of cognition remains unresolved. Here we propose that cognitivity is an emergent collective physical property of interacting neural systems. While Part I established a microscopic framework for the emergence and memory-dressed dynamics of collective neural order, the present work investigates how cognitive phenomena are manifested within the collectively organized neural system. Starting from the coupled dynamics of the macroscopic collective field and the internal relaxation modes, we develop two complementary reductions. Eliminating the internal modes generates the scalar memory self-energy of the collective field, whereas eliminating the collective field perturbation around the ordered state reveals effective retarded interactions between the internal modes mediated by the collective field. The latter yields a collectively dressed structural propagator and a cognitive manifestation equation, \\( δ\\boldsymbol{\\mathcal X}(z) = \\mathsf R_{\\mathrm{ord}}(z)\\mathbf I(z) \\), relating external or internal neural driving to the manifestation of learned neural structures. Controlled numerical calculations demonstrate enhanced structural manifestation, prolonged temporal persistence, and collective-mediated interactions between learned structures. Infrared spectral organization further enhances collective structural dressing even at a finite static restoring scale. Within this framework, cognitivity is the emergent collective physical property, the cognitive field is its macroscopic order parameter, and cognition is its dynamical manifestation through the internal neural degrees of freedom.",
+   "authors": [
+    "Byung Gyu Chae"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.21262",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.21262v1/fig1.png"
+  },
+  {
+   "id": "arxiv:2612.22891",
+   "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
+   "abstract": "Stellar obliquity encodes information about companion formation and dynamical evolution, but measurements remain scarce at orbital separations of 1-3 au. We address this gap statistically by combining ${\\it Gaia}$ DR4 astrometric orbits from the gold sample of dark companions below $120\\,M_{\\rm J}$ with rotational modulation from the ${\\it TESS}$ All-Sky Rotation Survey. If spins and orbits are aligned, hosts with edge-on orbits should exhibit larger modulation amplitudes than hosts with face-on orbits. The companions, predominantly orbiting K dwarfs, are divided into giant planets (companion-to-host mass ratio, $q<0.0276$), brown dwarfs ($0.0276\\leq q<0.1$), and stellar companions ($q\\geq0.1$). The modulation amplitude increases with orbital inclination at $3.1σ$ for giant planets and $2.8σ$ for brown dwarfs, reaching $4.4σ$ for the combined population, for which forward modeling yields an obliquity dispersion of $15^{+7}_{-8}\\,^\\circ$. Stellar companions show no detectable inclination dependence, with a lower amplitude slope than their substellar counterparts ($2.3σ$) and a larger inferred obliquity dispersion of $57^{+39}_{-20}\\,^\\circ$. A complementary analysis of ${\\it Gaia}$ epoch photometry shows a similar contrast between giant-planet and stellar-companion hosts. The low stellar obliquities of cold Jupiters and brown dwarfs are consistent with formation in circumstellar disks, whereas low-mass stellar companions may include a misaligned component, possibly originating from turbulent fragmentation of the cloud core.",
+   "authors": [
+    "Xian-Yu Wang"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22891",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22729",
+   "title": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+   "abstract": "When a protoplanetary disk disperses, a planet's H/He envelope loses its confining pressure. Whether the envelope is then lost depends on whether the gas is bound, whether enough energy is available to unbind it, and whether it can escape in the time available. We write all three in terms of the Bernoulli number B = c_p T - GM/r, which is constant along a hydrostatic adiabat. Gas is lost only if the core's heat can make B positive and the Parker-type outflow can empty the envelope before the planet cools. The two conditions meet at a heating parameter H* = grad_ad*Lambda - 1, where Lambda = ln(t_w/t_B0) is the rate-limit exponent for a time window t_w. For a 5 Earth-mass planet at 1000 K, H* ~ 8.7 for t_w = 1 Gyr, the energy condition gives an upper bound M_atm/M_core < ~7% (full release of the core's heat), in the range separating mini-Neptunes from super-Earths, and the rate condition places the end of loss at R_B/r_RCB ~ 28 for t_w of order 10 Myr, consistent with published core-powered mass-loss models. Adding an energy budget and an accretion phase gives one time-dependent model from accretion through disk dispersal to late times, whose energy and rate limits take the form of those of earlier work. Integrating the energy budget along the contraction path reduces the retained fraction to an analytic sequence of limits, an energy-conserving stage followed by a rate-limited stage, which reproduces the numerical integration in more than 99% of starting states for 1-8 Earth masses at 1000 K. The model yields the retained fraction over core mass and period, with a transition whose radius slope is close to the observed -0.09 (+0.02/-0.04).",
+   "authors": [
+    "Niraj K. Inamdar"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22729",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22639",
+   "title": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution",
+   "abstract": "About half of the ISM carbon budget is locked in a refractory phase that is not readily released from solids and may even leave refractory residue upon thermal processing, implying solid carbon at high temperatures in disks, inconsistent with Solar System data. JWST observations of protoplanetary disks reveal abundant, warm gas phase hydrocarbons. The release of refractory carbon might explain that. Here, we investigate release of highly refractory amorphous carbon via gas--grain chemical (chemisputtering) reactions while introducing a comprehensive compositional model for planet formation studies. Solids are treated with the two-population dust model; phase changes are solved explicitly and a physical limit to the maximum diffusive flux is imposed. Without early mass infall, chemisputtering is confined to the innermost fractions of an au, producing, at most, short initial bursts of released carbon that are not observable in evolved systems. The carbon destruction front lies inward of 1 au which would over-enrich the inner Solar System in carbon. With inner disk infall, significant carbon depletion is achieved and released hydrocarbons can diffuse outward, remaining in the gas phase for longer due to the irreversible nature of the process and aiding at obtaining C/O ratios up to 1.5. However, the latest stages are typically dominated by CO, bringing the C/O back to unity. The results hint at a hot inner disk as the melting pot for carbon release explaining at the same time the Solar System chondrites' carbon depletion. A very high C/O ratio in disk as hinted at by JWST observations is challenging to achieve, especially around colder M dwarfs. A base composition more favorable to thermal destruction, inclusion of additional destruction mechanisms, or a likely more mixed makeup, would also allow colder disks to match observational constraints. (abridged)",
+   "authors": [
+    "Remo Burn",
+    "Thomas Henning",
+    "Hubert Klahr",
+    "Alessandro Morbidelli"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22639",
+   "account": "astro-ph.EP",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22736",
+   "title": "Scientific Disruptiveness Does Not Decline with Career Age",
+   "abstract": "In a recent Science article, Cui et al. (2026) find that researchers' share of highly disruptive papers declines as their careers advance and attribute this decline to aging. They classify a paper as highly disruptive if its CD index (CD10) is among the top ten percent of all papers, using a single threshold pooled across all publication years from 1960 to 2010. However, CD scores have declined across science over the past decades (Park et al., 2023), and because careers advance in step with calendar time, such a pooled threshold could turn this general decline into an apparent career decline. To test this, we use Cui et al.'s author records and classify the same papers against thresholds specific to each field and publication year. Researchers' share of highly disruptive papers then remains nearly stable, with a statistically insignificant increase of 0.07 percentage points per decade of career age instead of a decline of 3.31. The result holds for other cutoffs and a shorter citation window. As a second test, we compare established and early career researchers publishing in the same field and year, who are equally affected by the general decline in CD scores. Apart from authors in their first publication year, established researchers do not have a lower share of highly disruptive papers. Taken together, our results suggest that the career decline reported by Cui et al. reflects calendar time rather than career age.",
+   "authors": [
+    "Christian Rutzer",
+    "Dragan Filimonovic"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22736",
+   "account": "econ.GN",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22394",
+   "title": "A Social Choice Analysis of Alaska's 2026 Ranked-Choice Elections",
+   "abstract": "We use cast vote records from the November 2026 Alaska general election to investigate social choice properties of ranked-choice voting (RCV) in practice and the manner in which voters use ranked ballots. First, we examine 21 RCV elections and more than 46,000 geographically or administratively defined sub-elections for the occurrence of various phenomena important in the classical social choice literature, such as the failure to elect a Condorcet winner or susceptibility to strategic voting. We find that these phenomena occur infrequently, even among the large collection of sub-elections, and provide evidence that the prevalence of ballot truncation contributes to their rarity. Second, we investigate ballot truncation and ballot mismarking, with particular attention to how these behaviors relate to voters' political preferences, attitudes towards RCV, and voting behavior in other contests. Our findings suggest that the manner in which voters fill out ranked ballots can provide information about their political attitudes and voting behavior that is not apparent from the preference profiles used to tabulate elections.",
+   "authors": [
+    "David McCune",
+    "Ismar Volić"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22394",
+   "account": "econ.GN",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.22292",
+   "title": "Unpacking Persistent Liquidity Traps",
+   "abstract": "We derive an analytical framework for persistent liquidity traps/interest rate pegs that nests a number of existing contributions as special cases. We use it to clarify that persistent liquidity traps in standard New Keynesian models are potentially unstable, unless a suitable inflation rate upon exit is selected. We show however that the ``reversal puzzle'' highlighted in Carlstrom, Fuerst & Paustian (2015) cannot be cured by a suitable inflation promise upon exit. To guide future work, we develop a model with inflation inertia and consumption habits to explicitly map the different possibilities that one can expect beyond those documented in the existing literature.",
+   "authors": [
+    "Haochun Ma",
+    "Jordan Roulleau-Pasdeloup",
+    "Zhongxi Zheng"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.22292",
+   "account": "econ.GN",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.22292v1/Figure1a_Static_PC_Inflation_Paths.png"
+  },
   {
    "id": "openalex:W7239779947",
    "title": "Acceleration of potential-induced degradation in silicon heterojunction photovoltaic modules by the deposition of Cat-CVD silicon nitride films",
@@ -16,409 +437,6 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.18992",
-   "title": "Tau functions in the dimer model",
-   "abstract": "For a periodic bipartite planar dimer model, the toric Kasteleyn matrix and a choice of boundary conditions determine a line bundle on the spectral curve. We define the associated $τ$-function as the canonical element of its determinant of cohomology. We identify this $τ$-function with the multiweb partition function on a corresponding finite subgraph and with a theta function on the Jacobian of the spectral curve. Its bilinear identity generalizes Kuo's graphical condensation in the first representation and is Fay's trisecant identity in the second. The multiweb formula gives a combinatorial interpretation for the cluster variables obtained by applying spider moves in general periodic bipartite graphs, extending Speyer's perfect matching formula for the octahedron recurrence.",
-   "authors": [
-    "Tomas Berggren",
-    "Alexei Borodin",
-    "Terrence George"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18992",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18967",
-   "title": "Graphs with large fractional chromatic number and tiny Hall ratio",
-   "abstract": "We prove a conjecture of Walczak that there are graphs with arbitrarily large fractional chromatic number and Hall ratio arbitrarily close to 2.",
-   "authors": [
-    "James Davies",
-    "Meike Hatzel",
-    "Liana Yepremyan"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18967",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18945",
-   "title": "Stability theorems for subsequence sum sets",
-   "abstract": "It is well known in additive combinatorics that the subsequence sum set of a sequence of natural numbers is minimized if and only if the sequence is an arithmetic progression with the common difference and the initial term being the same. In this paper, we prove that if the subsequence sum set contains a few more terms than the lower bound, then the sequence must be contained in such an arithmetic progression whose length is not large. We also prove similar results for a variant of the subset and subsequence sum sets.",
-   "authors": [
-    "Jagannath Bhanja"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18945",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18511",
-   "title": "The VC-dimension of vertex-bounded polytopes",
-   "abstract": "We determine, up to universal constants, the VC-dimension $V(d,k)$ of full-dimensional polytopes in $\\mathbb{R}^d$ with at most $k$ vertices: \\[ V(d,k)\\asymp dk\\log_2\\binom{k}{d}, \\qquad d\\ge 4,\\quad k\\ge d+1. \\] This resolves the open problem posed by Kupavskii (Combinatorica, 2020). Our lower-bound constructions depend on the \\emph{vertex excess} $k-d$. For bounded excess, we use permutations and grid rectangles to construct a set shattered by $d$-simplices. The grid construction also gives the large-excess bound for $4\\le d<64$. For intermediate excess and the remaining large-excess cases, we use deformed products and polarity to construct a polytope whose translates shatter a set of points. We enlarge this set twice. First, we construct a larger polytope whose translates can select subsets independently in several copies of the set. We then use this polytope as a common base for several pyramids, so that each apex can select a subset in its own copy of the enlarged set. We attain the lower bound for $V(d,k)$ even for convex hulls of $k$ listed points with $\\lfloor k/2\\rfloor$ of them fixed and each remaining point confined to its own fixed horizontal hyperplane. The upper bound refines Kupavskii's determinant count.",
-   "authors": [
-    "Daniel Kalmanovich",
-    "Aryeh Kontorovich"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18511",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18996",
-   "title": "Simple analyses of linear probing hashing with full and limited randomness",
-   "abstract": "We provide simple analyses of linear probing hashing with full and with limited randomness. Our first result is a short proof of the exact linear probing formulas obtained by Knuth (1962) for the full randomness case. This is done by supplying a simple direct proof of a recurrence relation from which the results follow. Obtaining such a simple direct proof was explicitly mentioned by Knuth (1974) as an open problem. Next, we obtain a simple, {asymptotically tight} analysis of linear probing hashing when the hash function is chosen from a $5$-independent family of hash functions. This simplifies previous analyses given by Pagh, Pagh and Ružić (2009), and by Pătraşcu and Thorup (2015). Using a coupling argument, we then reduce the analysis of linear probing with almost-uniform hash functions to that with uniform hash functions of the same degree of independence on a smaller table. Finally, we extend our simple full-randomness analysis to an ordered variant of linear probing. The main purpose of this note is expository.",
-   "authors": [
-    "Uri Zwick"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18996",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18900",
-   "title": "A Polynomial Randomized-Deterministic Space Separation for Streaming Graph Isomorphism",
-   "abstract": "We prove a polynomial separation between randomized and deterministic streaming algorithms for graph isomorphism. Given the edge streams of two $n$-vertex graphs, a randomized single-pass algorithm uses $O(n^{3/2}\\log n)$ bits of space and, with probability at least $2/3$, outputs a bijection witnessing an isomorphism if one exists and reports No otherwise. In contrast, every deterministic $p$-pass algorithm requires $Ω(n^2/p)$ bits of space. Thus, even with a constant number of passes, deterministic algorithms require at least a factor of $Ω(\\sqrt{n}/\\log n)$ more space than our randomized single-pass algorithm.",
-   "authors": [
-    "Yi-An Chen",
-    "Tsun-Ming Cheung",
-    "Yu Hsiang",
-    "Meng-Tsung Tsai"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18900",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18804",
-   "title": "To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections",
-   "abstract": "We consider the classical online scheduling problem with rejections on identical parallel machines to minimize the sum of makespan and total rejection penalty. Adopting a learning-augmented framework, we investigate how predictions of unknown quality can improve performance. We introduce a novel prediction model where each job arrives with an unreliable binary suggestion to either accept or reject it. Based on this model, we propose an algorithm that uses a continuous trust parameter to adjust the rejection threshold according to the provided prediction. We show that these predictions admit natural error measures that yield strong performance guarantees. Specifically, our analysis proves that when predictions are perfectly accurate and fully trusted, the competitive ratio of the algorithm approaches $2 - 1/m$, which is optimal among algorithms that list-schedule the accepted jobs, improving upon the classical $1+φ$ barrier that is the best possible asymptotic ratio without predictions. Furthermore, the performance degrades smoothly as the prediction error increases. Finally, the algorithm provides a robustness guarantee that asymptotically matches the best-known classical bounds when predictions are completely distrusted. Numerical experiments confirm our theoretical findings.",
-   "authors": [
-    "Kaito Baba",
-    "Evripidis Bampis",
-    "Giorgos Mitropoulos",
-    "Aris Pagourtzis"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18804",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.19029",
-   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-   "abstract": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
-   "authors": [
-    "Daniel Sanchez",
-    "Tolga Birdal",
-    "Stefanos Zafeiriou",
-    "Simone Foti"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.19029",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18964",
-   "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
-   "abstract": "In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When performance on a previous task deteriorates after training on subsequent tasks, this is called catastrophic forgetting --- one of the central challenges in continual learning. Recent work has analyzed forgetting in the context of overparameterized linear regression through the lens of orthogonal projections. We extend this picture to kernel ridge regression, where a naïve continual learner must retain every data point it encounters. We show that each step of the kernel learner is a damped projection and that, when tasks are revisited cyclically, the learner converges geometrically to the minimum-norm interpolant of all the data, so that its forgetting vanishes. We then study a coreset learner that represents its function on $m$ data points. Restricting to the coreset changes the geometry in one essential way: inside the coreset span the tasks' best fits no longer share a common point, so the learner settles into a cycle of $T$ functions rather than converging. We show that a coreset built one task at a time keeps this cycle within a neighborhood of the minimum-norm interpolant.",
-   "authors": [
-    "Sean Hung",
-    "Adrian Candocia",
-    "Mark Davenport"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18964",
-   "account": "cs.LG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.19027",
-   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
-   "abstract": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
-   "authors": [
-    "Jenny Kunz"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.19027",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
-   "image": "https://arxiv.org/html/2612.19027v1/water_voda_cyrl.png"
-  },
-  {
-   "id": "arxiv:2612.18963",
-   "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
-   "abstract": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
-   "authors": [
-    "Sanjay Raghavendra",
-    "Zefang Liu",
-    "Kushal Chawla",
-    "Sangwoo Cho"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18963",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18915",
-   "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
-   "abstract": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent autonomy in finance. By connecting recent advances in agentic systems with methodological challenges specific to finance, the tutorial aims to help participants identify promising research questions and pursue new work at the intersection of agents and finance.",
-   "authors": [
-    "Enrico Santus",
-    "Ioana Baldini"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18915",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18821",
-   "title": "Meeting Learners Where They Are: Competency-Aware LLM Tutoring for Digital Newcomers",
-   "abstract": "Newcomers to digital technology, particularly older adults, stand to benefit from AI assistance as they navigate new devices and services. For newcomers, even formulating a question that appropriately addresses their concerns is far from easy; the questions that they ask can be vague or misdirected, and an adept human assistant may be able to pick up on cues indicating knowledge gaps that need to be addressed before answering the question. In contrast, current AI assistants tend to reply to such questions with a wall of dense, one-size-fits-all text that overwhelms newcomers instead of teaching them. A competent human tutor starts by getting a sense of how comfortable the learner is with technology, then tuning the explanation accordingly. This work explores to what degree an LLM-based assistant can do the same: assess a learner's digital competency based on cues in their queries, and then use that assessment to respond at a level that is appropriate for the user. Our work is grounded in a long-running community library program that gives one-on-one tech help to older adults, and it has three parts. First, we test whether a model can judge digital competency from a single question, and we check that judgment against expert human tutors and the DigComp framework. Second, we build learner personas, rated for consistency by human raters, that capture traits like competency, technology anxiety, and help-seeking, so others can simulate digital-newcomer users. Third, we generate tutoring dialogues that adapt to a learner's competency and compare them to generic ones. We release the annotations, personas, and dialogues so others can build on them, and we report where the model comes close to human judgment and where it falls short, pointing toward tutoring that meets vulnerable learners where they are.",
-   "authors": [
-    "Tagore Rao Kosireddy",
-    "Betsy Lehman",
-    "Evan Lucas",
-    "Kelly S. Steelman"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18821",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.18821v1/fig_human_ratings.png"
-  },
-  {
-   "id": "arxiv:2612.18723",
-   "title": "Interactive Exploration of Ornaments on Pre-Columbian Pottery in Augmented Reality",
-   "abstract": "Through technological advancements Virtual Reality and Augmented Reality have been established as popular tools for engaging and immersive setups in both online exhibitions and conventional museums. They allow visitors a direct and immersive interaction with fragile exhibits which are usually only viewable through safety glass. We design and implement a concept which combines an Augmented Reality application with a real world interface in the form of an overview poster. This poster, showing a collection of cultural heritage artifacts organized by their their respective similarities acts as the main interface for object selection and navigation. As we rely on a setup with a Head Mounted Display, the user's hand are free to directly interact with the objects in an intuitive fashion. We reason that this hybrid of an haptic interface paired with purely virtual objects allows for an engaging and immersive exploration process suitable for both novice museum visitors and domain experts. This hypothesis is put to the test through a respective prototype implementation operating on a faceted dataset of Pre-Columbian pottery. Preliminary feedback from pilot testers was predominantly positive and indicates the potential of the setup.",
-   "authors": [
-    "Florian Wachter",
-    "Stefan Lengauer"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18723",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18618",
-   "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-   "abstract": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined success criteria often undermine their effectiveness. AI systems for meetings primarily automate logistics and documentation rather than augmenting the human reasoning and intentionality required for effective collaboration. We investigate whether AI-assisted prospective reflection can support people in clarifying and articulating meeting purpose, success criteria, and anticipated challenges. In a randomized field experiment with 156 participants across 624 workplace meetings, interacting with an AI system that facilitates prospective reflection improved goal clarity, understanding of success criteria, and preparedness relative to a control group that completed an AI-assisted checklist of meeting logistics. Downstream, evidence for increased preparatory action was mixed, and other outcomes were null. Content analysis of conversations and thematic analysis of feedback reveal dimensions for designing AI systems that can augment human coordination and judgment. These findings position AI-assisted prospective reflection as a promising direction for preparing individuals for more intentional collaboration.",
-   "authors": [
-    "Lev Tankelevitch",
-    "Emily Doherty",
-    "Martin Grayson",
-    "Britta Burlin"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18618",
-   "account": "cs.HC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18981",
-   "title": "An average-atom formulation of angular-dependent potentials for random alloys",
-   "abstract": "Average-atom interatomic potentials describe random substitutional alloys by effective host atoms, making configurationally averaged properties accessible without extensive sampling. We derive an average-atom formulation of angular-dependent potentials for independent site occupations at fixed atomic positions, describing average sites and real atoms within one model. The pair and angular energies are averaged exactly, including an additional pair interaction arising from occupation fluctuations. The nonlinear embedding energy is approximated by a parameter-free Gaussian-averaged embedding, evaluated in closed form for tabulated potentials. At the reference lattices of four W-Mo-Nb compositions, the resulting host differs from the fixed-position random-alloy reference means by at most 0.1 meV/atom in energy and about 0.3 GPa in the clamped-atom elastic constants, substantially improving upon mean-field embedding. After independent relaxations, we distinguish averaging errors from configuration-dependent relaxation effects, which produce property-dependent offsets reaching approximately 0.1 eV for vacancy formation energies and up to 17 % for individual elastic constants. At stacking faults, the homogeneous host relaxes collectively, whereas the local chemical environments of the random alloy distribute the onset of relaxation over a range of slip displacements. Real solutes embedded in the host provide efficient estimates of solute energies, misfit volumes and solute-fault interactions, enabling composition maps and high-throughput screening of alloy properties and strengthening inputs.",
-   "authors": [
-    "Joni Kaipainen",
-    "Lassi Linnala",
-    "Anssi Laukkanen",
-    "Tatu Pinomaa"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18981",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18961",
-   "title": "Inverse design of graphen-based subwavelength photothermoelectric detectors",
-   "abstract": "Graphene photodetectors with geometrically designed metal contacts provide a zero-bias photothermoelectric response and are now realized systematically from the infrared to the sub-terahertz range. Still, their contact geometry is chosen intuitively or by parameter sweeps, which become computationally expensive as the number of design parameters grows. Here, we develop an adjoint inverse-design pipeline for subwavelength detector arrays that couples the quasistatic electrodynamics of the patterned graphene-metal sheet, the heat flow in the sheet and the substrate, and the photocurrent generation described by the Shockley-Ramo theorem. We apply it to maximize the photocurrent per unit area of a 130~GHz graphene detector and find simple rules for its geometry. The sharpest source tip, set on a thin rod, should face the drain as closely as lithography allows, and the cell should match the sheet impedance to its electromagnetic environment, which brings the absorption to its matching limit. Surprisingly, a small gap does not cancel the signal, because the photocurrent is set by current-weighted edge temperatures rather than by peak temperatures. Beyond the photocurrent, the pipeline can be used to optimize subwavelength photothermoelectric detectors for other figures of merit, such as the noise-equivalent power or the responsivity averaged over a frequency band.",
-   "authors": [
-    "Mikhail Lukianov",
-    "Dmitry Svintsov",
-    "Kirill Kapralov"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18961",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.18961v1/fig1.png"
-  },
-  {
-   "id": "arxiv:2612.18929",
-   "title": "Surface $p$-wave magnetism in Mn$_5$Si$_3$",
-   "abstract": "Antiferromagnets with parity-time-reversal PT symmetry constitute an abundant class of magnetic materials. However, PT symmetry enforces Kramers spin degeneracy, seemingly precluding unconventional spin-splitting phenomena. This limitation was recently addressed through the prediction of altermagnetic surface states on collinear antiferromagnets, featuring broken time-reversal symmetry and even-parity $d$-, $g$-, and $i$-wave spin polarization. Here, we predict a distinct class of surface states in noncollinear antiferromagnets, characterized by preserved time-reversal symmetry and odd-parity $p$-wave spin polarization. Combining spin-group theory with first-principles calculations, we demonstrate this phenomenon on the (001) surface of the antiferromagnet Mn$_5$Si$_3$. We construct a slab geometry in which Kramers degeneracy is lifted at the surface while the combined time-reversal-translation Tt symmetry is preserved, giving rise to $p$-wave surface magnetism. As an experimentally accessible signature of this phenomenon, we predict a large nonrelativistic surface Edelstein effect, which can be readily detected using magneto-optical techniques.",
-   "authors": [
-    "Jaafar N. Ansari",
-    "Taikang Chen",
-    "Clara K. Geschner",
-    "Jan Priessnitz"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18929",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18190",
-   "title": "About a third of the disagreement in odor descriptions is stable and personal",
-   "abstract": "Odor perception is often studied through the use of descriptors, yet people describe the same odor differently. Whether this disagreement is noise around a shared percept or a stable property of each person bears on how perception maps onto language and what averaged odor spaces represent. We reanalyzed two public datasets in which people marked which listed descriptors fit each odor: in the DREAM dataset, 49 participants described several hundred molecules at two concentrations, some twice; in the Bierling dataset, 1,089 participants described 10 odors each and 60 others six odors twice, a week apart. The average description formed a map organized by pleasantness that agreed between studies, but departures from it were not only noise. About a third of the disagreement between people recurred when the same person smelled the same odor again (28-38%, depending on whether the lightest ratings counted, and 42% one week later). Each person combined descriptors in a way of their own: a person's main axes of description captured their descriptions of new molecules better than other people's axes, beyond what their descriptor rates explain, and combinations particular to each person were reproducible. This organization held across concentrations. In DREAM, most of this structure did not depend on the odor. It lay in how often each person used each descriptor and which descriptors they combined, with a smaller odor-specific part. Disagreement in describing odors, often taken as a sign that smells resist language, is thus partly a stable property of each describer, which averaged odor spaces leave out.",
-   "authors": [
-    "Annelise Saive"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18190",
-   "account": "q-bio.NC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18114",
-   "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
-   "abstract": "Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early these alterations emerge. We tested whether transcranial magnetic stimulation (TMS) measures of corticospinal excitability are associated with plasma AD biomarkers in cognitively unimpaired older adults. We recruited 59 adults aged 55 and older and related plasma biomarkers (A$β$42/A$β$40, %p-tau181, %p-tau217) to TMS measures of cortical excitability: resting motor threshold (rMT), input-output (I-O) curve, recruitment slope, and paired-pulse measures of intracortical inhibition and facilitation. Participants were stratified into high (n=29) and low (n=30) amyloid risk using a plasma A$β$42/A$β$40 < 0.10 cutoff. High amyloid risk was associated with a steeper recruitment slope and with waveform-dependent differences in rMT, the largest being lower rMT (higher excitability) with monophasic posterior-anterior stimulation. In exploratory analyses, greater %p-tau181 was associated with lower rMT and a higher rMT-normalized I-O curve asymptote, independently of amyloid risk, while greater %p-tau217 was associated with a higher I-O curve inflection point and, in the high-risk group, with less intracortical facilitation. After correction for multiple comparisons within each tau marker, only the association between %p-tau181 and the rMT-normalized I-O curve asymptote remained significant. No difference in intracortical inhibition between groups was detected. Cognitively unimpaired does not necessarily equate to \"neurophysiologically intact\" as even sub-clinical levels of AD pathology, detectable through plasma, are associated with alterations in corticospinal excitability. The single-cohort cross-sectional design along with the absence of confirmatory AD biomarkers are limitations that future studies should address.",
-   "authors": [
-    "Giacomo Bertazzoli",
-    "Brice Passera",
-    "Julia H. Cho",
-    "Emma Ferry"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18114",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18002",
-   "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
-   "abstract": "The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated. Experimental studies have revealed that activity-dependent plasticity of the AIS contributes to the homeostatic regulation of neuronal excitability. However, increased excitability at the single-cell level promotes excessive network synchrony, leading to pathological seizure activity. How cellular excitability can be restored without excessive network synchrony remains unclear. Here, we show that AIS relocation provides a mechanism for enhancing cellular excitability while suppressing excessive network synchrony. Using a biophysically detailed model, we find that increasing the soma-AIS distance reduces the rheobase while counterintuitively increasing the firing period, analytically elucidating the underlying mechanism, Somato-AIS Drive Alternation (SDA). Network simulations further indicate that global synchrony in recurrent networks decreases with increasing soma-AIS distance. These findings reveal a functional role for AIS plasticity in regulating both cellular excitability and collective network dynamics, suggesting its potential importance for stable neural computation.",
-   "authors": [
-    "Kousuke Nishimoto",
-    "Hiroaki Ito",
-    "Hiroyuki Kitahata",
-    "Jun-nosuke Teramae"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18002",
-   "account": "q-bio.NC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18720",
-   "title": "Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry",
-   "abstract": "Asteroid Bennu samples comprised of lithological domains with distinct mineralogy and composition, provide insights into aqueous processing that is unique to small bodies. A thermochemical model based on an immiscible aqueous multiphase system (AMPS) that provides a self-consistent description of the parent body processes, conditions and the reported petrology of the Bennu samples, is proposed. The model, while enabling the characterization of the asteroidal thermodynamic setting and the aqueous phenomena, predicts elemental partitioning within an AMPS, which subsequently led to the mineral assemblages reported in hummocky, angular and mottled particles. Among its predictions, a particularly notable example is the elucidation of the observed partitioning of the rare earth elements (REE) across particle types. The C-rich and C-poor immiscible aqueous-system primarily driven by CO2-ice reproduces the equilibrium REE-partitioning as well as its correlation to other elements such as phosphorus. Similarly, within the closed system framework, the calculated Eh-pH diagrams of the fluids of the AMPS revealed the conditions for the precipitation of the major mineralogy of the samples. While serpentinization - evidenced by the formation of serpentine and magnetite - anchors a reducing and alkaline environment, the mineralization can be described to proceed from Eh(pH) -0.25 V (~8) to -0.5 V (~12). The model also predicts inhomogeneous evolution of total inorganic carbon (and total inorganic orthophosphate) across different fluid types within the AMPS, indicating a heterogeneous distribution of measured organic matter. This proof-of-AMPS model emphasizes the behavior that led to the reported complex texture and mineralogy of the returned samples in a qualitative way.",
-   "authors": [
-    "V. R. Manga",
-    "M. K. Kontogiannis",
-    "M. C. Benner",
-    "L. M. Chaves"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18720",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18684",
-   "title": "When stellar density traces age: Protoplanetary discs in Orion, Sco-Cen and Taurus",
-   "abstract": "Protoplanetary discs are often rarer where young stars are crowded, and this is read as a sign that close encounters or the ultraviolet light of massive stars destroy them. But associations are mixtures of populations of different ages, and disc fractions fall steeply with age. With Gaia DR4 densities relative to each star's surroundings in three dimensions and infrared disc censuses, we find that the correlation between relative density and disc occurrence reverses sign between regions: discs are rarer in the dense parts of Orion, whose dense cores are older, and commoner in those of Sco-Cen, whose dense parts are its youngest. To tell age from environment we ask which relation, measured in one region, predicts the discs of another. The age dependence of disc fraction measured in Orion, transferred to Sco-Cen with its slope fixed in a test specified before the Sco-Cen disc data were examined, improves the predictions for 24 of its 29 subgroups. It persists in a check made afterwards that excludes Upper Scorpius (17 of the remaining 20 subgroups). Orion's relative-density dependence, transferred in the same way, makes the predictions worse across Sco-Cen. In Taurus, whose tested subgroups are only 1.3-3.4 Myr old, Orion's age slope is too steep. In Orion and Upper Scorpius, where environmental histories can be reconstructed, none of the quantities tested (present and past densities, encounter rates and far-ultraviolet doses) predicts the loss of strong inner discs. These results concern strong inner discs after gas expulsion; they do not exclude disc loss in the embedded phase, or environmental effects on disc masses, sizes and outer discs. Apparent environmental effects on discs, as on planetary systems, can be the age structure of the populations compared, and transferring a relation from one region to another is a simple test that tells the two apart.",
-   "authors": [
-    "Jesus Salgado"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18684",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18527",
-   "title": "No recent long-lived habitable states on Venus due to spin-climate interaction",
-   "abstract": "Venus could have been habitable with surface liquid water for up to four billion years if it always had a slow rotation that promoted strong cloud cover. However, atmospheric evolution can affect spin through the atmospheric thermal tide, and past habitable periods could therefore drive Venus into a spin state different from that observed today. This coupling between climate and rotation rate has not been considered in previous studies of Venus's habitability history. Here we show using a coupled atmospheric tide and spin evolution model that the strong atmospheric thermal tide generated by a habitable atmosphere pushes the planet into a rapidly rotating regime with weak cloud cover, inducing a runaway greenhouse. In the model, the duration of the habitable state decreases the later it begins, as a brighter Sun requires progressively slower rotation to maintain habitability. The maximum duration is 300 million years if Venus's initial rotation rate was slow and habitability started soon after formation. Only planets with initial rotation periods longer than 4 days reached a modern Venus spin state within the age of the Solar System, suggesting a giant impact slowed Venus's rotation during formation. Our results suggest that if Venus had a habitable state, it was early in its history and short-lived. They also imply that Venus-like exoplanets around Sun-like stars are unlikely to be observed in a habitable state.",
-   "authors": [
-    "Andrea M. Salazar",
-    "Robin Wordsworth"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18527",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18808",
-   "title": "Workplace Injury Risk and the Gender Wage Gap",
-   "abstract": "Men suffer workplace injuries far more often than women. Is part of the gender wage gap compensation for this risk? Using Italian worker, firm, and injury data, we estimate two-way fixed effects models of pay and injuries across firms and broad occupations and decompose employer-occupation pay into pay-schedule and allocation components. Riskier jobs pay more, similarly for men and women, and workplace safety explains 5 percent of the employer-occupation pay gap or 2 percent of the overall gender wage gap, almost entirely through allocation.",
-   "authors": [
-    "Francesco Del Prato",
-    "Salvatore Lattanzio"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18808",
-   "account": "econ.GN",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.18443",
-   "title": "Supply-side delivery risk changes the value of electric vehicle demand flexibility and vehicle-to-grid technology in Europe",
-   "abstract": "Europe's power system decarbonisation plans depend on supply-side infrastructure and technologies whose delivery may fall short. We use a sector-coupled European model to consider how this affects the role of demand flexibility, assessing smart charging of electric vehicles (EVs) and vehicle-to-grid (V2G) under a central pathway and scenarios constraining transmission expansion, hydrogen-fuelled generation and carbon removal technology. Smart charging reduces system costs by up to 3.7% by 2050 in the central pathway, with savings rising with participation and shifting from avoided gas-generation operating costs towards avoided investment in storage, network and firm capacity. When all three supply-side constraints apply, savings from smart charging rise to approximately 5.7%. V2G adds little system value once smart charging is widespread in the central pathway, but when all three constraints apply, the system relies more heavily on storage and V2G's incremental value rises more than fivefold at full participation. Our results show that EV demand flexibility should be a core component of energy infrastructure planning, and its value to the system depends in part on which supply-side delivery risks occur together.",
-   "authors": [
-    "Katherine Shaw",
-    "Andy Hackett",
-    "Ian Goddard",
-    "Amber Woodward"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18443",
-   "account": "econ.GN",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.18443v1/EV_scarcity_response_summary.png"
-  },
-  {
-   "id": "arxiv:2612.18310",
-   "title": "Scheduling of driver activities for long-distance electric truck operations under uncertainty",
-   "abstract": "Charging during mandatory driver breaks can reduce additional route time required by battery-electric trucks in long-haul transport. However, aligning charging with these breaks becomes challenging when travel times are uncertain. We study the scheduling of driver activities for an electric truck on a multi-day, multi-customer route under the EU driving-time regulation and stochastic travel times. We formulate the problem as a sequential decision model and simulate policies ranging from simple driver-inspired heuristics to optimization based policies that revise decisions en route. Schedules optimized for average travel become almost always infeasible, whereas re-planning at every stop achieves average gaps of 2-5% to a perfect-hindsight benchmark. With charging infrastructure representing EU 2030 targets, routes take about 10% longer than with diesel, 40% of it spent queuing and maneuvering at charging stations. Chargers of 700 kW or more reduce the gap to diesel below 5%, while increasing station density offers limited gains.",
-   "authors": [
-    "Céline Pagnier",
-    "Margaux Nattaf",
-    "Marie-Laure Espinouse",
-    "Cyrille Briand"
-   ],
-   "date": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.18310",
-   "account": "econ.GN",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
    "id": "openalex:W7250276890",
    "title": "Verifiable Criteria Evaluation in Certificate Issuance: Design and Implementation with a zkVM",
    "abstract": "A digital certificate, such as a verifiable credential, represents that a certifier, as the certificate issuer, has validated a claim indicated in the certificate. However, a validator, as the certificate recipient, can verify only the certifier's signature and must trust that the certifier has validated the claim according to the certifier's policy. Existing schemes, such as Certificate Transparency and audits, track issuance or check it retrospectively, but do not confirm the validation each issuance presupposes. To address this gap, we propose a scheme that lets the validator verify, per certificate, the deterministic part of the certifier's validation. We define \"validation criteria\" as a part of the certifier's policy expressible as deterministic predicates, and split the validation into criteria evaluation and the remaining discretionary judgment. In the proposed scheme, the certifier embeds in the certificate commitments to the criteria and the evidence, and a zero-knowledge proof that the criteria evaluation has yielded true. The validator can verify the evaluation without seeing the evidence, which may contain the subject's private information. With the proposed scheme, the validator's trust in the certifier is reduced to policy adoption, criteria formalization, and discretionary judgment. We implemented a prototype for mortgage pre-approval and evaluated its performance.",
@@ -430,19 +448,6 @@
    "date": "2026-12-10",
    "url": "https://doi.org/10.48550/arxiv.2612.16254",
    "account": "jaist"
-  },
-  {
-   "id": "arxiv:2612.17619",
-   "title": "Deterministic volume bounds for explicit polytopes by Gaussian least squares",
-   "abstract": "We give a deterministic algorithm that encloses the volume of a rational polytope between two positive rationals $V_-$ and $V_+$. The input consists of $m$ inequalities in dimension $d$ and concentric inner and outer balls. At degree $k$ the algorithm guarantees $\\left(\\frac{V_+}{V_-}\\right)^{1/d} \\le C \\left(1+\\sqrt{\\frac{\\log(1+m/d)}{k}}\\right)$. The bit complexity is polynomial in the input length and the number of monomials through degree $3k$. Choosing $k$ of order $\\log(1+m/d)$ bounds the interval ratio by a constant to the power $d$. For $m=O(d\\log d)$ this takes $d^{O(\\log\\log d)}$ times a polynomial in the input length. The algorithm fits a polynomial map to a Gaussian vector by least squares. After Gaussian averaging, we bound the mean square of the $d$ largest normalized row magnitudes. This controls the total excess over the constraints and replaces $\\log m$ by $\\log(1+m/d)$ in the degree bound. For determinant estimates we prove a matching lower bound under the same explicit coefficient budget. It holds even when a common monotone, positively homogeneous rule combines records from different coordinate systems.",
-   "authors": [
-    "Karan Tandon"
-   ],
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17619",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
   },
   {
    "id": "openalex:W7249507718",
@@ -459,24 +464,6 @@
    "account": "jaist",
    "q": "分子とオミクスでがん薬の効きを予測できる？",
    "summary": "薬の分子構造と細胞の複数のオミクス情報を組み合わせ、薬の効き(IC50)を予測するGCB-MCDRPを提案。既存の手法を複数の指標で上回った。"
-  },
-  {
-   "id": "arxiv:2612.15690",
-   "title": "Approximating Minimum Spanning Trees of Unit Grid Segments",
-   "abstract": "We study a natural generalization of the classical Euclidean minimum spanning tree problem on points to line segments, known in the literature as the minimum spanning tree with neighborhoods. We consider pairwise-disjoint, axis-parallel unit segments with integer endpoints. We choose one point per segment and minimize the weight of the Euclidean minimum spanning tree on the chosen points. The continuous version allows any point on each segment. The discrete version allows only endpoints of the line segments to be chosen. Deciding whether the minimum is $n-1$ is NP-complete for both versions. The discrete problem admits no fully polynomial-time approximation scheme unless $\\mathrm{P}=\\mathrm{NP}$. We give deterministic efficient polynomial-time approximation schemes for minimizing this weight over endpoint selections. For the continuous version, where choices are not restricted to segment endpoints, our endpoint solution increases the optimal Euclidean MST weight by at most a factor of $\\sqrt2$, yielding a $(\\sqrt2+\\varepsilon)$-approximation. Under the $L_1$ metric, the optimal costs of the two versions are equal.",
-   "authors": [
-    "Arijit Bishnu",
-    "Jatin Kumar Dey",
-    "Rahul Gangopadhyay",
-    "Subhas C. Nandy"
-   ],
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15690",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null,
-   "q": "線分から点を選ぶ最小全域木は近似できる？",
-   "summary": "単位線分から1点ずつ選ぶ最小全域木で、端点を選ぶ版に効率的な近似スキームを示した。連続版でも(√2+ε)近似が得られる。"
   }
  ]
 }
