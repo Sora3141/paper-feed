@@ -1,0 +1,1576 @@
+{
+ "v": 1,
+ "date": "2026-12-17",
+ "posts": [
+  {
+   "id": "arxiv:2612.25142",
+   "title": "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees",
+   "abstract": "A min-plus evaluation tree propagates unit leaf values towards the root, taking the minimum or sum at each internal vertex. On a complete rooted $q$-ary tree of depth $N$, we enumerate these operator assignments up to permutations of sibling subtrees, fixing the root value at $q^{N}-(q-1)j$. The normalized defect $j$ thus measures the distance from the all-sum maximum in units of the loss caused by a bottom-level minimum. For fixed $q \\geq 2$ and $j \\geq 1$, the number of symmetry classes agrees with an integer-valued polynomial in $N$ whenever $q^{N}>j$. Its degree is $j-1$ and its leading coefficient is $E_{j-1}/(j-1)!$, where $E_{n}$ is the $n$th Euler zigzag number. A multiset recurrence proves polynomiality. A decomposition into ranked binary skeletons with freely chosen branch levels explains why the leading coefficient is independent of the branching arity. For $q>j$, the enumeration coincides with a classical array of rooted trees with $j$ leaves at a common level. For $q \\leq j$, at least the highest $q-1$ coefficients of the corresponding polynomials still agree. At $q=j$, exactly one additional class appears from depth two onwards.",
+   "authors": [
+    "J. R. G. Mendonça"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25142",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-math",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "score": 2,
+   "q": "木の計算の数え方にオイラー数が出るの？",
+   "summary": "最小値と足し算を木の各節に置く計算式を、対称な入れ替えを同じとみて数えた。数は深さの多項式になり、最高次の係数にオイラーのジグザグ数が現れる。"
+  },
+  {
+   "id": "arxiv:2612.25134",
+   "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
+   "abstract": "We show that if $H$ is a graph of maximum degree $Δ$ and every edge of $H$ is contained in at most $Δ^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{Δ^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $Δ\\to \\infty$.",
+   "authors": [
+    "Sean Jaffe",
+    "Daniel Naylor"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25134",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-math",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "ラムゼー数はどこまで小さく抑えられる？",
+   "summary": "次数が小さく三角形が少ないグラフHについて、多色ラムゼー数が約2の(次数の1+o(1)乗)乗×Hの頂点数以下になると示した。"
+  },
+  {
+   "id": "arxiv:2612.25149",
+   "title": "Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks",
+   "abstract": "Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite entanglement-generation and quantum-memory resources, and stringent fidelity requirements. Multi-connectivity can increase the delivered entanglement rate by allowing a quantum user (QU) to receive entanglement from multiple quantum base stations (QBSs), while purification can make otherwise unusable low-fidelity links feasible. These mechanisms are inherently coupled because purification improves fidelity at the expense of entangled-pair consumption and memory occupancy, which can reduce the resources available for increasing the delivered entanglement rate. We investigate this coupling in a terrestrial FSO quantum network with multi-connected QUs. Specifically, we develop a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round Deutsch-Ekert-Jozsa-Macchiavello-Popescu-Sanpera (DEJMPS) purification, and inter-round decoherence, and formulate a total delivered entanglement-rate maximization problem over QBS--QU associations, generation rates, and purification rounds under rate, fidelity, generation-capacity, memory-capacity, and connectivity constraints. We show that the minimum feasible number of purification rounds is optimal for each eligible link and can be determined independently, reducing the remaining design to an NP-hard joint association and rate-allocation problem. We then develop an alternating optimization (AO) framework that combines linear programming for rate allocation with a quadratic unconstrained binary optimization (QUBO)-based association step solved using quantum-inspired discrete simulated bifurcation (dSB).",
+   "authors": [
+    "Kavini Thenuwara",
+    "Shiva Kazemi Taskooh",
+    "Ekram Hossain"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25149",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cs",
+   "tldr": "This work develops a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round Deutsch-Ekert-Jozsa-Macchiavello-Popescu-Sanpera purification, and inter-round decoherence, and forms a total delivered entanglement-rate maximization problem over QBS--QU associations, generation rates, and purification rounds under rate, fidelity, generation-capacity, memory",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "無線の量子通信で、純度を上げる代償は？",
+   "summary": "空中の光で量子もつれを配る網で、複数の基地局とつなぐ利点と、もつれの質を上げる操作が資源を食う問題の兼ね合いを、メモリの劣化も含めて数理モデルにした。"
+  },
+  {
+   "id": "arxiv:2612.25148",
+   "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+   "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
+   "authors": [
+    "Ardalan Aryashad",
+    "Parsa Razmara",
+    "Tina Khezresmaeilzadeh",
+    "Sajjad Ghiasvand"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25148",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cs",
+   "tldr": "A training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider, which highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.25148.png",
+   "image_src": "https://arxiv.org/html/2612.25148v1/framework_pipeline.png",
+   "score": 3,
+   "q": "AIに動画の物体を自分で追わせられる？",
+   "summary": "文で指定した物体を動画の中で追い続ける作業に、大規模言語モデルが見る・追う・見直すを道具として使う、追加学習なしの方式を作った。"
+  },
+  {
+   "id": "arxiv:2612.25103",
+   "title": "Reusing optimised designs across gravitational-wave interferometer topologies",
+   "abstract": "How much of an interferometer design can we reuse when the optical layout changes? Our Learn2Design 2026 entry copied settings from previously optimised detectors and refined them with Adam. It placed 13th of 110 teams with a mean feasible loss of $-0.418$ over ten unseen topologies. After the competition we tested a quasi-Newton search inspired by VALLEY on the released topologies. Our lowest four-hour mean loss came from branching, which copies successful designs during the run. With 192 library starts, it averaged $-0.972$ on the eight evaluation topologies and $-0.978$ across all ten, including the two development topologies. Its advantage over successive halving was uncertain. Under both rules, library starts beat random starts on all eight evaluation topologies. The mean advantage was $0.169 \\pm 0.030$ (one standard error) with branching and $0.394 \\pm 0.112$ with halving. All eight branching pairs passed an independent feasibility check. Six halving pairs passed, with a mean advantage of $0.380 \\pm 0.128$. With 48 library starts, our faster solver reached a mean loss of $-0.887$ in 20 minutes. The reference solver reached $-0.883$ in four hours.",
+   "authors": [
+    "Sebastian Böhler"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25103",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-physics",
+   "tldr": "This Learn2Design 2026 entry copied settings from previously optimised detectors and refined them with Adam and tested a quasi-Newton search inspired by VALLEY on the released topologies.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "干渉計の設計は別の配置に使い回せる？",
+   "summary": "重力波検出器の設計コンペで、過去の最適設計を初期値に流用して改良する方法を試した。110チーム中13位で、大会後は枝分かれ方式がもっとも損失が小さかった。"
+  },
+  {
+   "id": "arxiv:2612.25100",
+   "title": "Electron energy flow in collisional plasma: fluid closures and kinetic description",
+   "abstract": "We analyze electron energy transport in weakly ionized collisional plasma using angular moments of the electron distribution function rather than velocity moments with a closure of the moment chain. The first two angular moments give a Fokker-Planck (FP) kinetic equation for the isotropic part of the distribution function in the phase space of position and energy, in which the particle and energy fluxes of the fluid models are the two lowest energy moments of one energy-resolved flux. The energy-flux closures form a family defined by four integrals of the local distribution function. For a non-Maxwellian electron energy distribution function, the energy flux contains terms that are commonly neglected; we call the closure that retains them the Allis closure. We examine these terms for the positive column in atomic and molecular gases, a capacitively coupled discharge, and plasma stratification in noble gases. In the nitrogen column, the fluid model with the Allis closure reproduces the axial field, density, and potential, but the maximum radial energy flow is up to 2.6 times the kinetic one. In the capacitive discharge, the fluid closures overestimate the bulk heat flux by one to two orders of magnitude. In fluid models of the argon column, ionization waves arise from two mechanisms: the density-gradient term in the energy flux at low currents, and the nonlinear dependence of the ionization rate on electron density at higher currents. In a periodic column, the fluid wave with tabulated transport coefficients has the growth rate and amplitude obtained with the FP solver, which resolves the energy flow in phase space, but its phase velocity is four to five times lower. The validity of the fluid description depends on the ratio of the plasma's spatial and temporal scales to the electron energy-relaxation length and time, which depend on kinetic energy and ionization degree.",
+   "authors": [
+    "Vladimir I. Kolobov"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25100",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-physics",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "プラズマの電子のエネルギーはどう流れる？",
+   "summary": "弱く電離した気体の電子について、エネルギーの流れを速度の積み重ねでなく角度成分で扱い、エネルギー空間での運動方程式にまとめた。"
+  },
+  {
+   "id": "arxiv:2612.25147",
+   "title": "Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks",
+   "abstract": "We report the discovery and confirmation of two new systems of transiting exocomets, WISE J045959.96-084136.7 and TYC 8830-410-1, doubling the number of transiting exocomet systems. These systems were detected through comprehensive analysis of archival TESS data of extreme debris disk hosts, which are hypothesized to be undergoing a transient period of increased dynamical activity that could perturb planetesimals. We identify 76 distinct exocomet transits in J045959.96-084136.7 across three sectors of TESS data with absorption depths of 1-17\\% and a corresponding transit rate of 0.71 comets day$^{-1}$. In contrast, we identify 3 exocomet transits and 29 undefined transiting debris events around TYC 8830-410-1, corresponding to an exocomet transit rate of 0.038 day$^{-1}$ and a total debris transit rate of 0.4 transits day$^{-1}$. The radius frequency distribution of transiting events in both systems are well fit by broken power laws of different slopes and breaking points. The exocomets orbiting J045959 are fit by a broken power law with a slope of $γ_{R<break}= 0.12\\pm0.52 $ below the break point at 1.88 km and $γ_{R>break} = 4.7\\pm2.4$ above the break point. The debris around TYC-8830 is comparably well fit by a broken power law $γ_{R<break}=0.28\\pm1.98$ below the break point of 3.37 km and $γ_{R>break}=4.1\\pm6.1$ above the break point. Both systems exhibit a broader range of transit morphologies than previously identified for exocomets.",
+   "authors": [
+    "Aislyn Bell",
+    "Meredith A. MacGregor",
+    "Ward S. Howard",
+    "Adalyn Gibson"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25147",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-astro",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "score": 4,
+   "q": "彗星が横切る星が一気に2倍に増えた？",
+   "summary": "宇宙望遠鏡TESSの過去データから、星の前を彗星が横切る系を新たに2つ見つけ、既知の数を倍にした。片方の星では3セクターで76回の通過を確認した。"
+  },
+  {
+   "id": "arxiv:2612.25143",
+   "title": "A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy",
+   "abstract": "We present the first strong lensing (SL) mass model of a galaxy cluster constructed from Nancy Grace Roman Space Telescope (Roman) wide-field imaging and grism spectroscopy. The lens, ACT-CL J0330-5227 (ACTCL0330; $z_{\\mathrm{d}}=0.44$), lies behind the Roman commissioning target Abell 3128 ($z=0.06$). Where ground-based observations identified a single arc, the Roman imaging resolves 11 multiple images of three distinct background galaxies. The Roman grism spectroscopy independently measures the redshift of the previously known arc at $z=1.454\\pm0.004$. We show that the Roman data enable an end-to-end SL model that reproduces the image positions with an RMS of $Δ_{\\mathrm{RMS}}=0.19''$. We measure an Einstein radius of $θ_{\\mathrm{E}}=7.6''\\pm0.8''$ for a source at $z_{\\mathrm{s}}=2$ ($θ_{\\mathrm{E}}=12''\\pm1''$ at $z_{\\mathrm{s}}=10$) and a total mass of $M(<200 \\mathrm{kpc}) = (1.2\\pm0.2)\\times10^{14} M_\\odot$. Our results prove that Roman imaging and slitless spectroscopy are of sufficient quality to perform accurate SL mass modeling. We predict that the full Roman footprint planned for the next five years will cover $\\sim$370 massive galaxy clusters, meaning that Roman will potentially uncover a total of area of $\\sim$0.5 deg$^2$ magnified $μ>3$ for a source at $z_{\\mathrm{s}}=10$. These planned wide-area surveys with Roman therefore hold the potential to assemble an unparalleled sample of well-characterized SL systems, enabling systematic searches for intrinsically faint galaxies, quasars, multiply-imaged supernovae, and even individual stars out to the Cosmic Dawn.",
+   "authors": [
+    "Lukas J. Furtak",
+    "Vasily Kokorev",
+    "Pierluigi Rinaldi",
+    "John Chisholm"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25143",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-astro",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "新しい宇宙望遠鏡で銀河団レンズが初めて解けた？",
+   "summary": "ローマ宇宙望遠鏡の画像と分光だけで、銀河団の重力レンズの質量モデルを初めて作った。背景の3つの銀河の像が11個見え、アークの赤方偏移も測れた。"
+  },
+  {
+   "id": "arxiv:2612.25126",
+   "title": "Bulk Strong Zero Modes at Infinite-Randomness Criticality",
+   "abstract": "Majorana zero modes are conventionally a hallmark of gapped topological phases, bound to the edges of the system and lost at criticality. Here we show that disorder can overturn both expectations: at the infinite-randomness critical point of the random transverse-field Ising chain, the Majorana zero modes are typically localized deep in the bulk. The associated spin degrees of freedom keep memory of their initial polarization at infinite temperature for times that grow stretched-exponentially with system size. In each sample, these sites can be read off directly from the disorder configuration as the extremal points of an associated random walk. Combining this geometric picture with the strong-disorder renormalization group, we predict the probabilities of finding such long-lived bulk spins, confirmed with exact numerics on large chains. Our results reveal the persistence of {\\it{bulk}} local quantum memory at a gapless quantum critical point induced solely by the disorder.",
+   "authors": [
+    "Saurav Kantha",
+    "Cecile Monthus",
+    "Nicolas Laflorencie"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25126",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cond",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 4,
+   "q": "ごちゃごちゃな磁石鎖にも、不変の端が現れる？",
+   "summary": "乱れの強いイジング鎖の臨界点で、マヨラナゼロモードが端でなく内部に現れると示した。対応するスピンは初期の向きを長い時間保つ。"
+  },
+  {
+   "id": "arxiv:2612.25080",
+   "title": "Quantum Dynamics and Geometry of Fermi Surfaces",
+   "abstract": "We present a microscopic theory of Fermi surface dynamics in arbitrary spatial dimensions. We reveal a hidden mixed noncommutative structure and show how quantum effects can enter the leading long-wavelength response at large angular momentum. From the fermionic partition function, we derive a nonlinear bosonic action for a smooth Fermi surface of arbitrary shape. The coordinates transverse to the Fermi velocity are conjugate to the tangential components of momentum. In two dimensions, area-preserving diffeomorphisms of this transverse phase space constitute a gauge symmetry of the semiclassical action. We calculate the response of a Fermi-surface wave to the $\\ell$th angular harmonic of the dispersion. Summing the leading terms at large $|\\ell|$, we find that a finite difference replaces the transverse derivative in kinetic theory. The distance in real space probed by an angular harmonic depends on its order and on the local geometry of the Fermi surface. For a circular Fermi surface of radius $k_F$, this distance reduces to $|\\ell|/k_F$, so that the gradient expansion at wave number $q$ is controlled by $|\\ell|q/k_F$. We discuss the implications of our theory for crystalline metals and propose an experiment with ultracold atoms to probe these quantum effects.",
+   "authors": [
+    "Yi-Hsien Du"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25080",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-cond",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "フェルミ面の量子効果を新しい形で書ける？",
+   "summary": "金属中の電子の海であるフェルミ面の動きを、任意の次元で微視的に導いた。形が滑らかなフェルミ面の非線形な作用を求め、量子効果が応答に入る条件を示した。"
+  },
+  {
+   "id": "arxiv:2612.25138",
+   "title": "Classical Verification of Quantum Computation without Structure",
+   "abstract": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends a single classical string that anyone can check. To our knowledge, prior single-prover protocols with a classical verifier and no quantum setup rely on structured assumptions such as learning with errors, or primitives such as homomorphic encryption and obfuscation. In the quantum random oracle model, we give publicly verifiable one-message classical protocols for BQP and SampBQP, sound against computationally unbounded quantum provers making up to 2^λqueries for security parameter λ. The verifier's check is deterministic. For SampBQP, the verifier uses fresh public coins to output a sample within any inverse-polynomial trace distance, averaged over oracle and coins, of an ideal sample independent of any external quantum reference. For QMA, we give a publicly verifiable NIZK argument of quantum knowledge with classical proofs, whose honest prover uses polynomially many witness copies. Given one copy of an efficient prover's state and black-box access to its unitaries, inverses, and controlled versions, an expected polynomial-time extractor outputs a witness, up to complex conjugation, accepted by an amplified verifier with probability at least the prover's minus negligible loss. A variant gives strict polynomial-time extraction on fixed statements. Our prover runs a variant of the Yamakawa-Zhandry algorithm [FOCS 2022] on encoded copies of a Feynman-Kitaev history state. The codeword's oracle bits are distributed, up to small error, as outcomes of one fixed measurement estimating both X and Z, so no state commitment is needed. We also prove that, in this model, no classical qubit commitment in the syntax of Gunn et al. [STOC 2025] is binding against computationally unbounded committers making polynomially many quantum queries.",
+   "authors": [
+    "Atul Mantri"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25138",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-quant",
+   "tldr": "It is shown that a public random oracle alone suffices for classical verification of quantum computation, and it is proved that, in this model, no classical qubit commitment in the syntax of Gunn et al.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 4,
+   "q": "量子計算の答えを、古典的に検証できる？",
+   "summary": "量子コンピュータの答えを、公開の乱数オラクルだけで古典的に検証できるプロトコルを示した。従来の格子暗号などの構造的な仮定がいらない。"
+  },
+  {
+   "id": "arxiv:2612.25104",
+   "title": "Replica entanglement equals entanglement cost",
+   "abstract": "We show that the entanglement cost of a bipartite state $ρ_{AB}$ equals its replica entanglement, defined as the asymptotic minimum of $\\frac{1}{n}H(A^n)$ over all joint states whose single-copy marginals equal $ρ_{AB}$. Our proof relies on a new superadditivity property of entanglement cost. At its core lies a channel that asymptotically decouples tensor power states from a reference system while increasing entanglement by at most a sublinear amount. We discuss a lower bound on the entropy of Hawking radiation obtained by the gravitational replica trick.",
+   "authors": [
+    "Giulia Mazzola",
+    "Renato Renner",
+    "David Sutter"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25104",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-quant",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "もつれのコストは、別の量で言い換えられる？",
+   "summary": "2者のもつれ状態を作るコスト(もつれコスト)が、レプリカもつれと呼ぶ量と等しいと証明した。ホーキング放射のエントロピー下限にも触れる。"
+  },
+  {
+   "id": "arxiv:2612.24693",
+   "title": "Local path spectral learning for protein-ligand binding affinity prediction",
+   "abstract": "Developing informative molecular representations of protein--ligand interactions is essential for accurate binding affinity prediction and remains a challenging problem in structure-based drug discovery. In this work, we develop a mathematical framework, termed the persistent local path Laplacian (PLPL), that constructs local path complexes from directed molecular graphs across multiple distance thresholds, allowing localized and directional structural relationships to be characterized through spectral information. The resulting multiscale descriptors encode structural and chemical characteristics of protein--ligand interactions and are integrated with machine learning algorithms for binding affinity prediction. We systematically evaluate PLPL on six benchmark datasets, including PDBbind-v2007, PDBbind-v2013, PDBbind-v2016, LBA30, LBA60, and CSAR-NRC-HiQ, where it achieves strong predictive performance that is competitive with or superior to existing approaches, demonstrating the effectiveness of local path spectral representations for protein--ligand binding affinity prediction and highlighting their potential for broader applications in structure-based molecular learning.",
+   "authors": [
+    "Hongsong Feng",
+    "Jian Liu"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24693",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qbio",
+   "tldr": "A mathematical framework, termed the persistent local path Laplacian (PLPL), is developed that constructs local path complexes from directed molecular graphs across multiple distance thresholds, allowing localized and directional structural relationships to be characterized through spectral information.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "score": 2,
+   "q": "分子の局所的な経路で、薬の効きを予測できる？",
+   "summary": "タンパク質と薬の結合を、距離ごとの有向グラフから作る局所経路ラプラシアンで数値化し、機械学習に入れて結合の強さを予測する枠組みを作った。"
+  },
+  {
+   "id": "arxiv:2612.25119",
+   "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+   "abstract": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion. In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents. For two agents, we develop an alternative formulation based on constrained optimization. Under homogeneous preferences, we show that convexity of the resulting frontier ensures that imposing equality of individual risk assessments does not increase the infimum of their sum. We identify settings in which convexity arises beyond conventional assumptions on risk preferences, with explicit characterizations for risk sharing with Value-at-Risk and for Bernoulli aggregate risks. We also provide an analytical counterexample showing that convexity may fail even when both agents use the same smooth and strictly increasing distortion function. Our results highlight the interplay between risk preferences, feasibility constraints and the distribution of the aggregate loss in shaping the Pareto frontier.",
+   "authors": [
+    "Mario Ghossoub",
+    "Qinghua Ren",
+    "Ruodu Wang"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25119",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qfin",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "リスク分担はリスクを好む人を含めても最適にできる？",
+   "summary": "複数の主体でリスクを分け合う最適配分を、リスク回避型だけでなく好む型も含めて扱った。加重和の最適化で全ての最適配分を支えられる条件を示した。"
+  },
+  {
+   "id": "arxiv:2612.24839",
+   "title": "Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion",
+   "abstract": "We study finite-horizon real-options problems in which the timing of an irreversible investment determines when the installed asset must be renewed. This links the initial investment decision to a sequence of future renewal opportunities. We represent active installations by their absolute expiry dates and derive a cohort-based dynamic programme. The analysis establishes structural properties of the value functions, including a recursion for the loss caused by technical expiry. It also shows that the optimal entry region need not have a single-threshold form. We then develop a positive hybrid numerical method that combines variance projection, integrated-variance cubature, spectral propagation of correlated fuel prices and stochastic discounting. Under explicit assumptions, we establish local consistency and Bellman stability, together with a conditional convergence result for a fixed decision calendar. Independent payoff benchmarks, grid refinement and action-specific primal-dual bounds are used to assess numerical accuracy and policy quality. We apply the method to petrol-to-LPG vehicle conversion using an empirically motivated stochastic-volatility model with explicit taxes and equipment replacement costs. The results show how renewal opportunities can change the optimal entry decision and why numerical error and model uncertainty should be assessed separately.",
+   "authors": [
+    "Andrea Molent"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24839",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-qfin",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "投資の更新時期まで考えると最適な参入は変わる？",
+   "summary": "LPG転換のような投資で、始めた時期が将来の更新時期を決める場合の問題を扱った。最適な参入領域が1つの閾値で表せない場合があると示し、数値解法も作った。"
+  },
+  {
+   "id": "arxiv:2612.24973",
+   "title": "Gaussian Mixture Models with Distinct Mean and Covariance Prototypes",
+   "abstract": "We introduce a framework for finite mixture modeling in which separate latent categorical mechanisms govern distinct distributional aspects. For multivariate Gaussian mixtures, one latent variable selects among r location prototypes (mean vectors), while another selects among c covariance prototypes encoding marginal variability and cross-variable dependence. Combining them yields rc Gaussian components from r mean vectors and c covariance matrices, with fewer parameters than an unrestricted rc-component Gaussian mixture. We consider an unconstrained formulation, allowing arbitrary association between the mechanisms, and a separable formulation, imposing their independence. Clusters are defined by the location prototypes, with each represented by a c-component Gaussian mixture sharing its mean but allowing distinct covariance matrices. For c>1, these within-cluster distributions are centrally symmetric but may be non-elliptical, and exhibit positive excess kurtosis. We establish identifiability and derive an expectation--conditional maximization algorithm with closed-form updates. Simulations show reliable parameter estimation, good location-cluster recovery, and effective BIC-based discrimination. Two real-data analyses illustrate the complementary roles of the formulations and show improved fit and clustering relative to standard Gaussian mixtures.",
+   "authors": [
+    "Salvatore Daniele Tomarchio",
+    "Luca Scaffidi Domianello",
+    "Antonio Punzo"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24973",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-stat",
+   "tldr": "A framework for finite mixture modeling in which separate latent categorical mechanisms govern distinct distributional aspects is introduced, and an expectation--conditional maximization algorithm with closed-form updates is derived.",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "img/2612.24973.png",
+   "image_src": "https://arxiv.org/html/2612.24973v1/figure/crabs.png",
+   "score": 2,
+   "q": "平均と分散の型を別々に選ぶ混合モデルは作れる？",
+   "summary": "ガウス混合モデルで、平均の候補r個と共分散の候補c個を別々に選び、組み合わせてr×c個の成分を作る枠組み。成分を全部自由にするより少ないパラメータで済む。"
+  },
+  {
+   "id": "arxiv:2612.24911",
+   "title": "Likelihood-based estimation of logistic random dot product graphs under partial observation",
+   "abstract": "Latent position estimation in random dot product graphs (RDPGs) is commonly performed using adjacency spectral embedding (ASE), which exploits the low-rank structure of the edge-probability matrix. However, this structure is generally lost under a logistic link, and partial network observation introduces additional challenges for estimation. We consider a logistic RDPG with an intercept controlling network sparsity and centered latent positions capturing network structure. We propose centered adjacency spectral embedding (cASE), a spectral estimator based on a first-order linearization of the logistic link, and derive a bias--variance decomposition for its oracle-scaled version under full observation. We show that cASE exhibits a non-vanishing asymptotic error under fixed signal strength, but is consistent under a shrinking-signal regime. Motivated by this limitation, we develop a likelihood-based refinement procedure initialized by cASE. We establish a local Polyak--Łojasiewicz inequality for the population objective with the true intercept and characterize conditions under which cASE provides a suitable initialization. To accommodate partially observed networks, we introduce a masked Bernoulli likelihood that distinguishes unobserved edges from observed non-edges and establish a finite-sample error bound for the corresponding maximum-likelihood estimator under a restricted sampling condition. Simulation studies and applications to London transport and Facebook100 networks demonstrate improvements in link prediction and community recovery over spectral estimators, with competitive performance relative to existing methods for partially observed networks.",
+   "authors": [
+    "Udbhav Dalavai",
+    "Swati Chandna"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24911",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-stat",
+   "tldr": "This work proposes centered adjacency spectral embedding (cASE), a spectral estimator based on a first-order linearization of the logistic link, and derive a bias--variance decomposition for its oracle-scaled version under full observation, and develops a likelihood-based refinement procedure initialized by cASE.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "ロジスティック型の関係網でも潜在位置は推定できる？",
+   "summary": "ネットワークの潜在位置推定で、ロジスティック結合かつ一部しか観測できない場合向けに、中心化したスペクトル埋め込みという推定法を提案し、偏りと分散を分解した。"
+  },
+  {
+   "id": "arxiv:2612.25131",
+   "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+   "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+   "authors": [
+    "Xiaoyu Luo",
+    "Berrydal Moshe",
+    "Ricardo de Castro"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25131",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-eess",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "外乱があっても、データだけで安全に制御できる？",
+   "summary": "未知の非線形システムを、有界な外乱があっても安全に動かす制御法を、データから作る1歩先予測と補償フィルターで組み立て、予測誤差の上限を導いた。"
+  },
+  {
+   "id": "arxiv:2612.25117",
+   "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
+   "abstract": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.",
+   "authors": [
+    "Taoyuan Yu",
+    "Kui Wang",
+    "Jian Zhong",
+    "Zongdian Li"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25117",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-eess",
+   "tldr": "Diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random and formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics.",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 2,
+   "q": "停電復旧に自動運転車の蓄電池を使える？",
+   "summary": "停電時に自動運転車の蓄電池を配車して重要負荷を復旧させる問題を、通信の欠損も含めた部分観測の問題とし、世界モデルで計画する方法を提案した。"
+  },
+  {
+   "id": "arxiv:2612.25013",
+   "title": "Geometry, resonance selection and critical scaling in oval billiards",
+   "abstract": "We study circular billiards deformed by a single angular harmonic, $R(θ)=1+ε\\cos(pθ)$, for $p=1,2,3,4$. A first-order expansion of unperturbed periodic-polygon lengths shows that a primitive-period-$q$ resonance couples to the deformation only when $q$ divides $p$. Thus, the diameter resonance is selected at first order for even $p$, while its contribution cancels for odd $p$. For $p=1$, the deformation is equivalent to a translation at first order and develops an effective quadrupolar component at second order. Exact linear-stability analysis shows that the horizontal period-two orbit is elliptic for $0<ε<\\sqrt{2}-1$. Numerical phase portraits at equal fractions of the convexity threshold illustrate differences in island distributions. We compare the published saturation exponent for $p=2$ with the estimate $0.500(7)$ for $p=4$; assuming independent, comparable uncertainties, they are compatible. This comparison separates geometric resonance selection from the scaling of a measure of chaotic-layer fluctuations and clarifies the limits of extending that scaling to other harmonics.",
+   "authors": [
+    "Mayla A. M. de Almeida",
+    "Edson Denis Leonel"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25013",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-nlin",
+   "cites": 0,
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "score": 3,
+   "q": "楕円っぽい玉突きでどの周期軌道が生き残る？",
+   "summary": "円形のビリヤード台を角度の波で少し変形したとき、一次の近似では周期qの共鳴は、qがpを割り切るときだけ変形と結びつくと示した。"
+  },
+  {
+   "id": "arxiv:2612.24980",
+   "title": "Stability and low radiation of mid-frequency discrete breathers in a Fermi-Pasta-Ulam chain",
+   "abstract": "We consider the conditions for stability and weak radiation of discrete breathers in monatomic chains with nonlinear nearest-neighbor interatomic potentials. It was found that while cubic anharmonicity of interatomic potentials significantly reduces the stability of high-frequency strongly localized breathers, mid-frequency breathers remain stable and practically non-radiative for a long time. Similar stability conditions were also found in bcc metals.",
+   "authors": [
+    "A. Shelkan",
+    "M. Klopov",
+    "V. Hizhnyakov"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24980",
+   "source": "arXiv",
+   "lang": "en",
+   "account": "ax-nlin",
+   "cites": 0,
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "score": 3,
+   "q": "鎖の振動の塊は、なぜ長く壊れずに残る？",
+   "summary": "非線形なばねでつながる原子鎖で、中程度の周波数の局在振動(ブリーザー)は、3次の非調和性があっても安定で放射も少ないと分かった。"
+  },
+  {
+   "id": "openalex:W7225091890",
+   "title": "Wet chemical synthesis and structural analysis of high-entropy perovskite oxide nanoparticles for energy-related applications",
+   "abstract": "In this work we synthesised high-entropy (HE), perovskite oxide nanoparticles (NPs) based on the cubic SrTiO3 with the addition of Ca, Mn, Nb, Ta, and/or N (chosen for low toxicity and sustainability) via a simple hydrothermal method. Characterisation of the as-synthesised NPs confirmed that all elements entered the crystal lattice in a solid solution and band gap control was achieved through the addition of Mn or N. The NPs were sintered into pellets for the measurement of the electrical (σ) and thermal (κ) conductivities of the sintered bodies. Ca inclusion was found to have a stabilising effect on the lattice, preventing the formation of secondary phases, while Ta and Nb both increased σ, though the story was complicated by the emergence of nanoscale and microscale precipitates. HE effects were discovered to have a significant role in reducing κ, with a low value of 0.8 W m-1 K-1 for the HE sample. We hope this report will provide researchers in multiple fields with a useful tool or building block for the development of sustainable, oxide based energy materials.",
+   "authors": [
+    "Simon Moore",
+    "Mari I. Takahashi",
+    "Ryogo Ishihara",
+    "Jun Uzuhashi"
+   ],
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1039/d6nr03086f",
+   "venue": "Nanoscale",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 2,
+   "q": "低毒性の元素で作る高エントロピー酸化物は使える？",
+   "summary": "SrTiO3を土台に、Ca・Mn・Nb・Taなどを加えた高エントロピーペロブスカイトのナノ粒子を水熱法で作り、MnやNで帯のすき間を調整できた。"
+  },
+  {
+   "id": "openalex:W7252416204",
+   "title": "AI-assisted collaborative abduction for somatic knowledge learning: a case study of cycling pedaling practice",
+   "abstract": "Introduction Physical inactivity constitutes a major risk factor for non-communicable diseases, making the promotion of safe and sustainable physical activity an important challenge in digital health research. Group-based motor skill instruction offers opportunities for social participation, but learners differ in bodily, cognitive, and motivational characteristics that an instructor cannot fully grasp for every learner. Thus, instruction may not work as intended, and learners' pre-linguistic bodily experiences, which could reveal what works for them, remain unexpressed. Conversational artificial intelligence (AI) based on large language models has been applied to physical activity support, mostly in one-to-one dialogue; its use in group learning, where learners generate hypotheses from shared bodily sensations, has received little attention. Methods We propose AI-Assisted Collaborative Abduction (AACA), a method for creating instruction suited to each learner through collaborative abduction among learners, an AI, and an instructor in coaching conducted through an asynchronous AI-assisted group chat without face-to-face sessions. Learners informally share surprises and discomforts after practice in the group chat. The three parties generate hypotheses to explain these experiences; each learner selects among them according to whether the movement actually becomes easier for them (embodied coherence), and adopted explanations are restated as practical knowledge for the next cycle. We examined AACA in an exploratory case study of cycling pedaling instruction with one instructor and four learners, qualitatively analyzing 144 group-chat messages posted on 11 days over an 18-day period. Results Learners' ambiguous bodily sensations were reformulated through three-party dialogue into hypotheses that differed according to each learner's situation and goals, and a cue arising from one learner's experience was adapted to another learner's goal. Learners' reports after trying the hypotheses led to their adoption or revision. The AI connected and rephrased learners' experiences, while the instructor retained expert judgment. Discussion These findings illustrate how collaborative abduction can unfold in practice. Although the case was small, the analysis interpretive, and no objective measures or comparison conditions were used, it shows that AACA worked in practice–collaborative abduction among the three parties unfolded along AACA's four phases–and provides explorato",
+   "authors": [
+    "Hitoshi Komatsu",
+    "金澤咲希",
+    "Kazuhisa Nakano",
+    "Yuto Kano"
+   ],
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.3389/fdgth.2026.1963329",
+   "venue": "Frontiers in Digital Health",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 2,
+   "q": "AIとの対話で、自転車のこぎ方の勘を言葉にできる？",
+   "summary": "自転車のペダルこぎの練習で、体の感覚をAIとの対話を通じて言葉にし、学習者に合う指導を探る事例研究。"
+  },
+  {
+   "id": "openalex:W7252496572",
+   "title": "Outage Probability of Distributed Multiple-Antenna MAC Networks in Cell-Free Architectures",
+   "abstract": "We consider a setup where two independent binary memoryless information sources are delivered to their respective destination terminals over a two-hop cell-free wireless network. The first hop connects the sources to distributed multiple-antenna access points (APs) and is modeled as a network of multiple-antenna multiple-access channels (MA-MACs), while the second hop delivers the information from the APs to the destination terminals over noiseless links. We characterize the end-to-end outage probability under logarithmic-loss distortion and correlated Rayleigh fading. Monte Carlo simulations characterize the effects of AP and antenna diversity, as well as spatial and inter-user channel correlation, on the end-to-end outage probability.",
+   "authors": [
+    "Aria Nouri",
+    "Fatemeh Khaledian",
+    "Reza Asvadi",
+    "Mohd Azri Mohd Izhar"
+   ],
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.23318",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "jaist",
+   "score": 1,
+   "q": "基地局を分散すると通信の途切れ確率はどうなる？",
+   "summary": "分散アンテナの無線網で、2つの情報源を届けるときの途切れ確率を、レイリーフェージングと相関を含めて調べ、シミュレーションで検証した。"
+  },
+  {
+   "id": "openalex:W7242332756",
+   "title": "Evaluation of the In vitro Antibacterial Activity, Extract Interactions and HPLC Marker Profiling of Zingiber officinale and Peganum harmala Extracts on Selected Clinical Bacterial Isolates.",
+   "abstract": "Background: The present study compared the in vitro antibacterial activity of ginger (Zingiber officinale Roscoe) and Syrian rue (Peganum harmala L.) extracts, the synergistic effect and some of the phytochemical markers. Methods: Sixteen clinical isolates of four bacterial taxa were tested using agar well diffusion, broth microdilution (MIC and MBC), checkerboard, antibiotic disk diffusion and HPLC for standardized extracts. Duplicate screening and quantitative assays were done in triplicate; antibiotic susceptibility was tested for nine isolates. Results: Ginger inhibited Klebsiella spp. by 13 mm and Pseudomonas spp. by 14 mm, whereas Syrian rue did not produce any zone of inhibition. The MIC/MBC values against S. aureus were 128/256 µg/mL for ethanolic ginger and 256/512 µg/mL for Syrian rue. Ginger showed MIC/MBC of 256/512 µg/mL against P. aeruginosa, whereas the Syrian rue MIC was > 2048 µg/mL against P. aeruginosa. In a synergistic effect against S. aureus (FICI = 0.375), and indifferent against P. aeruginosa (1 < FICI < 1.5). Klebsiella spp. growth was inhibited by 14.2 ± 0.8 and 9.1 ± 0.5 mm when treated with ethanolic and aqueous ginger, respectively. HPLC measured 6-gingerol (18.4 ± 0.9 mg/g), harmine (22.1 ± 1.1 mg/g) and harmaline (14.3 ± 0.7 mg/g) in the respective dry extracts. Conclusion: It was concluded that ginger and Syrian rue were preparation- and organism-dependent antibacterial. Further investigation against S. aureus is needed using independently made batches and a greater collection of isolates for the in vitro synergy. The results of this screening in the laboratory do not constitute proof of clinical efficacy.",
+   "authors": [
+    "Hanan Abdulilah"
+   ],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.71428/jhb.2026.0223",
+   "venue": "Journal of Health and Biology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "tldr": "Ginger and Syrian rue were preparation- and organism-dependent antibacterial and further investigation against S. aureus is needed using independently made batches and a greater collection of isolates for the in vitro synergy.",
+   "score": 1,
+   "q": "ショウガと別の薬草の抗菌力はどれくらい違う？",
+   "summary": "ショウガとハルマラの抽出物を、臨床で分離した細菌16株に試した。ショウガはクレブシエラを13mm、緑膿菌を14mm阻止し、ハルマラは一部で阻止しなかった。"
+  },
+  {
+   "id": "openalex:W7236287484",
+   "title": "Trans ‐Regulatory Divergence of Light‐Responsive Pathways Shapes Flowering Photoperiod Adaptation During Cotton Domestication",
+   "abstract": "Summary statement We reveal that adaptive evolution of flowering photoperiod sensitivity in upland cotton (Gossypium hirsutum) involves coordinated cis ‐ and trans ‐regulatory changes across the flowering network. Although both regulatory modes contribute, trans ‐regulatory divergence has a greater impact on light/dark‐responsive pathways, facilitating the transition from photoperiod‐sensitive to day‐neutral flowering through a polygenic mechanism.",
+   "authors": [
+    "De Zhu",
+    "Xianpeng Xiong",
+    "Zhan Gao",
+    "Emma R. Miller"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1111/pce.71052",
+   "venue": "Plant Cell & Environment",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "tldr": "It is revealed that adaptive evolution of flowering photoperiod sensitivity in upland cotton involves coordinated coordinated cis and trans regulatory changes across the flowering network, facilitating the transition from photoperiod‐sensitive to day‐neutral flowering through a polygenic mechanism.",
+   "score": 3,
+   "q": "綿の開花の遅さは、栽培化でどう変わった？",
+   "summary": "陸地綿で、日長への感受性が栽培化で中立に変わる過程を調べた。シスとトランスの両方の調節変化があり、光応答経路ではトランスの影響が大きい。"
+  },
+  {
+   "id": "openalex:W7251939854",
+   "title": "Hydrogen Peroxide-Mediated Suppressive Effects of Rice Husk Extract on Amaranthus sp. Seedling",
+   "abstract": "Synthetic herbicides can pose environmental and health concerns, prompting interest in plant-derived alternatives. Rice husk extract (RHE) contains several compounds, including salicylic acid, terephthalic acid, and dodecyl sulfate, that may have physiological relevance in plants. This study evaluated the growth-suppressive effects of RHE on Amaranthus sp. using a completely randomized design with five replications. Each Petri dish contained 20 seeds and represented one experimental unit. Five RHE concentrations (0, 1,000, 3,000, 5,000, and 10,000 ppm) were tested, with glyphosate as a positive control. Shoot emergence and root elongation were assessed, while H₂O₂ accumulation was visualized using DAB staining and quantified by ImageJ. RHE at 3,000–10,000 ppm significantly reduced shoot emergence and root elongation, whereas 1,000 ppm did not differ significantly from the untreated control. At 10,000 ppm, the inhibitory response was comparable to that of glyphosate under the experimental conditions. H₂O₂ accumulation showed a biphasic response, decreasing at 1,000 ppm and increasing at ≥3,000 ppm. These concurrent responses suggest an association between RHE exposure, altered H₂O₂ accumulation, and growth suppression. However, the causal role of H₂O₂ and the contribution of individual RHE constituents remain unresolved. RHE therefore shows potential as a plant-derived growth-suppressive agent, warranting further evaluation of its mechanisms, selectivity, and performance under greenhouse and field conditions.",
+   "authors": [
+    "Mufidah Afiyanti",
+    "Nurun Nafi’atul Lailiyah",
+    "Anna Satyana Karyawati"
+   ],
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.11594/jtls.16.02.11",
+   "venue": "Journal of Tropical Life Science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "agri",
+   "score": 2,
+   "q": "米ぬかの抽出物で雑草は抑えられる？",
+   "summary": "もみ殻の抽出物をヒユ属の芽に与える実験で、成長の抑制を調べた。濃度は0〜10000ppmで、過酸化水素の蓄積が関わると考えられた。"
+  },
+  {
+   "id": "openalex:W7235886334",
+   "title": "Experimental Investigation of the Acoustic Properties of a Cycladic Marble Bird Vessel: Mechanical Coupling Between Marble and an Attached String",
+   "abstract": "The acoustic behavior of prehistoric stone artifacts remains poorly understood, particularly when their original function is uncertain. This study presents an experimental investigation of the vibrational and acoustic properties of a Cycladic marble bird vessel through a series of controlled resonance experiments. A stretched nylon string was attached at different locations on a full-scale marble replica, including the dorsal ridge and positions near the heads and tails of the carved birds. The string was tested under multiple tension conditions while the marble body was excited by standardized impacts at predetermined locations. Acoustic responses were recorded and analyzed using close-range spectral measurements and real-time Fast Fourier Transform (FFT) analysis. The experiments demonstrate that mechanical energy generated by impacts on the marble body can be transferred to the attached string without direct contact, indicating measurable mechanical coupling between the two systems. Coupling efficiency varied with both string tension and attachment position. Distinct differences in spectral amplitude, harmonic structure, and vibration persistence were observed among the tested configurations, with the strongest responses occurring within specific tuning ranges. These results provide experimental evidence that this type of Cycladic marble artifact can function as a coupled marble–string resonating system under laboratory conditions. Although the experiments do not establish the original prehistoric function of the object, they demonstrate that its geometry and material properties permit efficient vibrational interaction with stretched strings. The study introduces the Maganares–Kapiris Experimental Archaeoacoustic Method (MKEAM), a reproducible experimental protocol for evaluating the acoustic potential of archaeological stone artifacts through controlled mechanical excitation and spectral analysis.",
+   "authors": [
+    "Georgios Kapiris",
+    "Leonidas Maganares"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.5281/zenodo.24347768",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 3,
+   "q": "古代の大理石の鳥は、楽器だったのか？",
+   "summary": "キクラデスの大理石の鳥形容器の複製に弦をつけ、位置や張力を変えて打ち、音と振動を測った。用途がはっきりしない遺物の音響特性を調べる実験。"
+  },
+  {
+   "id": "openalex:W7247477083",
+   "title": "HAQIQIY AUDIO MATERIALLAR ORQALI INGLIZ TILIDA TINGLAB TUSHUNISH KO‘NIKMASINI RIVOJLANTIRISH",
+   "abstract": "Mazkur maqolada ingliz tilini o‘qitish jarayonida haqiqiy audio materiallardan foydalanish orqali talabalarning tinglab tushunish ko‘nikmalarini rivojlantirish masalalari yoritilgan. Tinglab tushunish chet tilini o‘zlashtirishning muhim tarkibiy qismi bo‘lib, u o‘rganuvchidan tabiiy nutqni anglash, talaffuz, intonatsiya, urg‘u, nutq tezligi va kontekstni to‘g‘ri idrok etishni talab qiladi. Maqolada podkastlar, radioeshittirishlar, intervyular, yangiliklar, audiokitoblar va kundalik muloqot namunalari kabi autentik audio materiallarning ta’limiy imkoniyatlari tahlil qilingan. Shuningdek, tinglab tushunish ko‘nikmasini rivojlantirishga xizmat qiluvchi samarali metodik usullar va mashg‘ulotlarni tashkil etish bosqichlari ko‘rib chiqilgan.",
+   "authors": [
+    "Normuhammadova Marjona",
+    "Fayzullayeva Munavvar"
+   ],
+   "date": "2026-12-05",
+   "url": "https://jiujournal.org/index.php/ijlls/article/view/1543",
+   "venue": "International Journal of Literature and Language Studies",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 1,
+   "q": "本物の音声教材で英語の聞き取りは伸びる？",
+   "summary": "英語教育で、ポッドキャストやラジオなどの実際の音声教材を使い、学生の聞き取り力を伸ばす方法を論じたウズベク語の論文。"
+  },
+  {
+   "id": "openalex:W7250370422",
+   "title": "Painting with Minerals: Exploring Natural Pigments and Techniques for Adaptation in Ceramic Surface Finishing",
+   "abstract": "This paper explores and adapts naturally occurring mineral substances as pigments and colourants for ceramic surface finishing. Through an interdisciplinary approach combining art history, geology, ceramics and studio experimentation, the study examines the historical development of natural pigments and their contemporary application in ceramic works. Painting is fundamentally a means of communication through pigmentation, while colour conveys messages, evokes emotions and influences viewers' perceptions. The psychology behind colour and pigment selection therefore plays an important role in determining the visual character and communicative quality of ceramic surfaces. This paper reflects a postgraduate course in painting titled Processes and Techniques of Painting, which explores varied pigments, styles, and techniques for artistic research. However, this study redirects these explorations toward ceramic surface finishing by examining how naturally derived mineral substances can be processed, combined with suitable binders or ceramic media, and applied to clay surfaces to achieve varied visual and textural effects. The experiments focus on mineral-based colourants obtained from stones, earth materials and other natural sources, as well as selected plant and organic materials. Techniques such as splashing, pouring, brushing, dripping, scratching and scraping are explored for surface expression. The practical component focuses on pigment preparation, selecting suitable binders and ceramic-compatible media, application methods, interaction with clay surfaces, and firing response, while assessing visual properties, durability, and compatibility. The findings underscore the potential of mineral pigments for sustainable ceramic surface practices, cultural preservation and artistic experimentation. The paper concludes that adapting traditional pigment materials and painting techniques to contemporary ceramic surface finishing creates opportunities for artistic improvisation, material exploration and environmental consciousness in ceramics.",
+   "authors": [
+    "S. A. Dingba",
+    "Andrew Ojonugwa Adejo"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.84075/ashakwu.2026.hqv7zyjo",
+   "venue": "ASHAKWU Journal of Ceramics",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "humanities",
+   "score": 2,
+   "q": "天然鉱物の顔料を陶器の絵付けに使える？",
+   "summary": "天然の鉱物を陶器の表面仕上げの顔料として使う方法を、美術史・地質学・工房での実験を合わせて探った。"
+  },
+  {
+   "id": "openalex:W7241583030",
+   "title": "Ubiquitin Gene Diversity in Different Populations of Javanese Medaka (Oryzias javanicus) from Peninsular Malaysia",
+   "abstract": "This research examines ubiquitin (UB) gene diversity in eight Oryzias javanicus populations from Peninsular Malaysia, including industrial, island, and coastal habitats. PCR amplification of genomic DNA from 160 individuals yielded a single band of approximately 300 bp, revealing complete monomorphism across all 121 individuals. Bidirectional Sanger sequencing of 25 individuals revealed structural heterogeneity, while core coding regions remained consistent. The fragment belongs to a ubiquitin-L40 fusion gene and contains a 110-bp intron. Main conclusions were: (1) Coding regions were almost invariant, whereas the intron was polymorphic (π = 0.022, about 20 times that of the coding regions); (2) A divergent allele was found in one individual from Tanjung Piai (TP7); (3) No population-specific structural variations: the Neighbour-Joining tree produced no node with a bootstrap support of ≥50% (three bootstrap replicates were tested; 1000, 5000 and 10,000) and individuals did not group by population or region; and (4) Exceptional UB conservation within Oryzias but substantial diversification in other teleosts. Results showed steady purifying selection over a long period rather than a recent positive selective sweep, which would have wiped out variation in the linked intron via genetic hitchhiking on the UB core. Flanking structural variation may contribute to adaptation in heterogeneous estuaries. UB is therefore strongly conserved, and the intron variation occurs within populations. Thus, multi-locus or genome-wide markers are needed to assess the population structure of O. javanicus.",
+   "authors": [
+    "Mengxuan Chu",
+    "Nurul Izza Ab Ghani",
+    "Rosimah Nulit",
+    "Ahmad Ismail"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.47836/pjtas.49.6.10",
+   "venue": "Pertanika journal of tropical agricultural science",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "Results showed steady purifying selection over a long period rather than a recent positive selective sweep, which would have wiped out variation in the linked intron via genetic hitchhiking on the UB core, suggesting UB is strongly conserved, and the intron variation occurs within populations.",
+   "score": 2,
+   "q": "遺伝子のイントロンだけが、集団ごとに違うのか？",
+   "summary": "マレー半島のジャワメダカ8集団で、ユビキチン遺伝子の多様性を調べた。コード領域はほぼ同じで、イントロンの多様性はその約20倍だった。"
+  },
+  {
+   "id": "openalex:W7250223083",
+   "title": "Designing Biological Light from Scratch: Neoluminescence",
+   "abstract": "Luciferase-catalyzed luminescence enables sensitive measurements without external illumination, yet conventional luciferase reporters remain constrained by their naturally evolved architectures and reaction chemistries. De novo protein design opens a new era to create artificial light for biological measurements, dubbed neoluminescence, through designer luciferases paired with synthetic chemiluminescent substrates. This framework establishes the scaffold architecture, catalytic behavior, substrate specificity, and optical properties as coordinated design objectives. This perspective connects the molecular advantages of de novo luciferases to emerging opportunities in imaging, quantitative bioassays, and biosensor design and identifies the challenges that must be addressed to achieve predictive design. Looking forward, neoluminescence is poised to become a unified platform for programmable biological measurement, spanning molecular interactions, cellular dynamics, tissue and whole-animal imaging, as well as in vitro diagnostics. Its defining ambition is to make each biological question the starting point for designing a light-producing system tailored to specific measurement requirements.",
+   "authors": [
+    "Andy Hsien-Wei Yeh"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1021/acsmeasuresciau.6c00348",
+   "venue": "ACS Measurement Science Au",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "This perspective connects the molecular advantages of de novo luciferases to emerging opportunities in imaging, quantitative bioassays, and biosensor design and identifies the challenges that must be addressed to achieve predictive design.",
+   "score": 3,
+   "q": "AIで光る酵素をゼロから設計できる？",
+   "summary": "タンパク質を一から設計して人工の発光酵素を作り、人工の基質と組み合わせる「ネオルミネセンス」の展望。画像診断や測定への応用の可能性を論じる。"
+  },
+  {
+   "id": "openalex:W7236409044",
+   "title": "Click-Assembled Coumarin-BODIPY Conjugate as a Heavy-Atom-Free Photosensitizer for Chemo-Photodynamic Therapy",
+   "abstract": "Photodynamic therapy (PDT) is limited by photosensitizers that trade emissive properties for a triplet yield. BODIPY dyes offer a promising scaffold, but their inefficient intersystem crossing (ISC) is conventionally improved by heavy-atom substitution, which can quench fluorescence and induce dark toxicity. Herein, we report Cu-BDP, a heavy-atom-free BODIPY bearing two coumarin units attached through 1,2,3-triazole linkers, and its phenoxy analogue Ph-BDP. The sp3-linked triazole bridges electronically decouple the chromophores and preserve strong BODIPY fluorescence (ΦF = 0.46 and 0.40). TD-DFT calculations give nearly identical ISC parameters for the two conjugates and place the T1 state (1.15 eV) above the 0.98 eV required to sensitize 3O2, whereas concentration-dependent absorption measurements indicate a greater tendency of Cu-BDP toward ground-state self-association. In a 1,3-diphenylisobenzofuran (DPBF) assay under 530 nm irradiation, Cu-BDP showed an approximately 2.1-fold higher relative 1O2 response than Ph-BDP. In MCF-7 breast carcinoma cells, Cu-BDP exhibits an IC50 of 6.59 μM under irradiation compared with 52.55 μM in the dark (photodynamic index 7.97), whereas Ph-BDP is less photoactive (IC50 = 62.80 and 105.77 μM; photodynamic index 1.68). Both conjugates show IC50 values > 160 μM toward NIH-3T3 fibroblasts. DCFH-DA imaging indicates light-induced intracellular ROS generation, and propidium iodide staining and increased caspase-7 activity indicate that apoptosis contributes to cell death. Molecular docking suggests PARP-1 and topoisomerase IIα as candidate targets for the light-independent cytotoxicity. Cu-BDP thus combines strong fluorescence with light-enhanced and light-independent cytotoxicity in a single heavy-atom-free conjugate, supporting its further evaluation as a chemo-photodynamic agent.",
+   "authors": [
+    "Subhadeep Acharya",
+    "Anwesha Pradhan",
+    "Laxmipriya Nayak",
+    "Simran Pattnaik"
+   ],
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1021/acsabm.6c02132",
+   "venue": "ACS Applied Bio Materials",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "genes",
+   "tldr": "Cu-BDP thus combines strong fluorescence with light-enhanced and light-independent cytotoxicity in a single heavy-atom-free conjugate, supporting its further evaluation as a chemo-photodynamic agent.",
+   "score": 2,
+   "q": "重原子なしで光線力学療法の薬を作れる？",
+   "summary": "重原子を使わずにBODIPYとクマリンをクリック反応でつないだ光増感剤を作った。蛍光は強い値(0.46と0.40)を保ち、光線力学療法への応用を狙う。"
+  },
+  {
+   "id": "openalex:W7247576196",
+   "title": "Measuring Digital-Asset Regulatory Uncertainty in Vietnam (VN-DARU): A News-Based Index and Evidence on Measurement Error",
+   "abstract": "Vietnam recognized digital assets in law in 2025 and launched a pilot crypto-asset market after years in which their legal status was unsettled. We develop VN-DARU, a weekly index of reported domestic digital-asset regulatory uncertainty in Vietnam, and VN-DARA, a companion index of regulatory attention, for 308 weeks from January 2021 to November 2026. The indices draw on 3.57 million sitemap entries from ten national news outlets and a classifier trained on 400 labels generated by a large language model. Out-of-fold precision and sensitivity are 0.61 and 0.41 against these labels, and 0.56 and 0.21 (95% credible interval 0.09–0.43) against 150 AI-prefilled labels reviewed and adjudicated by two co-authors. We therefore use the observed rate of classified articles as the primary series and treat measurement-error models as sensitivity analyses. Monthly correlations are 0.72 with a 19-question statutory ledger and 0.89 with 47 other GDELT domains processed by the same classifier. The observed-count model estimates a post-break article rate 3.61 times the pre-break rate (95% credible interval 2.68–4.89). The 95% credible interval for the break date runs from 15 July to 25 November 2024, before Directive 05/CT-TTg and Law 71/2025/QH15; estimating the false-positive rate freely leaves the size of the change highly uncertain. Before the March 2025 split, the domestic slope was close to zero, while foreign regulatory coverage was positively associated with Bitcoin volatility. The subsequent change in the domestic slope was inconclusive. In an illustrative application, licensing coverage shows no clear association with VN-Index volatility and a positive association with a brokerage–control volatility spread that weakens when the Resolution 05 week is omitted.",
+   "authors": [
+    "Tan Toi Huynh",
+    "Thi My Huong Tran"
+   ],
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.21203/rs.3.rs-11994912/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 2,
+   "q": "暗号資産の規制の不透明さを、ニュースで測れる？",
+   "summary": "ベトナムの暗号資産規制の不確実性を、報道から週ごとの指数にした。分類器の精度は人手ラベルに対し0.56と0.21で、測定誤差も検討した。"
+  },
+  {
+   "id": "openalex:W7252252295",
+   "title": "DIGITAL ECOSYSTEM COLLABORATION AND SUSTAINABLE STRATEGIC PERFORMANCE AT BYD",
+   "abstract": "This conceptual case study examines how digital ecosystem collaboration could support sustainable strategic performance in the new energy vehicle industry. Using BYD as an illustrative case, it connects ecosystem governance, dynamic capabilities and sustai nability-oriented performance measurement. The proposed framework identifies three mechanisms: shared information, coordinated experimentation and accountable resource allocation. It distinguishes potential benefits from verified outcomes and considers the risks of data concentration, incompatible standards and unequal bargaining power. The contribution is a set of testable propositions and practical indicators for evaluating collaboration without assuming that digital investment automatically improves environmental performance.",
+   "authors": [
+    "Xueyuan Bian",
+    "Larisa Melnik"
+   ],
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.70286/isu-02.12.2026.024",
+   "venue": "",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "BYDの協業は持続的な成果につながるのか？",
+   "summary": "BYDを例に、デジタルな協業が持続可能な戦略成果につながる仕組みを概念的に整理し、検証できる命題と指標を提案した概念研究。"
+  },
+  {
+   "id": "openalex:W7249569801",
+   "title": "Discipline Over Drive: Examining the Dominant Role of Work Discipline and Motivation in Public Educational Administration Performance",
+   "abstract": "This study aims to analyze the partial and simultaneous relationships between work motivation, work discipline, and employee performance at the Mojokerto Regency Education Office. Employing a quantitative correlational design, this research utilized a saturated sampling technique involving the entire population of 97 administrative and educational staff members. Primary data were collected through a closed-ended, four-point Likert scale questionnaire designed to eliminate central tendency bias. They were analyzed using classical assumption tests, Product-Moment correlation, and multiple correlation analyses at a 5% significance level. The empirical findings demonstrate a positive and significant relationship between work motivation and employee performance (r = 0.792; p < 0.05), a positive and very strong relationship between work discipline and employee performance (r = 0.981; p < 0.05), and a positive and very strong simultaneous relationship between both variables and employee performance (R = 0.981; R² = 0.963; p < 0.05). This study contributes empirically and theoretically by underscoring the predictive dominance of work discipline over work motivation in driving civil servant accountability, work efficiency, and public service quality within regional educational administration. However, this research is limited by its cross-sectional correlational scope within a single local government agency, which precludes causal inference and broader organizational generalization. Consequently, Mojokerto Regency Education Office leaders are recommended to establish an integrated human resource management system combining consistent compliance enforcement with merit-based performance rewards. At the same time, future researchers are advised to examine leadership, work climate, and organizational culture using longitudinal mixed-methods designs.",
+   "authors": [
+    "Achmad Krisbiyanto",
+    "Andika Aprilianto",
+    "Balqis Shinta Rahayu"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.31538/ndhq.v11i3.479",
+   "venue": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "business",
+   "score": 1,
+   "q": "動機より規律のほうが仕事の成果に効く？",
+   "summary": "モジョケルト県教育事務所の職員97人に質問紙調査をし、動機と規律が成績に与える関係を調べた。結果は規律の役割が大きいという内容。"
+  },
+  {
+   "id": "openalex:W7236658947",
+   "title": "8-Oxoguanine Is the Major Product of the Reaction of Guanine Radical Cations with •NO2: A Spin-Orchestrated, Anisotropic Reaction Landscape and Its Biological Implications",
+   "abstract": "Formation of guanine radical cations (G•+) represents a hallmark DNA lesion produced by ionizing radiation and one-electron oxidation processes. •NO2, a reactive nitrogen species in living systems, drives nitrative and oxidative damage linked to mutagenesis and inflammation. Herein, we delineate spin-orchestrated interactions between •NO2 and radical cations of 2'-deoxyguanosine (dGuo•+) and its model compound 9-methylguanine (9MG•+) to probe synergistic pathways that exacerbate guanine nucleobase and nucleoside damage. Kinetic energy-resolved reaction coupled with mass spectrometric measurements revealed distinct pathways governing regioselective nitrite- and nitro-additions, adduct decomposition, and charge transfer. Direct dynamics simulations and potential energy surface analyses of the 9MG•+ + •NO2 model system, using spin-projected and time-dependent DFT, CCSD(T), and CASPT2 theories, characterized reaction mechanisms, thermodynamics, and kinetics arising from anisotropic interactions within open-shell 1,OS[G•+(↑)···(↓)•NO2] and 3[G•+(↑)···(↑)•NO2]. Through radical combination, the reaction system advances through multiple excited electronic and vibrational manifolds while preserving spin states (no intersystem crossing); only singlet states are open to chemical transformations. •NO2 markedly amplifies the lesion of guanine radicals by promoting sequential electron and H loss, producing 8-oxoguanine in neutral, radical cation, and doubly oxidized forms, along with release of •NO, NO+, and HNO. These pathways proceed through nitrite addition rather than guanine nitration, and HNO forms through •NO-mediated hydrogen abstraction via both conventional and roaming mechanisms. The studies identified new routes to the 8-oxoguanine lesion that has been traditionally attributed to reactive oxygen species. The biological implications of •NO2-mediated damage to guanine radical cations are discussed.",
+   "authors": [
+    "Varonica Lee",
+    "Liang Feng",
+    "Jianbo Liu"
+   ],
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1021/jacs.6c18309",
+   "venue": "Journal of the American Chemical Society",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "tldr": "Spin-orchestrated interactions between •NO2 and radical cations of 2′-deoxyguanosine (dGuo•+) and its model compound 9-methylguanine (9MG•+) are delineated to probe synergistic pathways that exacerbate guanine nucleobase and nucleoside damage.",
+   "score": 3,
+   "q": "DNAの傷はなぜ8-オキソグアニンになりやすい？",
+   "summary": "DNAのグアニンのラジカル陽イオンとNO2が反応すると、8-オキソグアニンが主生成物になると質量分析で分かった。突然変異や炎症との関わりを考察。"
+  },
+  {
+   "id": "openalex:W7236675137",
+   "title": "The Role of Hydrazine Concentration in Optimizing the Electrical and Structural Properties rGO Films-Based Glucose Biosensors",
+   "abstract": "The concentration of hydrazine, used as a reducing agent, significantly affects the properties of reduced graphene oxide (rGO) when employed as an active layer in glucose sensors. Hydrazine plays a key role in reducing graphene oxide (GO) to rGO, thereby enhancing its electrical conductivity by removing oxygen functional groups. In this study, rGO was deposited onto a working electrode using a spin-coating method to achieve a thin, homogeneous, stable, and well-controlled film. The concentration of hydrazine hydrate was varied at 0.1 mL, 0.3 mL, and 0.5 mL for every 5 mL of GO solution. The fabricated films were then characterized using an Optical Microscopy (OM) to observe film uniformity, Scanning Electron Microscopy (SEM) to analyze surface morphology, a Topography Measurement System (TMS) to determine film thickness, a JG Four-Probe Resistivity Tester to measure electrical conductivity, and a PicoScope 5000 Series for impedance analysis. The results show that increasing the hydrazine concentration produces rGO films with improved homogeneity, higher thickness, and greater electrical conductivity due to more effective reduction of oxygen groups. FTIR spectra confirmed the removal of oxygen functionalities, while SEM revealed wrinkle-like structures that enhance the electroactive surface area. Impedance measurements indicated capacitive behavior, demonstrating efficient charge transfer across the rGO/electrolyte interface. Therefore, hydrazine-reduced rGO exhibits excellent potential as an active electrode material for developing sensitive and stable non-enzymatic glucose biosensors.",
+   "authors": [
+    "Arosi Suhartono",
+    "Bethell Alfiant",
+    "Ridwan Budi Dharmawan",
+    "Didik Rahadi Santoso"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.4028/p-kmy8dd",
+   "venue": "Nano hybrids and composites",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "score": 1,
+   "q": "還元剤の量で、グルコースセンサーの膜はどう変わる？",
+   "summary": "ヒドラジンの量を3段階に変えて酸化グラフェン膜を還元し、膜の均一性や導電性を調べた。グルコースセンサー向けの条件探しの研究。"
+  },
+  {
+   "id": "openalex:W7211906488",
+   "title": "Flat Amino Acid Surrogates: Synthesis, Conformation and Biomedical Applications",
+   "abstract": "Background/Objectives: 4-Amino-1,2,4-triazol-3-ones are explored as flat turn-inducing amino amide surrogates in peptides. Methods: Model N-amino triazolone (Nat) peptides were synthesized and studied by NMR spectroscopy in solution and X-ray analysis. Results: NMR spectroscopy revealed diastereotopic glycine methylene protons, likely due to atropisomers, as well as solvent-shielded amide protons indicative of intramolecular hydrogen bonds in turn conformers. X-ray analysis of Nat residues in model peptides indicated planar sp2-hybridized nitrogen and dihedral angles characteristic of polyglycine II conformers, partly due to crystal packing in the solid state. Conclusions: Nat residues can effectively serve as turn mimics, as supported by comparable circular dichroism spectra and biological activity in analogs of a β-hairpin antimicrobial peptide and a cluster-of-differentiation-36 receptor modulator. Without stereogenic carbon, the flat Nat residue can effectively serve as a mimic of side chain function and backbone shape in biologically active turn conformers, offering promising potential for peptide-based drug development.",
+   "authors": [
+    "Chitra P. Sadanandhan",
+    "Ida Boccino",
+    "Mukandila Mulumba",
+    "Renaud Binette"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.3390/biomedicines14122738",
+   "venue": "Biomedicines",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "chem",
+   "tldr": "Without stereogenic carbon, the flat Nat residue can effectively serve as a mimic of side chain function and backbone shape in biologically active turn conformers, offering promising potential for peptide-based drug development.",
+   "score": 2,
+   "q": "平らなアミノ酸の代用品でペプチドは折れ曲がる？",
+   "summary": "N-アミノトリアゾロンという平らな部品をペプチドに入れ、NMRとX線で調べた。分子内水素結合をもつ折れ曲がり構造の代用になりえると分かった。"
+  },
+  {
+   "id": "openalex:W7240563111",
+   "title": "Heterogeneous cycling of molybdenum and other trace metals in oxic to suboxic Pacific pelagic sediments",
+   "abstract": "Exploration of polymetallic nodules in the Clarion-Clipperton Zone, central North Pacific Ocean, requires thorough baseline assessments. Here we investigate cycling of trace metals (Mn, Mo, Co, V, U, As, and Cd) within the upper ~5 m of sediment in two exploration contract areas. Striking contrasts emerge between the two areas, driven by different redox regimes that trigger dissolution of Mn oxides. Dissolved Mn and Co profiles show the well-known increase in the suboxic zones but Mo displays the clearest difference: in the exploration contract area of the Federal Institute for Geosciences and Natural Resources, dissolved Mo reaches ~250 nmol kg −1, whereas in the area of Global Sea Mineral Resources it rarely exceeds 100 nmol kg −1. Because these discrepancies cannot be explained by redox zonation alone, we propose that distinct Mn-oxide mineral phases undergo reductive dissolution and thereby produce the contrasting geochemical signatures. This active Mo cycling in abyssal sediments also has broad implications for constraining the oxic Mo sink in Mo isotope studies.",
+   "authors": [
+    "Sophie Anna Luise Paul",
+    "Katja Schmidt",
+    "Anna V. Wegorzewski",
+    "Thomas Kühn"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1038/s43247-026-04210-7",
+   "venue": "Communications Earth & Environment",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 3,
+   "q": "深海底の泥でモリブデンはなぜ増減する？",
+   "summary": "太平洋の2つの鉱区の海底泥で、溶けたモリブデン濃度が約250と100未満で大きく違った。酸化マンガンの種類の違いが原因と提案している。"
+  },
+  {
+   "id": "openalex:W7237534669",
+   "title": "Diagenesis of Tight Sandstone Reservoirs Linked to Provenance and Sedimentation in the Permian Lower Shihezi Formation, Southeastern Ordos Basin, China",
+   "abstract": "To address the urgent geological issues confronting tight sandstone gas exploration in the Lower Shihezi Formation of the Fuxian Area in southeastern Ordos Basin, the study investigates the relationship between diagenesis and reservoir quality and its response to controlling factors. An integrated analytical approach combining cores, common thin sections, scanning electron microscopy, wireline logs, porosity‐permeability data, and mercury intrusion curve was employed to conduct a detailed petrological and mineralogical characteristics, physical properties, reservoir space types, and diagenetic evolution of these tight sandstone reservoirs. The results indicate that the Lower Shihezi Formation is predominantly composed of medium‐ to fine‐grained lithic sandstones and lithic quartz sandstones, exhibiting a “quartz‐rich, lithic‐rich, feldspar‐poor” mineralogical composition. The interstitial material content is relatively high (averaging 19.35%), dominated by clay minerals and quartz overgrowths. The reservoir physical properties are characterized by ultra‐low porosity and ultra‐low permeability, with average porosity of 7.05% and average permeability of 0.064 × 10 −3 μm 2. The pore system is dominated by dissolution pores in lithic fragments, intergranular pores, intercrystalline pores, and matrix dissolution pores, supplemented by minor intragranular dissolution pores and microfractures. Diagenetic processes mainly include compaction, pressure dissolution, cementation, and dissolution, with the diagenetic evolution having entered the mesodiagenetic B substage. Provenance and sedimentary microfacies significantly control the diagenetic responses. The northern provenance is characterized by quartz‐rich compositions, while the southern provenance is enriched in feldspar and lithic fragments. Among sedimentary microfacies, the box‐shaped superimposed channel sand bodies of subaqueous distributary channels, possessing relatively high textural and compositional maturity, exhibit strong compaction resistance and well‐developed dissolution, representing the most favourable zones for high‐quality reservoir development. This study provides a geological basis for predicting tight sandstone reservoir quality and optimizing favourable exploration fairways.",
+   "authors": [
+    "Jing Li",
+    "Wenqiang Fan",
+    "Lei Wang",
+    "Lu Wang"
+   ],
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.1002/gj.70557",
+   "venue": "Geological Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 2,
+   "q": "砂岩のすき間は何で決まる？",
+   "summary": "中国オルドス盆地の硬い砂岩を調べ、砂の供給元と堆積した場所の違いが、ガスをためるすき間の出来方を左右すると示した。"
+  },
+  {
+   "id": "openalex:W7239399988",
+   "title": "MPEC 2026-W94 : 2026 WF2",
+   "abstract": "The Minor Planet Electronic Circulars contain information on unusual minor planets, routine data on comets and natural satellites, and occasional editorial announcements. They are published on behalf of Division F of the International Astronomical Union by the Minor Planet Center, Smithsonian Astrophysical Observatory, Cambridge, MA 02138, U.S.A.",
+   "authors": [
+    "Minor Planet Center Staff"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.48377/mpec/2026-w94",
+   "venue": "Small Bodies Node SBN of NASA's Planetary Data System (PDS)- Archives",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "earth",
+   "score": 1,
+   "q": "新しい小惑星の観測通報って何？",
+   "summary": "国際天文学連合の小惑星センターが出す定期通報で、2026 WF2という天体などの情報を載せる。研究成果の説明は概要に無い。"
+  },
+  {
+   "id": "openalex:W7242565444",
+   "title": "House Prices, Construction Costs and the Structure of Real Estate Value in Portugal (2016–2026)",
+   "abstract": "This article analyses the evolution of the Portuguese residential real estate market between 2016 and 2026, decomposing the housing value chain into six components: sale price, land price, developers’ margins, labour, financial costs, and taxes and fees. Sale prices are measured by the House Price Index (IPHab) of Statistics Portugal (INE), based on hedonic regression; construction costs by the New Housing Construction Cost Index (ICCHN), computed with the Laspeyres method; and land value by the residual method. All variables are converted into annual year-on-year growth rates and into a percentage structure for a sale value normalised to 100 units. The results indicate that the weight of land in the final price rose from 15.0 to 23.0 units between 2016 and 2026, while the combined weight of materials and labour fell from 45.0 to 36.5 units. Developers’ margins and sector tax revenue also show a markedly cyclical pattern, with a contraction in 2023 associated with the rise in interest rates. The results rely on official indicators and on a residual-method decomposition, so the developer margin and land components should be read as estimates.",
+   "authors": [
+    "Carlos José de Castro Costa"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.21428/544e68e8.6bf7b952",
+   "venue": "",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "家の値段の中で土地は何割？",
+   "summary": "ポルトガルの住宅価格を2016〜2026年で分解した。価格に占める土地の割合は15.0から23.0に上がり、材料と人件費は45.0から36.5に下がった。"
+  },
+  {
+   "id": "openalex:W7243125266",
+   "title": "Economics: original open-data analyses, E155 to E159 (5 short papers)",
+   "abstract": "ORIGINAL ANALYSES. These short papers are original analyses of public open data (World Bank World Development Indicators). Each PDF states its data, method, results and limits. Analysis written with AI assistance; counts, means, correlations, slopes and test statistics were recomputed by separate code from a second data download. Papers are released under CC BY 4.0; the source data keep their own CC BY licences. E155 farm material imports and income, 2024. E156 largest city share and income, 2024. E157 gas electricity and income, 2024. E158 oil electricity and income, 2024. E159 greenhouse gas emissions and income, 2020.",
+   "authors": [
+    "Open Data Analyses"
+   ],
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.5281/zenodo.24863106",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 1,
+   "q": "世界銀行データで収入と何が関係する？",
+   "summary": "世界銀行の公開データから、農業資材の輸入や最大都市の人口比などと所得の関係を調べた短い分析5本のまとめ。AIの助けで書かれた。"
+  },
+  {
+   "id": "openalex:W7241629666",
+   "title": "Item-Based Jurisdiction in Export Control Law: Article 49 of China’s Dual-Use Export Control Regulations in Comparative Perspective",
+   "abstract": "Export control increasingly extend beyond persons, places, and transactions to the origin, content, and technological lineage of items. This article examines Article 49 of the Regulations of the People’s Republic of China on Export Control of Dual-Use Items. Article 49 represents an emerging form of item-based jurisdiction, linking foreign-made items to Chinese-origin components or technologies. The risk that items may be transferred, transformed abroad, and reach prohibited destinations or end uses beyond territorial controls. Yet, Article 49 remains underspecified. Unlike the US de minimis rule and Foreign Direct Product Rule, it lacks thresholds, calculation methods, procedures, institutional responsibilities, and mechanisms for managing conflicts with foreign laws. Its strongest legal basis lies in the protective principle where security or non-proliferation risks exist; nationality and effects principles may supplement it where the connection is genuine, substantial, and foreseeable. China should develop implementing rules to improve predictability, proportionality, and international legal legitimacy.",
+   "authors": [],
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.14330/jeail.2026.19.2.07",
+   "venue": "Journal of East Asia and International Law",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "econ",
+   "score": 2,
+   "q": "部品の出身で輸出規制は決まる？",
+   "summary": "中国の輸出管理規則の第49条は、外国製品に中国由来の部品や技術があれば規制できる仕組み。米国と比べ、基準や手続きが決まっていないと指摘する。"
+  },
+  {
+   "id": "openalex:W7221650078",
+   "title": "Investigation of Tungsten-182 Isotope Separation Considering Air Leakage into Square Separation Cascades",
+   "abstract": "A key challenge in stable isotope separation is achieving the target isotope at the desired maximum concentration. The proper design of separation cascades and understanding their operational behavior are therefore essential. Since most isotope separation cascades operate under vacuum, air leakage—though preventable in well‑sealed systems—can significantly affect the isotopic purity of products such as ¹⁸²W. In this study, a MATLAB code was developed to simulate a square separation cascade incorporating air leakage. The analysis focused on ¹⁸²W as the target isotope in cascades with 20, 25, 30, 35, and 40 stages, and for leakage rates of 0, 10⁻⁵, 10⁻⁴, and 10⁻³ mg/s. Results show that increasing the number of stages leads to more air ingress, reducing the enrichment of the target isotope in the product (light) stream. Moreover, the leakage coefficient reduces cascade recovery by lowering the depletion in the waste (heavy) stream. For example, increasing stages from 20 to 40 decreases the recovery factor from 99% to 81% under no leakage, while at a leakage coefficient of 10⁻³, recovery drops from 98.9% to 79%. In long cascades, although enrichment approaches completion, the recovery factor becomes nearly independent of the leakage magnitude, unlike in shorter cascades.",
+   "authors": [
+    "Fatemeh Mansourzadeh",
+    "Mohammad Mahdi"
+   ],
+   "date": "2027-02-01",
+   "url": "https://doi.org/10.24200/jonra.2026.2053.1243",
+   "venue": "Journal of Nuclear Research and Applications",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "漏れた空気で同位体の純度はどう落ちる？",
+   "summary": "タングステン182を分ける装置を計算で調べた。段数を増やすと空気の漏れ込みが増え、純度が落ちる。漏れが無くても段数20→40で回収率は99%から81%に下がった。"
+  },
+  {
+   "id": "openalex:W7240231415",
+   "title": "Constructing dual-phase W-doped Ru electrocatalyst for boosting hydrogen evolution reaction",
+   "abstract": "Developing low-cost hydrogen evolution reaction (HER) electrocatalysts with Pt-like efficiency is critical for accelerating alkaline water electrolysis in the field of large-scale sustainable hydrogen production. Ru-based nanomaterials stand out as well-recognized Pt alternatives, yet the thermodynamically preferred hexagonal close-packed (hcp)-Ru is always subjected to the sluggish alkaline HER kinetics, while the high active face-centered cubic (fcc)-Ru is intrinsically confined in the high-energy metastable state. Herein, we report a dual-phase engineering technique for constructing a kind of fcc/hcp Ru-based nanourchins (NUs) by means of tungsten (W) doping for boosting alkaline HER. The well-engineered W-Ru NUs integrated with fcc (81.3%) and hcp (18.7%) phases show markedly enhanced HER kinetics, yielding 22 mV overpotential at 10 mA cm-2 and a small Tafel slope of 29.1 mV dec-1. Besides, the W-Ru NUs display remarkable catalytic stability with 88.01% retentions of their initial catalytic activity after 5000 accelerated degradation cycles. Spectroscopic analyses and theoretical calculations demonstrate that the enhanced HER performance of W-Ru NUs can be attributed to the incorporation of W, which leads to the construction of dual-phase Ru with optimized ΔGH* value and favorable water dissociation capability. This dual-phase engineering strategy enables the simultaneous optimization of catalytic activity and long-term stability towards alkaline HER that incapable in the single-phase Ru systems.",
+   "authors": [
+    "Lu Tao",
+    "Hongtian Mi",
+    "Kangning Zhou",
+    "Hang Lv"
+   ],
+   "date": "2026-11-21",
+   "url": "https://doi.org/10.26599/nr.2026.94909350",
+   "venue": "Nano Research",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "ルテニウムにタングステンを混ぜると水素が出やすい？",
+   "summary": "タングステンを混ぜた2種類の結晶構造を持つルテニウム触媒を作った。水素発生で22mVの低い過電圧を示し、5000回の劣化試験後も88%の活性を保った。"
+  },
+  {
+   "id": "openalex:W7240550599",
+   "title": "Triphenylamine-Decorated Benzil-Derivative/g-C3N4 Hybrid Electrocatalyst with Enhanced Interfacial Charge Transfer for Efficient Metal-Free Water Oxidation",
+   "abstract": "Developing efficient and durable metal-free electrocatalysts for alkaline water splitting remains a significant challenge. In this work, a π-conjugated organic−inorganic hybrid catalyst was designed by integrating a benzil-triphenylamine-based molecule (Bz-TPA) with graphitic carbon nitride (C3N4-g). Molecular modification of the parent framework reveals that extending π-conjugation enhances intrinsic oxygen evolution reaction (OER) activity, with Bz-TPA showing superior performance among the studied molecules. The thermal, optical, and electrochemical properties of the synthesized molecules were systematically compared, along with electrostatic surface potential (ESP) analysis to examine their distribution of charge. The optimized Bz-TPA@20C3N4-g catalyst achieves a low overpotential of 200 mV at 10 mA cm−2, along with faster reaction kinetics and reduced charge-transfer resistance. The enhanced activity is attributed to improved charge redistribution, accessible active sites, and optimized intermediate adsorption. In a two-electrode system, the catalyst achieves efficient overall water splitting, delivering 50 mA cm−2 at 1.63 V at room temperature and 1.48 V at 50 °C, while maintaining stable operation for over 100 h under continuous electrolysis. This study highlights a straightforward strategy of integrating heteroatoms substituted highly conjugated organic molecules with graphitic carbon nitride to achieve high-performance, durable, metal-free electrocatalysts for alkaline water splitting.",
+   "authors": [
+    "Samikannu Prabu",
+    "Shakil N. Afraj",
+    "Jolly Jacob",
+    "Shao‐Huan Hong"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1021/acsaem.6c03006",
+   "venue": "ACS Applied Energy Materials",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "energy",
+   "score": 2,
+   "q": "炭素と有機分子で金属なしに水を分解できる？",
+   "summary": "金属を使わない有機分子と窒化炭素の複合触媒を作った。水から酸素を出す反応で200mVの低い過電圧を示した。"
+  },
+  {
+   "id": "openalex:W7240938613",
+   "title": "Salinización registrada en Colombia: cerca de 87.000 km² (7,7 %) en alguna categoría y 85.000 de 299.226,6 ha (28,4 %) del valle del Cauca afectadas en los años ochenta",
+   "abstract": "English version of the article deposited in Spanish as DOI 10.5281/zenodo.24640817. Colombian second-hand magnitudes verified in the transmitter in full text (originals NOT READ): ≈87,000 km² (7.7%) in some salinization category; 85,000 of 299,226.6 ha (28.4%) of the Cauca valley affected in the nineteen-eighties, with its printed date; 3,600 ha (36%) in the RUT. Article derived from Book 40 of this publishing house, with which it is cited in a network (§23); piece FER-A259 of the harvest of Book 40, corresponding to chapter 21 of the mother book. Editorial Tabares Franco — full reading and catalogue: https://lucasmateo.cloud",
+   "authors": [
+    "Lucas Mateo Tabares Franco",
+    "Julián Andrés Jaramillo Ospina",
+    "Juan Carlos Velásquez Franco"
+   ],
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24640816",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 1,
+   "q": "コロンビアの塩害はどれくらい？",
+   "summary": "コロンビアで約8万7千km²（7.7%）が何らかの塩害を受け、カウカ谷では約28.4%が1980年代に影響を受けたとする二次資料の数字を整理した記事。"
+  },
+  {
+   "id": "openalex:W7239398964",
+   "title": "Analisis Prediksi Suhu Dengan Hybrid Lstm-Gru Pada Dataset Badan Meteorologi Stasiun Kemayoran",
+   "abstract": "This study aims to analyze and compare the performance of LSTM, GRU, and Hybrid LSTM-GRU models in predicting ten-day mean air temperature at Kemayoran Meteorological Station and to develop an interactive dashboard for presenting the prediction results. The study follows the CRISP-DM framework and uses 1,096 daily weather observations from 20 November 2022 to 19 November 2025. The daily data are aggregated into 109 ten-day records using TAVG, RH_AVG, RR, SS, and FF_AVG. Model performance is evaluated through five-fold TimeSeriesSplit validation with three random seeds and testing on the final 20 targets. The results show that the mean validation MAE on the training data for LSTM, GRU, and Hybrid LSTM-GRU are 0.4855 °C, 0.4726 °C, and 0.5326 °C, respectively, while their testing MAE values are 0.5072 °C, 0.5117 °C, and 0.5291 °C. GRU is selected because it achieves the lowest mean validation MAE on the training data, although LSTM performs slightly better on the testing data. The selected GRU model is then implemented in a Streamlit dashboard consisting of four tabs and a one-step-ahead prediction feature using a 12-period window. These findings indicate that the additional complexity of the Hybrid LSTM-GRU model does not improve prediction accuracy on the dataset used.",
+   "authors": [
+    "Shofil Fuadi",
+    "I Kadek Dwi Nuryana"
+   ],
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.70134/identik.v4i1.2452",
+   "venue": "Jurnal Ilmu Ekonomi, Pendidikan dan Teknik",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 1,
+   "q": "気温予測はどのAIが一番当たる？",
+   "summary": "ジャカルタの観測所の10日平均気温を、3種類のAIモデルで予測し比べた。GRUが最も誤差が小さく選ばれ、予測の表示画面も作った。"
+  },
+  {
+   "id": "openalex:W7166811464",
+   "title": "Occurrence and characterization of microplastics in edible tissues of broiler and free -range chickens (Gallus gallus domesticus) in Nigeria",
+   "abstract": "Microplastic (MP) contamination of commercially consumed poultry tissues represents an emerging but poorly characterized food safety risk, particularly in sub-Saharan Africa where plastic waste management infrastructure is severely inadequate. This study provides evidence of environmentally-acquired MPs in the liver, heart, and breast muscle of broiler and free-range local chickens (Gallus gallus domesticus) sourced from Chikun Local Government Area, Kaduna State, Nigeria. Ten chickens, five intensively farmed broilers and five free-range local birds were processed using two independent digestion protocols: alkaline (10% w/v KOH) and Fenton oxidative (H 2 O 2 /Fe 2+), each applied to separate sample sub-sets across three tissues (liver, heart, breast muscle). Isolated particles were characterized by Attenuated Total Reflectance Fourier Transform Infrared (ATR-FTIR) spectroscopy and Scanning Electron Microscopy (SEM). ATR-FTIR identified five polymer types: polyethylene (PE), polyethylene terephthalate (PET), polystyrene (PS), polypropylene (PP), and polyvinyl chloride (PVC). Broiler tissues showed consistently greater MP loading and polymer diversity, with PET and PE dominant reflecting intensive farm plastic infrastructure (feed bags, PET troughs, packaging). Free-range local chicken tissues were characterized predominantly by PS, PP, and PVC, consistent with open-environment. A tissue-specific accumulation hierarchy was demonstrated: liver > heart > breast muscle, corresponding to portal-vascular translocation. Fenton oxidative digestion systematically outperformed KOH, uniquely detecting PET. SEM analysis of 19 MP-positive filter samples revealed four morphological categories: fragments (41%), fibers (32%), foam (16%), and spheres (11%). These findings reveal that commercially consumed Nigerian poultry can serve as a dietary vector for human MP exposure and support Fenton oxidative digestion as the recommended protocol for tissues with high fat content in MP analysis.",
+   "authors": [
+    "Mercy Omawumi Boyi",
+    "Adetutu Oluwakemi Aliyu",
+    "Saidu Garba",
+    "Abdulafeez Olayinka Akorede"
+   ],
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1007/s11696-026-06093-6",
+   "venue": "Chemical Papers",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "env",
+   "score": 3,
+   "q": "ニワトリの肉にマイクロプラスチックは入る？",
+   "summary": "ナイジェリアの鶏10羽の肝臓・心臓・胸肉からマイクロプラスチックを検出した。肝臓が最も多く、飼育方法で種類が違った。"
+  },
+  {
+   "id": "openalex:W7247585595",
+   "title": "Identification of genes that predict T cell receptor activation in single cells",
+   "abstract": "Tumor antigen (TA) specific T cells are promising for cancer treatment, but their selective expansion is limited by the low frequency of circulating precursors, tumor induced dysfunction, and outgrowth of antigen-irrelevant bystander cells. Recombinant expression of TA specific T cell receptors (TCRs) could overcome this problem and facilitate the availability of antigen directed therapies, but identifying rare, functional TCR clonotypes within polyclonal populations remains challenging. To develop a transcriptional approach for identifying antigen responsive TCRs, we performed paired single-cell RNA and TCR sequencing of in vitro expanded T cells with specificity for both Epstein Barr virus (EBV) and cytomegalovirus (CMV), stimulated separately with CMV or EBV antigens. This patchy stimulation model enabled comparison of computational methods for assigning antigen responsiveness to individual clonotypes. IFN gamma; transcript expression alone showed limited specificity and sensitivity because of variable baseline expression, bystander activation, and the small size of many clonotypes. Unsupervised dimension reduction and clone level differential expression approaches were also strongly influenced by clonotype abundance and global transcriptional programs. We therefore developed a multigene TCR activation response score (TAS) derived from coordinated early (3 hour) response gene expression. The TAS identified candidate antigen responsive clonotypes, including low frequency clonotypes that could not be evaluated reliably using conventional clone-level statistical methods. When applied to T cell populations expanded against viral, tumor associated, and neo antigens, the score more accurately prioritized functionally reactive recombinant TCRs than IFN gamma; expression alone and the TAS correlated with functional avidity in the TCRs tested. These findings support the use of coordinated transcriptional activation signatures, rather than individual response genes, to nominate rare antigen responsive TCRs from polyclonal T cell populations for subsequent functional validation.",
+   "authors": [
+    "Mae Woods",
+    "Clíona Rooney",
+    "Sandhya Sharma",
+    "Paul W. Shafer"
+   ],
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.64898/2026.12.08.770043",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 3,
+   "q": "珍しい免疫細胞を遺伝子の動きで見つけられる？",
+   "summary": "がんと戦うT細胞の受容体のうち、抗原に反応するものを、初期に動く複数の遺伝子の組み合わせ点数で見分ける方法を作った。"
+  },
+  {
+   "id": "openalex:W7240545935",
+   "title": "Seed Growth-Promoting Alkaloids from the Deep-Sea Hydrothermal Vent Fungus Aspergillus protuberus RY-024",
+   "abstract": "Plant growth regulators (PGRs) are widely applied in modern agriculture to promote crop growth and productivity, particularly under stress environmental conditions. Herein, four new alkaloids, including a new cyclopenin (1), a new quinazolinone (4), and two new pteridines (8 and 9), together with six known analogues, were characterized from Aspergillus protuberus RY-024, an endozoic fungus derived from deep-sea hydrothermal vent. Compounds 1-3 exhibited significant seed growth-promoting activity, increasing the elongation of wheat seed radicles and coleoptiles by 130.7-220.9% at a concentration of 10 μg/mL under chilling stress. Transcriptomic analysis indicates that compound 2 activated glutathione synthetase, thereby enhancing glutathione accumulation and maintaining intracellular redox homeostasis, which was further corroborated by quantitative measurements of glutathione and glutathione disulfide. These findings establish cyclopenin alkaloids (1-3) as promising lead candidates for the development of natural PGRs.",
+   "authors": [
+    "JI Xin-wei",
+    "Xiao-Ming Li",
+    "Bin‐Gui Wang",
+    "Hong‐Lei Li"
+   ],
+   "date": "2026-11-28",
+   "url": "https://doi.org/10.1021/acs.jafc.6c12987",
+   "venue": "Journal of Agricultural and Food Chemistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "score": 3,
+   "q": "深海の火山口のカビが種の成長を助ける？",
+   "summary": "深海の熱水噴出口にすむカビから新しいアルカロイドを見つけた。一部は低温ストレス下の小麦の根と芽の伸びを130.7〜220.9%増やした。"
+  },
+  {
+   "id": "openalex:W7204187337",
+   "title": "Quantifying the recoverability of V and J genes from TCR CDR3 sequences using generative repertoire models",
+   "abstract": "Introduction: How much of the variable (V) and joining (J) gene identity of a T-cell receptor is recoverable from its third complementarity-determining region (CDR3) amino acid sequence alone? Immune repertoire studies often report the CDR3 with V and J annotation that is missing, low-confidence, or inconsistent; thus, what the CDR3 alone can and cannot fix is both a basic question about the receptor and a practical one for reading those repertoires. Methods: For each of the 118,096 pooled human rearrangements (37,687 α and 80,409 β ), we computed the posterior distribution over candidate genes under a generative model of V(D)J recombination and under its post-selection counterpart, and measured recoverability by conditional entropy, the candidate-list size needed to contain the annotated gene, the fraction of sequences admitting a high-confidence single-gene call, and the structure of gene-by-gene confusion. Results: The J gene was nearly determined by the CDR3 in both chains. The V gene was only partially recoverable and behaved as a group rather than a gene: junctional trimming and non-templated insertion, together with the loss of synonymous codon information in translation, leave sets of mutually confusable V genes whose grouping shows low agreement with germline family nomenclature (adjusted Rand index of 0.05 for α and 0.21 for β ). Under the SONIA selection model, the V posterior sharpened modestly (usage-controlled entropy shift - 0.06 nats for α and - 0.28 for β ) and redistributed which V gene was most probable, a locus-scale rewrite in β against a mild reweight in α . Both the recoverability measurements and the confusion grouping reproduced in two held-out tumor cohorts and in a healthy bulk repertoire. Discussion: Under these models, the CDR3 fixes J almost completely but places V only within a group of mutually confusable genes, and the same groups recur across rearrangements. Where V annotation is missing, V is better reported as a calibrated candidate set than as a single gene. We also release the pipeline with a computational tool that can output a set of candidate genes with confidence values given a CDR3 sequence.",
+   "authors": [
+    "Samuel F. Huang",
+    "Alexander Spyridon Baras"
+   ],
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.3389/fimmu.2026.1982541",
+   "venue": "Frontiers in Immunology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "microbes",
+   "tldr": "V identity is an emergent, system-level property of the repertoire, set jointly by recombination and selection and invisible in any single rearrangement, so it should be reported as a calibrated group rather than a single gene.",
+   "score": 2,
+   "q": "免疫の受容体は配列だけで遺伝子が分かる？",
+   "summary": "ヒトのT細胞受容体11万8千件で、CDR3という配列だけから元のV・J遺伝子をどこまで当てられるかを調べた。単一の遺伝子でなく候補の群で示すべきだと結論した。"
+  },
+  {
+   "id": "openalex:W7240245076",
+   "title": "ASSOCIATION BETWEEN TYPE OF CONTRACEPTIVE USED AND MENSTRUAL CYCLE CHARACTERISTICS, PAIN AND SATISFACTION AMONG WOMEN OF REPRODUCTIVE AGE IN PORT HARCOURT, NIGERIA: A CROSS-SECTIONAL STUDY",
+   "abstract": "Background: Changes in menstrual characteristics are common side effects of contraception and a recognised cause of dissatisfaction and discontinuation. Local evidence comparing methods is limited. Aim: This study determined the association between contraceptive type and menstrual cycle characteristics, menstrual pain and satisfaction among women of reproductive age in Port Harcourt, Nigeria. Methods: An analytical cross-sectional study was conducted at three family-planning sites. Sixty women aged 18–45 years currently using contraception were purposively recruited and completed a structured questionnaire. Methods were grouped as oral contraceptive pills (OCP, n = 32), intrauterine contraceptive device (IUCD, n = 20) and other methods (n = 8). Associations were tested with the Fisher–Freeman–Halton exact test (p < 0.05), with Cramér’s V as effect size. Results: After starting contraception, 60.0% of women reported a change in cycle length, 53.3% in flow, 41.7% in bleeding duration and 41.7% in pain. Contraceptive type was significantly associated with change in bleeding duration (p < 0.05); longer bleeding was reported by 35.0% of IUCD users, 6.2% of OCP users and none of the other-method users. Satisfaction differed between OCP and IUCD users (p = 0.044), with 45.0% of IUCD users very satisfied versus 12.5% of OCP users, but not across all three groups (p = 0.140). Cycle length, flow and pain did not differ significantly by method. Conclusion: Within this purposive sample, longer bleeding was the clearest method-related difference, reported mainly by IUCD users; satisfaction findings were borderline. Women should be counselled about this before IUCD insertion, and larger prospective studies are needed to confirm these findings.",
+   "authors": [
+    "Ibinabo Fubara Bob-Manuel",
+    "Gospel Uchechukwu Collins",
+    "Obuoma Agi-Otto"
+   ],
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.58175/gjrmd.2026.5.4.0118",
+   "venue": "Global Journal of Research in Medicine and Dentistry",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "Within this purposive sample, longer bleeding was the clearest method-related difference, reported mainly by IUCD users; satisfaction findings were borderline.",
+   "score": 1,
+   "q": "避妊法で月経の悩みは変わる？",
+   "summary": "ナイジェリアの女性60人の調査で、子宮内避妊具の人は出血が長いと答える傾向が最も明確だった。満足度の差は境界的だった。"
+  },
+  {
+   "id": "openalex:W7251432805",
+   "title": "Demographic and Hematological Characteristics of JAK2 V617F-Positive Myeloproliferative Neoplasms: A Seven-Year Retrospective Study in Baghdad, Iraq",
+   "abstract": "Background: JAK2 V617F is a major molecular marker of classical myeloproliferative neoplasms (MPNs). This study aimed to analyze the demographic and hematological characteristics of JAK2 V617F-positive cases in Baghdad and investigate their relationship with reported mutation zygosity. Methods: Diagnostic records from January 2019 to December 2025 at the National Center of Hematology, Mustansiriyah University, were retrospectively reviewed. JAK2 V617F was detected by amplification refractory mutation system PCR (ARMS-PCR), and positive cases were classified according to their allele-specific amplification patterns. Demographic, clinical and complete blood count parameters were compared using nonparametric and categorical tests with Holm correction for multiple comparisons. Results: Of 1,672 diagnostic records, 310 (18.54%) were JAK2 V617F-positive. The mean age was 59.4 ± 14.5 years, and 52.6% were male. Polycythemia vera (PV) accounted for 81.6% of cases, followed by essential thrombocythemia (ET; 13.9%) and myelofibrosis (MF; 4.5%). A heterozygous amplification pattern was reported in 233 cases (75.2%) and a homozygous pattern in 77 (24.8%). Median white blood cell (WBC) counts were higher in the reported homozygous group than in the heterozygous group (16.5 vs. 12.1 × 10⁹/L; adjusted p = 0.0041). This association was also observed within PV (16.5 vs. 11.7 × 10⁹/L; adjusted p = 0.0035). No other overall comparison remained significant after adjustment. Conclusion: PV constituted the majority of JAK2 V617F-positive records. Reported homozygosity was associated with higher WBC counts, particularly in PV. Quantitative molecular testing is needed to determine whether this finding reflects differences in mutant allele burden.",
+   "authors": [
+    "Yaseen= Taher"
+   ],
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.71428/bjbmb.2026.0221",
+   "venue": "Biobacta Journal of Biochemistry and Molecular Biology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "Reported homozygosity was associated with higher WBC counts, particularly in PV, and Quantitative molecular testing is needed to determine whether this finding reflects differences in mutant allele burden.",
+   "score": 1,
+   "q": "JAK2変異の血液病は何が違う？",
+   "summary": "イラク・バグダッドの7年分の記録で、JAK2変異が陽性の骨髄増殖性腫瘍の特徴を調べた。陽性は1672件中310件。"
+  },
+  {
+   "id": "openalex:W7250389684",
+   "title": "Decoding the Biological Identity: Systemic and Environmental Triggers of Chronic Dermatoses in Ayurveda",
+   "abstract": "The skin acts not only as the body’s protective covering but also as an internal signature of our biological “identity”—and a medium through which we constantly interact with the outside world. Kushtha stands out as a condition that has long affected human beings. Ayurveda discusses Kushtha thoroughly—its causes, symptoms, complications, and approaches to treatment. In fact, it is regarded as one of the most persistent and long-standing diseases known in the tradition. Yet, due to the diversity in their presentation, several other conditions—such as Visarpa, Kilas, Shvitra, Masurika, Romantika, Shitpitta, Udarda, and others—are also considered part of the broader category of skin disorders. Long-standing skin conditions such as Ekakushtha usually arise from a mix of hereditary tendencies, immune disturbances, nutritional deficiencies or sensitivities, and the accumulation of toxins within the body. These disorders often follow a chronic and unpredictable course, and they frequently respond poorly to treatment. Ekakushtha itself is an immune-driven condition that presents in various forms and tends to flare up and subside repeatedly. It is both common and challenging to manage, affecting an estimated 2 3% of the global population. Although the specific causes of Ekakushtha are not separately listed, it is grouped under Kshudrakushtha, which means that many of the etiological factors described for Kushtha in general are considered applicable to Ekakushtha as well. Improper dietary habits, including mithyā āhāra (incorrect eating patterns), ahita āhāra (unwholesome foods), and viruddha āhāra (incompatible food combinations), are identified as major causative factors. These disrupt Jatharagni, leading to the formation of Āma and Āmaviṣa. Over time, weakened digestive and tissue metabolism (Jatharāgnimāndya and Dhātvāgnimāndya) reduce the body’s disease resistance (Alpa Vyādhi Kṣhamatva), creating a fertile ground for chronic skin disorders to emerge. Suśruta was the first to clearly point out hereditary (Anuvansika) and infectious (Krimija) factors as important contributors to the development of Kushtha. The condition is also classified as an Aupasargika Roga, suggesting that it can spread from one individual to another. Additionally, Ayurveda describes Kushtha as both Raktapradoshaja and Santarpanajanya, indicating that factors which disturb or vitiate the blood, as well as those arising from over-nourishment and excess, can play a significant role in its ons",
+   "authors": [
+    "Arshita Sharma",
+    "Ashok Bhagat",
+    "Ritik Kumar Tiwari",
+    "Ankita Kanchan Chaudhari"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.25258/ijddt.16.79s.31",
+   "venue": "International Journal of Drug Delivery Technology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "medicine",
+   "tldr": "Ayurveda describes Kushtha as both Raktapradoshaja and Santarpanajanya, indicating that factors which disturb or vitiate the blood, as well as those arising from over-nourishment and excess, can play a significant role in its onset.",
+   "score": 1,
+   "q": "アーユルヴェーダは皮膚病をどう説明する？",
+   "summary": "インドの伝統医学が、クシュタという慢性の皮膚病を、血液の乱れや栄養の過剰などから起こると説明していることをまとめた解説。"
+  },
+  {
+   "id": "openalex:W7250342979",
+   "title": "Periodic and aperiodic EEG components differentially link to subjective mind-wandering",
+   "abstract": "Sustained attentional engagement is often accompanied by subjective reports of decreasing attentional focus over time and increased instances of mind-wandering, when thoughts drift away from the task at hand. Previous studies have linked instances of mind-wandering to states of increased EEG alpha (8-13 Hz) power, suggesting alpha may represent a useful neural performance monitor. However, the apparent association may only arise because both mind-wandering reports and alpha power increase systematically with time-on-task, rather than because they are directly related to each other. Here, we tested this notion in EEG recordings of 31 human participants performing a visual discrimination task for approximately 1 hour, including infrequent `on-task' attention (or mind-wandering) probes. In line with previous studies, mind-wandering reports were positively correlated with pre-stimulus alpha power, and we also found a novel negative relationship between mind-wandering reports and peak alpha frequency. Crucially though, when we controlled for time-on-task in the analyses, the relationships between mind-wandering and both alpha power and frequency became statistically non-significant. A systematic review of 25 previous studies investigating links between mind-wandering and alpha power revealed that almost none had adequately controlled for time-on-task as a potential confound. In contrast to alpha features, the aperiodic EEG component predicted mind-wandering reports even after controlling for time-on-task. Taken together, these results reshape our understanding of the neural processes underlying instances of mind-wandering, challenging the notion of alpha activity as a viable neural performance indicator, and suggesting that aperiodic activity may be better poised to fulfil this function.",
+   "authors": [
+    "Martina Kopčanová",
+    "Gregor Thut",
+    "Christian Keitel",
+    "Christopher Benwell"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.64898/2026.12.09.772507",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 4,
+   "q": "ぼんやり考えごとは脳波のどこに出る？",
+   "summary": "考えごとの報告と脳波のアルファ波の関連は、課題時間の長さを揃えると消えた。一方、ゆらぎ成分は残り、指標の候補になりうる。"
+  },
+  {
+   "id": "openalex:W7202058649",
+   "title": "Whole-brain modeling of dynamic causal circuits in human cognition using amortized variational inference",
+   "abstract": "Understanding dynamic mechanisms underlying cognition remains a major challenge in human neuroscience. Here, we develop, validate, and apply Multivariate Dynamical Systems Identification with Amortized Variational Inference (MDSI-AVI), a computational framework designed to address critical challenges in capturing asymmetric, context-dependent, whole-brain directed interactions while accounting for regional hemodynamic response variability in fMRI data. MDSI-AVI leverages simulation-based inference through forward and reverse variational inference to address the limitations of conventional variational methods in high-dimensional settings. By averaging over uncertainty in hemodynamic response parameters using forward simulation, MDSI-AVI provides well-calibrated posteriors of directed connectivity that scale efficiently to networks with hundreds of nodes. Applied to Human Connectome Project data ( N = 728), MDSI-AVI provides insights into working memory mechanisms, identifying the dorsal anterior insula as a critical hub influencing activity at the whole-brain level. We demonstrate task-dependent modulation of causal influences, where the salience network drives frontoparietal network activity, which differentially influences the default mode and sensorimotor networks depending on working memory load. These whole-brain causal interactions distinguish task conditions with high accuracy and predict working memory performance. Our framework demonstrates reproducible results across whole-brain parcellations, establishing MDSI-AVI as a robust tool for advancing our understanding of circuit dynamics in cognition and disease.",
+   "authors": [
+    "Byeongwook Lee",
+    "Louis Rouillard",
+    "Leticia Levin Diniz",
+    "Linjing Jiang"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1038/s41467-026-79293-z",
+   "venue": "Nature Communications",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 3,
+   "q": "脳の因果の流れを大規模に推定できる？",
+   "summary": "fMRIから脳全体の領域間の向きのある影響を推定する手法を作った。作業記憶では前部島皮質が要で、課題の負荷で影響が変わった。"
+  },
+  {
+   "id": "openalex:W7240243346",
+   "title": "Simulated low vision disrupts geometry-dependent contact-point selection during grasping",
+   "abstract": "Purpose To investigate how simulated low vision (SV) affects visually guided grasping, focusing on contact-point selection relative to object geometry. Methods Twenty-three adults performed reach-to-grasp movements toward 3D-printed objects under normal-vision (NV) and SV conditions. SV was induced using Cambridge Simulation Glasses with four diffusing filter layers. Participants grasped objects with alternating convex and concave regions presented at different orientations and two contrast levels while finger movements were recorded using motion tracking. Bayesian hierarchical analyses examined reach transport, grasp formation and its scaling, and grasp placement relative to object geometry. Results Compared with NV, movements under SV followed shorter trajectories (7.3 mm; 95% CrI, 1.4–13.0 mm) and lower finger heights (5.0 mm; 95% CrI, 1.3–8.7 mm). SV caused maximum grip aperture to occur earlier by 27 ms (95% CrI, 1.0–51.7 ms). Contact points were positioned farther from the object’s center of mass (0.64 mm; 95% CrI, 0.11–1.17 mm). Under NV, grasp axes clustered near the centers of convex and concave regions, whereas under SV, selections approached a random distribution, particularly at low contrast. Under SV, contact-point selection variability increased by 3.91° (95% CrI, 2.55–5.20°) for concave regions and 4.74° (95% CrI, 3.45–6.04°) for convex regions. However, the overall proportion of convex and concave grasp-point selections remained similar across visual conditions. Conclusions SV altered how visual information was used to guide interactions with object structure without disrupting successful grasp performance. These findings suggest that visual impairment may affect functional object manipulation in ways not captured by conventional measures of visual performance.",
+   "authors": [
+    "Carla Lança",
+    "Zoltán Derzsi",
+    "Robert Volcic"
+   ],
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.64898/2026.11.24.769076",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "neuro",
+   "score": 3,
+   "q": "見えにくいと物のつかみ方はどう変わる？",
+   "summary": "擬似的に見えにくくした23人で、物の凹凸に合わせた指の位置が定まらず、ばらつきが約4度増えた。つかむこと自体は成功した。"
+  },
+  {
+   "id": "openalex:W7237830522",
+   "title": "High-density 64-port C-band tunable fiber laser based on a digital micromirror device",
+   "abstract": "Multi-port tunable fiber lasers provide independently addressable wavelength outputs for optical communication and fiber-optic sensing systems. Increasing the port count, however, generally enlarges the free-space optical assembly and increases the cavity loss. Here, we demonstrate a compact 64-port tunable fiber laser based on a digital micromirror device (DMD). A 96-port fiber-coupled microlens array (FC-MLA), of which 64 ports are used in the present system, is combined with a blazed grating and a symmetric 1:1 4f optical configuration for dense spatial mapping and independent wavelength routing. The 64 ports can be tuned independently from 1530 to 1560 nm. The wavelength-selection module has an average insertion loss of 9.87 dB. The measured 3-dB linewidth remains below 0.02 nm, the side-mode suppression ratio (SMSR) exceeds 55 dB over the tested wavelengths, and the adjacent-port isolation reaches 32 dB. During one hour of continuous monitoring at room temperature, the center-wavelength drift remains below 0.01 nm, and the output-power fluctuation remains within 0.07 dB. The demonstrated laser may provide a compact multi-wavelength source for dense wavelength-division multiplexing and multiplexed fiber-optic sensing systems.",
+   "authors": [
+    "Bing Ma",
+    "Yunshu Gao",
+    "Zhiyu Chen",
+    "Qiang Wu"
+   ],
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1364/oe.611462",
+   "venue": "Optics Express",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 2,
+   "q": "光ファイバーのレーザー出力を64本に増やせる？",
+   "summary": "DMDという微小鏡の素子を使い、1530〜1560nmで独立に調整できる64ポート光ファイバーレーザーを作った。通信やセンサー向け。"
+  },
+  {
+   "id": "openalex:W7250198679",
+   "title": "Uniform finite-error coherent-state tests of non-Gaussian unitaries",
+   "abstract": "When can coherent-state probes certify that an unknown bosonic unitary is close to the Gaussian-unitary class, without specifying a target gate? Zhao and Zhuang's Theorem 7 and last Discussion paragraph immediately before Methods, arXiv v1 give the exact almost-sure witness and raise the finite-error direction. This work answers the unitary, pure-output case and determines an obstruction to fast certification with bounded probe amplitudes. Fix a finite number of modes \\(m\\ge1\\), an absolutely continuous probability law \\(\\mu\\) of coherent amplitudes on \\(\\mathbb C^m\\), and a mean input photon-number budget \\(E>0\\). A coherent state \\(|\\alpha\\rangle\\) has mean photon number \\(\\|\\alpha\\|^2\\); pure Gaussian states are Gaussian-unitary images of vacuum. Let \\(g(W,\\alpha)\\) be the infimum full trace norm between the output of \\(W\\) on \\(|\\alpha\\rangle\\) and a pure Gaussian state. The comparator may vary with \\(\\alpha\\). At process level, \\(D_E(W)\\) is the infimum of \\(\\|\\mathcal W-\\mathcal G\\|_{\\diamond,E}\\) over Gaussian unitaries \\(G\\) on the same modes, with \\(\\mathcal W\\) and \\(\\mathcal G\\) their respective channels. This norm takes the supremum of the full output trace norm over input–reference states of mean signal photon number at most \\(E\\); the reference and output energies are unrestricted. For every fixed \\(d>0\\), \\[\\lim_{\\epsilon\\downarrow0}\\sup_{W\\ \\mathrm{unitary}:\\,D_E(W)\\ge d}\\mu\\{\\alpha:g(W,\\alpha)\\le\\epsilon\\}=0.\\] Thus any fixed positive fraction of passing probes certifies proximity to a common Gaussian unitary at sufficiently small tolerance. In the proof, a Gaussian change of frame makes one probe output approach vacuum. Preserved overlaps then keep the other Gaussian approximants on the limiting probe set in a norm-compact family: normalized pure Gaussian vectors whose vacuum overlap is bounded away from zero. If a reported output differs from the true unitary output by at most \\(\\tau\\) in full trace norm on each tested probe, a reported pass at \\(\\epsilon\\) is a true pass at \\(\\epsilon+\\tau\\). For fixed finite \\(m\\ge1\\) and radius cap \\(R>0\\), flip the sign of one number state, \\(W_N=I-2|N,0,\\ldots,0\\rangle\\langle N,0,\\ldots,0|\\) for integers \\(N\\ge2\\). For every \\(\\|\\alpha\\|\\le R\\), \\[g(W_N,\\alpha)\\le\\epsilon_N:=4R^N/\\sqrt{N!}.\\] For this same sign flip, at fixed finite \\(m\\ge1\\) and fixed \\(E>0\\), the distance to the entire Gaussian-unitary class satisfies \\[\\liminf_{N\\to\\infty}\\sqrt N\\,D_E(W_N)\\ge2\\sqrt E.\\] Bounded coherent probes ha",
+   "authors": [
+    "Zixuan He"
+   ],
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.5281/zenodo.25034509",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 2,
+   "q": "ガウス型でない量子操作を光で見抜ける？",
+   "summary": "コヒーレント状態という光を入力して、未知の操作がガウス型に近いかを有限の誤差で確かめる問題を扱う。高速な判定には障害があると示した。"
+  },
+  {
+   "id": "openalex:W7250723496",
+   "title": "Edge modes, the Planck shell and the character χ₃ on the SQG substrate: a set of lattice tests registered in advance",
+   "abstract": "We report a sequence of tests on the substrate of Spectral Quantum Gravity (SQG), each registered before it was computed. The tests are prompted by the null-cone quantization of gravity of Chandrasekaran. Corner structure. On the diamond lattice the emergent U(1) sector has an electric center at the boundary of a region, and its edge entropy is proportional to the number of boundary links, Hedge = 1.27873(12) N∂ − 0.61 with R2 = 0.99999998, with a coefficient that depends on the resolution of the fluxes. The modular Hamiltonian of the substrate fermions has the Bisognano–Wichmann form in the first one or two layers at the cut. It deviates at the lattice scale beyond, by 0.745 in two and 1.29 in three dimensions, independently of the lattice size. The fixed lattice carries no gravitational corner center; the only center of the fermionic region algebra is the Z2 region parity, whose entropy is bounded by ln 2. The chirality tests of the same series are reported in a companion note (10.5281/zenodo.25084561). Planck shell. The phase shift produced by the condition at the Planck shell falls off as (ωmin/ω)2ν (fitted exponents 1.9994, 2.998, 3.997 for ν = 1, 3/2, 2). For ν = 1 and window ratio N2 it is N−2 at the see-saw scale, the geometric mean of the window, and N−4 ≈ 10−122 at the horizon. Arithmetic structure. The window operator has an additive (Weyl) spectrum and does not single out the primes. A single (111) layer of the diamond lattice, measured in plane, does: its Epstein zeta function is 6 ζ(s)L(s,χ3) to 5×10−9, and its shell function is multiplicative; in three dimensions and with true distances this structure is lost. On a Fock space of prime-labelled modes, a nilpotent charge leaves exactly the von Mangoldt function. In time, the prime powers weighted by χ3 peak at all 17 zeros of L(s,χ3) below height 50, to within 0.015, with no subtraction. The Mellin identity that connects the scale-integrated coupling with the Epstein zeta function holds for every scaling kernel, including the reflection-positive propagator kernel. Read as a Fock space of its prime ideals, the layer meets the matching condition of the Gate note at every level: only the vacuum survives the charge, and the primes remain in the graded trace as Λ(n)(1+χ3(n)), dual to the zeros of ζ and L(s,χ3) together; the natural charge is, however, odd rather than symmetric for the indefinite form. Statements are graded proved, computed, imported or open. Code and logs of all computations are av",
+   "authors": [
+    "Karol Frank"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.5281/zenodo.25084631",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "physics",
+   "score": 1,
+   "q": "重力の格子モデルを事前登録で試すとどうなる？",
+   "summary": "量子重力の格子モデルで、先に登録した計算の検証結果を報告した。境界のエントロピーは境界の辺の数にほぼ比例した。"
+  },
+  {
+   "id": "openalex:W7249045734",
+   "title": "THE IMPACT OF TBLT-BASED ROLE-PLAYING ACTIVITIES ON CONTEXTUAL VOCABULARY ACQUISITION AND RETENTION IN A2-LEVEL SECONDARY SCHOOL CLASSROOMS",
+   "abstract": "Although A2-level secondary school learners often recognize target vocabulary on paper, they frequently struggle to recall and use newly learned words accurately in spontaneous communication. This quasi-experimental study examined the impact of role-playing activities structured within a Task-Based Language Teaching (TBLT) framework on contextual vocabulary acquisition and delayed retention among A2-level schoolchildren (N = 51) across two intact classes over six weeks. An experimental group (n = 26) completed pre-task priming, interactive role-play cycles, and post-task language focus across everyday communicative scenarios, while a comparison group (n = 25) covered the same 36 target items through conventional textbook exercises. Performance was measured using a contextual and productive vocabulary test at pretest, immediate posttest, and an unannounced two-week delayed posttest, supplemented by classroom observations and learner reflections. Both groups improved immediately after instruction, but the TBLT role-play group achieved substantially higher immediate gains and retained markedly more vocabulary two weeks later, particularly in productive dialogue completion. Classroom observations further indicated reduced first-language reliance and stronger situational recall. The findings suggest that integrating structured role-play tasks into TBLT lessons helps elementary school learners convert passive vocabulary knowledge into durable, usable language.",
+   "authors": [
+    "Mardonova Mokhinbonu Shukhrat kizi"
+   ],
+   "date": "2026-11-30",
+   "url": "https://houghtonstreetreview.com/index.php/hsr/article/view/4024",
+   "venue": "HSR (London)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 2,
+   "q": "ロールプレイで英単語は覚えやすい？",
+   "summary": "中学生51人で、役割演技を取り入れた授業は教科書の練習より単語の定着が高く、2週間後も多く覚えていた。"
+  },
+  {
+   "id": "openalex:W7242394326",
+   "title": "A qualitative exploration of mental health and life transitions among young adults bereaved by suicide: An occupational perspective",
+   "abstract": "INTRODUCTION: Suicide bereavement is a distinct and complex form of grief, that can reshape mental health and everyday life during emerging adulthood. Although meaningful activities, also known as occupations, are implicated in adjustment after loss, occupation is rarely used as the organizing lens for understanding these experiences. OBJECTIVE: This study aimed to explore how the suicide loss experience shapes the mental health and life transitions of young adults from an occupational perspective. METHODS: Thirteen young adults bereaved by suicide participated in virtual, two-part biographical narrative interviews. Twenty-five interviews were analyzed using reflexive thematic analysis informed by bereavement, occupational and ecological models. FINDINGS: The overarching theme, grief as a constant over time, captured how grief remained as an ongoing presence in daily life. Two interconnected themes, navigating the loss and shifting of the self, described how participants managed grief alongside emerging adulthood transitions. Three subthemes, bearing diverse emotional loads, the elephant in the room, and reconstructing the occupational self, illustrated how emotional burdens, silence surrounding suicide, and changes in meaningful activity shaped participants' daily lives, mental health, and identities. CONCLUSION: This study highlights the complex influence of the suicide loss experience on the mental health and life transitions of young adults, identifying meaningful activities as playing a key role.",
+   "authors": [
+    "Monique Gill",
+    "Ming‐Jou Wu",
+    "Sakina J. Rizvi",
+    "Rebecca M. Renwick"
+   ],
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1371/journal.pone.0363754",
+   "venue": "PLoS ONE",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "tldr": "This study highlights the complex influence of the suicide loss experience on the mental health and life transitions of young adults, identifying meaningful activities as playing a key role.",
+   "score": 2,
+   "q": "自死遺族の若者は生活をどう歩むか？",
+   "summary": "自死で身近な人を亡くした若者13人への聞き取りで、悲しみは時間がたっても日常に続くと語られた。意味ある活動が大事だという。"
+  },
+  {
+   "id": "openalex:W7250732268",
+   "title": "MAKTABGACHA YOSHDAGI AQLI ZAIF BOLALAR NUTQI RIVOJLANISHINING O'ZIGA XOS XUSUSIYATLARI",
+   "abstract": "Maqolada maktabgacha yoshdagi aqli zaif (intellektual nuqsonli) bolalar nutqi rivojlanishining o'ziga xos xususiyatlari tahlil qilingan. Nutqning fonetik-fonematik, leksik-grammatik tomonlari, bog'lanishli nutq hamda nutqning kommunikativ va boshqaruvchi funksiyalaridagi kamchiliklar yoritilgan. Shuningdek, logopedik mashg'ulotlarning mazmuni, vazifalari va tashkil etish shakllari ko'rib chiqilgan.",
+   "authors": [
+    "Suvankulova Shaxnoza Karimkulovna",
+    "Mohira Komil qizi Tuychiyeva"
+   ],
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.5281/zenodo.25132793",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "psych",
+   "score": 1,
+   "q": "知的障害のある幼児の話し方は？",
+   "summary": "就学前の知的障害のある子どもの言葉の発達を、発音や語彙、文法、会話の面から分析した論文。言語療法の内容も扱う。"
+  },
+  {
+   "id": "openalex:W7235160211",
+   "title": "Research and Practice on Practical Cybersecurity Talent Development Based on Outcome-Based Education (OBE) in the Artificial Intelligence (AI) Era",
+   "abstract": "Artificial intelligence (AI) technologies are reshaping the landscape of network attack and defence; intelligent cyberattacks are emerging incessantly, while industrial technologies are undergoing rapid iteration. Traditional training models struggle to meet the requirements of modern engineering education and find it difficult to cultivate practical cybersecurity professionals who possess both engineering literacy and intelligent security response capabilities. Against the backdrop of AI development and the orientation of engineering education reform, this paper focuses on three core aspects: disciplinary development, optimization of engineering education, and enhancement of talent cultivation quality. By leveraging industry–education integration and university–enterprise collaboration mechanisms, this study integrates the Outcome-Based Education (OBE) approach throughout the entire process of engineering education and talent cultivation, thereby exploring an adapted practical-education pathway for intelligent-security talent training in the AI era. The research employs job competency standards and engineering education guidelines to reverse-engineer the curriculum system; introduces an intelligent attack and defence practical training module; establishes a progressive engineering practice teaching system encompassing “real-world scenarios, hands-on operations, practical training, and real combat exercises;” refines the comprehensive support system for education; and addresses the gaps in students’ practical skills in intelligent security. Practice has demonstrated that this innovative training model can effectively enhance the cybersecurity engineering education system, balance the development of students’ traditional attack and defence skills with their improvement in intelligent confrontation operational capabilities, significantly boost the employability of graduates, enable the continuous output of versatile practical engineering professionals for the industry, and enrich the practical training framework for cybersecurity engineering education in the AI era.",
+   "authors": [
+    "Xiaogang Yuan",
+    "Minghang Ni",
+    "Dezhi An",
+    "Jun Lu"
+   ],
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.3390/info17111159",
+   "venue": "Information",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "tldr": "Practice has demonstrated that this innovative training model can effectively enhance the cybersecurity engineering education system, balance the development of students’ traditional attack and defence skills with their improvement in intelligent confrontation operational capabilities, significantly boost the employability of graduates, and enrich the practical training framework for cybersecurity engineering education in the AI era.",
+   "score": 1,
+   "q": "AI時代のセキュリティ人材はどう育てる？",
+   "summary": "成果に基づく教育を軸に、企業と大学が協力してサイバーセキュリティの人材を育てる取り組みを紹介した。就職力も上がったという。"
+  },
+  {
+   "id": "openalex:W7252398436",
+   "title": "Wykorzystanie systemów sztucznej inteligencji w wyszukiwaniu orzecznictwa, ze szczególnym uwzględnieniem orzeczeń dotyczących niedopuszczalności skargi kasacyjnej w sądownictwie administracyjnym",
+   "abstract": "This article considers the possibilities and limitations of employing artificial intelligence (AI) systems for case law research, with a particular focus on so-called inadmissibility (and inadmissibility-style) decisions, issued under Section 104a and Section 110(5) of the Czech Code of Administrative Justice. When deciding on inadmissibility, the reasoning consists primarily of references to existing case law that already addresses the objections and arguments raised. These are often standardised objections and arguments, repeatedly asserted in many cases. The body of case law in such matters may be truly extensive, and it can be difficult for a human to process it comprehensively. Moreover, the time‑intensive processing of case law is incompatible with the very purpose of the inadmissibility concept, which is to reduce the burden on the courts and to achieve time efficiency. The findings underline that, in such cases, AI systems can serve as a promising supportive instrument in case law research.",
+   "authors": [
+    "Olga Pouperová"
+   ],
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.17951/ppa.2026.12.61-77",
+   "venue": "Przegląd Prawa Administracyjnego",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "AIは裁判例探しに使える？",
+   "summary": "チェコの行政裁判で、却下決定の根拠となる過去の判例をAIで探せるかを検討した。可能性と限界の両方を論じている。"
+  },
+  {
+   "id": "openalex:W7247539068",
+   "title": "Occupational safety knowledge, attitudes, and practices among Syrian workers in automobile repair workshops in Northwest Syria and Southern Türkiye",
+   "abstract": "Work-related injury and disease kill nearly 3 million workers and injure about 395 million each year. Automobile mechanics in low- and middle-income settings frequently report burns, cuts and musculoskeletal pain and rarely use personal protective equipment (PPE). Evidence for Syrian workers is lacking. We assessed occupational safety knowledge, attitudes, and practices among Syrian automobile repair workers in Northwest Syria and Southern Türkiye. In this analytical cross-sectional study (August–September 2024), 150 Syrian workers in Idleb, Northwest Syria ( n = 89), and Gaziantep, Southern Türkiye ( n = 61), were recruited by snowball sampling because no sampling frame of informal workshops exists. A 49-item Arabic questionnaire, self-completed or (for 8 illiterate workers) interviewer-administered, scored knowledge, attitude and reported practice separately; supporting a jack with a wooden log was classified as unsafe. Multivariable linear regression with robust standard errors adjusted site comparisons for education, training, experience and trade; sensitivity analyses addressed interview mode and clustering. All participants were male; 31 (20.7%) had attended a safety course. Most recognized acute hazards (welding flash, 147 [98.0%]), but fewer recognized noise as a cause of hearing loss (91 [60.7%]). Agreement with using respirators (49 [32.7%]) and helmets (34 [22.7%]) was low, and 136 (90.7%) reported supporting vehicles on wooden logs. Respirator agreement was no higher among spray painters and welders (12/36, 33.3%) than in other trades (37/114, 32.5%). After adjustment, workers in Southern Türkiye scored higher for knowledge (β 2.6 points, 95% CI 1.2–4.0), attitude (3.1, 1.4–4.7) and practice (2.6, 0.5–4.7), but not PPE use (1.2, − 0.3 to 2.6). Training was associated with knowledge (2.6, 0.7–4.4) and attitude (2.3, 0.1–4.5); education was not. Self-reported health complaints did not differ by site. Workers recognized acute hazards but reported little task-relevant PPE use and widespread unsafe vehicle support. Their attitudes favoured precautions in general more than wearing specific PPE items. Scores were higher in Southern Türkiye after adjustment, but the reasons were not measured. Workshop-level controls for which owners are responsible, such as axle stands, ventilation and fire precautions, should be prioritised alongside practical training and accessible PPE.",
+   "authors": [
+    "Samer Zakour",
+    "Salih Mollahaliloğlu",
+    "Nimetcan Mehmet Orhun"
+   ],
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1186/s12889-026-30714-0",
+   "venue": "BMC Public Health",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "society",
+   "score": 2,
+   "q": "修理工は安全をどこまで守る？",
+   "summary": "シリア人の自動車修理工150人の調査で、危険は知っていても呼吸用保護具に賛成する人は32.7%と低く、9割が木の丸太で車を支えていた。"
+  },
+  {
+   "id": "openalex:W7250257245",
+   "title": "Interobserver Reliability in the Analysis of Computed Tomographic Contrast Tenography for Evaluation of Equine Digital Flexor Tendon Sheath Pathology in 40 Clinical Cases",
+   "abstract": "Digital flexor tendon sheath (DFTS) pathology is commonly diagnosed in equine athletes. The imaging modalities most frequently used for DFTS diagnostics include ultrasonography and radiography, but the detection of Manica flexoria and flexor tendon lesions remains challenging. The objective of this retrospective study was to evaluate DFTS intra-thecal pathology based on computed tomography (CT) and contrast CT tenography (CTt) and assess agreement between CT images and tenoscopy findings. Clinical cases with confirmed DFTS tenosynovitis (n = 40) that underwent CT, CTt, and tenoscopy were included in the study. CT and CTt images were reviewed by two blinded and independent radiologists who graded image quality as well as presence, severity, and localization of DFTS intra-thecal findings. Tenoscopy was retrospectively evaluated by an equine surgeon who was equally blinded to the imaging findings. Agreement was substantial between CTt and the gold standard tenoscopy for the identification of MF tears (kappa = 0.68), fair for the detection of deep digital flexor tendon (DDFT) border lesions (kappa = 0.29), and DDFT fibrillation (kappa = 0.39). Interobserver reliability was substantial for the detection of MF tears (kappa = 0.65) and moderate for recognition of DDFT border lesions (kappa = 0.51) in CTt images. Flexor tendon enlargement, core lesions, soft tissue mineralizations, and proximal sesamoid bone osseous changes were diagnosed during CT/CTt evaluation only. Additionally, the preoperative determination of lesion laterality as well as the recognition of intra-thecal adhesions and subcutaneous thickening based on CT/CTt aided decisions concerning the surgical recumbency and approach. In conclusion, CT combined with CTt is an advanced imaging tool that provides diagnostic information complementary to tenoscopy in clinical cases presenting with DFTS tenosynovitis.",
+   "authors": [
+    "Eva M. T. Müller",
+    "Katrien Vanderperren",
+    "Natalie Baudisch",
+    "Roswitha Merle"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1111/vru.70271",
+   "venue": "Veterinary Radiology & Ultrasound",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "CT combined with CTt is an advanced imaging tool that provides diagnostic information complementary to tenoscopy in clinical cases presenting with DFTS tenosynovitis and aided decisions concerning the surgical recumbency and approach.",
+   "score": 1,
+   "q": "馬の腱鞘の病気はCTでどこまで分かる？",
+   "summary": "馬の腱鞘の炎症40例で、造影CTと内視鏡の所見を比べた。CTは内視鏡と補い合う情報を与え、手術方法の決定にも役立った。"
+  },
+  {
+   "id": "openalex:W7250231342",
+   "title": "Single-nucleus RNA sequencing delineates transcriptomic programs in canine soft tissue sarcomas",
+   "abstract": "Canine soft tissue sarcomas (STS) represent a heterogeneous group of mesenchymal tumors that are locally aggressive yet exhibit relatively low metastatic potential. Despite their histological diversity, canine STSs are treated uniformly, largely due to limited understanding of the molecular mechanisms of tumor development. Here, we report the first single-nucleus RNA sequencing study of canine STS, with the aim to perform exploratory transcriptomic profiling of tumor and tumor microenvironment at a single-cell resolution. Single-nucleus transcriptomic profiling was conducted on surgically excised canine STS samples ( n = 8). Following data integration, unsupervised clustering, differential gene expression analysis, gene signature analysis, and computational cell–cell interaction inference were performed to characterize each cluster. Five major cell populations, including tumor cells, proliferative tumor cells, immune cells, endothelial cells, and pericytes, were identified. Tumor cells exhibited shared extracellular-matrix-related features across analyzed samples. Analysis of the immune cell cluster revealed myeloid cell populations, particularly macrophages exhibiting M2-like tumor-associated phenotypes, as the dominant population. A subset of macrophages displayed angiogenic signatures. Cell-cell interaction analysis identified multiple putative ligand-receptor interactions between tumor cells and stromal or immune populations. Notably, signaling pathways involving VEGF, IGF, PDGF, FGFR, Notch, and non-canonical TGFβ signaling emerged as potential transcriptional characteristics of tumor and microenvironmental crosstalk, although these associations require future protein-level and functional validation. This study presents the first single-cell transcriptomic atlas of canine STS, characterizing both the tumoral and their microenvironmental transcriptomes. We show that tumor-associated macrophages dominate the immune infiltrate and may communicate with tumor cells via receptor tyrosine kinase signaling. These findings provide a foundational resource for future translational research and highlight potential candidates as therapeutic targets to improve the clinical management of canine STS.",
+   "authors": [
+    "Ryohei Yoshitake",
+    "Helene Philibert",
+    "Kohei Saeki",
+    "Behzad M. Toosi"
+   ],
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1186/s44356-026-00087-y",
+   "venue": "Veterinary Oncology",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "tldr": "It is shown that tumor-associated macrophages dominate the immune infiltrate and may communicate with tumor cells via receptor tyrosine kinase signaling, characterizing both the tumoral and their microenvironmental transcriptomes.",
+   "score": 2,
+   "q": "犬の肉腫は細胞ごとにどう違う？",
+   "summary": "犬の軟部肉腫8検体で、1つの核ごとの遺伝子発現を調べた。免疫細胞ではマクロファージが多く、腫瘍細胞と信号をやり取りしうる。"
+  },
+  {
+   "id": "openalex:W7249772410",
+   "title": "Assessment of respiratory sounds in Standardbred trotters under field conditions using microphone and kinematic data",
+   "abstract": "BACKGROUND: Respiration is key to equine performance, but monitoring the function and performance of the respiratory system during exercise remains challenging as the methods are often impractical and invasive. The well-known one-to-one coupling of strides and respiration in canter and gallop does not exist in trot but it is not known whether other less straightforward relationships exist. OBJECTIVES: The aim of this study was to use microphone-derived and kinematic data together with blood lactate measurements to explore breathing patterns and possibly locomotion-respiratory coupling in Standardbred trotters during high-speed trot. STUDY DESIGN: Experimental repeated-measures field study. METHODS: Thirteen Standardbred trotters were equipped with an omnidirectional microphone on the nose and nine inertial measurement units. Data on respiration, kinematics and blood lactate were collected and analysed. RESULTS: Exhalations exhibited a higher sound intensity than inhalations and differences in respiration patterns were related to frequency, consistency and type of sound. Respiration duration (0.56 ± 0.04 s vs. 0.65 ± 0.04 s; p < 0.0001), exhalation duration (0.18 ± 0.02 s vs. 0.26 ± 0.02 s; p < 0.0001) and exhalation/respiration duty factor (ERDF) (31.9% ± 1.49% vs. 40.2% ± 1.47%; p < 0.0001) were significantly higher at the end of the high-speed trot segment compared with the beginning. Horses classified as highly asymmetrical showed a significantly lower ERDF than symmetrical horses (32.8% ± 1.8% vs. 39.0% ± 1.6%; p = 0.028). MAIN LIMITATIONS: There was no synchronisation between respiratory (microphone) and locomotor (IMU) data and horses were not subjected to clinical orthopaedic or respiratory examinations prior to inclusion. CONCLUSIONS: Microphone-derived data capture detailed information on respiratory dynamics in exercising horses, enhancing our understanding of the respiratory response to training and how it is possibly affected by conditions.",
+   "authors": [
+    "Rhana Mackie Aarts",
+    "Jeanne I. M. Parmentier",
+    "P. René van Weeren",
+    "Emmanuelle Van Erck"
+   ],
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1002/evj.70382",
+   "venue": "Equine Veterinary Journal",
+   "source": "OpenAlex",
+   "lang": "en",
+   "cites": 0,
+   "account": "vet",
+   "score": 3,
+   "q": "走る馬は息をどう合わせている？",
+   "summary": "ギャロップと違い、速歩では歩調と呼吸の関係がよく分からなかった。13頭にマイクを付け、走るほど呼吸が長く吐く時間も長くなると分かった。"
+  },
+  {
+   "id": "doi:10.11361/journalcpij.60.1226",
+   "title": "温泉街における回遊性指標の構築と人流データを用いた検証",
+   "title_en": "Construction of Walkability Indicators in Hot Spring Towns and Verification Using Human Flow Data",
+   "abstract": "本研究では、長期滞在型から周遊型へと観光トレンドが変化しつつある温泉街において、客観的な歩きやすさの指標を構築することを目的とする。KDDI Locational Analyzerの人流データを用いて、歩行者回遊に影響を与える要因を分析し、定量化する手法を提案する。本研究では、重回帰分析を用いて歩行時間に影響する主要変数を特定し、町の規模とアクセスの2軸に基づいて温泉街をクラスター化することの有効性を評価した。その結果、観光客を中心とした施設分布や都市構造が循環に大きな影響を与えることが示唆され、観光計画や地域活性化への示唆が得られた。",
+   "authors": [
+    "永井 佑季",
+    "蕭 耕偉郎",
+    "瀬田 史彦"
+   ],
+   "date": "2025",
+   "venue": "都市計画論文集",
+   "url": "https://www.jstage.jst.go.jp/article/journalcpij/60/3/60_7002/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "温泉",
+   "account": "jstage",
+   "score": 2,
+   "q": "温泉街の歩きやすさは数字で測れる？",
+   "summary": "携帯の人流データを使い、温泉街の歩行時間に効く要因を重回帰で調べた。町の規模とアクセスで街を分類する方法が有効かを評価した。"
+  },
+  {
+   "id": "doi:10.3313/jls.63.159",
+   "title": "火山地域周辺の酸性河川における水質特性の空間分布",
+   "title_en": "Spatial variations in water quality of acidic rivers around volcanic areas in Japan",
+   "abstract": "代表的な酸性河川として, 山形県蔵王温泉と秋田県玉川温泉の周辺流域を対象に, その主要因となる酸性水の流入地点から酸性河川の最下流部, そして, 大きな河川に合流するまでの複数地点で, その流下に伴う水質特性の空間分布を調査した。蔵王温泉周辺流域では, 強酸性の酢川ならびに蔵王川の流入により, 須川のpHが大きく低下し, 最上川に流入するまでは, 相対的に低いpHを示した。最上川への流入後, 特に須川合流の影響は認められなかった。玉川温泉周辺流域では, 大噴からの酸性水の大部分は中和および希釈処理され, その放流水などが流入する渋黒川では, 中和処理や希釈による一定の効果が確認された。その下流にある田沢湖では, 依然として水質改善目標値 (pH6.0) を満たしていなかったが, 神代湖では, 農業用水基準値 (pH6.0～7.5) を十分に満たしていた。雄物川合流後, これらの河川水の流入による影響は, 確認されなかった。",
+   "authors": [
+    "斎藤 健志",
+    "渡部 直喜"
+   ],
+   "date": "2026",
+   "venue": "日本地すべり学会誌",
+   "url": "https://www.jstage.jst.go.jp/article/jls/63/4/63_159/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "温泉",
+   "account": "jstage",
+   "score": 2,
+   "q": "酸性の川は下流でどこまで戻る？",
+   "summary": "蔵王と玉川温泉周辺の酸性河川を調べた。田沢湖はpH6.0の目標に届かず、神代湖は農業用水の基準を満たした。"
+  },
+  {
+   "id": "doi:10.2208/jscejj.25-18064",
+   "title": "青森県青森市「浅虫海づり公園」を通じてみた海釣り施設の事業継続要件に関する研究",
+   "title_en": "A STUDY ON BUSINESS REQUIREMENTS FOR SEA FISHING FACILITIES IN THE “ASAMUSHI SEA FISHING PARK”, AOMORI CITY, AOMORI PREFECTURE",
+   "abstract": "わが国では，2023年3月に国土交通省が公表した「命を振るうみなとの地域振興プロジェクト」を受け，行政財産となる既存防波堤や港湾緑地等を多目的に使用する「海釣り施設」に注目が集まっている．この施設は，地域固有の体験型観光として，地域振興の核となり得ることから，今後，導入を促進していくべきと考えるが，長期運営してきた「海釣り施設」の事業継続要件は明らかにされていない．そこで本研究では，35年以上にわたり継続運営している青森県青森市「浅虫海づり公園」に着目し，構想段階から現在までの事業内容と周辺地域との関係性の変遷を捉えた．その結果，構想・計画期，事業初動期，民間移行期，事業発展期の4期に大別するとともに，事業段階ごとの5つの示唆（事業継続要件）を導出した．",
+   "authors": [
+    "常松 美咲",
+    "岡田 智秀",
+    "田島 洋輔"
+   ],
+   "date": "2025",
+   "venue": "土木学会論文集",
+   "url": "https://www.jstage.jst.go.jp/article/jscejj/81/18/81_25-18064/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "温泉",
+   "account": "jstage",
+   "score": 2,
+   "q": "海釣り施設が35年続くコツは？",
+   "summary": "青森の浅虫海づり公園の歴史を4期に分けて調べ、事業を長く続けるための5つの条件を導いた。"
+  },
+  {
+   "id": "doi:10.11236/jph.25-150",
+   "title": "過去の国内事例から考えるレジオネラ症集団感染への対応と対策",
+   "title_en": "Public health responses and preventive measures for legionellosis outbreaks in Japan: Lessons from past cases",
+   "abstract": "Objective Several outbreaks of legionellosis in Japan have been attributed to baths. This study aimed to analyze past cases to inform outbreak responses and preventive measures. Methods This study was conducted as part of a narrative review. The target cases were 36 major outbreaks that occurred in Japan between 2000 and 2023, and the sources of infection were bathing facilities, excluding baths on cruise ships and ferries. Relevant literature was searched using publicly available information, including J-STAGE, Google Scholar, and the Ministry of Health, Labour and Welfare, as well as related governmental sources, with keywords such as \"date of occurrence,\" \"prefecture,\" and \"legionellosis.\" The extracted literature was descriptively analyzed, focusing on facility characteristics, deficiencies in sanitary management, and local government responses and their rationale. Results Nineteen cases were analyzed. Regarding facility characteristics, 52.6% (10/19) used hot spring water and 78.9% (15/19) had at least one additional facility such as open-air baths, recirculating systems, or bubble-generating devices. Regarding deficiencies in sanitary management, 63.2% (12/19) had inadequate control of the free residual chlorine concentration in bath water and 47.4% (9/19) had deficiencies in self-management manuals and checklists. Regarding local government responses and their rationale, based on the date of the first reported case, voluntary suspension requests were issued on average 3.9 days later, public announcements 12.0 days later, and business suspension orders 16.7 days later. Voluntary suspension requests were based on either or both inspection results and multiple patient reports in 81.8% (9/11) of the cases, public announcements on culture test results in 85.7% (6/7), and business suspension orders on genetic matches between environmental and clinical strains in 90.0% (9/10).Conclusion These findings suggest that the use of hot spring water and presence of additional facilities are risk factors for legionellosis outbreaks. Prevention requires adequate control of the free residual chlorine concentration in bath water and proper implementation of self-management manuals and checklists, with the latter being verified before or immediately after the opening of the facility. The rationale for local government intervention appears to be the inspection results and multiple patient reports for voluntary suspension requests, culture test results for public announc",
+   "authors": [
+    "坂田 裕介",
+    "堀元 栄詞"
+   ],
+   "date": "2026",
+   "venue": "日本公衆衛生雑誌",
+   "url": "https://www.jstage.jst.go.jp/article/jph/73/10/73_25-150/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "温泉",
+   "account": "jstage",
+   "score": 3,
+   "q": "温泉でレジオネラはなぜ集団感染する？",
+   "summary": "2000〜2023年の浴場の集団感染のうち19件を調べた。塩素の管理不足が63.2%で、温泉水や循環設備のある施設に多かった。"
+  },
+  {
+   "id": "doi:10.2208/jscejj.25-13315",
+   "title": "鉄道乗車中人員を対象とした緊急地震速報の猶予時間と列車制御の有効性の評価",
+   "title_en": "EVALUATION OF WARNING TIME PROVIDED BY JMA EARTHQUAKE EARLY WARNING FOR ONBOARD PASSENGERS AND EFFECTIVENESS OF TRAIN CONTROL",
+   "abstract": "本研究は，鉄道乗車中人員を対象として，列車停止に要する時間を考慮して緊急地震速報の猶予時間，および，列車制御の有効性を評価したものである．まず，駅別乗降客数と駅間通過人員のデータに基づいて時間帯ごとの乗車中人員を推定し，S波猶予時間および震度分布との関係を時空間的に示した．次に，南海トラフ地震の震源域の中から東南海地震相当の震源域を対象として，列車停止時間を考慮した猶予時間と鉄道乗車中人員の関係を評価し，在来線と新幹線について列車停止が間に合わない領域をそれぞれ明らかにした．次に，在来線と新幹線について列車走行速度を実測し，列車停止が間に合わない領域や，S波到達後に列車が停止するまでの走行距離について分析し，緊急地震速報に基づく列車制御の有効性を検証した．",
+   "authors": [
+    "森永 昇梧",
+    "焦 禹禹",
+    "熊野 颯",
+    "能島 暢呂"
+   ],
+   "date": "2026",
+   "venue": "土木学会論文集",
+   "url": "https://www.jstage.jst.go.jp/article/jscejj/82/13/82_25-13315/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "城",
+   "account": "jstage",
+   "score": 3,
+   "q": "地震の速報で列車は間に合って止まる？",
+   "summary": "南海トラフの東南海地震相当を想定し、乗車中の人数と緊急地震速報の猶予を比べた。在来線と新幹線で停止が間に合わない地域を示した。"
+  },
+  {
+   "id": "doi:10.11361/reportscpij.23.4_677",
+   "title": "南東北三県における町屋群の残存概況及び外観特性の分布",
+   "title_en": "REMAINING OVERVIEW AND DISTRIBUTION OF EXTERIOR CHARACTERISTICS ON MACHIYA IN THE THREE PREFECTURES OF SOUTHERN PART OF TOHOKU REGION IN JAPAN",
+   "abstract": "本研究は、全国調査の一環として、東北南部三県における町屋の残存概況及び棟向きや外観特性の分布を明らかにすることを目的としている。主な結果は以下のとおりである。残存棟数および密度の上位42集落のうち、15集落はこれまでの町並みに関する文献で言及されていない。145集落を調査した結果、140の集落において、妻入および複合型が優勢であることが明らかとなった。したがって、南東北三県では主に妻入住宅を特徴とする地域であるといえる。",
+   "authors": [
+    "于 子珂",
+    "岡崎 篤行"
+   ],
+   "date": "2025",
+   "venue": "都市計画報告集",
+   "url": "https://www.jstage.jst.go.jp/article/reportscpij/23/4/23_677/_article/-char/ja/",
+   "source": "J-STAGE",
+   "lang": "ja",
+   "topic": "城",
+   "account": "jstage",
+   "score": 2,
+   "q": "東北の古い町家は妻入りが多い？",
+   "summary": "南東北3県の145集落を調べ、140集落で妻入りと複合型が多かった。町並みの文献に出ない集落も15あった。"
+  }
+ ]
+}
