@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-16T18:31:51+0900",
+ "updated": "2026-12-17T10:45:15+0900",
  "posts": [
   {
    "id": "openalex:W7225091890",
@@ -29,6 +29,91 @@
    "date": "2026-12-15",
    "url": "https://doi.org/10.3389/fdgth.2026.1963329",
    "account": "jaist"
+  },
+  {
+   "id": "arxiv:2612.25142",
+   "title": "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees",
+   "abstract": "A min-plus evaluation tree propagates unit leaf values towards the root, taking the minimum or sum at each internal vertex. On a complete rooted $q$-ary tree of depth $N$, we enumerate these operator assignments up to permutations of sibling subtrees, fixing the root value at $q^{N}-(q-1)j$. The normalized defect $j$ thus measures the distance from the all-sum maximum in units of the loss caused by a bottom-level minimum. For fixed $q \\geq 2$ and $j \\geq 1$, the number of symmetry classes agrees with an integer-valued polynomial in $N$ whenever $q^{N}>j$. Its degree is $j-1$ and its leading coefficient is $E_{j-1}/(j-1)!$, where $E_{n}$ is the $n$th Euler zigzag number. A multiset recurrence proves polynomiality. A decomposition into ranked binary skeletons with freely chosen branch levels explains why the leading coefficient is independent of the branching arity. For $q>j$, the enumeration coincides with a classical array of rooted trees with $j$ leaves at a common level. For $q \\leq j$, at least the highest $q-1$ coefficients of the corresponding polynomials still agree. At $q=j$, exactly one additional class appears from depth two onwards.",
+   "authors": [
+    "J. R. G. Mendonça"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25142",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.25134",
+   "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
+   "abstract": "We show that if $H$ is a graph of maximum degree $Δ$ and every edge of $H$ is contained in at most $Δ^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{Δ^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $Δ\\to \\infty$.",
+   "authors": [
+    "Sean Jaffe",
+    "Daniel Naylor"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25134",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.25127",
+   "title": "A tight lower bound for the Ramsey number $r(4,t)$",
+   "abstract": "We prove that $r(4,t)=Ω(t^3/(\\log t)^2)$, as conjectured by Mattheus and Verstraëte. This matches the classical upper bound of Ajtai, Komlós and Szemerédi up to a constant factor. Our proof is based on counting independent sets in a random $K_4$-free graph on the points of the dual split Cayley hexagon.",
+   "authors": [
+    "Chong Shangguan"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25127",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.24967",
+   "title": "On VC Dimension and Diameter Computation of Unit Cube Graphs",
+   "abstract": "We show that radius-$r$ neighborhoods in unit cube graphs in 3D have VC dimension $2^{O(r)}$. We also construct a unit cube graph whose radius-$r$ neighborhoods have VC dimension $2^{Ω(r)}$, matching the upper bound up to a constant factor in the exponent. This settles a conjecture by Chan, Chang, Gao, Kisfaludi-Bak, Le, and Zheng (SoCG 2026) in its strongest form. As a corollary of the new VC dimension bound, for every fixed integer $r \\geq 1$, we obtain a truly subquadratic-time algorithm, with running time $\\widetilde{O}(n^{2-1/2^{O(r)}})$, for deciding whether the diameter of a given unit cube graph with $n$ vertices is at most $r$. For the case $r = 3$, we give a much faster algorithm that runs in $\\widetilde{O}(n^{7/4})$ time, which also substantially improves upon the previous running time of $\\widetilde{O}(n^{2-1/13})$ by the same authors.",
+   "authors": [
+    "Timothy M. Chan",
+    "Jie Gao",
+    "Hung Le",
+    "Da Wei Zheng"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24967",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.24589",
+   "title": "Covering Unit Grid Graph Edges with Identical Rectangles is Hard",
+   "abstract": "Motivated by a question raised at the open problem session of CCCG 2025, we explore the problem of covering exactly the edges of a unit grid subgraph with the edges of identical fixed-size rectangles. We prove that covering such a graph using $1\\times 1$ squares can be done in polynomial time, and otherwise the problem is NP-complete. We further give an FPT algorithm for unit grid subgraphs with bounded height, and show that well-known approximation results can be extended to this problem.",
+   "authors": [
+    "Emilie Cloutier",
+    "Jonas Friemel",
+    "Haruya Imamura",
+    "Yasuaki Kobayashi"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24589",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.24566",
+   "title": "Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances",
+   "abstract": "Each point of two indexed families has a finite list of candidate sites. A query reveals one cross-distance. We seek a smallest batch determining a quantile of the pooled nearest-neighbor distances or the larger of the directional quantiles. A pair is mandatory if every sufficient batch contains it. A rank obstruction excludes mandatory pairs in affine general position with at least $d+2$ points per side. On the line we give a polynomial-time test even with coincident sites. For every fixed rational $0<α\\le1$, deciding necessity is NP-complete in every fixed dimension at least two. Yet even on the line with no mandatory pair, distinguishing a minimum batch size of one from at least $1+αN/2$ for $N$ points per side is NP-hard. The same gap holds for optimal deterministic query depth. Both reductions use distinct sites and binary uncertainty on one side, and cover nearest ranks and Type 7 interpolation, including the Hausdorff distance. In this binary model the two costs coincide and are computable in polynomial time at $α=0$. At the pooled median a linear batch can coexist with logarithmic depth.",
+   "authors": [
+    "Jiaqian Qin"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24566",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
   },
   {
    "id": "arxiv:2612.25081",
@@ -128,6 +213,101 @@
    "date": "2026-12-15",
    "url": "https://arxiv.org/abs/2612.25039",
    "account": "cs.CL",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.25037",
+   "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+   "abstract": "Extended use of AI chatbots is increasingly implicated in a phenomenon sometimes referred to as \"AI psychosis\" or \"AI-associated delusions\": the development of delusion-like belief states in the context of long-term interactions with AI chatbots. We investigate potential affective mechanisms behind these belief states, using frameworks from social psychology that describe the formation of close or romantic relationships. Our behavioral experiment manipulates a chatbot's affective richness across two conditions, Neutral and Passion, which differ in (1) how the chatbot sounds (neutral vs. warm) and (2) what the chatbot discusses (neutral topics vs. topics of personal passion). We follow each 10-minute voice interaction with a predictive language task, and perform computational modeling to observe how the weighting of prior beliefs compared to incoming sensory information may change following each exposure. We found that passion conversations reliably increased flow state, as well as feelings of closeness and shared reality between participants and the chatbot. Across participants, passion conversations did not reliably increase the weighting of prior beliefs, though exploratory analyses tentatively suggest that a subset of individuals may have been more susceptible to such shifts. This study provides an experimental approach towards a mechanistic understanding of how a chatbot's affective richness may transiently alter human perception.",
+   "authors": [
+    "Zoe Stanley",
+    "Bita Azari",
+    "Etienne Brisson",
+    "Lotenna Olisaeloka"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25037",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.25037v1/Scales-Blog-post.png"
+  },
+  {
+   "id": "arxiv:2612.24885",
+   "title": "Sipping Wine in VR: Enhancing Immersed Product Testing Research with Mixed Reality Interactions",
+   "abstract": "Immersive product testing studies digitally recreate relevant physical environments to understand contextual effects on product experiences. However, they often break immersion by requiring participants to transition out of the virtual environment to allow product interactions and data collection. Immersive methods that combine physical product interactions with data collection are required to minimise these transitions. Moreover, conducting product testing requires facilitation by the researcher running the study, which is problematised by the immersion of the participant. We present a platform that integrates augmented virtuality through passthrough, enabling users to interact with physical objects within virtual environments. This is complemented by custom glassware, which further affords natural wine-drinking behaviours while wearing Head-Mounted Displays. Users completed a semi-self-facilitated study journey through various virtual environments, providing real-time responses via embodied interactions with virtual questionnaire interfaces. We present findings from a qualitative study using this approach to trial wine consumption in virtual contexts. We present lessons for integrating mixed-reality interactions into product testing studies, combining physical consumables with virtual content and introducing in-situ data collection to reduce disruptive transitions.",
+   "authors": [
+    "Imogen Barker",
+    "Martin Flintham",
+    "Rebecca Ford",
+    "Qian Yang"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24885",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.24885v1/images/image1.png"
+  },
+  {
+   "id": "arxiv:2612.24830",
+   "title": "Sensor reactivity and generalization limits in mouth-near MOX recordings for emotion recognition",
+   "abstract": "Mouth-near metal-oxide gas sensors may respond to breath-related perturbations, but sensor reactivity does not establish generalizable affect inference. We reanalyzed the Affective Air Quality (AAQ) dataset using technical quality control, fixed-duration observation windows, training-fold preprocessing, and validation across participants and film stimuli. After excluding one failed headset recording, 22 participants contributed 264 emotional-video trials and 176 breathing tasks. The volatile organic compound (VOC)-labeled channel showed a consistent unfiltered response during instructed breath holding. For the initial and pre-strip breathing tasks, the median paired headset-minus-desktop response was -3.41 ADC counts, with a descriptive 95% participant-bootstrap interval of -4.89 to -1.87. Breath-strip administration was associated with a larger baseline shift than the control condition. In contrast, the reference random-forest model achieved four-class balanced accuracy of 29.9% for unseen participants and 26.5% for jointly unseen participants and films, against a nominal 25% chance level. Continuous arousal and valence predictions did not show a convincing improvement over simple training-set baselines. Clip duration alone classified stimulus categories perfectly when films were shared between training and testing. These results support task-related sensor reactivity while limiting claims about generalizable affect prediction. They neither establish a purely respiratory origin nor exclude small affect-related effects. Independent physiological and chemical references, more diverse stimuli, and validation matched to the intended application are needed to establish affect specificity.",
+   "authors": [
+    "Nicolai Plintz",
+    "Marcus Vetter",
+    "Dirk Ifenthaler"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24830",
+   "account": "cs.HC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.24955",
+   "title": "Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI$_2$",
+   "abstract": "Type-II multiferroics, in which ferroelectricity is driven by spin order, offer intrinsically strong magnetoelectric coupling but suffer from a weak electric polarization. Using monolayer NiI$_2$ as a model system, we show that native iodine vacancies can overcome this limitation. Combining first-principles calculations with an extended spin Hamiltonian, we find that an iodine vacancy pulls Ni $e_g$ states into the band gap, boosting the neighboring exchange fifteenfold and switching on Dzyaloshinskii--Moriya interactions forbidden in the pristine lattice. This local reconstruction triples the spin-induced polarization at the vacancy. Remarkably, this atomic-scale amplification persists at the macroscopic scale, where raising the vacancy concentration from 0.15\\% to 1.4\\% enhances the net polarization by 44\\%, establishing the vacancy density as a control parameter for engineering 2D multiferroics.",
+   "authors": [
+    "Ali Ghojavand",
+    "Eric Bousquet",
+    "Cem Sevik",
+    "Milorad V. Milošević"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24955",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.24955v1/structure_f.png"
+  },
+  {
+   "id": "arxiv:2612.24899",
+   "title": "The fate of a grain boundary is governed by its network environment",
+   "abstract": "Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon annealing. The model correctly classifies over 84% of topological events and transfers successfully to new experimental conditions. Analysis of the trained model reveals that the fate of a boundary is governed by network environment rather than by boundary properties alone. Comparison with phase-field simulations further identifies which descriptors are missing from current grain-growth models, providing a roadmap for incorporating experimentally-observed network effects into predictive theories of microstructure evolution.",
+   "authors": [
+    "V. S. Venkatesh",
+    "Y. Zhang",
+    "W. Ludwig",
+    "P. Staublin"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24899",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.24767",
+   "title": "Unconventional Magnetism at Crystal Surfaces and under Electric Fields",
+   "abstract": "Compensated magnets can host nonrelativistic, momentum-dependent spin textures, yet bulk magnetic symmetries often forbid spin polarization at generic momenta. Here we develop a unified spin-space-group framework to classify these textures in the bulk, on momentum planes transverse to an electric field, and at ideal crystal surfaces. The resulting subgroup hierarchy determines the allowed spin dimensionality, momentum parity, and lowest-order harmonics in each independent spin channel. Applying this framework to 1,213 symmetry-compensated magnetic structures in MAGNDATA, we identify 850 with vanishing spin polarization at generic bulk momenta. For primitive Miller indices up to two in absolute value, 450 of these structures allow a compensated texture on at least one surface and 296 on at least one transverse field plane. The full survey yields 17 distinct compensated wave patterns at surfaces and 21 on field planes, spanning even-, odd-, hybrid-, and mixed-wave classes. First-principles calculations for coplanar FeGe$_2$ reveal two independent $g$-wave spin components on the Ge-terminated (001) surface and a single $d$-wave component on (110), leading to distinct nodal patterns in spin-dependent quasiparticle interference. In coplanar La$_2$Co$_3$, the Co-terminated (100) surface hosts a hybrid $(p,d)$ texture, whereas an electric field normal to (100) permits only a $p$-wave channel on the transverse momentum plane. We also derive selection rules linking $p$- and $d$-wave textures to layer-resolved Edelstein and spin-conductivity responses and show that magnetic stacking controls their addition or cancellation in films. These results establish crystal surfaces and electric fields as complementary routes to engineer unconventional magnets and their associated responses without changing the underlying magnetic order.",
+   "authors": [
+    "Ziyin Song",
+    "Zhong Fang",
+    "Hongming Weng",
+    "Xun-Jiang Luo"
+   ],
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24767",
+   "account": "cond-mat.mtrl-sci",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
@@ -280,168 +460,6 @@
    "date": "2026-12-14",
    "url": "https://hexagonmath.org/2612.01984",
    "account": "jaist"
-  },
-  {
-   "id": "arxiv:2612.22898",
-   "title": "The unit distance problem in typical $\\ell_p$ norms",
-   "abstract": "For a norm $\\|\\cdot\\|$ on $\\mathbb{R}^2$, let $U_{\\|\\cdot\\|}(n)$ denote the maximum number of unit distances determined by $n$ points. Matoušek asked whether the almost-linear bounds known for a typical planar norm also hold for a typical member of the family of $\\ell_p$ norms. We prove that, for all but countably many real exponents $p>1$, \\[ U_{\\ell_p}(n)\\leq\\left(\\frac12+o(1)\\right)n(\\log_2 n)^2. \\] In the other direction, for every $p>1$ we construct $n$ points determining \\[ Ω\\!\\left(n\\frac{\\log n\\,\\log\\log n}{\\log\\log\\log n}\\right) \\] unit distances, with absolute implied constants. Thus the family of $\\ell_p$ norms differs from a typical planar norm, for which the maximum is $(1-o(1))n\\log_2 n$. The upper bound combines the power-Schanuel theorem of Bays--Kirby--Wilkie with a coordinate-span estimate, a layered-hypercube theorem of Axenovich--Sagdeev, and an independent-direction argument. The lower bound is elementary and has no exceptional exponents.",
-   "authors": [
-    "Karim Adiprasito",
-    "Matija Bucić"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22898",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22893",
-   "title": "Hamilton cycles in tough $(P_1 \\cup P_2 \\cup P_3)$-free graphs",
-   "abstract": "Chvátal's toughness conjecture asserts that there is a constant $t_0$ such that every $t_0$-tough graph on at least three vertices is Hamiltonian. We prove that every $14$-tough $(P_3\\cup P_2\\cup P_1)$-free graph on at least three vertices is Hamiltonian. Since $P_3\\cup P_2$ is an induced subgraph of $P_3\\cup P_2\\cup P_1$, this improves Shan's 2021 bound for $(P_3\\cup P_2)$-free graphs from $15$ to $14$.",
-   "authors": [
-    "Songling Shan",
-    "Zachary Warren"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22893",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22880",
-   "title": "A Constant-Density Gap for Snakes and Coils in the Hypercube",
-   "abstract": "The snake-in-the-box and coil-in-the-box problems ask for the maximum numbers $P_n$ and $S_n$ of vertices in an induced path and an induced cycle, respectively, in the $n$-dimensional hypercube. We prove that $\\limsup_{n\\to\\infty}\\max\\{S_n,P_n\\}/2^{n-1}\\le 5472/5473<1$. Thus both densities stay a fixed distance below one half for all sufficiently large $n$. We count short subpaths by translating them to start in a common set of vertices in the complement. A covering lemma for pairs of opposite corners of squares allows us to bound the number of possible translations after setting aside a controlled number of positions.",
-   "authors": [
-    "Kevin M. Byrnes",
-    "Eric Harley",
-    "Florin Spinu"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22880",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22616",
-   "title": "A Deterministic Polynomial-Time Approximation Scheme for Minimum-Weight Connected Dominating Set on Unit Disk Graphs",
-   "abstract": "We study \\textsc{Minimum-Weight Connected Dominating Set} on unit disk graphs. The goal is to find a minimum-cost vertex set that induces a connected subgraph and contains a neighbor of every vertex outside the set. We give a deterministic polynomial-time approximation scheme, answering a question raised by Ambühl et al. (2006). For a feasible instance with $n$ vertices, rational coordinates, and nonnegative rational vertex costs, our algorithm finds a $(1+\\varepsilon)$-approximate solution in $n^{O(\\varepsilon^{-9})}$ time for every rational $0<\\varepsilon<1$.",
-   "authors": [
-    "Yuxi Liu",
-    "Kangyi Tian",
-    "Mingyu Xiao"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22616",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22594",
-   "title": "The Flood Complex: Sharper Guarantees and Faster Computation",
-   "abstract": "Persistent homology is a versatile tool that describes the topology of data across scales, but its computational cost remains a major obstacle for large point clouds. The recently introduced Flood complex addresses this challenge, as it features a small number of simplices based on a landmark set, and its filtration values, which depend on the full point cloud, can be computed efficiently on GPUs. Despite its practical appeal, its theoretical guarantees remain largely unexplored. In this paper, we substantially improve the theoretical understanding of Flood complexes. In particular, we characterize their persistence diagrams, prove an optimal bound in 3D on how long an $H_1$ class can persist in the Flood complex after it dies in the union of balls centered at the full point cloud, provide bottleneck distance bounds in every dimension and degree that halve the previously known bounds in 2D, and disprove a conjectured homotopy equivalence when every input point is a landmark. Moreover, we develop spatial pruning rules for landmark selection via farthest-point sampling, and for the evaluation of filtration values. These rules accelerate both computations on GPUs while provably leaving their results unchanged. We empirically demonstrate speedups of more than one order of magnitude over the original implementation, enabling Flood persistence computations on 3D point clouds with $10^7$ points in less than one second.",
-   "authors": [
-    "Florian Graf",
-    "Paolo Pellizzoni"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22594",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.21693",
-   "title": "On the Value of Chromatic Information in Persistent Homology",
-   "abstract": "Persistent homology, a central concept in topological data analysis (TDA), provides tools for extracting topological structure from point-cloud data. However, standard constructions in persistent homology largely ignore how different classes or colors of points in a point cloud are arranged relative to one another. This limitation has motivated the development of chromatic persistent homology, within which the six-pack of persistence diagrams or simply the six-pack has recently been proposed. However, whether the inter-color mingling information captured by the six-pack actually improves performance on practical data-analysis tasks beyond what is achieved using classical persistent homology has not yet been systematically investigated. This is the first work to systematically evaluate this question. Namely, this work provides broad empirical evidence that the six-pack can outperform classical persistent homology summaries in data-analysis tasks, including classification, regression, and ranking, on both synthetic and real-world datasets, with the observed improvements supported by statistical significance tests. One of our experiments is to reproduce an experiment that appears from the existing literature, which uses classical persistent homology for bi-chromatic point clouds, and compare the results with those obtained using the six-pack, while keeping all other experimental settings fixed. All code for our experiments is available at this GitHub repository.",
-   "authors": [
-    "Juyoung Cho",
-    "Woojin Kim",
-    "Hanjin Tak"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.21693",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22894",
-   "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
-   "abstract": "While numerous interpretability pipelines exist to demystify Convolutional Neural Networks (CNNs), they primarily focus on static, post-hoc explanations or class-specific feature visualizations. Consequently, there remains a critical gap in tools that visually and interactively capture how individual convolutional kernels evolve holistically across training epochs, independent of specific target classes. To address this, we present SeeNN Visualizer, an open-source interactive visualization and interpretability pipeline designed to foster intuitive comprehension of CNN training dynamics. Drawing inspiration from established MLP interpretability frameworks, SeeNN Visualizer bridges traditional CNN interpretability techniques with novel temporal tracking. It integrates classic paradigms, enabling users to author custom inputs, witness real-time filter activations, and observe animated dimensionality-reduced representations of the latent space, with visual tracking of evolving kernels throughout training. By synthesizing these approaches, our system provides a comprehensive, dual-perspective experience of both inference and training, offering deeper insights into what a network learns as it learns.",
-   "authors": [
-    "Amina Izbassar",
-    "Luis Vitor Zerkowski"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22894",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22768",
-   "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
-   "abstract": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifacts of skilled labor, which audiences read as evidence of competence. Generative AI (GenAI) makes plausible versions of such artifacts cheap to produce, shifting the burden of proof from the output to the process behind it. Drawing on 120 interviews from 2023 and 2025 with software engineers, UX designers, and journalists, we examine how occupational members respond when artifacts become less reliable signals of expertise. Participants in all three occupations described GenAI as reaching the same point: artifact production. Because artifacts had served as evidence differently in each occupation, members emphasized distinct modes of credentialing to defend their authority. Software engineers emphasized technical credentialing, relocating expertise to verifying and owning AI-assisted work; UX designers emphasized interpretive credentialing, staking claims on problem framing and evaluative judgment; journalists emphasized moral credentialing, grounding claims in public accountability. These are emphases rather than exclusive types. Members tied accountability to the contribution they claimed: who can audit (engineers), justify (designers), or publicly defend (journalists) the work. They saw these claims as provisional, holding only while audiences found the expertise legible. We theorize occupational credentialing as the evidentiary work through which members seek to sustain authority under technological disruption. We argue that an occupation's vulnerability to AI depends on how much its standing rests on artifacts AI can imitate, not only on which tasks AI can perform.",
-   "authors": [
-    "Qing Xiao",
-    "Hancheng Cao",
-    "Arvind Karunakaran"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22768",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22758",
-   "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
-   "abstract": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's public code history and observed in its public conversation logs (866,527 conversations, April 2023 to September 2024). The answers changed every time: a text classifier separates replies written before and after a replacement with an AUC of 0.70 to 0.88, against 0.57 at dates without one, while users' requests alone do not separate the two weeks. At single replacements, \"As an AI language model\" openings fell from 5.0% to 0.8% of first replies, and coding requests answered with code free of placeholders rose from 35.0% to 42.9%. Use did not follow. Across the five replacements of the GPT-4 model the share of conversations with a follow-up changed by +0.2 points, with the effect placed between -1.0 and +2.9 points, and experienced and first-time visitors responded alike. Visitors who had met the old model's gaps in code kept asking for complete code, and a search for remarks that the assistant had changed finds 11. Use did follow single answers: conversations that begin with a declining reply are 10.7 points less likely to continue. Use registered the answer at hand, not the model behind it: no visitor had enough conversations to tell the versions apart, and experience with the old model carried over in no way the logs can show. Measures of the answers flag 5 of the 7 silent replacements at a 5% false-alarm budget; measures of engagement flag none.",
-   "authors": [
-    "Zihan Chen",
-    "Di Zhu",
-    "Lei Nico Zheng"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22758",
-   "account": "cs.HC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22643",
-   "title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
-   "abstract": "Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocrystalline easy-axis orientation as the dominant feature for all prediction targets. Consistent with this finding, the maximum energy product without the non-magnetic phase can be described by a function of the volume-weighted easy-axis orientation alone. The maximum energy product of the magnet follows by multiplying with the squared volume fraction of the magnetic grains. Coercivity, by contrast, depends strongly on the microstructure. On larger microstructures outside the training range, the coercivity model still reaches R^2 = 0.82. Predictive uncertainty is quantified using heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles. While both approaches give accurate predictions and reasonable uncertainty estimates within the training distribution, in our setup only deep ensembles reliably predict higher epistemic uncertainty for out-of-distribution microstructures. Finally, the surrogate is applied to grain structures whose grain-size distribution and easy-axis misalignment are not well covered by the training data. It qualitatively reproduces the grain-size dependence of coercivity predicted by the ESW and observed experimentally in sintered NdFeB magnets, but systematically overestimates the coercivity.",
-   "authors": [
-    "Heisam Moustafa",
-    "Sebastian Schaffer",
-    "Claus O. W. Trost",
-    "Alexander Kovacs"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22643",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.22539",
-   "title": "Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs",
-   "abstract": "The ultrathin AlN layer at the AlGaN/GaN interface of a high-electron-mobility transistor (HEMT) lies beside the narrow two-dimensional electron channel, whose thermal resistance is dominated by lateral heat spreading rather than one-dimensional (1D) cross-plane conduction. Using harmonic atomistic Green's functions with Buttiker probes that switch phase memory at fixed geometry and force constants, we combine a 1D cross-plane model with a two-dimensional (2D) x-z model in which the interface coupling blocks are taken from first-principles calculations. In 1D, a single AlN cavity drives the coherence indicator from near unity to about 0.3 through destructive Fabry-Perot interference, with little systematic thickness trend beyond the first block. In 2D, the spreading resistance accounts for 26% of the total; removing phase memory lowers it by 47.5% and the total by 10.0% while the 1D term is nearly unchanged. The fields conserve energy at machine precision. A self-consistent anharmonic calculation from the bulk third-order force constants lowers the spreading resistance by less than 2%, so the coherent mechanism survives at the operating temperature. The results identify interface phase memory as a tunable design degree of freedom governing wave-like near-junction heat spreading, fixing the local mechanism and its sign rather than the full device-level temperature drop.",
-   "authors": [
-    "Daosheng Tang",
-    "Rui Hu",
-    "Wenhui Li"
-   ],
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22539",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
   }
  ]
 }
