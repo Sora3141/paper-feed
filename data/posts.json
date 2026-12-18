@@ -1,7 +1,426 @@
 {
  "v": 1,
- "updated": "2026-12-17T10:45:15+0900",
+ "updated": "2026-12-18T09:29:01+0900",
  "posts": [
+  {
+   "id": "arxiv:2612.27199",
+   "title": "A rank on order-$4$ tensors and exponentially small density for subsets of $\\mathbb{Z}_4^n$ without 4-term progressions",
+   "abstract": "We establish that if a subset $A$ of $\\mathbb{Z}_4^n$ contains no arithmetic progressions of length $4$ with pairwise distinct terms then $|A| \\le 3 e^{-n/200} 4^n$, overcoming the exponential barrier for this problem. The main auxiliary tool is a notion of rank on order-$4$ tensors defined by considering projections of that tensor. Here, this collection is chosen to satisfy a multilinear degree criterion, adjusted so that the indicator tensor of a progression-free subset of $\\mathbb{Z}_4^n$ simultaneously has rank no lower than the number of large mod-$2$ sections of $A$ and has rank at most $e^{-n/200} 2^n$.",
+   "authors": [
+    "Thomas Karam"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27199",
+   "account": "math.CO",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27190",
+   "title": "On the Erdős matching conjecture and its rainbow version",
+   "abstract": "We prove the rainbow Erdős matching conjecture (REMC) whenever $k+t$ is sufficiently large. We show that there is an absolute constant $K$ such that for all integers $k,t\\ge2$ with $k+t\\ge K$ and all $n\\ge kt$, if $\\mathcal{F}_1,\\ldots,\\mathcal{F}_t\\subseteq\\binom{[n]}k$ have no rainbow matching, then $\\min_i|\\mathcal{F}_i|\\le\\max\\{\\binom{kt-1}k,\\binom nk-\\binom{n-t+1}k\\}$. We characterise all equality cases and, for $t\\ge3$, establish uniform linear stability of REMC. Taking all colours equal gives the Erdős matching conjecture with the same threshold. As a consequence, both conjectures hold for all but finitely many triples $(n,k,t)$.",
+   "authors": [
+    "Zhi Ling"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27190",
+   "account": "math.CO",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27179",
+   "title": "Clique Aggregation in Hereditary Graph Classes",
+   "abstract": "The enumeration of all maximal cliques in a graph is a classic and well-studied algorithmic primitive, but any approach is inherently limited by the existence of graphs for which the number of maximal cliques is exponential. Recently, Alon et al. [VLDB 2026] proposed a relaxation called clique aggregation. For $\\varepsilon>0$, an $\\varepsilon$-aggregator for a graph $G$ is a collection of induced subgraphs, each of density at least $(1 - \\varepsilon)$, such that every clique of $G$ is contained in one of them. Alon et al. showed that every $n$-vertex graph admits an $\\varepsilon$-aggregator of size $n^{O_\\varepsilon(\\log n)}$, while quasi-polynomial size is necessary in general. We ask which graph classes are polynomially aggregating, meaning that for every $\\varepsilon>0$, their $n$-vertex graphs admit $\\varepsilon$-aggregators of size $n^{O_{\\varepsilon}(1)}$. We conjecture that every strict hereditary graph class has this property. Our main result establishes the analogous statement for biclique aggregation, where we cover all bicliques of a bipartite graph by dense induced bipartite subgraphs. We then build upon this result to show that every hereditary graph class of bounded VC-dimension is polynomially aggregating. We also show that hereditary graph classes with the strong Erdős-Hajnal property are polynomially aggregating, as are comparability graphs, their complements (co-comparability graphs), and $F$-free graphs for every forest $F$. Finally, the $n$-vertex graphs in any strict hereditary graph class admit $\\varepsilon$-aggregators of size $n^{O_{\\varepsilon}(\\log\\log n)}$. Most of our proofs yield polynomial-time constructions, and we also discuss some open algorithmic questions. Several results, including those for biclique aggregation and bounded VC-dimension, also extend to stronger notions of aggregation.",
+   "authors": [
+    "Romain Bourneuf",
+    "Alex Crane",
+    "Dylan McKellips",
+    "Blair D. Sullivan"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27179",
+   "account": "math.CO",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27194",
+   "title": "Counting Lattice Rectangles in $n^{o(1)}$ Bit Operations",
+   "abstract": "Let $F(n)$ count all rectangles whose corners lie on a square grid of $n\\times n$ points, including squares and tilted rectangles. We give a deterministic algorithm that computes one value from the binary expansion of $n$ in at most $2^{(9\\sqrt6/2+o(1))\\log_2 n/\\sqrt{\\log_2\\log_2 n}}$ bit operations. We encode a pair of sides by four integers. A row of digits contributes to many modular tests of perpendicularity, yet all the tests together receive only $(8+o(1))\\log_2 n$ bits. The resulting count is a sum of products of tables. Two factorisations of each crossing let us group these tables by rows or by columns while controlling the sum of squared index lengths. A tensor conversion theorem then replaces all pairwise connections by edges of a Boolean cube. We show that reserving nine coordinates for the final steps bounds the largest square matrix needed to evaluate the cube. The algorithm finds and verifies the finite identities it uses.",
+   "authors": [
+    "Dmitry Babichev",
+    "Tatiana Shpakova"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27194",
+   "account": "cs.CG",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27002",
+   "title": "The Blessing of Low Dimensionality for $(k, z)$-Clustering",
+   "abstract": "Given $n$ points in $\\mathbb{R}^{d}$ and an integer $k$, continuous Euclidean $k$-means asks for $k$ centers in $\\mathbb{R}^{d}$ that minimize the sum of squared Euclidean distances from the input points to their nearest centers. For every fixed $d\\ge2$, we give a deterministic algorithm computing an optimal clustering in $2^{\\mathcal{O}_d(n^{1-\\frac{1}{d}}(\\log n)^{2+\\frac{2}{d}})}$ time and polynomial space, where the hidden constant depends only on $d$. At the heart of our divide-and-conquer algorithm is a geometric result of independent interest. Each cluster in an optimal clustering admits a compact exact representation by a single polytope with few facets and a small number of explicitly listed cluster points outside it. Combining these representations with bounds on the overlap of the balls enclosing the clusters and centered at their means yields a balanced sphere separator theorem for clustering. Given the input point set, we can enumerate at most $2^{\\mathcal{O}_d(n^{1-\\frac{1}{d}}(\\log n)^{2+\\frac{2}{d}})}$ candidate descriptions within the same time bound. Our results also generalize to continuous Euclidean $(k,z)$-clustering for every fixed real $z\\ge2$, assuming access to an oracle for exact $(1,z)$-clustering.",
+   "authors": [
+    "Tian Bai",
+    "Juni Weisteen Bjerde",
+    "Fedor Fomin",
+    "Yash Hiren More"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27002",
+   "account": "cs.CG",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26934",
+   "title": "Shared Matrix Reduction for Filtration Families",
+   "abstract": "Several modern concepts in topological data analysis consider continuous families of $1$-parameter filtrations. Approximating such structures usually requires the computation of many persistent barcodes which are combinatorially similar to each other. In such cases, it is beneficial to preprocess the boundary matrix to avoid repeating the same matrix operations per barcode. Our work provides the theoretical foundations for this idea, defining matrix reduction for partial orders. Applying our framework to computing the persistent homology transform in $\\mathbb{R}^2$ and $1$-parameter restrictions in multi-parameter persistence, we show experimentally that the cost of preprocessing the matrix is quickly amortized by the more efficient barcode computation, even for a small number of samples.",
+   "authors": [
+    "Michael Kerber",
+    "Paul Leon Itzlinger"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26934",
+   "account": "cs.CG",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27212",
+   "title": "Efficiency of the Pairing Heap",
+   "abstract": "The pairing heap is a \"self-adjusting\" implementation of a heap (priority queue) that is widely used in practice for its simplicity and efficiency, but the exact amortized complexity of decrease-key has remained open for four decades. We prove an amortized bound of $O(\\log\\log n)$ time per decrease-key, $O(\\log n)$ time per delete-min, and $O(1)$ per insert/meld. Thus, with regard to Fredman's lower bound, the new upper bound is tight. We obtain our result by applying the recent analysis by Sinnamon and Tarjan of multipass pairing heaps to standard pairing heaps. Our main novelty is to organize heap items into groups. The links internal to a group retain the local structure needed for the multipass analysis. Links that violate this structure, including the relevant links done by assembly passes, occur across group boundaries and are charged separately. This grouping lets us apply the multipass potential argument locally, while isolating the additional cost introduced by the assembly pass of standard pairing heaps.",
+   "authors": [
+    "Xiaoyang Xu",
+    "Robert E. Tarjan"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27212",
+   "account": "cs.DS",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27203",
+   "title": "Constant-Factor Approximation for Generalized Max-Min Degree Arborescence in Quasi-Polynomial Time",
+   "abstract": "We give a constant-factor approximation for max--min degree arborescence (MMDA) in expected $n^{O(\\log n)}$ time, improving the $(\\log\\log n)^{O(1)}$-approximation of Bamas and Rohwedder. In MMDA, a special case of the Santa Claus problem, we seek vertex-disjoint arborescences rooted at prescribed sources in an $n$-vertex directed graph. We maximize the minimum out-degree among selected vertices that are not sinks in the input graph. In generalized MMDA (GMMDA), edges are weighted and we choose one root from each block of possible sources. Degree is the total weight of the selected outgoing edges. We extend the path LP to this setting and round any feasible degree-$K$ solution to an integral solution of value at least $K/2^{17}-δ$, where $δ$ is the maximum edge weight. The rounding runs in expected polynomial time in the size of the relaxation. This yields a constant-factor approximation in expected $n^{O(\\log n)}$ time for unweighted GMMDA and for weighted GMMDA when $δ$ is sufficiently small relative to the optimum. Combining trees from different sources is difficult because deleting a shared vertex can remove an entire subtree. For a single source and arbitrary nonnegative path costs, we deterministically construct a tree of large degree whose cost is at most the discounted fractional cost. By LP duality, this gives a distribution over trees for each block, with bounds on the path marginals that decay exponentially with depth. We use partial resampling for the Lovász Local Lemma to choose the trees and control the degree lost when pruning them to make them vertex-disjoint. The same resampling technique gives a constant-factor approximation for restricted submodular Santa Claus in expected polynomial time.",
+   "authors": [
+    "Wenzheng Li"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27203",
+   "account": "cs.DS",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27201",
+   "title": "An Improved Rescaled Perceptron Algorithm for Differentially Private Linear Programming",
+   "abstract": "We consider the problem of finding a solution to a general linear program in the setting where the main constraints are the private data of individuals, and the goal is to design an $(ε,δ)$-differentially private algorithm that satisfies as many of the constraints as possible. We give a polynomial-time private rescaled Perceptron algorithm for general linear programs in $d$ dimensions that constructs a solution violating at most $\\widetilde{O}\\left(d^{2}/ε\\right)$ constraints, which improves upon the previous algorithm of Ene-Nguyen-Nguyen-Vladu (RANDOM 2025) that violates $\\widetilde{O}(d^{4}/ε)$ constraints.",
+   "authors": [
+    "Alina Ene",
+    "Huy L. Nguyen",
+    "Ta Duy Nguyen",
+    "Adrian Vladu"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27201",
+   "account": "cs.DS",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27214",
+   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+   "abstract": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai.",
+   "authors": [
+    "Mantas Mazeika",
+    "Addison J. Wu",
+    "Richard Ren",
+    "Matei Anghel"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27214",
+   "account": "cs.LG",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27149",
+   "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+   "abstract": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
+   "authors": [
+    "Jing Wang",
+    "Jie Shen",
+    "Amar Sra",
+    "Yiming Luo"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27149",
+   "account": "cs.LG",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27113",
+   "title": "Feature Selection for Trajectory Inference",
+   "abstract": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain only a few signals that actually drive the trajectory. To this end, we propose TRACE (TRajectory-Aligned Coupled Encoder), which selects the discriminative feature groups that recover the entire correlated response. Our pipeline consists of a teacher network that encodes the trajectory, a group-sparse student network that selects and encodes feature groups, and a shared decoder that recovers the full curve. To capture cross-visit dependence we use a covariance-weighted loss, together with a cross-fitted AIPW target for missing data. To our knowledge, this is the first method to make group selection against a correlated trajectory both provable and missingness-aware. We prove a finite-sample budget-oracle excess-risk bound, a deterministic alignment-to-reconstruction bound, and a population double-robustness guarantee for the group-selection objective under a fixed affine teacher. Experiments on simulations, a real-world Long COVID cohort, and the sunspot benchmark emphasize both the value of group-structured trajectory selection and the evaluation design of TRACE. Code is available at https://github.com/JingWang-RU/ICDM2026_Feature-Selection-for-Trajectory-Inference.",
+   "authors": [
+    "Jing Wang",
+    "Jie Shen",
+    "Sayantan Kumar",
+    "Misaki Matsuura"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27113",
+   "account": "cs.LG",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27189",
+   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+   "abstract": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved.",
+   "authors": [
+    "Renjitha Kulavil",
+    "Hari Prasad"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27189",
+   "account": "cs.CL",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27167",
+   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+   "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
+   "authors": [
+    "Jiaxing Wu",
+    "Wenqi Zhang",
+    "Yucheng Wang",
+    "Rui Lin"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27167",
+   "account": "cs.CL",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27098",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+   "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent harness. Skydive Duo couples a 100% frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, the latent harness answers unseen spoken queries, bridges frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when a differentiable latent harness can grow and bridge specialist organs around frozen anchors.",
+   "authors": [
+    "Qize Yu",
+    "Ziteng Cui",
+    "Yue Chen",
+    "Alex You"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27098",
+   "account": "cs.CL",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27208",
+   "title": "Explorative AD: Toward Conversational Audio Description for a $360^{\\circ}$ VR Musical Experience with Blind and Low-Vision Viewers",
+   "abstract": "Production audio description (AD) cannot anticipate every detail that blind and low-vision (BLV) viewers may want to know. In 360-degree virtual reality (VR) musicals, actions unfold around viewers and narration must fit around dialogue, lyrics, and music. We present Explorative AD, a conversational interface that complements production AD by allowing viewers to pause playback, ask spoken questions, receive personalized descriptions, and explore different viewing directions before resuming. The system combines each question with conversation history and a current head-aligned image. In a study with 15 BLV adults, participants first watched a 360-degree VR musical excerpt with production AD and then repeated it with Explorative AD. Across 54 pauses, we analyzed 111 questions: 84 (75.7%) were outside the scene-overview category, and 60 (54.1%) depended on earlier conversation or playback context. Of 57 within-pause follow-ups, 41 (71.9%) sought new or additional information. Although only 49 questions (44.1%) were answered correctly through the complete speech-to-answer pipeline, 31 of these successful questions concerned specific details outside the overview category and 26 depended on earlier context. Fourteen participants (93.3%) valued asking questions, and participants reported greater ability to picture performers' actions and understand events after the augmented repeat viewing. Our findings characterize what viewers want to know beyond production AD and the evidence required to answer their questions. We derive design requirements for future conversational AD systems to maintain relevant referents, retrieve appropriate evidence across viewpoints and playback time, distinguish current from outdated scene information, support clarification and repair, and preserve viewer control while helping viewers discover opportunities for exploration.",
+   "authors": [
+    "Khang Dang",
+    "Prajwal Shah",
+    "Sooyeon Lee"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27208",
+   "account": "cs.HC",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26878",
+   "title": "Student Perceptions of QMplus Usability in a Sino-British Transnational Education Programme",
+   "abstract": "Virtual learning environments (VLEs) form an important part of transnational education, but students may experience difficulties when platforms operate across languages and institutional systems. This study examines how Queen Mary students in Hainan within a Sino-British computational sciences and engineering programme perceive the usability of QMplus and what changes they believe would improve their experience. A questionnaire collected 97 responses across four years of study, with most respondents in Year 3. The analysis combined descriptive statistics, four exploratory Spearman correlations, ranked preferences for improvements, and descriptive coding of open responses. Most respondents considered the VLE useful for their learning (82.5\\%). However, 59 of 93 respondents reported missing at least one deadline, announcement, or required activity because they had not seen or understood the online information. Translation of assessment instructions was common (80.4\\% at least sometimes), including among students comfortable using an English-language learning environment. Greater English-language difficulty was associated with more frequent assessment translation ($ρ$=0.491), while platform-switching overload was associated with more missed information ($ρ$=0.277). Both associations remained significant after Holm adjustment across four correlations. The findings suggest that perceived usefulness can coexist with difficulties finding, interpreting, and keeping track of information. Students' preferences and comments identify bilingual guidance, clearer terminology, consistent module organisation, consolidated calendars, and accessible support as priorities for evaluation. Its findings concern one programme, rely on self-reported experiences, and predominantly reflect Year 3 respondents.",
+   "authors": [
+    "Dimitrios Chiotis"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26878",
+   "account": "cs.HC",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26712",
+   "title": "Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model and Synchronized Spatial Computation",
+   "abstract": "Vibe-Anime Engine organizes characters, parts, actions, and constraints as performance objects that can be saved and revised. Authors first stage whole-body motion, then specify local control for a part during a named phase of the action. Synchronized spatial computation means that rendering and spatial queries read one evaluated snapshot of pose, contact, support, ownership, and draw order: a question about who holds a cup and a question about how much of it is visible refer to the state that produced the image. We replay individual controls and remove foreground layers to distinguish ineffective edits from motion hidden in the composite. Four rounds of agent-driven motion-comic production yielded 11 retained shorts totaling 484 seconds. An index-finger press followed the second step of all five character models. In a separate canvas test, all 224 frames outside that step matched their baselines pixel for pixel. Of 272 control and view combinations, 26 hid the target by design. The other 246 changed the isolated part. Of these, 232 changed the composite and 14 became visible only after foreground removal. The representation also covers a non-humanoid assembly and fixed-position handoffs between independently controlled instances. After recasting, adjusting an action, or reframing a shot, the performance can be reused, with its control targets and results still traceable.",
+   "authors": [
+    "Qin Sun"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26712",
+   "account": "cs.HC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26931",
+   "title": "2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design",
+   "abstract": "Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in experimentally viable two-dimensional (2D) crystals remains challenging. In this connection, we discuss our Structural and Symmetry-constrained Two-Dimensional Crystal Generation (2D-S$^{2}$CG) framework, which is a diffusion-based scheme that generates 2D crystals while simultaneously enforcing layer-group symmetries and prescribed structural motifs. We apply 2D-S$^{2}$CG to the CuO$_2$ plane, Lieb lattice, and kagome lattice motifs, identifying over 1,000 structurally valid, unique, and stable candidates through a seven-stage prescreening. Following structural relaxation using machine-learning interatomic potentials, subsequent density functional theory relaxation confirms 70 structures that preserve or even enhance their layer-group symmetry. Band-structure calculations for selected candidates from each motif recover the characteristic expected electronic features associated with the prescribed lattices, while also revealing additional emergent features in some cases, demonstrating the feasibility of symmetry-preserving motif realization in 2D materials. 2D-S$^{2}$CG provides a foundation for future engineering of motif-derived electronic structures, including heterostructures based on the stacking and twisting of 2D layers.",
+   "authors": [
+    "Yi-Chun Hung",
+    "Ting-Wei Hsu",
+    "Qimin Yan",
+    "Arun Bansil"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26931",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26927",
+   "title": "Short-Range Correlated Disorder Revealed by X-ray Diffuse Scattering in Magnetoplumbite Gallate Single Crystals",
+   "abstract": "We investigate crystalline distortions in magnetoplumbite gallate (Mg,Zr):$\\mathrm{SrGa_{12}O_{19}}$ using three-dimensional X-ray reciprocal-space mapping and structure-factor-based analysis. We report halo-shaped diffuse scattering that is centered around Bragg reflections and varies as a function of reciprocal-space coordinates. For odd $l$, the diffuse scattering intensity is about three times stronger at one-third of the reciprocal lattice points satisfying $h-k=3n$; for even $l$, it is nearly uniform. Previous crystallography and microscopy revealed displacements of the trigonal-bipyramidal sites of the crystallographic orbit generated by Wyckoff position 4e. We show that these displacements are insufficient to generate the observed pattern of the diffuse scattering: distortions of the 2d and 4f sites are necessary. Furthermore, displacements that cancel the net polarity of the unit cell show quantitative agreement with the data. The width of the diffuse peaks gives a correlation length of approximately 2.2 unit cells.",
+   "authors": [
+    "Hsiu-Kai Yang",
+    "Benjamin Z. Gregory",
+    "Yorick A. Birkhölzer",
+    "Mario Brützam"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26927",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26876",
+   "title": "Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces",
+   "abstract": "We investigate energy transfer during the scattering of H atoms from hydrogen-covered W(110) and W(100) surfaces using quasi-classical molecular dynamics simulations including electronic friction. The effects of incident energy, polar and azimuthal incidence angles, and hydrogen coverage are systematically explored. While increasing coverage suppresses deep scattering on W(110), the more open W(100) surface exhibits broader energy-loss distributions and a non-monotonic coverage dependence. At grazing incidence, low incident energies, and high coverage, a previously unreported reflection channel emerges on W(100), associated with a repulsive potential above the hollow sites and characterized by reduced energy transfer and enhanced reflection probability. The azimuthal incidence angle has only a minor effect on the scattering dynamics while increasing the incident energy helps to discern low-energy contributions in the energy loss spectra. These findings highlight the sensitivity of hydrogen scattering to surface geometry and adsorbate arrangement, underscoring the need for new experiments to validate high-dimensional interatomic potentials.",
+   "authors": [
+    "Raidel Martin-Barrios",
+    "Raúl Bombín",
+    "Oihana Galparsoro",
+    "Cédric Crespos"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26876",
+   "account": "cond-mat.mtrl-sci",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26929",
+   "title": "Human brain maps shape psychological response profiles in LLMs",
+   "abstract": "Can human brain maps guide how a large language model answers psychological questionnaires? Using a fixed brain encoder, we trained adapters to align predicted brain responses to neutral text with cortical maps derived from functional neuroimaging studies. We supplied no questionnaire items or example answers during training. Maps associated with depression and anxiety each increased symptom endorsement on both questionnaires, with little change on an empathy questionnaire. The depression effect was seen across five independent training runs. Across 295 maps, the similarity between maps correlated with the similarity of response profiles estimated from token probabilities. Sampled scores showed a similar association among 140 eligible maps. These findings show that brain maps can steer questionnaire scores without explicit behavioural supervision.",
+   "authors": [
+    "Leo Chi U Seak",
+    "Veith Weilnhammer",
+    "Raymond J. Dolan"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26929",
+   "account": "q-bio.NC",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26452",
+   "title": "When does an integrated system have a feedforward twin? Noise, size and the location of integration in integrated information theory",
+   "abstract": "Integrated information theory holds that what a system computes does not settle whether it is conscious: a recurrent, integrated system and a feedforward system with the same behaviour can differ in consciousness. The unfolding argument turns this into an objection. Both rely on functionally equivalent feedforward \"twins\". In the current version of the theory only noisy systems can be integrated, so the published twins, all deterministic, no longer separate integrated from non-integrated systems. We ask when a noisy integrated system has a twin of binary units, each possibly keeping its state, that follows it exactly, step by step, and how large it must be. Renaming the states is not enough: a reversible recurrent system whose units are all noisy has no twin of its own size. Adding units can be enough: a noisy network of exclusive-or gates whose noiseless dynamics repeats after a power-of-2 number of steps has a twin without any complex, with one extra unit per noisy unit, at every noise level. There can be a price: if the noiseless dynamics has a cycle whose length is not a power of 2, every twin has at least $\\log_2(1/\\varepsilon)+1$ units, where $\\varepsilon$ is the probability of leaving it. This price is large only for nearly deterministic systems. Read through a fixed map, a twin makes the same transitions and differs in how states are divided among units; whether that division belongs to the computation decides whether the theory asks for more than computation. The numbered results are machine-checked.",
+   "authors": [
+    "José R. Portillo",
+    "Fernando Soler-Toscano"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26452",
+   "account": "q-bio.NC",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26256",
+   "title": "Spike Train Spotting: a novel method to infer synaptic connectivity in brain organoids",
+   "abstract": "Background Inferring synaptic connectivity from extracellular spike train recordings is a challenge in neuroscience, with direct implications for understanding how neural circuits learn, adapt, evolve. High-density microelectrode arrays (HD-MEAs) now enable to record hundreds to thousands of neurons simultaneously, yet the problem of reliably reconstructing the underlying connectivity from such data remains open New method We develop a new connectivity inference method based on Hawkes processes called STS that estimates synaptic and delayed interactions using spike trains. Results We simulate spike train data via NEST simulator, testing various network sizes and connectivity densities. Two benchmarking regimes are generated: an idealised regime and a more realistic one. STS, if adequately tuned via bootstrapping, achieves good performances in estimating synaptic connectivity, varying its accuracy depending on the different conditions. When applied to HD-MEA recordings of human 3D brain organoids, STS is capable of inferring the excitatoryinhibitory balance of different organoids lines. Pharmacological manipulation supports the connectivity estimated by STS. Comparison with existing method We benchmark STS against the most accurate algorithms available for synaptic connectivity estimation (covariance-based approaches: GLMCC and ShinGLMCC). Such benchmarking shows that covariance-based approaches are limited in accuracy and robustness across different setups and conditions compared to STS. Conclusion Overall, we provide a novel method that, without prior knowledge of the recorded network, uses spike trains to estimate synaptic and delayed connections to characterize neural networks. It also provides an indicator of the reliability of the reconstruction, offering a powerful tool for inferring network structure from spike-train recordings.",
+   "authors": [
+    "Gregorio Rebecchi",
+    "Moses Mugonza",
+    "Gilles Scarella",
+    "Cuong Phi"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26256",
+   "account": "q-bio.NC",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27218",
+   "title": "Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators",
+   "abstract": "Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. Centrifugal flattening and the Coriolis force add significantly to the numerical expense of such calculations, by making the eigenvalue and boundary value problems governing linear oscillations irreducibly two-dimensional. We present a domain-decomposed collocation method for computing both the oscillation modes and dynamical tides of centrifugally flattened fluid bodies that is fully non-perturbative with respect to the effects of barotropic rotation. Our approach includes a new spheroidal coordinate mapping, a parallelizable method for building global solutions from discrete boundary Green's functions computed independently in local subdomains, and an improved treatment of viscous dissipation in distorted bodies. We provide an open-source implementation of our method that uses JAX to enable GPU-acceleration and automatic differentiation.",
+   "authors": [
+    "Janosz W. Dewberry",
+    "Christopher R. Mankovich",
+    "Guangyi Zhang",
+    "Yubo Su"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27218",
+   "account": "astro-ph.EP",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27197",
+   "title": "Close-in planets are more common around stars with Gaia DR4 giant planets",
+   "abstract": "Whether close-in planets are more common in systems with outer giant planets provides a test of how planetary systems form. We combine a uniform sample of close-in planet candidates (0.5-16 d, 2-20 $\\mathrm{R}_\\oplus$) detected in TESS with outer giant planets from the Gaia DR4 exoplanet candidate catalogue. These outer planets are selected using Gaia data alone and consist mostly of super-Jupiters at 2-3 au. We measure the enhancement factor, $f = P(\\mathrm{inner}\\mid\\mathrm{outer})/P(\\mathrm{inner})$, starting with Gaia's outer giants, and calibrate TESS's sensitivity using control samples matched to each Gaia host. Based on 11 joint systems, weighted by the reliabilities of both planets, close-in planets are $f = 3.10^{+1.18}_{-0.94}$ times as common around stars with a Gaia giant planet as around similar field stars, with $f>1$ at 99.7 per cent probability; for sub-Neptunes (2-4 $\\mathrm{R}_\\oplus$), we find $f = 3.79^{+1.75}_{-1.33}$. Combined with published TESS occurrence rates, this implies that $29^{+11}_{-9}$ per cent of stars with a Gaia giant planet host a close-in planet of 2-20 $\\mathrm{R}_\\oplus$. Our result is robust to different selection criteria, agrees with most previous findings. These results favour a picture in which the formation of inner and outer planets is mutually enhanced, rather than one in which outer giants suppress the formation of inner planets.",
+   "authors": [
+    "Kaiming Cui",
+    "David J. Armstrong",
+    "Andreas Hadjigeorghiou",
+    "Marina Lafarga"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27197",
+   "account": "astro-ph.EP",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.27142",
+   "title": "Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC",
+   "abstract": "Despite the large population of confirmed transiting exoplanets, currently there are no known transiting planets younger than 3 Myr. Moreover, no transiting companions to substellar hosts have been discovered. However, the discovery of the STORM 58 transiting exomoon candidates in the JWST NIRCam light curves of the Orion Nebula Cluster (ONC) suggests that transit searches can be extended to younger, lower-mass hosts than previously explored. Here we conduct a transit search of over one hundred substellar light curves obtained through GO 8155 to identify additional transit-like signals. We visually identify about a dozen plausible single transit-like events, though we find none nearly as compelling as the STORM 58 transits. We detect no signals consistent with eclipsing binary brown dwarfs or planets. We then conduct a statistical test on the visually-identified signals and find that only three are significant at the $>5σ$ level. Extensive followup would be required to determine whether the transit-like events occur periodically, thereby distinguishing transiting companions from false positive scenarios. This search of the largest sample yet examined at these ages and host masses will work towards constraining the occurrence rate of short-period companions around low-mass 2-100 $M_{\\mathrm{Jup}}$ hosts. While robust constraints of the occurrence rate of smaller companions requires follow-up to determine the false-positive rate, our nondetection of eclipsing substellar binaries within this sample already constrains the binary occurrence rate to $<9$% (95.45% confidence) for near-equal-mass binaries with orbital periods $<3$ days.",
+   "authors": [
+    "Brooke Kotten",
+    "Madyson G. Barber",
+    "Mary Anne Limbach",
+    "Yao Tang"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27142",
+   "account": "astro-ph.EP",
+   "license": null,
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.26923",
+   "title": "Policy-Tree Descendant Algorithm for Solving Consumption-Saving Problems with a Safety Net",
+   "abstract": "This paper develops a new algorithm for solving life-cycle consumption--saving problems that feature social insurance in the form of an exogenous consumption floor. Despite the proliferation of this setup in the literature, the fact that such safety-net programs render the dynamic optimization problem non-convex and the optimal consumption policy discontinuous is generally overlooked. Applicable to a class of piecewise-affine consumption--saving models, the policy-tree descendant (PTD) algorithm developed in this paper accurately tracks the discontinuity points of the policy function and computes it using a graph-theoretic representation without the need to discretize the state space. In a series of simulation exercises, we compare the performance of the PTD algorithm to the existing endogenous grid methods for non-convex dynamic optimization problems. Being grid-free, PTD pays its computational cost per simulated path rather than per parameter configuration. Apart from the cost of numerical integration, PTD's computational cost does not grow with the dimension of the exogenous state space. In our experiments the accuracy of the PTD solver matches the endogenous grid benchmarks, while in the empirically relevant regime of heterogeneous agents---few simulated paths per parameter configuration---the PTD methods can be more than two orders of magnitude faster.",
+   "authors": [
+    "Wending Liu",
+    "Fedor Iskhakov"
+   ],
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26923",
+   "account": "econ.GN",
+   "license": null,
+   "image": null
+  },
   {
    "id": "openalex:W7225091890",
    "title": "Wet chemical synthesis and structural analysis of high-entropy perovskite oxide nanoparticles for energy-related applications",
@@ -31,378 +450,18 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.25142",
-   "title": "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees",
-   "abstract": "A min-plus evaluation tree propagates unit leaf values towards the root, taking the minimum or sum at each internal vertex. On a complete rooted $q$-ary tree of depth $N$, we enumerate these operator assignments up to permutations of sibling subtrees, fixing the root value at $q^{N}-(q-1)j$. The normalized defect $j$ thus measures the distance from the all-sum maximum in units of the loss caused by a bottom-level minimum. For fixed $q \\geq 2$ and $j \\geq 1$, the number of symmetry classes agrees with an integer-valued polynomial in $N$ whenever $q^{N}>j$. Its degree is $j-1$ and its leading coefficient is $E_{j-1}/(j-1)!$, where $E_{n}$ is the $n$th Euler zigzag number. A multiset recurrence proves polynomiality. A decomposition into ranked binary skeletons with freely chosen branch levels explains why the leading coefficient is independent of the branching arity. For $q>j$, the enumeration coincides with a classical array of rooted trees with $j$ leaves at a common level. For $q \\leq j$, at least the highest $q-1$ coefficients of the corresponding polynomials still agree. At $q=j$, exactly one additional class appears from depth two onwards.",
+   "id": "openalex:W7252567865",
+   "title": "Controllable Fluid Motion Synthesis with Video Diffusion Model",
+   "abstract": "Animating fluid elements in landscape images can break the boundaries of static art, bringing scenes to life and immersing viewers in a dynamically evolving natural environment. However, fluid motions are complex and exhibit diverse flow patterns, which present significant challenges for fluid video generation and editing. To address these challenges, we propose SketchFluid, a novel framework that generates naturally flowing fluid motions from motion sketches and text prompts that explicitly control fluid motions through intuitive sketch control. The proposed framework begins with a conditional text-to-image diffusion model for generating an initial motion field of fluid from input sketches with text prompts. Subsequently, we introduce a temporal motion prediction network that predicts the evolution of fluid dynamics over time, either from the generated initial motion field or between given start and end states, thereby producing a coherent temporal motion sequence that captures intricate fluid dynamics. Finally, the predicted temporal motion sequence is used to guide the diffusion transformer (DiT)-based image-to-video diffusion model, enabling the generation of fluid videos with natural dynamics and user control. We verified that the proposed framework can effectively synthesize fluid videos with the controlled fluid motions from intuitive sketch inputs, achieving high-quality and controllable fluid motion generation in both naturalistic and stylized landscape scenes. We also showcase the advantages of SketchFluid through qualitative and quantitative comparisons against state-of-the-art controllable image-to-video generation approaches.",
    "authors": [
-    "J. R. G. Mendonça"
+    "Hao Jin",
+    "Hengyuan Chang",
+    "Zhengyang Wang",
+    "Shaojun Hu"
    ],
    "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25142",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25134",
-   "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
-   "abstract": "We show that if $H$ is a graph of maximum degree $Δ$ and every edge of $H$ is contained in at most $Δ^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{Δ^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $Δ\\to \\infty$.",
-   "authors": [
-    "Sean Jaffe",
-    "Daniel Naylor"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25134",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25127",
-   "title": "A tight lower bound for the Ramsey number $r(4,t)$",
-   "abstract": "We prove that $r(4,t)=Ω(t^3/(\\log t)^2)$, as conjectured by Mattheus and Verstraëte. This matches the classical upper bound of Ajtai, Komlós and Szemerédi up to a constant factor. Our proof is based on counting independent sets in a random $K_4$-free graph on the points of the dual split Cayley hexagon.",
-   "authors": [
-    "Chong Shangguan"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25127",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24967",
-   "title": "On VC Dimension and Diameter Computation of Unit Cube Graphs",
-   "abstract": "We show that radius-$r$ neighborhoods in unit cube graphs in 3D have VC dimension $2^{O(r)}$. We also construct a unit cube graph whose radius-$r$ neighborhoods have VC dimension $2^{Ω(r)}$, matching the upper bound up to a constant factor in the exponent. This settles a conjecture by Chan, Chang, Gao, Kisfaludi-Bak, Le, and Zheng (SoCG 2026) in its strongest form. As a corollary of the new VC dimension bound, for every fixed integer $r \\geq 1$, we obtain a truly subquadratic-time algorithm, with running time $\\widetilde{O}(n^{2-1/2^{O(r)}})$, for deciding whether the diameter of a given unit cube graph with $n$ vertices is at most $r$. For the case $r = 3$, we give a much faster algorithm that runs in $\\widetilde{O}(n^{7/4})$ time, which also substantially improves upon the previous running time of $\\widetilde{O}(n^{2-1/13})$ by the same authors.",
-   "authors": [
-    "Timothy M. Chan",
-    "Jie Gao",
-    "Hung Le",
-    "Da Wei Zheng"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24967",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24589",
-   "title": "Covering Unit Grid Graph Edges with Identical Rectangles is Hard",
-   "abstract": "Motivated by a question raised at the open problem session of CCCG 2025, we explore the problem of covering exactly the edges of a unit grid subgraph with the edges of identical fixed-size rectangles. We prove that covering such a graph using $1\\times 1$ squares can be done in polynomial time, and otherwise the problem is NP-complete. We further give an FPT algorithm for unit grid subgraphs with bounded height, and show that well-known approximation results can be extended to this problem.",
-   "authors": [
-    "Emilie Cloutier",
-    "Jonas Friemel",
-    "Haruya Imamura",
-    "Yasuaki Kobayashi"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24589",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24566",
-   "title": "Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances",
-   "abstract": "Each point of two indexed families has a finite list of candidate sites. A query reveals one cross-distance. We seek a smallest batch determining a quantile of the pooled nearest-neighbor distances or the larger of the directional quantiles. A pair is mandatory if every sufficient batch contains it. A rank obstruction excludes mandatory pairs in affine general position with at least $d+2$ points per side. On the line we give a polynomial-time test even with coincident sites. For every fixed rational $0<α\\le1$, deciding necessity is NP-complete in every fixed dimension at least two. Yet even on the line with no mandatory pair, distinguishing a minimum batch size of one from at least $1+αN/2$ for $N$ points per side is NP-hard. The same gap holds for optimal deterministic query depth. Both reductions use distinct sites and binary uncertainty on one side, and cover nearest ranks and Type 7 interpolation, including the Hausdorff distance. In this binary model the two costs coincide and are computable in polynomial time at $α=0$. At the pooled median a linear batch can coexist with logarithmic depth.",
-   "authors": [
-    "Jiaqian Qin"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24566",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25081",
-   "title": "Sampling independent sets on random regular graphs throughout non-reconstruction",
-   "abstract": "We develop a sampling algorithm for independent sets on random regular graphs that reaches the density attained by the best known search algorithms. Our starting point is our recent sampling algorithm for colourings, which builds the graph one edge at a time and updates the configuration locally. While the approach extends naturally to other CSPs with uniform marginals, for general models such as independent sets the marginals can change substantially as edges are added, making the local updates much harder to control. Here we generalise the approach to sampling on random regular graphs for models with non-uniform marginals. The key idea is to homogenise the edge insertions via a completion measure that averages the hard-core weights over the possible regular completions of the current partial graph. This keeps local marginals approximately stable throughout the insertion process, allowing us to adapt the local resampling used for colourings. The main new difficulty is that the completion measure introduces dependencies between the resampling neighbourhoods, requiring significantly more delicate estimates in the underlying planted arguments. We hence obtain a sampling algorithm for the hard-core model on the random $d$-regular graph with TV error $n^{-ω(1)}$ in expected time $n^{3/2+o_d(1)}$. The algorithm applies at every $λ$ for which the hard-core model on the $d$-regular tree is non-reconstructible; this covers in particular all $λ<\\frac{(\\log d)^2}{2\\log_2\\log d}$ (modulo lower order terms), extending the previous sampling range $λ=O(\\frac{1}{\\sqrt{d}})$ and reaching average independent-set density $\\frac{\\log d}{d}$. As a further application of our general theorem, we also obtain a sampling algorithm for $q$-colourings on random $d$-regular graphs for sufficiently large $d$ when $q\\geq d/\\log d$.",
-   "authors": [
-    "Andreas Galanis",
-    "Xusheng Zhang"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25081",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25051",
-   "title": "External-Memory BFS, Shortest Paths, and DFS in Near-Optimal I/Os",
-   "abstract": "In the external-memory model with block size $B$, scanning an undirected graph with $n$ vertices and $m$ edges takes $Θ(1+N/B)$ I/Os, where $N=n+2m$. For over two decades, the best known bounds for breadth-first search (BFS), single-source shortest paths (SSSP), and depth-first search (DFS) on general undirected graphs remained polynomially far from scanning, exceeding $Θ(1+N/B)$ on sparse graphs by a factor of $Ω(\\sqrt{B})$ for BFS and SSSP and $Ω(B)$ for DFS. In this paper, we give deterministic algorithms that solve all three problems within a polylogarithmic factor of the scan lower bound, using $O(B)$ internal memory and $O(N)$ disk space. In particular, we show how to solve BFS and exact SSSP with nonnegative edge lengths of polynomial aspect ratio in $O(\\log^3 N\\cdot(1+N/B))$ worst-case I/Os, and construct a DFS forest in $\\widetilde{O}(1+N/B)$ worst-case I/Os.",
-   "authors": [
-    "Laxman Dhulipala",
-    "Jeff Giliberti",
-    "Haohong Li"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25051",
-   "account": "cs.DS",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24968",
-   "title": "Optimal 2-Competitive Online Exploration of Unicyclic Graphs",
-   "abstract": "This paper studies the online graph exploration problem, in which an explorer must visit all vertices of an initially unknown graph while aiming to minimize the total traversal cost. The explorer starts and finishes at a designated start vertex, and edges become visible to the explorer when it visits one of its endpoints. For unicyclic graphs, i.e., graphs that contain exactly one cycle, we prove the 2-competitiveness of an exploration algorithm. This improves upon the previously best-known upper bound of 2.5 and closes the gap to the known lower bound of 2.",
-   "authors": [
-    "Robin Fritsch"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24968",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25112",
-   "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
-   "abstract": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, or require significant end-user expertise. Recent advances in prior-data fitted networks on tabular data have revolutionized classification and regression on this similar modality. In this paper, we introduce NeoGFM. It is a transformer-based model with neighbour attention trained on synthetic graph prior that support node and link tasks. We introduce a general graph prior generating scheme that creates diverse graphs with complex interactions between node features, targets and topology. We benchmark on 41 real-world datasets using comprehensive evaluation protocols, against classical methods, graph neural networks and other graph foundation models. NeoGFM consistently ranks among the top, while having faster inference and lower memory overhead. We provide detailed analysis of our prior, architecture and training process. All code and weights are open-sourced.",
-   "authors": [
-    "Borun Shi",
-    "Alfred Clemedtson"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25112",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.25112v1/figures/prior.png"
-  },
-  {
-   "id": "arxiv:2612.25092",
-   "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-   "abstract": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of training-token occurrences assigned to rare types. At 10,000 steps, Standard BPE has larger rare-target gaps than Shifted and boundary-free BPE at every limit, on both corpora and in all three seeds. At the 1\\% limit on TinyStories, the gaps are 2.00, 0.44, and 0.47 nats per selected target, respectively. Both variants nevertheless have larger mean whole-validation per-target gaps at this horizon. On TinyStories spans labeled rare by one tokenizer but frequent by another, the larger gap per source byte is associated with the tokenizer using rare tokens. Fresh runs also show smaller rare-to-frequent relative parameter updates under Standard than Shifted BPE. Tokenization changes prediction units and modeled information, so these diagnostics neither rank common-text quality nor isolate a frequency mechanism. A smaller rare-target gap is therefore not, by itself, evidence of better optimization.",
-   "authors": [
-    "Anastasiia Barkina",
-    "Arsenii Varaksin",
-    "Dmitrii Koptev",
-    "Dmitrii Rovnyago"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25092",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.25092v1/figs/mass_sensitivity_v21.png"
-  },
-  {
-   "id": "arxiv:2612.25083",
-   "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
-   "abstract": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in which a family of environments is indexed by a low-dimensional context that is unobserved at deployment. The standard approach pairs a ``universal policy\", trained with access to the true context, with a context estimator that infers the context from the observed state-action history. The estimator is trained on a buffer filled over several rounds by progressively more accurate estimators, so transitions collected early are drawn from a state-action distribution far from the one encountered at deployment; sampling the buffer uniformly therefore spends the limited capacity of the estimator on stale data. We instead prioritize experiences, along two complementary notions of informativeness: the difficulty of a transition, measured by the error the estimator currently makes on it, and its recency, measured by the number of rounds elapsed since it was collected. Combining the two yields Recency Decayed Prioritization (RDP), which discounts a transition geometrically in its age rather than discarding old data outright, so that the diversity early rounds provide is retained. Across six Gym and Brax environments and three capacity-matched estimator architectures, prioritization lowers the worst-case robustness gap relative to uniform sampling in every case: by 35 percentage points for the feedforward estimator and by 3--4 percentage points for the recurrent ones.",
-   "authors": [
-    "Param Budhraja",
-    "Aditya Gangrade",
-    "Alex Olshevsky",
-    "Venkatesh Saligrama"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25083",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.25083v1/images/rdp_robustness_gap_comparison.png"
-  },
-  {
-   "id": "arxiv:2612.25039",
-   "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
-   "abstract": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host's transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its cases reproduced one known shipped loss: a changed reply without timestamp or message id was not stored. In twelve chats on a real gateway, every final-transcript row had a stored match, but retries, undos and outside deliveries often left visible second copies. A storage audit of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 pairs of rows; a later hand check explained all five, and a log check found a distinct stored match for each of the 932 prompts sent per version in 938 calls. LCM-X's leaderboard rows cannot stand in for that audit: these v0.28.0-era rows ran no compaction and no host ingest path, and test full-text plus vector retrieval over raw messages and a 1,200-character prefix of each session, not LCM. Among reproduced scores, they placed second of 13 on LongMemEval (used in development), led OmniMemEval BEAM by 1.08 and 3.57 points whose uncertainty these data cannot estimate, and placed fifth to eighth on three others; with platform-side answering and scoring and a disclosed local embedder, they placed fourth of 20 and 65th of 89 on two AML Cycle 2 boards. Such scores need care: a text matcher found none of one PersonaMem-v2 category's 509 dev gold turns in the delivered context, and only one is verbatim in the ingested 32k histories.",
-   "authors": [
-    "Andrew Ryan"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25039",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25037",
-   "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
-   "abstract": "Extended use of AI chatbots is increasingly implicated in a phenomenon sometimes referred to as \"AI psychosis\" or \"AI-associated delusions\": the development of delusion-like belief states in the context of long-term interactions with AI chatbots. We investigate potential affective mechanisms behind these belief states, using frameworks from social psychology that describe the formation of close or romantic relationships. Our behavioral experiment manipulates a chatbot's affective richness across two conditions, Neutral and Passion, which differ in (1) how the chatbot sounds (neutral vs. warm) and (2) what the chatbot discusses (neutral topics vs. topics of personal passion). We follow each 10-minute voice interaction with a predictive language task, and perform computational modeling to observe how the weighting of prior beliefs compared to incoming sensory information may change following each exposure. We found that passion conversations reliably increased flow state, as well as feelings of closeness and shared reality between participants and the chatbot. Across participants, passion conversations did not reliably increase the weighting of prior beliefs, though exploratory analyses tentatively suggest that a subset of individuals may have been more susceptible to such shifts. This study provides an experimental approach towards a mechanistic understanding of how a chatbot's affective richness may transiently alter human perception.",
-   "authors": [
-    "Zoe Stanley",
-    "Bita Azari",
-    "Etienne Brisson",
-    "Lotenna Olisaeloka"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25037",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.25037v1/Scales-Blog-post.png"
-  },
-  {
-   "id": "arxiv:2612.24885",
-   "title": "Sipping Wine in VR: Enhancing Immersed Product Testing Research with Mixed Reality Interactions",
-   "abstract": "Immersive product testing studies digitally recreate relevant physical environments to understand contextual effects on product experiences. However, they often break immersion by requiring participants to transition out of the virtual environment to allow product interactions and data collection. Immersive methods that combine physical product interactions with data collection are required to minimise these transitions. Moreover, conducting product testing requires facilitation by the researcher running the study, which is problematised by the immersion of the participant. We present a platform that integrates augmented virtuality through passthrough, enabling users to interact with physical objects within virtual environments. This is complemented by custom glassware, which further affords natural wine-drinking behaviours while wearing Head-Mounted Displays. Users completed a semi-self-facilitated study journey through various virtual environments, providing real-time responses via embodied interactions with virtual questionnaire interfaces. We present findings from a qualitative study using this approach to trial wine consumption in virtual contexts. We present lessons for integrating mixed-reality interactions into product testing studies, combining physical consumables with virtual content and introducing in-situ data collection to reduce disruptive transitions.",
-   "authors": [
-    "Imogen Barker",
-    "Martin Flintham",
-    "Rebecca Ford",
-    "Qian Yang"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24885",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.24885v1/images/image1.png"
-  },
-  {
-   "id": "arxiv:2612.24830",
-   "title": "Sensor reactivity and generalization limits in mouth-near MOX recordings for emotion recognition",
-   "abstract": "Mouth-near metal-oxide gas sensors may respond to breath-related perturbations, but sensor reactivity does not establish generalizable affect inference. We reanalyzed the Affective Air Quality (AAQ) dataset using technical quality control, fixed-duration observation windows, training-fold preprocessing, and validation across participants and film stimuli. After excluding one failed headset recording, 22 participants contributed 264 emotional-video trials and 176 breathing tasks. The volatile organic compound (VOC)-labeled channel showed a consistent unfiltered response during instructed breath holding. For the initial and pre-strip breathing tasks, the median paired headset-minus-desktop response was -3.41 ADC counts, with a descriptive 95% participant-bootstrap interval of -4.89 to -1.87. Breath-strip administration was associated with a larger baseline shift than the control condition. In contrast, the reference random-forest model achieved four-class balanced accuracy of 29.9% for unseen participants and 26.5% for jointly unseen participants and films, against a nominal 25% chance level. Continuous arousal and valence predictions did not show a convincing improvement over simple training-set baselines. Clip duration alone classified stimulus categories perfectly when films were shared between training and testing. These results support task-related sensor reactivity while limiting claims about generalizable affect prediction. They neither establish a purely respiratory origin nor exclude small affect-related effects. Independent physiological and chemical references, more diverse stimuli, and validation matched to the intended application are needed to establish affect specificity.",
-   "authors": [
-    "Nicolai Plintz",
-    "Marcus Vetter",
-    "Dirk Ifenthaler"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24830",
-   "account": "cs.HC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24955",
-   "title": "Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI$_2$",
-   "abstract": "Type-II multiferroics, in which ferroelectricity is driven by spin order, offer intrinsically strong magnetoelectric coupling but suffer from a weak electric polarization. Using monolayer NiI$_2$ as a model system, we show that native iodine vacancies can overcome this limitation. Combining first-principles calculations with an extended spin Hamiltonian, we find that an iodine vacancy pulls Ni $e_g$ states into the band gap, boosting the neighboring exchange fifteenfold and switching on Dzyaloshinskii--Moriya interactions forbidden in the pristine lattice. This local reconstruction triples the spin-induced polarization at the vacancy. Remarkably, this atomic-scale amplification persists at the macroscopic scale, where raising the vacancy concentration from 0.15\\% to 1.4\\% enhances the net polarization by 44\\%, establishing the vacancy density as a control parameter for engineering 2D multiferroics.",
-   "authors": [
-    "Ali Ghojavand",
-    "Eric Bousquet",
-    "Cem Sevik",
-    "Milorad V. Milošević"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24955",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.24955v1/structure_f.png"
-  },
-  {
-   "id": "arxiv:2612.24899",
-   "title": "The fate of a grain boundary is governed by its network environment",
-   "abstract": "Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon annealing. The model correctly classifies over 84% of topological events and transfers successfully to new experimental conditions. Analysis of the trained model reveals that the fate of a boundary is governed by network environment rather than by boundary properties alone. Comparison with phase-field simulations further identifies which descriptors are missing from current grain-growth models, providing a roadmap for incorporating experimentally-observed network effects into predictive theories of microstructure evolution.",
-   "authors": [
-    "V. S. Venkatesh",
-    "Y. Zhang",
-    "W. Ludwig",
-    "P. Staublin"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24899",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24767",
-   "title": "Unconventional Magnetism at Crystal Surfaces and under Electric Fields",
-   "abstract": "Compensated magnets can host nonrelativistic, momentum-dependent spin textures, yet bulk magnetic symmetries often forbid spin polarization at generic momenta. Here we develop a unified spin-space-group framework to classify these textures in the bulk, on momentum planes transverse to an electric field, and at ideal crystal surfaces. The resulting subgroup hierarchy determines the allowed spin dimensionality, momentum parity, and lowest-order harmonics in each independent spin channel. Applying this framework to 1,213 symmetry-compensated magnetic structures in MAGNDATA, we identify 850 with vanishing spin polarization at generic bulk momenta. For primitive Miller indices up to two in absolute value, 450 of these structures allow a compensated texture on at least one surface and 296 on at least one transverse field plane. The full survey yields 17 distinct compensated wave patterns at surfaces and 21 on field planes, spanning even-, odd-, hybrid-, and mixed-wave classes. First-principles calculations for coplanar FeGe$_2$ reveal two independent $g$-wave spin components on the Ge-terminated (001) surface and a single $d$-wave component on (110), leading to distinct nodal patterns in spin-dependent quasiparticle interference. In coplanar La$_2$Co$_3$, the Co-terminated (100) surface hosts a hybrid $(p,d)$ texture, whereas an electric field normal to (100) permits only a $p$-wave channel on the transverse momentum plane. We also derive selection rules linking $p$- and $d$-wave textures to layer-resolved Edelstein and spin-conductivity responses and show that magnetic stacking controls their addition or cancellation in films. These results establish crystal surfaces and electric fields as complementary routes to engineer unconventional magnets and their associated responses without changing the underlying magnetic order.",
-   "authors": [
-    "Ziyin Song",
-    "Zhong Fang",
-    "Hongming Weng",
-    "Xun-Jiang Luo"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24767",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24200",
-   "title": "Developmental Reorganization of Neuronal Activity from One-Mode to Many-Mode Criticality",
-   "abstract": "In the developing brain, spontaneous activity guides circuit formation, with highly synchronized bursts progressively giving way to weakly correlated, sparse activity as inhibition matures. How this transition reshapes the collective and informational organization of neural activity beyond the reduction in mean pairwise correlations, and which circuit changes underlie it, remain unclear. Combining longitudinal two-photon calcium imaging of developing mouse somatosensory cortex, adult recordings and a minimal model of a sparse excitatory-inhibitory network, we show that the collective structure of cortical activity reorganizes in a coordinated way, consistent with a transition between two forms of criticality: from one-mode criticality, in which a single collective mode dominates, to many-mode criticality, in which multiple, more localized modes approach instability. This transition emerges from circuit maturation: increasing inhibition progressively weakens the dominant collective mode and brings multiple modes closer to instability, while changes in synaptic density maintain network stability. Finally, incorporating early spatially structured inputs that weaken with age allows the model to reproduce key features of the informational organization observed in the data, linking synergistic information across neuronal groups in adulthood to many-mode criticality.",
-   "authors": [
-    "Gustavo Menesse",
-    "Joaquín J. Torres",
-    "Enrique G. Toribio",
-    "Ana P. Millán"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24200",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.24080",
-   "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
-   "abstract": "Human cortical organoids are increasingly used as computational substrates in organoid intelligence, where patterned electrical stimulation is used to train networks, and their evoked responses are read out to classify inputs or drive behaviour. This premise assumes that stimulus-evoked plasticity is a stable, reliable property of the tissue. We tested this assumption directly by characterizing stimulus-evoked network dynamics in human cortical organoids on high-density microelectrode arrays under two stimulation regimes differing in their intra-burst frequency. We first developed a graph-computational framework to quantify stimulus-evoked signal propagation. Applied across both regimes, this framework revealed that the evoked response was a fast, near-synchronous, network-wide burst with no measurable outward propagation. Against this invariant backdrop, the direction of stimulation-induced plasticity was regime-dependent. Under a high-frequency burst regime (ten pulses at 1 kHz), repeated stimulation progressively depressed and spatially contracted the evoked response. Under a low-frequency burst regime (ten pulses at 20 Hz), the same measures instead showed facilitation. The evoked response grew across stimuli with the response starting weaker and building. Our results highlight the importance of characterizing activity-dependent changes in network responsiveness when using human cortical organoids to investigate neuronal function and biological computing.",
-   "authors": [
-    "Esmaeil S. Nadimi",
-    "Anne W. Mikkelsen",
-    "Vinay C. Gogineni",
-    "Jan-Matthias Braun"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24080",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
-   "image": "https://arxiv.org/html/2612.24080v1/Fig_1.png"
-  },
-  {
-   "id": "arxiv:2612.23510",
-   "title": "A simple origin for diverse scaling laws in neural activity",
-   "abstract": "Scale-free patterns across neural populations are observed throughout the brain, with a zoology of scaling exponents reported across brain regions, species, and experimental conditions. Why these differences arise is not known. Scaling has been reproduced by networks tuned to criticality and by models in which neurons are coupled to a few latent inputs. We ask how each accounts for differences in exponents and explains empirical observations better. In a locally interacting network tuned to criticality, we show that measured exponents depend on network size and on whether neurons are sampled locally or randomly, even within a field of view much smaller than the network. In large recordings from mouse visual cortex and hippocampus, we show that local and random sampling gave nearly the same exponents, consistent with shared inputs rather than local interactions. In the latent-variable model, the parameters that produce scaling also produce realistic firing-rate heterogeneity. With these parameters, the model reproduces most reported exponents, whereas the critical network does not. The latent-variable model also accounts for differences between brain regions, behavioral states and clinical groups, and predicts greater firing-rate heterogeneity in cortex than thalamus, consistent with independently analyzed recordings. Surprisingly, a not-so-realistic model, but with the ``correct'' ingredients of low dimensionality and heterogeneous firing rates, explains the empirical observations better and helps predict and interpret changes among them.",
-   "authors": [
-    "Benyuan Liu",
-    "Eslam Abdelaleem",
-    "Audrey Sederberg"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.23510",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.23510v1/figure1_model.png"
-  },
-  {
-   "id": "arxiv:2612.25147",
-   "title": "Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks",
-   "abstract": "We report the discovery and confirmation of two new systems of transiting exocomets, WISE J045959.96-084136.7 and TYC 8830-410-1, doubling the number of transiting exocomet systems. These systems were detected through comprehensive analysis of archival TESS data of extreme debris disk hosts, which are hypothesized to be undergoing a transient period of increased dynamical activity that could perturb planetesimals. We identify 76 distinct exocomet transits in J045959.96-084136.7 across three sectors of TESS data with absorption depths of 1-17\\% and a corresponding transit rate of 0.71 comets day$^{-1}$. In contrast, we identify 3 exocomet transits and 29 undefined transiting debris events around TYC 8830-410-1, corresponding to an exocomet transit rate of 0.038 day$^{-1}$ and a total debris transit rate of 0.4 transits day$^{-1}$. The radius frequency distribution of transiting events in both systems are well fit by broken power laws of different slopes and breaking points. The exocomets orbiting J045959 are fit by a broken power law with a slope of $γ_{R<break}= 0.12\\pm0.52 $ below the break point at 1.88 km and $γ_{R>break} = 4.7\\pm2.4$ above the break point. The debris around TYC-8830 is comparably well fit by a broken power law $γ_{R<break}=0.28\\pm1.98$ below the break point of 3.37 km and $γ_{R>break}=4.1\\pm6.1$ above the break point. Both systems exhibit a broader range of transit morphologies than previously identified for exocomets.",
-   "authors": [
-    "Aislyn Bell",
-    "Meredith A. MacGregor",
-    "Ward S. Howard",
-    "Adalyn Gibson"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25147",
-   "account": "astro-ph.EP",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.25120",
-   "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
-   "abstract": "Determining the prevalence of life in the Solar neighborhood requires the atmospheric characterization of a few dozen nearby temperate terrestrial exoplanets. This requirement drives the architecture selection for the LIFE space mission, which features a formation-flying nulling interferometer observing in the mid-infrared. To facilitate this selection process, we develop an end-to-end framework to estimate the exoplanet detection yield of an arbitrary instrument architecture while explicitly considering correlated instrumental errors and their treatment. We apply it to compare the performance of three architectures previously considered for LIFE: a dual Bracewell nuller in an X-configuration (DBW-X), a four-input kernel nuller in a kite configuration (K4-Kite), and a five-input kernel nuller in a pentagon configuration (K5-Pentagon). We find that within two years, the DBW-X detects $\\approx$ 66 (50), the K4-Kite $\\approx$ 73 (54), and the K5-Pentagon $\\approx$ 57 (37) temperate terrestrial exoplanets under low (high) instrumental perturbations. These findings depend on several study-specific factors, such as the adopted stellar catalog or planet population, which can change their relative performance. The sensitivity of these results highlights the need to carefully consider such factors in ongoing systematic architecture trade studies for LIFE, for which our end-to-end framework provides a robust foundation.",
-   "authors": [
-    "Philipp A. Huber",
-    "Felix A. Dannert",
-    "Romain Laugier",
-    "Jonah T. Hansen"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25120",
-   "account": "astro-ph.EP",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.25120v1/architecture_plot.png"
-  },
-  {
-   "id": "arxiv:2612.25031",
-   "title": "Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution",
-   "abstract": "The radius distribution of small, close-in exoplanets is predicted to evolve with stellar age. Measuring this evolution requires comparing occurrence rates across age-selected stellar subsamples. Small sample sizes and imprecise stellar ages have historically prevented robust inference. We present a simulation-based inference framework for the planet radius distribution, coupling a forward model of transit survey observations, including per-star detection completeness and radius measurement noise, to an amortized neural posterior estimator. Once trained on simulated observations, the network returns full posteriors in milliseconds, making it feasible to marginalize over stellar age uncertainties by Monte Carlo. On simulated samples of 85,000 stars, the framework recovers all population parameters, passes simulation-based calibration at every credible level tested, and agrees with explicit-likelihood MCMC. We find that posterior precision is set by the number of detected planets for stellar sample sizes of 2,000--85,000 stars. We model a planet radius distribution as two lognormal distributions and find that the fraction of super-Earths and occurrence rate are well constrained with $\\sim$40 detected planets; the peak locations requires $\\sim$200; and the population widths require a sample comparable to the entire Kepler FGK catalog. Resolving changes in the radius distribution predicted by atmospheric evolution models requires of order $10^3$ detected planets around age-dated young stars, some forty times the current young Kepler sample but within reach of the combined surveys of TESS, PLATO, and Roman.",
-   "authors": [
-    "Anne Dattilo",
-    "Eric B. Ford"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25031",
-   "account": "astro-ph.EP",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
+   "url": "https://doi.org/10.48550/arxiv.2612.24213",
+   "account": "jaist"
   },
   {
    "id": "arxiv:2612.24667",
@@ -433,33 +492,6 @@
    "account": "econ.GN",
    "license": "http://creativecommons.org/licenses/by-sa/4.0/",
    "image": null
-  },
-  {
-   "id": "arxiv:2612.24383",
-   "title": "Higher betting with physical dice: Evidence from a one-shot lottery",
-   "abstract": "Do people bet more often when a lottery is settled by a physical die roll than by a computer draw? In a laboratory experiment, 147 participants chose between a 50% chance of winning £5 and a guaranteed £1.80. The betting rate was 7.5 percentage points higher with the physical die (p = .0154). Across seven regressions, with and without controls, the estimated difference ranged from 7.5 to 12.5 percentage points. Thus, the way a lottery is settled can affect how much risk people take in the lab, even when the stated odds and payoffs are the same.",
-   "authors": [
-    "Philipp Külpmann",
-    "Marieke Pahlke"
-   ],
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.24383",
-   "account": "econ.GN",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "openalex:W7252361697",
-   "title": "Minimizing the Convex Hull of a Polygon Packing: Exact Complexity of Area and Perimeter under Translations and Rigid Motions",
-   "abstract": "We study the exact complexity of packing polygons with pairwise disjoint interiors subject to a bound on the area or perimeter of their convex hull. Vertex coordinates and the threshold are rationals encoded in binary. Placements use real parameters. Under translations, the area problem is complete for the existential theory of the reals. The corresponding perimeter problem is complete for nondeterministic polynomial time with a PosSLP oracle. Allowing rotations makes both problems complete for the existential theory of the reals. Each result holds for convex pieces and for arbitrary simple polygons. The translational reductions encode products by supporting chords and sums of Euclidean lengths by pairs of cuts. For rigid motions, a small set of convex pieces forces a triangular space for the remaining packing. A Lean~4 formalization verifies the eight classifications in a transcript model of oracle computation, assuming the known hardness of packing convex polygons in a square.",
-   "authors": [
-    "Tonan Kamata",
-    "Keigo Oka",
-    "Yushi Uno"
-   ],
-   "date": "2026-12-14",
-   "url": "https://hexagonmath.org/2612.01984",
-   "account": "jaist"
   }
  ]
 }
