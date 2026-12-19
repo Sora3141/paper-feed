@@ -1,7 +1,18 @@
 {
  "v": 1,
- "updated": "2026-12-19T09:14:28+0900",
+ "updated": "2026-12-20T08:47:11+0900",
  "posts": [
+  {
+   "id": "openalex:W7252868309",
+   "title": "Global Assessment Relativity",
+   "abstract": "Assessment relativity in the sense of MacFarlane (2014) is widely dismissed as an untenable form of relativism. This paper argues that, viewed from a cross-linguistic perspective, it is instead a mundane and commonplace phenomenon that even contextualists and minimalists ought to accept. Granting the widely shared schema that a sentence S is true if and only if p, where p is a correct translation of S into the metalanguage, any genuine cross-linguistic disagreement, where two linguistic communities judge the same situation differently owing solely to differences in linguistic norms, makes the truth value of S relative to the assessor’s language, yielding what I call global assessment relativity. Drawing on cross-linguistic studies of English and Japanese attributions of knowledge-how and propositional knowledge, I defend two versions of this thesis (GAR1 and GAR2), respond to objections (from truth-conditional content, translation, and the evidential standing of folk judgments), while noting that the thesis holds whether or not the resulting divergences are counted as genuine disagreements rather than “merely verbal.”",
+   "authors": [
+    "Masaharu Mizumoto"
+   ],
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.21203/rs.3.rs-12034053/v1",
+   "account": "jaist"
+  },
   {
    "id": "arxiv:2612.29404",
    "title": "The Weisfeiler--Leman dimension of strongly regular graphs",
@@ -439,20 +450,6 @@
    ],
    "date": "2026-12-15",
    "url": "https://doi.org/10.1039/d6nr03086f",
-   "account": "jaist"
-  },
-  {
-   "id": "openalex:W7252416204",
-   "title": "AI-assisted collaborative abduction for somatic knowledge learning: a case study of cycling pedaling practice",
-   "abstract": "Introduction Physical inactivity constitutes a major risk factor for non-communicable diseases, making the promotion of safe and sustainable physical activity an important challenge in digital health research. Group-based motor skill instruction offers opportunities for social participation, but learners differ in bodily, cognitive, and motivational characteristics that an instructor cannot fully grasp for every learner. Thus, instruction may not work as intended, and learners' pre-linguistic bodily experiences, which could reveal what works for them, remain unexpressed. Conversational artificial intelligence (AI) based on large language models has been applied to physical activity support, mostly in one-to-one dialogue; its use in group learning, where learners generate hypotheses from shared bodily sensations, has received little attention. Methods We propose AI-Assisted Collaborative Abduction (AACA), a method for creating instruction suited to each learner through collaborative abduction among learners, an AI, and an instructor in coaching conducted through an asynchronous AI-assisted group chat without face-to-face sessions. Learners informally share surprises and discomforts after practice in the group chat. The three parties generate hypotheses to explain these experiences; each learner selects among them according to whether the movement actually becomes easier for them (embodied coherence), and adopted explanations are restated as practical knowledge for the next cycle. We examined AACA in an exploratory case study of cycling pedaling instruction with one instructor and four learners, qualitatively analyzing 144 group-chat messages posted on 11 days over an 18-day period. Results Learners' ambiguous bodily sensations were reformulated through three-party dialogue into hypotheses that differed according to each learner's situation and goals, and a cue arising from one learner's experience was adapted to another learner's goal. Learners' reports after trying the hypotheses led to their adoption or revision. The AI connected and rephrased learners' experiences, while the instructor retained expert judgment. Discussion These findings illustrate how collaborative abduction can unfold in practice. Although the case was small, the analysis interpretive, and no objective measures or comparison conditions were used, it shows that AACA worked in practice–collaborative abduction among the three parties unfolded along AACA's four phases–and provides exploratory evidence of its effectiveness in comparable coaching settings.",
-   "authors": [
-    "Hitoshi Komatsu",
-    "金澤咲希",
-    "Kazuhisa Nakano",
-    "Yuto Kano"
-   ],
-   "date": "2026-12-15",
-   "url": "https://doi.org/10.3389/fdgth.2026.1963329",
    "account": "jaist"
   }
  ]
