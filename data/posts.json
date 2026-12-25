@@ -1,7 +1,258 @@
 {
  "v": 1,
- "updated": "2026-12-24T10:18:38+0900",
+ "updated": "2026-12-25T10:13:49+0900",
  "posts": [
+  {
+   "id": "openalex:W7253987046",
+   "title": "Enhanced electrochemical detection of chromium(vi) using a poly (methylene blue) modified Au-GC electrode in acidic medium",
+   "abstract": "The development of a reliable and sensitive electrochemical Cr(vi) sensor is imperative due to the high carcinogenicity and toxicity of Cr(vi). In this study, a poly(methylene blue) (PMB) film was developed on an Au-modified glassy carbon (GC) electrode (PMB/Au-GC) for the detection of Cr(vi) in an acidic medium. The surface morphology was comprehensively characterized and validated by field-emission scanning electron microscopy (FE-SEM), Raman spectroscopy, X-ray diffraction (XRD), and X-ray photoelectron spectroscopy (XPS). The electrocatalytic behavior of the PMB/Au-GC electrode was thoroughly examined to elucidate electro-kinetics and analytical profiles using fundamental electro-analytical techniques like cyclic voltammetry (CV), open-circuit potential (OCP), electrochemical impedance spectroscopy (EIS), square-wave voltammetry (SWV), and amperometry. Voltammetric studies showed that the PMB/Au-GC electrode exhibits superior catalytic activity towards Cr(vi) reduction to Cr(iii), driven by both electron transfer and mass transport processes, following first-order kinetics and predominant diffusion-controlled behaviour. Further kinetic analysis yielded an average cathodic transfer coefficient of 0.58 and a Tafel slope of 97 mV dec-1, indicating favourable electron-transfer characteristics. Under optimized conditions, the electrode achieved a considerable sensitivity of 0.03282 µA µM-1 and a limit of detection of 4.75 ppb. The developed sensor demonstrated excellent operational stability and high selectivity towards Cr(vi) in real samples, highlighting its prospect for on-site monitoring.",
+   "authors": [
+    "Mohebul Ahsan",
+    "Abdul J. Fahim",
+    "Md Musfiqur Rahman",
+    "Tamanna Ishrat Farhana"
+   ],
+   "date": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6ra08162b",
+   "account": "jaist"
+  },
+  {
+   "id": "arxiv:2612.39750",
+   "title": "Tight examples for the Szemerédi--Trotter theorem",
+   "abstract": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation. We show that this construction is part of a 2-dimensional family of tight examples for the Szemerédi--Trotter theorem. This family interpolates between Erdős's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding. Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $Θ(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+   "authors": [
+    "József Solymosi",
+    "Jonathan Tidor"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39750",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39748",
+   "title": "Prescribing the shortest trade in a simple game",
+   "abstract": "A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\\log q/\\log\\log q$. Put $Φ(N)=\\frac12 N\\log N-N\\log 2$. For some absolute constant $C>0$ and all sufficiently large $N$, every integer $q$ with $2\\le q\\le\\exp(Φ(N)-\\sqrt{N}\\exp(C\\sqrt{\\log N}))$ occurs as the shortest trade length of a complete simple game on $N$ voters. For each such pair $(N,q)$ the game can be chosen so that every trade is a positive integer multiple of one primitive trade up to reordering. Thus the largest shortest trade length $f(N)$ among nonweighted simple games satisfies $\\log f(N)=Φ(N)+O(N^{1/2+o(1)})$. We embed a large integer relation in an affine circuit whose affine hull contains no other Boolean points. The increase in length is fixed before we encode the remainder of the target. In the same range, the least absolute coefficient of a single quadratic term in an integral threshold test realizing shortest length $q$ is $2$ for even $q$ and $3$ for odd $q$. Under the additional requirement that every identification of two voters gives a threshold function, we realize intervals of dimensions up to the sharp upper endpoints.",
+   "authors": [
+    "Bing Han"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39748",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39746",
+   "title": "An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture",
+   "abstract": "A coloring has defect at most $d$ if each vertex has at most $d$ neighbors of its own color. For an integer $t\\ge2$, let $λ(t)$ be the least integer $d$ such that every $K_{t+1}$-minor-free graph has a $t$-coloring of defect at most $d$. Define $λ_\\ell(t)$ analogously, requiring each vertex to receive a color from an arbitrary list of $t$ colors assigned to it. Clearly, $λ(t)\\leλ_\\ell(t)$. Edwards, Kang, Kim, Oum and Seymour \\hyperlink{cite.EKKOS2015}{\\mbox{[\\emph{SIAM J. Discrete Math.}, 2015]}} proved that $λ(t)=O(t^2\\ln t)$. Their proof also gives $λ_\\ell(t)=O(t^2\\ln t)$. For ordinary coloring, van den Heuvel and Wood \\hyperlink{cite.HW2018}{\\mbox{[\\emph{J. Lond. Math. Soc.}, 2018]}} improved the bound to $λ(t)\\le t-1$ for $t\\ge3$. We prove that \\[ λ_\\ell(t)=(1+o(1))\\frac{\\ln t}{\\ln\\ln t}. \\] For all sufficiently large $t$, this also improves the upper bound on $λ(t)$.",
+   "authors": [
+    "Yangyan Gu",
+    "Rongxing Xu"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39746",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39536",
+   "title": "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time",
+   "abstract": "A Euclidean minimum spanning tree (EMST) of a set of points is a minimum spanning tree of the complete graph on the points, with Euclidean distances as edge lengths; it is a classical object of computational geometry and the basis of single-linkage clustering. In three dimensions, the fastest exact algorithms take about $n^{4/3}$ time; the exponent $4/3$ comes from a reduction to range searching and has not been improved since 1991. We replace the range-searching queries by the endpoint test, a cheaper test that treats whole groups of points at once, and we show that it leaves only a near-linear amount of work. The proof rests on the five-pair lemma, which shows that pairs of points at almost equal distances cannot be combined freely in $\\mathbb{R}^3$. We obtain the first exact algorithm for the EMST in three dimensions whose running time is near-linear: a Las Vegas algorithm with $O(n \\operatorname{polylog} n)$ expected running time. Near-linear bounds follow for exact single-linkage clustering, for exact DBSCAN with a constant value of MinPts, and for the decision version of the bichromatic closest pair problem in three dimensions, for which a running time of $o(n^{4/3})$ was believed to be impossible. As a combinatorial consequence, among $n$ distinct red and blue points in $\\mathbb{R}^3$ only $O(n \\operatorname{polylog} n)$ red-blue pairs are at the smallest red-blue distance; the best previous bound was $O(n^{4/3})$.",
+   "authors": [
+    "Kangke Cheng",
+    "Guanlin Mo",
+    "Hu Ding"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39536",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.38618",
+   "title": "The Sharp Exponent in the Second Selection Lemma",
+   "abstract": "Fix $d\\ge2$ and choose an $\\varepsilon$-fraction of the $d$-simplices spanned by $n$ points in general position in $\\mathbb{R}^d$. We prove that $Ω_d(\\varepsilon^{d+1}n^{d+1})$ of the chosen simplices share an interior point. The exponent $d+1$ is sharp even when the points are in convex position and boundaries count.",
+   "authors": [
+    "Yang Cao",
+    "Haoran Qi",
+    "Hanzhi Wang"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38618",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.38600",
+   "title": "Diameter Computation and Distance Oracles for Disk Graphs via Farthest-Color Voronoi Diagrams",
+   "abstract": "We study multicolored farthest-color Voronoi diagrams and their applications to distance problems in disk graphs. For $n$ point sites in the plane, each associated with subsets of $k$ colors, we show that the unweighted farthest-color Voronoi diagram has complexity $O(nk)$, while the additively weighted farthest-color Voronoi diagram has complexity $O(nk^2)$ and can be computed in $\\widetilde{O}(nk^2)$ time. As applications, we compute the diameter of an arbitrary disk graph in expected $\\widetilde{O}(n^{2-1/16})$ time, resolving the open question of Chan, Chang, Gao, Kisfaludi-Bak, Le, and Zheng (FOCS'25) whether a truly subquadratic algorithm exists, and improve the expected running time for unit-disk graphs from $\\widetilde{O}(n^{2-1/18+o(1)})$ to $\\widetilde{O}(n^{2-1/12})$. Moreover, our algorithm is not only faster, but also arguably simpler than the previously-best known algorithm for unit-disk graphs. We further give an exact distance oracle for disk graphs with expected $\\widetilde{O}(n^{2-1/24})$ preprocessing time, $\\widetilde{O}(n^{2-1/24})$ space, and deterministic $\\widetilde{O}(1)$ query time.",
+   "authors": [
+    "Sang Won Bae",
+    "Eunjin Oh",
+    "Evanthia Papadopoulou",
+    "Seojin Yoon"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38600",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39766",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+   "authors": [
+    "Yuxuan Zhang",
+    "Yiwen Xie",
+    "Haoxiang Cao",
+    "Shaoyong Li"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39766",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39723",
+   "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+   "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases $e_1$-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
+   "authors": [
+    "Konstantinos Sarantinos",
+    "Gregory Sarantinos"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39723",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39682",
+   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+   "abstract": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions dilutes this loss. We class each question as known or unknown from three closed-book samples, and we test a minimal form of this defence on ten open-weight models from 1B to 70B parameters. With every passage poisoned, the defence rescues known questions and raises their accuracy by up to 0.43 on nine models. With every passage correct, it harms unknown questions and lowers their accuracy by up to 0.16 on seven models. This loss remains significant on four of them after a Bonferroni correction. Averaged over all questions, it appears as only 0.02 to 0.11 on the seven models. On the two models where both were varied, the stated answer carries both effects more than the label naming its source does. The corruption rate at which the defence breaks even can be measured on the model itself. On two models, the rate measured on one question set predicts whether the defence pays on another in 161 of 177 cases, against 149 for a fixed threshold. Taken from the other model, the rate does no better than that threshold. Whether the defence pays therefore depends on the deployed model, its share of unknown questions and how heavily its corpus is poisoned. Evaluations should report accuracy on known and unknown questions separately.",
+   "authors": [
+    "Talal Ashraf Butt",
+    "Muhammad Iqbal"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39682",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39477",
+   "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+   "abstract": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation exercises. ArgueSpark engages students in structured argumentative dialogue by presenting opposing viewpoints, prompting counterarguments, and promoting reflection. Following a three-stage iterative user-centred design process, we conducted a controlled study comparing ArgueSpark groups with peer-only groups (N=41). We analysed critical-thinking acts and argumentative moves in participants' dialogues, changes in their written arguments, and subjective feedback. Compared to peer-only groups, ArgueSpark prompted more evaluative critical-thinking acts and more challenging, disagreeing, and asserting moves. It also supported greater uptake of opposing perspectives in written arguments. We discuss implications for LLM-powered argumentation agents to support critical-thinking practices to complement peer exercises.",
+   "authors": [
+    "Chenyang Wang",
+    "Filippo Forte",
+    "Léane Wettstein",
+    "Steven P. Dow"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39477",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39256",
+   "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+   "abstract": "LLM personas are increasingly used in human-centered evaluation tasks, including user experience and accessibility evaluation, yet their effectiveness across tasks remains under-explored. There is especially strong concern when LLMs are used to represent people with different needs and lived experiences. We surveyed and analyzed 27 open datasets to investigate: (1) when to use persona-based prompting, (2) how to utilize a person's history, and (3) how to estimate a group's distribution of opinions. Our findings include: personas can help detect user-specific issues but may also increase false positives; an individual's rating history can improve prediction accuracy, but not item ranking alignment; prompting with multiple different personas on the same question provides little additional predictive value compared to prompting only once. We synthesize all our findings into 11 design guidelines. Although our experiments focus on structured tasks, they reveal strategies and risks that may inform more complex persona applications. An interactive version of the guidelines is available at https://llm-persona.github.io/ .",
+   "authors": [
+    "Mingyuan Zhong",
+    "James Fogarty",
+    "Jacob O. Wobbrock"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39256",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.39256v1/webfigures/selected-items-by-dataset.png"
+  },
+  {
+   "id": "arxiv:2612.39227",
+   "title": "Predicting Chess Puzzle Outcomes from Pre-Move EEG: Towards a Human Model of Multi-Step Problem Solving",
+   "abstract": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction. Chess provides a contained environment for investigating multi-step cognition, supported by prior theories of expertise and pattern recognition. Using pre-move EEG data from 21 participants completing 23 chess puzzles, our research extends previous chess expertise classification by developing an EEG-based model predicting individual puzzle outcomes, whilst incorporating intermediate-level players who blur separation boundaries, providing a more realistic analytical challenge. Two prediction models were developed: a Puzzle-agnostic model, achieving 70.7% accuracy, and a Puzzle-informed model incorporating encoded puzzle features, achieving 73.5%. The importance of specific EEG patterns was defined by the novel combination of minimum redundancy maximum relevance, generalized linear mixed models (GLMM), and SHAP contribution analysis. While GLMM identified F3 and F4 as individually significant, contribution-based analyses revealed a broader distribution of important features, with a strong preference for T7-alpha activity. Furthermore, our proposed Difference features, representing changes between resting and task states, consistently outperformed Task-only features. The identified EEG patterns were interpreted alongside established chess theories to create a two-stage human model of puzzle-solving success, providing the foundation for a generalisable human model of multi-step cognition. Thereby, supporting future adaptive human-computer interaction systems capable of anticipating errors, automatic skill assessment and neurofeedback-enhanced performance. Data and code are available at https://github.com/Vlversus/Predicting-Chess-Puzzle-Outcomes-from-Pre-Move-EEG",
+   "authors": [
+    "Vladislav Sukhorukov",
+    "Gang Li"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39227",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.39227v1/figures/Methods_boxplot.png"
+  },
+  {
+   "id": "arxiv:2612.39730",
+   "title": "Small polaron challenges in first-principles diagrammatic Monte Carlo",
+   "abstract": "Diagrammatic Monte Carlo for first-principles electron-phonon Hamiltonians (FEP-DMC), introduced by Luo et al., in principle gives access to numerically exact polaron ground states. Its efficiency depends on the reference state of the diagrammatic expansion and the sampled projection amplitude. Here, we derive a sum rule for the imaginary-time evolution of sampled projection amplitudes. For the connected projection amplitude sampled in conventional DMC and a reduced ensemble sampled in FEP-DMC, the rule prescribes that the estimator must pass below the ground-state energy before it can converge. We showcase this on strongly coupled hole polarons in LiF and NaCl. For the hole polaron in LiF the average sign in the bare frame expansion decays before this undershoot is fully resolved. We introduce D2-DMC, which expands around a displaced phonon vacuum and can absorb the classical lattice response into the reference. The method remains exact in the infinite imaginary-time limit and alleviates the sign problem for the strongly coupled systems studied here. D2-DMC yields a binding energy of $-1.94(1)$ eV for the hole polaron in LiF, agreeing with recent variational and perturbative results and $0.32$ eV above the published FEP-DMC energy. For the hole polaron in NaCl we find a binding energy of $-0.61(1)$ eV and, in the intermediate coupling regime, we find a binding energy of $-0.39(2)$ eV for the electron polaron in LiF, which is in agreement with the FEP-DMC value.",
+   "authors": [
+    "Moritz K. A. Baumgarten",
+    "Hamlin Wu",
+    "Joonho Lee"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39730",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39718",
+   "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+   "abstract": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al., Phys. Rev. B 71, 054303 (2005)]. We show that this frequency difference is inherited from the phonon dispersions of the zinc-blende parents ZnSe and ZnS. The $A_1$ modes are folded zone-boundary phonons in which only the anions move: the $X_z$ mode in CA and the $W$ mode in CH. Ab initio calculations with the HSE06 hybrid functional, performed for the ternary compounds and their parents in identical supercells, reproduce the measured $A_1$ frequencies to within 5~cm$^{-1}$ and show that each $A_1$ mode projects 100\\% onto its parent mode. The parent thus sets the order of the two lines and the approximate size of their separation. By interpolating masses, force constants, and Raman tensors separately between parent and ternary compound, we show that the folded modes owe their large Raman intensity mainly to the change in the atomic Raman tensors of the anions. Calculations for CuGaSe$_2$ and CuGaS$_2$, the gallium end members of the Cu(In,Ga)(Se,S)$_2$ absorber alloys, confirm this picture and predict larger CH--CA separations of 16 and 26~cm$^{-1}$. An interactive viewer lets the reader follow the spectra from parent to ternary compound and from indium to gallium. The analysis can be extended to other ordered ternary semiconductors derived from zinc-blende or wurtzite parents.",
+   "authors": [
+    "Jorge Serrano",
+    "Sandeep Kumar",
+    "Andrés Hidalgo",
+    "Ludger Wirtz"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39718",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.39711",
+   "title": "Surface spin currents and the magnetoelectric effect",
+   "abstract": "A generalization of the spin current model of the polarization formation due to the spin current is suggested. The generalization appears via account of additional relativistic effects. One term appears in addition to combination of two factors $P^μ =\\fracγ{c}\\varepsilon^{μαβ}J^{αβ}$, where $P^μ$ is the electric polarization vector, $J^{αβ}$ is the spin current second rank tensor, $γ$ is the gyromagnetic ratio, $\\varepsilon^{μαβ}$ is the Levi-Civita symbol, $c$ is the speed of light. Novel term is related to the concentration (particle number density) gradient of the magnetic ions. Additional contribution appears for two regimes: 1) near the surface or the large defects with absence of magnetic ions, for the static regime; and 2) in the volume at the longitudinal phonon propagation, for the dynamical regime. This mechanism can give the electric polarization or spin current. Hence, it forms surface spin currents or spin currents going on the circle mesoscopic defects.",
+   "authors": [
+    "Pavel A. Andreev",
+    "V. Khvoshchinskaya"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39711",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.39711v1/MFMmeeSCMcurrent0fig01.png"
+  },
+  {
+   "id": "arxiv:2612.38943",
+   "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+   "abstract": "When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue, we evaluated the neural correlates of the J-space, a subframe of large language models (LLMs) which contains reportable contents. We tested the hypothesis that the J-space is analogous to the conscious Global Neuronal Workspace (GNW) thought to underlie conscious processing in humans. During fMRI, while participants heard or read naturalistic stories, J-space activity predicted activation in a broad associative cortical network including angular gyrus and intraparietal cortex, prefrontal cortex and precuneus, regions expected to be at the core of the GNW. J space activity captured unique variance, beyond other predictors for auditory, visual, phonological, lexical, syntactic and semantic operations. Across 24 recent models, greater expertise led to a larger J-space-to-brain correlation. Thus, recent LLMs incorporate a subframe analogous to the human GNW network.",
+   "authors": [
+    "Pierre Orhan",
+    "Laurent Bonnasse-Gahot",
+    "Lina Jeantin",
+    "Alexis Thual"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38943",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null
+  },
   {
    "id": "openalex:W7253863952",
    "title": "Enhancing machine learning prediction of plant extract corrosion inhibition efficiency via KDE-based data augmentation",
@@ -28,48 +279,6 @@
    "date": "2026-12-22",
    "url": "https://doi.org/10.5281/zenodo.25519434",
    "account": "jaist"
-  },
-  {
-   "id": "arxiv:2612.37713",
-   "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
-   "abstract": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
-   "authors": [
-    "Xiaonan Liu",
-    "Zhiyu Wang",
-    "Xingxing Yu"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37713",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37690",
-   "title": "A proposed involution exchanging area and bounce on Dyck paths",
-   "abstract": "We describe a proposed involution on Dyck paths exchanging area and bounce. To a path $P$ of semilength $n$, with area $A$ and bounce $B$, we assign a partition $λ(P)$ of $\\binom n2-A-B$. Our procedure uses each partition at most once for given $n,A,B$, so that for fixed $n$ the triple $(A,B,λ(P))$ determines $P$ whenever the procedure succeeds. We conjecture that it always succeeds and that interchanging $A$ and $B$ gives the same set of partitions. If the conjecture holds, matching paths with the same partition gives the desired involution and hence a bijective proof of the symmetry of the $(q,t)$-Catalan numbers. We have verified the conjecture for all $n\\le14$. For $n=15$ we bypassed the labeling procedure in two cases, pairing singleton classes directly and mapping every path with $A=B$ to itself. We verified that the resulting map is an involution exchanging area and bounce. A proposed proof of the conjecture will be presented in a companion paper. We also pose questions about possible simplifications of the procedure for assigning partitions to paths. In particular, can $λ(P)$ be determined directly from $P$, without considering any other path?",
-   "authors": [
-    "Einar Steingrímsson"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37690",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37687",
-   "title": "Advances on Class 0 Pebbling Properties in Kneser Graphs",
-   "abstract": "This paper investigates a conjecture of Hurlbert stating that all Kneser graphs of the form $K(2t+1,t)$ for $t\\geq 3$ are Class 0 graphs. We look at two of the smallest cases when $t=3$ and $t=4$. We improve the known pebbling upper bound of $K(7,3)$ to 35, proving that it is Class 0. We also improve the upper bound for the pebbling number of $K(9,4)$ to 139. For each of these results, we use custom weight function strategies. Lastly, we automate calculating the pebbling bound for all Kneser graphs of the form $K(2t+1,t)$ by presenting code that gives the upper bound for any $t\\geq 4$ obtained from generalized tree structure weight function strategies.",
-   "authors": [
-    "Selin Deniz Akdogan",
-    "Carl Yerger"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37687",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
   },
   {
    "id": "arxiv:2612.37748",
@@ -161,142 +370,16 @@
    "image": null
   },
   {
-   "id": "arxiv:2612.37633",
-   "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
-   "abstract": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After a two-to-one split, we replayed the dissenter's decision eight times with the votes and eight times without them. The relative reduction in switches when we hid the votes estimates the minimum share that required the message. Across three models, this bound exceeded the share of explanations with a detected peer reference by 17.7 to 32.1 percentage points, even when we asked what prompted the switch and counted missing labels as mentions. In an exploratory comparison with the same choices presented as random draws, the gap remained positive for DeepSeek and GLM but was inconclusive for Qwen. In 872 exam replies across five models, Gemma detected peer references in at least four in five reasoning traces but fewer than one in ten explanations from the same replies.",
+   "id": "arxiv:2612.37999",
+   "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
+   "abstract": "Whyte et al. offer a constructive and, in our view, rather appealing proposal on the adaptive nature of perception. Instead of building a theory around a favored experimental paradigm, they start from a normative framework that casts perception and action as approximate Bayesian inference in a generative model (active inference), and ask what account of conscious processing is already implicit in the models that have been built within it. The resulting synthesis has several features that we find attractive. Phenomena that are ordinarily studied by separate communities (the contents of perception, global brain states, and interoceptive and self-related processing) are treated within a single formalism, so that the same quantities can be compared across them. All of the models optimize the same two objective functions, and these decompose into a small set of interpretable terms (accuracy, complexity, risk, ambiguity, and novelty), which makes it possible to ask which term accounts for which effect. Importantly, the framework is accompanied by a process theory that maps certain normative accounts onto neuronal dynamics, so that the models yield quantitative predictions about measurable signals. Most notably, the account is anchored in the adaptive nature of the computations that brains perform, rather than in a taxonomy of phenomenological distinctions. Precisely because it stems from first principles, however, it also opens a number of novel questions worth asking. Here, we focus on one of them: the role played by the structure of the agent's internal model, and suggest that perceptual multistability, studied across species, offers a particularly suitable test bed for addressing it.",
    "authors": [
-    "Yaroslav Rogoza"
+    "Shervin Safavi"
    ],
    "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37633",
-   "account": "cs.CL",
+   "url": "https://arxiv.org/abs/2612.37999",
+   "account": "q-bio.NC",
    "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37620",
-   "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
-   "abstract": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore propose selecting translated data by jointly considering data quality and example difficulty. We study this approach in extraction tasks, where predictions are made over words or phrases and must be precisely grounded in the input text. Such tasks pose a particular challenge for translation: label annotations may become invalid after translation even when sentence-level translation quality is high. We find that standard machine translation metrics fail to capture such errors, motivating the use of label transfer accuracy, which we assess using an LLM-as-a-judge. We evaluate our selection strategies by fine-tuning an LLM on English extraction tasks and their translations into 20 languages. Our results show that selection based on quality alone generally outperforms random selection, while additionally prioritizing high-quality instances within a target difficulty range yields further improvements on 8 evaluation datasets. Finally, fine-tuning on translated data remains beneficial even for LLMs with strong multilingual capabilities, outperforming few-shot prompting on 6 of 8 datasets.",
-   "authors": [
-    "Duong Minh Le",
-    "Wei Xu",
-    "Alan Ritter"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37620",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37618",
-   "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-   "abstract": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can satisfy group preference. Detailed empirical analysis reveals that pluralistic alignment in multi-agent LLMs on important sociopolitical issues is best achieved through proportional electoral representation, reflecting outcomes among multi-party systems in human society.",
-   "authors": [
-    "Ryan Faulkner",
-    "Stanisław Szufa",
-    "Dan Hoyer",
-    "Terry Jingchen Zhang"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37618",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37618v1/fig/votesim_cr.jpeg"
-  },
-  {
-   "id": "arxiv:2612.37514",
-   "title": "From Narrative to Scene: Translating Life Review Interviews into 3D Virtual Reality Design Specifications for VR Reminiscence Therapy for People with Dementia",
-   "abstract": "Background: VR-based reminiscence therapy (VR-RT) shows promise across cognitive, psychological and identity-related outcomes for people with dementia (PwD), but repeatable methods for translating life-review narratives into 'instantiable' (ready to implement) VR scene specifications are under-explored. Objective: To assess the feasibility of using the Life Review Experiencing Form (LREF) to propose VR scene design artefacts derived from narrative material recorded during life review. Methods: Semi-structured life-review interviews with 8 PwDs were coded using manifest content analysis, sensitised by Van Manen's lifeworld existentials, and mapped to an S-Level Abstraction Hierarchy: S0 scene context, S1 background, S2 contextual geometry, S3 fundamental geometry, and S4 interactive objects; methodological illustrations recorded mapping rationales. Results: Codes were mapped to all S-Levels, yielding VR scene design artefacts at every instantiable level (S1-S4), with prominence of S4 and S2 but fewer S3 artefacts, suggesting limited spatial affordance elicitation from a life review transcript. Child contextual codes were often aggregated under S4 anchors, increasing S4 child-code counts and indicating interactive talk can serve as an effective \"source of truth\" for derivation. Participants reported therapeutic value from the process. Conclusions: LREF interviews, coded and mapped with the S-Level Abstraction Hierarchy, give an evidence-traceable route from life-review narratives to prospective VR scene design artefacts; findings support its feasibility, and participants reported the process itself to be therapeutic.",
-   "authors": [
-    "Nicholas Quentin Smith",
-    "Christopher Bull",
-    "Vasilis Vlachokyriakos"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37514",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37433",
-   "title": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
-   "abstract": "Model multiplicity states that predictive models with similar performance can disagree on individual cases, meaning predictions depend on the selected model. To address this in AI-assisted decision-making, we evaluated three decision-support interfaces in a between-subjects study with 53 participants completing 16 simulated credit-risk assessments: a single-model baseline, an interface that adds decision stability, and one that additionally adds decision-path-stability. Decision stability summarizes agreement between a deployed model and similarly performing alternatives, while decision-path-stability captures variation in the case-specific decision processes behind their predictions. We found no clear evidence that stability information changed decision accuracy, but it increased resistance to the single model and made switching more responsive to agreement across similar models. This information increased perceived workload, although usability did not differ significantly. We argue that communicating decision stability is important for distinguishing robust decisions across similar alternative models from decisions that remain uncertain due to model selection.",
-   "authors": [
-    "Gilles Eerlings",
-    "Seppe Vandenberk",
-    "Sebe Vanbrabant",
-    "Gustavo Rovelo Ruiz"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37433",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37271",
-   "title": "ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems",
-   "abstract": "Multi-agent systems (MASs) rely on harnesses to dynamically assemble agent contexts by managing when and how information becomes available to agents and evolves during execution. However, this process can omit necessary information or retain incorrect information, leading to task failures or unnecessary costs. Diagnosing these issues requires tracing related context information, which is challenging because evidence is scattered across agents and operations and evolves over time. We present ContextProv, a visual analytics system to help developers understand context assembly provenance and diagnose related issues. We first propose a Context Assembly Provenance Schema to support consistent diagnosis across MASs. Then, a pipeline reconstructs provenance from traces and screens for issues, while three coordinated views help developers explore context assembly and issues. A quantitative evaluation across seven traces, two case studies, and interviews with experienced MAS developers show that ContextProv helps developers effectively understand context assembly provenance and diagnose assembly issues.",
-   "authors": [
-    "Xiaolin Wen",
-    "Feng Liang",
-    "Kai Xu",
-    "Can Liu"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37271",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37271v1/figs/Interface.png"
-  },
-  {
-   "id": "arxiv:2612.37614",
-   "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
-   "abstract": "Thin-film solid-state metal dealloying (SSMD) produces nanostructures through selective diffusion, but the processing conditions that govern their formation remain difficult to identify experimentally. Here, a multimodal workflow was developed in which autonomous experiments with in-situ grazing-incidence small- and wide-angle X-ray scattering explored a time-temperature space, and the selected conditions triggered X-ray absorption near-edge structure spectroscopy and electron microscopy. In Sc/V-Mn/Sc, oxidation-driven phase separation formed V-rich nanoscale domains without Mn-Sc interdiffusion. In Cr/Cu-Ni/Cr, dealloying proceeded mainly through Ni diffusion into the Cr layers, forming an interconnected Ni(Cr) nanostructure. Autonomous mapping of Cr/Cu-Ni/Cr identified a morphological transition above 700 °C and further growth after 2000 seconds. Autonomous decision-making jointly driven by three X-ray signals across two synchrotron beamlines was also demonstrated. This approach enables efficient exploration of irreversible materials transformations and provides informative data for machine-learning-guided materials design.",
-   "authors": [
-    "Cheng-Chu Chung",
-    "Ruipeng Li",
-    "Siyu Wu",
-    "Honghu Zhang"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37614",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37576",
-   "title": "Ferroelectric hysteresis measurements: the good, the bad, the ugly",
-   "abstract": "Ferroelectric materials have been studied for over a century and now form the active elements in a broad range of sensors, actuators and electronic devices. A large and vibrant community continues to explore ferroelectricity in new materials and for new applications, and this depends on identifying ferroelectricity correctly. The most common test is to measure polarization as a function of electric field, the P(E) loop. However, many common physical effects can mimic a ferroelectric loop, and misidentification remains a frequent problem. This work provides an accessible introduction to interpreting P(E) loops correctly. We first show how the key features of a loop follow directly from Landau-Ginzburg theory, as an experimental picture of the double-well energy landscape. We then explain how leaky dielectrics, electrets and measurement artifacts can produce loops with hysteresis and an apparent remanent polarization, and ways they can be distinguished. In particular, we highlight the self-limiting switching step, the corresponding switching-current peaks, and the frequency dependence. We illustrate these ideas with measurements on real ferroelectrics and on clear non-ferroelectrics, including a banana skin and a simple electrical circuit, and conclude with a practical checklist for measuring and interpreting P(E) loops.",
-   "authors": [
-    "Donald M. Evans",
-    "Julian B. Walker",
-    "Philipp Fahler-Münzer",
-    "Raymond G. P. McQuaid"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37576",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37475",
-   "title": "Handedness-odd photoinjection from coherent phonon rotation in BaTiO$_3$",
-   "abstract": "Imagine the same ions traversing their orbits forward and then backward: both motions visit the same atomic configurations. We show from first principles that, in ferroelectric BaTiO$_3$, the photocurrent generated by linearly polarized light nevertheless tells the two motions apart. The difference arises from interference between optical transitions assisted by the two rotating modes and has the symmetry of an injection current. Comparing the photocurrents for opposite ionic rotations offers a way to isolate it from the background bulk photovoltaic response.",
-   "authors": [
-    "C. Pereyra Huelmo",
-    "Marc E. Segovia",
-    "Ricardo Faccio",
-    "Federico Iribarne"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37475",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
@@ -312,32 +395,6 @@
    "account": "q-bio.NC",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
-  },
-  {
-   "id": "arxiv:2612.37466",
-   "title": "Plasticity, dynamical stability, and criticality as distinct coordinates of change",
-   "abstract": "Whether a contextual input changes a system depends not only on its direction and magnitude but also on the system's capacity to respond. I argue that this capacity requires three distinct coordinates: plasticity, the inverse of the configurational constraint on reconfiguration, dynamical stability, describing how rapidly perturbations decay or grow, and position relative to criticality, indicating the system's collective organization relative to change. Analytical results on network models of coupled elements yield five propositions. First, at fixed self-coupling and coupling architecture, plasticity regulates the barriers between alternative states below its optimal level, and the loss of internal coherence above it. Second, plasticity and stability can vary independently, so their combinations span a plane rather than a single trade-off axis. Third, plasticity and position relative to criticality carry complementary information: plasticity depends on the total magnitude of self- and cross-coupling, whereas criticality depends on their balance and organization. Even at criticality, plasticity can limit how much a contextual input changes the system. Fourth, under zero contextual bias, optimal plasticity, criticality and marginal stability coincide at the continuous onset of alternative collective states. Fifth, the same local stability can occur on both sides of optimal plasticity, so critical slowing down alone cannot establish whether an alternative stable state exists. Together, these coordinates characterize the capacity to respond in measurable terms and show that none alone, criticality included, determines whether a system can meet a given contextual demand. They provide a basis for interventions aimed at facilitating selected changes or preventing others.",
-   "authors": [
-    "Igor Branchi"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37466",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37466v1/fig1.png"
-  },
-  {
-   "id": "arxiv:2612.37413",
-   "title": "The other side of plasticity: when change turns inside",
-   "abstract": "Plasticity is defined as inverse configurational constraint. When all structural coefficients keep their relative proportions, higher plasticity lowers every positive finite structural barrier that separates the current state of a system from its alternatives. This is only one side of its effect. The same constraint also limits partial alternatives, in which a part of the system changes functional state while the rest retains its own. Here I show that, under the same condition, the barriers toward collective and partial alternatives obey one scaling law. Doubling plasticity halves both. Under a common accessibility criterion, which of the two becomes accessible first depends on the proportions among the coefficients, not on plasticity. When only the coupling between elements is weakened, a minimal model shows that, under stated conditions, a change in one element is transmitted progressively less to the others, and the system divides, at a fixed level of transmission, into blocks that can only split further. When the elements have alternatives of their own, an exactly solvable two-element model shows that weakening coupling below a threshold also creates new strict local minima, in which one element has changed functional state and the other has not, while the collective minima persist. As plasticity increases, change can turn inside.",
-   "authors": [
-    "Igor Branchi"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37413",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37413v1/fig1.png"
   },
   {
    "id": "arxiv:2612.37751",
@@ -429,62 +486,6 @@
    "account": "econ.GN",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
-  },
-  {
-   "id": "arxiv:2612.35389",
-   "title": "Compressed and Approximate Degree-Rips Bifiltrations",
-   "abstract": "The degree-Rips bifiltration extends the standard Vietoris-Rips filtration by incorporating a density parameter. However, like the Vietoris-Rips filtration, it suffers from a combinatorial explosion in size, which makes its computation difficult for many datasets. In this paper, we introduce efficient methods to compute significantly reduced representations of degree-Rips bifiltrations that preserve their homology either exactly or approximately. As for the exact methods, we use collapses, extending the theory of (filtration-)domination, to efficiently remove redundant edges and vertices. As for the approximate methods, we introduce the sparse degree-Rips bifiltration, a construction that yields a $(1+ε)$-approximation for low-dimensional metric spaces, and combines the collapse-based methods introduced here with the sparsification of the Vietoris-Rips filtration by Cavanna, Jahanseir, and Sheehy. For metric spaces of bounded doubling dimension, this approximation has linear size $O(n)$ and can be computed in $O(n \\log Δ)$ time, where $n$ is the size and $Δ$ the spread of the input. These exact and approximate methods can be combined, and we have implemented them both. In turn, this implementation allows us to compute a minimal presentation of the homology of the degree-Rips bifiltration for thousands of points.",
-   "authors": [
-    "Ángel Javier Alonso",
-    "Michael Kerber"
-   ],
-   "date": "2026-12-21",
-   "url": "https://arxiv.org/abs/2612.35389",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.35389v1/deg_rips_illu.png"
-  },
-  {
-   "id": "arxiv:2612.33708",
-   "title": "Burning Simple Polygons in Near-Cubic Time",
-   "abstract": "Given an $n$-vertex simple polygon $P$ and an integer $1 \\le k \\le n$, the polygon burning (vertex-constrained geodesic $k$-center) problem seeks at most $k$ vertices of $P$ minimizing the maximum geodesic distance from any point in $P$ to the nearest chosen vertex. Bruss, Evans, and Li (CCCG 2024) gave the first polynomial-time algorithm for general simple polygons, running in $O(n^7)$ time and $O(n^6)$ space. On an exact real-RAM, we improve this to $O(n^3 \\log^2 n)$ time for simple polygons in strict general position and $O(n^3 \\log n)$ time for convex polygons without general-position assumptions, both in $O(n^3)$ space. Our approach reduces optimization to a decision problem, accelerates coverage tests with 1D range minimum queries, exploits a bisector sign-change property to speed up the dynamic program, and uses symbolic power-diagram perturbation to handle degeneracies in convex polygons. We also give an $O(kn^2)$-space fixed-radius decision algorithm with witness reconstruction, solve the $k=2$ case for arbitrary simple polygons in $O(n^2 \\log^2 n)$ time ($O(n^2 \\log n)$ for convex polygons) and $O(n^2)$ space, and analyze degeneracies in nonconvex polygons.",
-   "authors": [
-    "Ali Sadafi",
-    "Mehdi Vares",
-    "Mohammad Amin Koohi"
-   ],
-   "date": "2026-12-20",
-   "url": "https://arxiv.org/abs/2612.33708",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.33500",
-   "title": "Near-Quadratic Algorithms for Maximum Rectilinear Convex Subsets",
-   "abstract": "Let $P$ be a set of $n$ points in the plane in general position. We consider three problems on the rectilinear convex hull. In the \\textsf{MaxWeightRCH} problem, each point of $P$ has a positive or negative weight, and we look for a subset $S$ of $P$ such that the total weight of the points of $P$ in the rectilinear convex hull of $S$ is maximum. In the \\textsf{MaxEmptyRCH} and \\textsf{MaxAreaRCH} problems, we look for a subset $S$ of $P$ such that the interior of the rectilinear convex hull of $S$ contains no point of $P$, and such that the size or the area of this hull, respectively, is maximum. González-Aguilar et al.\\ solved the three problems in $O(n^3)$ time and $O(n^2)$ space. In this paper, we solve \\textsf{MaxWeightRCH} in $O(n^2\\log^2 n)$ time, \\textsf{MaxEmptyRCH} in $O(n^2\\log n)$ time, and \\textsf{MaxAreaRCH} in $O(n^2\\log^4 n)$ time. All our algorithms use $O(n^2)$ space. We use the same recurrences as González-Aguilar et al., but we evaluate them in a different way, with a divide-and-conquer on the $x$-order of $P$. Our main observation is simple. If two groups of points are consecutive in the $x$-order, then the weight and the emptiness of the rectangles that we need depend on the other points only through a rank.",
-   "authors": [
-    "José Fernández Goycooleaa",
-    "Luis H. Herrera",
-    "Pablo Pérez-Lantero",
-    "Carlos Seara"
-   ],
-   "date": "2026-12-20",
-   "url": "https://arxiv.org/abs/2612.33500",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "openalex:W7253928281",
-   "title": "Superprocess model for eDNA dynamics in river networks coupled with an observation system: uncertainty analysis and application",
-   "abstract": "Modeling environmental DNA (eDNA) dynamics is crucial for understanding biological population dynamics in river networks. In particular, the extent to which fluctuations and uncertainties in a model affect the quantification of eDNA concentrations within a network remains unknown. In this study, we propose a novel stochastic partial differential equation model for eDNA dynamics in river networks based on superprocesses in a network domain. In addition to its ability to describe spatiotemporally fluctuating eDNA dynamics, this model possesses a (semi)closed-form Laplace functional. Furthermore, this characteristic property is preserved even when the model is coupled with an observation system based on the processing of eDNA concentrations that potentially contain errors. We demonstrate the well-posedness of the proposed model, present a method for assessing model uncertainty based on the Hansen-Sargent framework of robust optimal control, and explicitly solve the infinite-dimensional Hamilton-Jacobi-Bellman equation that governs this framework. Here, the Laplace functional plays a useful role. Finally, as an application example, we examine the upstream migration of fish in rivers based on real-world data.",
-   "authors": [
-    "Hidekazu Yoshioka"
-   ],
-   "date": "2026-12-19",
-   "url": "https://doi.org/10.48550/arxiv.2612.32149",
-   "account": "jaist"
   }
  ]
 }
