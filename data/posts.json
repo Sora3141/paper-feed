@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-25T10:13:49+0900",
+ "updated": "2026-12-26T10:02:37+0900",
  "posts": [
   {
    "id": "openalex:W7253987046",
@@ -17,43 +17,231 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.39750",
-   "title": "Tight examples for the Szemerédi--Trotter theorem",
-   "abstract": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation. We show that this construction is part of a 2-dimensional family of tight examples for the Szemerédi--Trotter theorem. This family interpolates between Erdős's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding. Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $Θ(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+   "id": "arxiv:2612.41430",
+   "title": "A counterexample to Tuza's saturation conjecture",
+   "abstract": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a $3$-connected graph $H$ on $111$ vertices for which $\\text{sat}(n,H)/n$ does not converge, disproving the conjecture.",
    "authors": [
-    "József Solymosi",
-    "Jonathan Tidor"
+    "Mei Lu",
+    "Yilin Pan",
+    "Haixiang Zhang"
    ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39750",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39748",
-   "title": "Prescribing the shortest trade in a simple game",
-   "abstract": "A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\\log q/\\log\\log q$. Put $Φ(N)=\\frac12 N\\log N-N\\log 2$. For some absolute constant $C>0$ and all sufficiently large $N$, every integer $q$ with $2\\le q\\le\\exp(Φ(N)-\\sqrt{N}\\exp(C\\sqrt{\\log N}))$ occurs as the shortest trade length of a complete simple game on $N$ voters. For each such pair $(N,q)$ the game can be chosen so that every trade is a positive integer multiple of one primitive trade up to reordering. Thus the largest shortest trade length $f(N)$ among nonweighted simple games satisfies $\\log f(N)=Φ(N)+O(N^{1/2+o(1)})$. We embed a large integer relation in an affine circuit whose affine hull contains no other Boolean points. The increase in length is fixed before we encode the remainder of the target. In the same range, the least absolute coefficient of a single quadratic term in an integral threshold test realizing shortest length $q$ is $2$ for even $q$ and $3$ for odd $q$. Under the additional requirement that every identification of two voters gives a threshold function, we realize intervals of dimensions up to the sharp upper endpoints.",
-   "authors": [
-    "Bing Han"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39748",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41430",
    "account": "math.CO",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.39746",
-   "title": "An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture",
-   "abstract": "A coloring has defect at most $d$ if each vertex has at most $d$ neighbors of its own color. For an integer $t\\ge2$, let $λ(t)$ be the least integer $d$ such that every $K_{t+1}$-minor-free graph has a $t$-coloring of defect at most $d$. Define $λ_\\ell(t)$ analogously, requiring each vertex to receive a color from an arbitrary list of $t$ colors assigned to it. Clearly, $λ(t)\\leλ_\\ell(t)$. Edwards, Kang, Kim, Oum and Seymour \\hyperlink{cite.EKKOS2015}{\\mbox{[\\emph{SIAM J. Discrete Math.}, 2015]}} proved that $λ(t)=O(t^2\\ln t)$. Their proof also gives $λ_\\ell(t)=O(t^2\\ln t)$. For ordinary coloring, van den Heuvel and Wood \\hyperlink{cite.HW2018}{\\mbox{[\\emph{J. Lond. Math. Soc.}, 2018]}} improved the bound to $λ(t)\\le t-1$ for $t\\ge3$. We prove that \\[ λ_\\ell(t)=(1+o(1))\\frac{\\ln t}{\\ln\\ln t}. \\] For all sufficiently large $t$, this also improves the upper bound on $λ(t)$.",
+   "id": "arxiv:2612.41396",
+   "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
+   "abstract": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$ is maximum scattered. For $t=3$ we recover known scattered trinomials and construct further inequivalent examples for every $q>2$. For $q>2$ and odd $t\\ge5$ we construct scattered pentanomials whose graphs are not semilinearly equivalent to the graph of any polynomial with at most four terms. For $q>2$ and even $t\\ge4$ we construct scattered quadrinomials whose graphs are semilinearly inequivalent to those of all monomials and binomials. If $q$ is odd or $t\\equiv2\\pmod4$, we also prove inequivalence to the quadrinomials of Giannoni, Grimaldi, Longobardi and Timpanella. For every $h\\ge2$ we give explicit maximum $h$-scattered subspaces of $V(r,q^n)$ and the corresponding MRD codes whenever $n>h+1$, $(h+1)\\mid rn$ and $r$ is sufficiently large. For $n=(h+1)t$ we prove semilinear inequivalence to the construction of Bartoli, Giannoni and Marino whenever $(h+1)\\mid r$. If $\\gcd(h+1,t)=1$ and $t\\ge h+2$, our subspaces for $n=(h+1)t$ are indecomposable and hence inequivalent to any nontrivial direct sum.",
    "authors": [
-    "Yangyan Gu",
-    "Rongxing Xu"
+    "Alessandro Giannoni"
    ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39746",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41396",
    "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41364",
+   "title": "The stability threshold for colouring reconfiguration",
+   "abstract": "The stability threshold of a graph $G$ is the least integer $k(G)$ such that the reconfiguration graph of proper $k$-colourings of $G$ has the same diameter for all $k\\ge k(G)$. For every $Δ\\ge 3$, we show that the largest stability threshold among graphs with maximum degree $Δ$ is precisely $2Δ-1$. This is asymptotically twice the threshold for rapid mixing of Glauber dynamics on proper $k$-colourings.",
+   "authors": [
+    "Wouter Cames van Batenburg"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41364",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.40175",
+   "title": "The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence",
+   "abstract": "We determine the minimum distance $d(N)$, in the maximum norm, of the first $N$ points of the two-dimensional Sobol' sequence, in radical-inverse order, for every $N\\ge2$. For $N=2^m$ this is a theorem of Suzuki. We deduce that $\\frac12N^{-1}<d(N)<2^{1/4}N^{-3/4}$ with best possible constants, and we prove Suzuki's conjecture on the pairs of points at which the minimum distance drops.",
+   "authors": [
+    "Tianyu Huang"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40175",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41440",
+   "title": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
+   "abstract": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for near-minimum cuts. We can choose them so that entire families of related cuts share a common order, allowing us to recover cuts lost under contraction. Our approach yields deterministic linear-time algorithms for three classical cut problems. (i) Global minimum cuts. We find a global minimum cut and construct a labeled cactus representing all minimum cuts in linear time. (ii) Minimum 2-respecting cuts. When cuts are required to cross at most two edges of a given tree, a single cactus may no longer suffice. In linear time, we find a minimum cut under this constraint and represent all optimal cuts by a constant number of labeled cacti. In both (i) and (ii), our linear-time algorithms also count the distinct cuts in the represented family and build an index. Given any two vertices, the index reports in constant time how many of these cuts separate them. (iii) Vertex partitions. We compute in linear time both the partition induced by all near-minimum cuts and the Kawarabayashi--Thorup partition induced by the nontrivial ones. This improves on a randomized near-linear-time algorithm for a narrower range of cut weights. For either partition, we can identify a separating cut in constant time for any two vertices in different classes. The linear-time bounds for all three problems hold in two models of computation. For real edge weights, we assume that addition, subtraction and comparison take constant time. For binary integers and aligned fixed-point weights of arbitrary length, both time and space are linear in the number of input words. This running time is optimal even on paths.",
+   "authors": [
+    "Mu-Xia Sun"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41440",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41375",
+   "title": "Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism",
+   "abstract": "Relocating overlapping intervals in place requires linear payload movement, but planning a parallel relocation need not incur a corresponding unit-by-unit dependency analysis. Direct traversal performs volume-proportional work and follows sequential dependency chains, whereas conventional pointer jumping exchanges these long chains for repeated parallel accesses to volume-sized metadata. We present a compressed planner for arbitrary lists of contiguous buffer relocations with overlapping source and destination layouts. It retains the minimum logical write amplification of 1.0 attained by classical cycle execution, while constructing an address-executable representation without enumerating individual transfer units. For R input moves of maximum length L, adapting accelerated interval-exchange induction gives a plan of size P = O(R^2 log(1+L)) in O(R log(1+R)+P) time. The plan supports access to any dependency-path position in O(R log(1+L)) time. Virtual edges allow the same representation to describe both open paths and closed cycles. Staging Q boundary values for V moved units gives amplification 1+Q/V. Given scratch and amplification limits, we determine the minimum possible maximum segment length in a one-round boundary-staging model in O(P log(1+C_*)) time, where C_* is the longest real component, and locate individual cut addresses without traversing the preceding edges. A threaded many-core memory model separates the work, span, and memory-transaction costs of the alternative planning methods, showing how compressed preparation removes volume-sized dependency metadata and its repeated accesses without eliminating the necessary payload movement.",
+   "authors": [
+    "Naoki Shibata"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41375",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41261",
+   "title": "Improved Worst-Case Comparison Bounds for Deterministic Median Selection",
+   "abstract": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys. For more than two decades, the best known asymptotic bounds were a $(2+\\varepsilon)n$ lower bound and an upper bound below $2.95n$, with a refined construction achieving roughly $2.942n$. In this note, we prove that $$ 2.32\\,n \\ <\\ M(n)\\ \\le\\ 2.87520\\,n + O(1) $$ for all sufficiently large odd $n$. More precisely, the upper bound holds for every odd $n$, while the lower bound sharpens to $2.320004\\,n - O(\\sqrt{n}\\ln^2(2n))$. These bounds also apply to the problem of partitioning an even number of keys into two equal halves, and our upper bound follows from a uniform bound for selecting any prescribed rank $k$. For the lower bound, we maximize a penalized entropy over log-supermodular distributions on monotone binary labelings of the current partial order; a single trial inequality controls both active comparisons and the activation of small pending trees. Our lower bound is obtained by maximizing a penalized entropy over log-supermodular distributions on monotone binary labelings of partial orders; a single trial inequality jointly controls active comparisons and the activation of small pending trees. For the upper bound, we define an asymptotic single-center stage value, extract an additive supporting functional, and establish a strengthened recursive savings inequality that preserves forests of representatives. Both proofs reduce finite-case analyses to exact integer and rational inequalities, which are certified by accompanying verification scripts.",
+   "authors": [
+    "Chaoyang Qin",
+    "Xiaoming Sun"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41261",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41432",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+   "authors": [
+    "Abdelrahman Elsayed",
+    "Ahmed Heakl",
+    "Abdelrahman Shaker",
+    "Fahad Khan"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41432",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41421",
+   "title": "Learning to Trade Efficiently with Financial World Models",
+   "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+   "authors": [
+    "Humzah Merchant",
+    "Bradford Levy",
+    "Randall Balestriero"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41421",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41400",
+   "title": "Improved Analysis of Stein Variational Gradient Descent",
+   "abstract": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, which directly analyzes the practical algorithm with finitely many interacting particles. Despite substantial recent progress, existing theories in both regimes typically rely on restrictive assumptions that significantly limit their applicability. For instance, available convergence guarantees for Mean-Field SVGD may fail to cover even commonly used target distributions such as Gaussian mixtures, while existing finite-particle analyses can impose conditions that exclude even Gaussian target distributions. In this work, we develop an improved convergence analysis of SVGD that addresses these limitations in both the mean-field and finite-particle settings. Our results establish convergence under weaker assumptions than those required in prior work, thereby covering a broader class of practically relevant target distributions. Moreover, our analysis yields improved convergence guarantees over existing results. Together, these results provide a more general and sharper theoretical understanding of SVGD and help narrow the gap between its theoretical guarantees and its practical applicability.",
+   "authors": [
+    "Zijian Liu",
+    "Soumyadip Ghosh",
+    "Yingdong Lu",
+    "Tomasz Nowicki"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41400",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41450",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+   "authors": [
+    "Yuxuan Zhang",
+    "Haoxiang Cao",
+    "Weicheng Gu",
+    "Weichu Xie"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41429",
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
+   "authors": [
+    "Wanqiong Deng",
+    "Zixiang Xu",
+    "Yue Zhao"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41429",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41423",
+   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+   "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+   "authors": [
+    "Mika Littor",
+    "Aakanksha Naik",
+    "Eric Horvitz",
+    "Tom Hope"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41423",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41197",
+   "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
+   "abstract": "Whether politicians share the views of the people they represent is a founding question of the study of representation, but politicians and voters are rarely measured on the same scale. We build a digital twin of each politician and voter (a language model conditioned on their public posts) and measure their policy positions with one instrument, checking the measurements against recorded behaviour on identical choices. Swiss referendums make this possible: members of parliament cast recorded votes on each proposal months before the electorate decides it. The two sides supply two different pre-registered tests. For 146 members of the National Council, whose votes are individually recorded, the models correctly predicted 83 and 86 per cent of 1,371 votes on ten proposals, 12 to 15 percentage points better than the pre-registered benchmark. For 654 ordinary voters, whose ballots are secret, the models' answers were weighted to the electorate and deposited as forecasts the day before three national ballots; the two models that answered every question missed the official results by 5 to 8 percentage points, against 2 to 4 for published polls. Before the ballot, the forecasts pointed to the proposal with the largest gap between chamber and electorate.",
+   "authors": [
+    "Raymond Duch",
+    "Laurenz Guenther",
+    "Raymond Low"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41197",
+   "account": "econ.GN",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.40729",
+   "title": "Financing Social Value: Private, Philanthropic, and State Capital",
+   "abstract": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nonstate participation. These are local comparisons near the withdrawal of full protection. Philanthropic costs value all displaced endowment uses, including continuation funds. The result extends to a class of smooth commitment costs. Public replication and contingent-contract benchmarks identify the institutional and contractual limits of the comparison.",
+   "authors": [
+    "Christian Jaag"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40729",
+   "account": "econ.GN",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.40709",
+   "title": "Grant or Loan? Allocating Impact Capital under Scarcity",
+   "abstract": "A purpose-only foundation can finance a recipient with a grant, a subordinated loan, or both, while advancing the same amount of cash. We characterise the choice when a senior lender counts junior debt in a binding total-debt covenant. The resulting reduction in commercial borrowing competes with the mission value of future philanthropic loan recoveries. An exact grant condition distinguishes a binding covenant from unused borrowing headroom: absent a marginal capacity cost or another distortion, a small repayable component dominates a pure grant. Stricter counting reduces current scale at any fixed loan amount but may raise or lower the optimal loan principal, partly because it changes the cash available to repay the foundation. At an interior optimum, stricter counting cannot increase the foundation's maximised mission value even when loan principal increases; the result need not hold at contract boundaries. Executed social-finance agreements motivate the contractual distinction but do not identify a causal effect of junior debt on bank lending. The conclusions are conditional on the lender's underwriting rule, which is specified rather than endogenously derived.",
+   "authors": [
+    "Christian Jaag"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40709",
+   "account": "econ.GN",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
@@ -84,66 +272,6 @@
    "date": "2026-12-23",
    "url": "https://arxiv.org/abs/2612.38618",
    "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.38600",
-   "title": "Diameter Computation and Distance Oracles for Disk Graphs via Farthest-Color Voronoi Diagrams",
-   "abstract": "We study multicolored farthest-color Voronoi diagrams and their applications to distance problems in disk graphs. For $n$ point sites in the plane, each associated with subsets of $k$ colors, we show that the unweighted farthest-color Voronoi diagram has complexity $O(nk)$, while the additively weighted farthest-color Voronoi diagram has complexity $O(nk^2)$ and can be computed in $\\widetilde{O}(nk^2)$ time. As applications, we compute the diameter of an arbitrary disk graph in expected $\\widetilde{O}(n^{2-1/16})$ time, resolving the open question of Chan, Chang, Gao, Kisfaludi-Bak, Le, and Zheng (FOCS'25) whether a truly subquadratic algorithm exists, and improve the expected running time for unit-disk graphs from $\\widetilde{O}(n^{2-1/18+o(1)})$ to $\\widetilde{O}(n^{2-1/12})$. Moreover, our algorithm is not only faster, but also arguably simpler than the previously-best known algorithm for unit-disk graphs. We further give an exact distance oracle for disk graphs with expected $\\widetilde{O}(n^{2-1/24})$ preprocessing time, $\\widetilde{O}(n^{2-1/24})$ space, and deterministic $\\widetilde{O}(1)$ query time.",
-   "authors": [
-    "Sang Won Bae",
-    "Eunjin Oh",
-    "Evanthia Papadopoulou",
-    "Seojin Yoon"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.38600",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39766",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
-   "authors": [
-    "Yuxuan Zhang",
-    "Yiwen Xie",
-    "Haoxiang Cao",
-    "Shaoyong Li"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39766",
-   "account": "cs.CL",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39723",
-   "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-   "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases $e_1$-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
-   "authors": [
-    "Konstantinos Sarantinos",
-    "Gregory Sarantinos"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39723",
-   "account": "cs.CL",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39682",
-   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-   "abstract": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions dilutes this loss. We class each question as known or unknown from three closed-book samples, and we test a minimal form of this defence on ten open-weight models from 1B to 70B parameters. With every passage poisoned, the defence rescues known questions and raises their accuracy by up to 0.43 on nine models. With every passage correct, it harms unknown questions and lowers their accuracy by up to 0.16 on seven models. This loss remains significant on four of them after a Bonferroni correction. Averaged over all questions, it appears as only 0.02 to 0.11 on the seven models. On the two models where both were varied, the stated answer carries both effects more than the label naming its source does. The corruption rate at which the defence breaks even can be measured on the model itself. On two models, the rate measured on one question set predicts whether the defence pays on another in 161 of 177 cases, against 149 for a fixed threshold. Taken from the other model, the rate does no better than that threshold. Whether the defence pays therefore depends on the deployed model, its share of unknown questions and how heavily its corpus is poisoned. Evaluations should report accuracy on known and unknown questions separately.",
-   "authors": [
-    "Talal Ashraf Butt",
-    "Muhammad Iqbal"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39682",
-   "account": "cs.CL",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
@@ -281,95 +409,6 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.37748",
-   "title": "Finding the sink of an acyclic unique sink orientation takes superpolynomial time",
-   "abstract": "A unique sink orientation (USO) is an orientation of the edges of the hypercube such that every face has a unique sink. An acyclic USO (AUSO) additionally does not contain directed cycles. Szabó and Welzl (2001) asked whether there is an algorithm that identifies the sink of every USO of dimension $n$ with a number of queries polynomial in $n$, where every query reveals the orientations of all incident edges to the queried vertex. By a well-known reduction of linear programming to USOs, such an algorithm would yield a strongly polynomial combinatorial algorithm for linear programming, provided that the algorithm chooses each query in polynomial time. We answer the question of Szabó and Welzl negatively: Every randomized algorithm needs a superpolynomial number of $n^{Ω(\\log n)}$ queries in expectation, even on AUSOs. The previously best known lower bounds were $Ω(n)$ for randomized and $Ω(n^2/\\log n)$ for deterministic algorithms.",
-   "authors": [
-    "Julia Baligacs",
-    "Yann Disser",
-    "Nils Mosis"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37748",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37730",
-   "title": "Prize-Collecting TSP below $3/2$",
-   "abstract": "In the metric prize-collecting traveling salesman problem (PCTSP), we minimize the length of a closed walk from a given depot plus the penalties of the vertices it misses. With large penalties this is metric TSP, for which the Christofides--Serdyukov algorithm achieves $3/2$ relative to the subtour relaxation. For PCTSP, Blauth, Klein and Nägele obtained an LP-relative approximation ratio of $1.599$. Li improved this to $1.55576$ through a sharper analysis of a simplified version of their algorithm. Both papers raised the question of whether $3/2$ is attainable. We give a deterministic polynomial-time algorithm returning a solution of cost at most $3/2$ times the optimum of the natural cut relaxation. It admits a combinatorial implementation and does not require solving the PCTSP relaxation. We build a tree by primal--dual growth with budgets proportional to penalties. We correct parity with a join that can take detours to save penalties. A second growth assigns discounts to a laminar family of sets outside the tree. The join earns each discount on its first passage through the set. We then attach a doubled forest to the tree and the join. An integrality theorem for discounted joins lets us compare the chosen join with a fractional one. In the analysis, copies of tree edges supplement half the LP vector on deficient odd cuts. We bound their cost together with that of the tree. Combined with threshold rounding, the analysis turns every $(3/2-\\varepsilon)$-approximation for metric TSP relative to the subtour relaxation into a $(3/2-\\varepsilon^3/16)$-approximation for PCTSP relative to the cut relaxation. We have verified the $3/2$-approximation and this reduction in Lean 4. By the theorem of Karlin, Klein and Oveis Gharan, both PCTSP and the prize-collecting rural postman problem thus have approximation ratios and integrality gaps strictly below $3/2$.",
-   "authors": [
-    "Morteza Alimi"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37730",
-   "account": "cs.DS",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37672",
-   "title": "Single-Site Glauber Dynamics Samples Solutions of Random $k$-SAT up to Reconstruction",
-   "abstract": "We give an efficient algorithm for almost-uniform sampling of solutions to random $k$-SAT up to the reconstruction threshold. For every sufficiently large fixed $k$ and every fixed density below this threshold, the algorithm runs in time polynomial in $n$ and $1/ε$, where $ε$ is the total variation error. The reconstruction threshold was recently determined by Wang, Yin, Yu, and Zhang (2026) to be \\[ α_{\\mathrm{rec}}(k)=\\frac{2^k}{k} \\bigl(\\ln k+\\ln\\ln k+γ_*+o_k(1)\\bigr), \\qquad γ_*\\approx 0.871. \\] We obtain this result by proving that single-site Glauber dynamics can track equilibrium as the formula grows. Starting from independent fair bits, we insert the clauses one at a time and perform a fixed number of Glauber updates after each insertion. With high probability over the formula, a single trajectory tracks the uniform solution distribution of every successive prefix in total variation. Adding a clause can leave even an exact sample outside the new support. We develop a general criterion for \\emph{mixing after conditioning} that combines a weak comparison of Dirichlet forms with a directional weak Poincaré inequality controlling the change of mean under conditioning.",
-   "authors": [
-    "Chunyang Wang",
-    "Yitong Yin",
-    "Yixiao Yu",
-    "Yiyao Zhang"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37672",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37672v1/phase.png"
-  },
-  {
-   "id": "arxiv:2612.37744",
-   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-   "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
-   "authors": [
-    "Chongjun Tu",
-    "Wei Cheng",
-    "Peng Ye",
-    "Yicheng Rong"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37744",
-   "account": "cs.LG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37709",
-   "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-   "abstract": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our framework equips the frozen target model with a LoRA adapter that enables parallel token drafting. Our key insight is that features already produced during drafting, such as draft confidence, can predict likely acceptance lengths, enabling provisional next-round drafting to proceed in parallel with exact verification. A lightweight micro-verifier estimates token-level acceptance probabilities from these features, guiding prefix selection for *selective next-round drafting* within the same forward pass as exact verification. Exact target verification determines which tokens are committed, preserving the target distribution. Across 8B to 27B target models on SPEED-Bench, FuseSpec delivers 30-51% faster decoding on average than DSpark, with 46-79% faster decoding at 16K context, while using 34-64% fewer additional parameters.",
-   "authors": [
-    "Marianne Arriola",
-    "Yonggan Fu",
-    "Nicolai Oswald",
-    "Jindong Jiang"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37709",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37681",
-   "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
-   "abstract": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist of candidates. We study adding a transmitter next to an existing one whose radio map is known (conditional placement) and placing two transmitters jointly. For 60,000 urban maps, exhaustive search with a learned propagation model provides optimal reference deployments under coverage, signal-to-interference-plus-noise ratio (SINR) and capacity objectives. In conditional placement, predicting each site's objective value reaches 98.6% of the optimum. Joint placement has too many pairs for such a prediction, but each site has a value: the best objective of any pair containing it. Predicting these values and pairing the highest-ranked sites with partners proposed by the conditional models reaches 97.6% of the optimum with one propagation model evaluation and 99.1% with 86 on average; timed grid searches that do better on average take at least eight times as long. Interacting transmitters can thus be placed near-optimally from the city map with few propagation model evaluations.",
-   "authors": [
-    "Çağkan Yapar"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37681",
-   "account": "cs.LG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
    "id": "arxiv:2612.37999",
    "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
    "abstract": "Whyte et al. offer a constructive and, in our view, rather appealing proposal on the adaptive nature of perception. Instead of building a theory around a favored experimental paradigm, they start from a normative framework that casts perception and action as approximate Bayesian inference in a generative model (active inference), and ask what account of conscious processing is already implicit in the models that have been built within it. The resulting synthesis has several features that we find attractive. Phenomena that are ordinarily studied by separate communities (the contents of perception, global brain states, and interoceptive and self-related processing) are treated within a single formalism, so that the same quantities can be compared across them. All of the models optimize the same two objective functions, and these decompose into a small set of interpretable terms (accuracy, complexity, risk, ambiguity, and novelty), which makes it possible to ask which term accounts for which effect. Importantly, the framework is accompanied by a process theory that maps certain normative accounts onto neuronal dynamics, so that the models yield quantitative predictions about measurable signals. Most notably, the account is anchored in the adaptive nature of the computations that brains perform, rather than in a taxonomy of phenomenological distinctions. Precisely because it stems from first principles, however, it also opens a number of novel questions worth asking. Here, we focus on one of them: the role played by the structure of the agent's internal model, and suggest that perceptual multistability, studied across species, offers a particularly suitable test bed for addressing it.",
@@ -440,52 +479,6 @@
    "account": "astro-ph.EP",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": "https://arxiv.org/html/2612.37695v1/HR_diagram.png"
-  },
-  {
-   "id": "arxiv:2612.37567",
-   "title": "Measuring Disruptive Innovation with Semantic Links",
-   "abstract": "Influential studies find that small and co-located research teams produce more disruptive inventions. This evidence rests on the Consolidation-Disruption (CD) index, which is calculated from citations. Citations, however, also reflect practices unrelated to the invention, and these practices can bias the index. For example, we find that patents have a lower citation-based CD when their examiner tends to add more citations, even though applications are assigned to examiners nearly at random. To avoid such distortions, we propose semantic CD, which replaces citation links with links based on textual similarity between patents. As economic theory predicts for disruptive inventions, semantic CD is higher for more valuable patents and for patents of new firms, whereas citation-based CD is lower. Under semantic CD, the previously reported advantage of small teams reverses and the advantage of co-location disappears. Moreover, after inventors move to the United States, semantic CD rates their patents as more disruptive than before, whereas citation-based CD rates them as less disruptive. Citation practices help explain all these results. In each comparison, the group that citation-based CD rates as less disruptive has longer reference lists, and crucially, the additional references are often technologically distant from the citing patent. This indicates that the lower citation-based CD of these groups partly reflects how they cite rather than what they invent. Overall, semantic CD provides a more reliable measure of disruption, and our results caution against favoring small or co-located teams on the basis of citation-based evidence.",
-   "authors": [
-    "Christian Rutzer",
-    "Vlad Voicu",
-    "Dragan Filimonovic"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37567",
-   "account": "econ.GN",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37550",
-   "title": "Who Controls Global Production? Production and Ownership Networks in the Electronics Sector",
-   "abstract": "Recent geopolitical shocks have exposed the fragility of global production systems and a conceptual limitation in how economists represent them: input--output reconstructions of global value chains map where production takes place but do not reveal where control over production resides. We construct two country-level networks of production requirements activated by final demand for electronics, using the OECD Analytical AMNE database for 80 economies and a rest-of-the-world aggregate over 2000--2023. The networks cover all industries contributing directly or indirectly to this final demand, and their intermediate input flows are weighted by the value-added coefficient of the supplying node. The Production Network records intermediate input flows by country of production, while the Ownership Network reallocates the same flows to the country of the Global Ultimate Owner. The two networks share the same nodes and total weight, differing only in the assignment of economic flows. Using tools from network science, we show that the geography of control differs from that of production. Different economies emerge as key actors depending on the perspective adopted, and this divergence has become more pronounced among the most central countries over time. Centrality is more concentrated among the leading economies in the Ownership Network, although the gap between the two networks has narrowed. Our findings suggest that the geographical diversification of production does not necessarily translate into the diversification of ownership, highlighting the importance of accounting for both dimensions when assessing international economic dependencies.",
-   "authors": [
-    "Tommaso Ferraresi",
-    "Elisa Grugni",
-    "Filippo Gusella",
-    "Giorgio Ricchiuti"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37550",
-   "account": "econ.GN",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37459",
-   "title": "Forecasting Electricity Prices via a Smooth Transition Regression Model",
-   "abstract": "Rising renewable penetration makes day-ahead electricity prices depend nonlinearly on residual load and fuel costs. Linear models miss these effects, while flexible machine-learning models offer little economic transparency. We propose a Logistic Smooth Transition Regression (LSTR) model for hourly German day-ahead prices that combines competitive forecasting accuracy with structural interpretability. The model uses only market fundamentals, and its coefficients vary smoothly as functions of observable state variables, yielding regime-dependent price formation. Using the sequential linearity tests of Teräsvirta, we identify residual load as the primary transition variable and select a logistic transition function. A second transition based on natural gas prices captures additional nonlinear structure. The resulting model distinguishes between a base regime, a quantity-stress regime associated with high residual load, and a fuel-cost-stress regime in which both residual load and gas prices are elevated. We estimate the model using German day-ahead data and evaluate its out-of-sample forecasting performance against established benchmarks. The LSTR model achieves predictive accuracy comparable to that of leading forecasting benchmarks, while offering a substantially richer characterization of the underlying price formation process. A key advantage of the approach lies in its interpretability, allowing us to quantify marginal effects of market fundamentals in different regimes and to derive an implied merit order curve without any information on the generation fleet or auction bids.",
-   "authors": [
-    "Sven Hellbusch",
-    "Timo Adam",
-    "Maren Diane Schmeck"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37459",
-   "account": "econ.GN",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
   }
  ]
 }
