@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T10:02:37+0900",
+ "updated": "2026-12-27T09:28:08+0900",
  "posts": [
   {
    "id": "openalex:W7253987046",
@@ -205,6 +205,188 @@
    "image": null
   },
   {
+   "id": "arxiv:2612.41333",
+   "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+   "abstract": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an important question is how to interpret the findings when subjective, behavioural and physiological measures of the same intervention show different results. Here, we report an exploratory pilot study ($n=24$, between-subject) on 10 Hz binaural beats embedded in classical music, compared with the same music alone and with no intervention, and examine how far the different measures agreed. Music with beats showed the largest reductions in self-reported anxiety (Profile of Mood States) and eye-blink rate, followed by music alone. However, only blink rate offered emerging evidence that beats add to music ($p=0.021$), whereas self-report did not ($p=0.317$), and reaction time and lip stretcher (AU20) intensity did not differ significantly between the groups. Three existing studies with a comparable design show a similar pattern, as the measure that best distinguished music with beats from music alone was different in each of them. We discuss what may have limited each measure in the pilot, possibly a floor effect in self-report, visual attention during the facial recordings, practice effects in reaction time, and very few lip stretcher movements. We then recommend that future studies report the agreement between measures, test the sensitivity of each measure beforehand, and have sufficient statistical power to compare music with and without beats. The raw data of the pilot are no longer available, and the findings should therefore be interpreted as exploratory. We aim to inform future research on scalable mental wellbeing interventions and more robust evaluation frameworks.",
+   "authors": [
+    "Sarah S. Jo",
+    "Yuxuan Liu",
+    "Youngjun Cho"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41333",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41115",
+   "title": "From trial to practice: a feasibility study on the sustainable implementation of a clinical decision support system for fall prevention in primary care",
+   "abstract": "Clinical decision support systems (CDSSs) can facilitate shared decision-making, but many effective CDSSs never reach clinical practice. This study aims to explore if and how the SNOWDROP CDSS can be sustainably implemented in general practice, and to derive a blueprint for similar innovative healthcare solutions. A two-part qualitative study examined implementation requirements (part one), and feasibility (part two). In part one, the TELOS framework guided interviews with ten stakeholders. In part two, we conducted ten interviews (seven GPs and four nurse specialists), plus seven interviews with the two main Dutch providers of clinical decision support for GPs. Interviews were transcribed verbatim and analyzed using ATLAS.ti. Participants considered integration into existing decision support systems feasible, but long-term maintenance of the prediction model and knowledge base was a central concern. One of the two providers had the in-house expertise to maintain both. This provider proposed phased regional implementation, supported by an implementation team and an advisory board. GPs and nurse specialists were receptive, provided the system could be fully integrated into their electronic medical record, requires little time to use, and provides concrete, actionable advice. Proactive screening was considered appropriate only when such advice is available, and reimbursement appeared most feasible within existing medication review structures. Effectiveness alone does not make a CDSS ready for implementation into routine clinical practice. Sustainable implementation depends on maintenance capacity, integration into existing systems and workflows, reimbursement, and regulation. Combining an early assessment of maintenance capacity with phased, actively supported implementation offers a plausible route to sustainable clinical use.",
+   "authors": [
+    "Leonie Westerbeek",
+    "Stephanie Medlock",
+    "Annemiek J. Linn",
+    "Jeremy Casper"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41115",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41090",
+   "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+   "abstract": "Artificial Intelligence (AI) systems increasingly support cognitive tasks, raising the challenge of designing systems that augment rather than replace human reasoning. We investigate this challenge by drawing on critical questions (CQs): cognitive tools from argumentation theory that support human reasoners by identifying potential weaknesses in arguments. Rather than producing judgments on users' behalf, our approach supports reflective reasoning by suggesting CQs while leaving the evaluation itself to the user. We report a three-phase experiment (N=201) examining whether suggesting CQs improves argument strength assessment and whether this improves participants' ability to formulate CQs independently. Results show that critical questioning significantly improves argument strength assessment, whether formulated by users or suggested by the system. However, participants struggled to formulate CQs on their own, with only 38.13% of their initial questions being critical. Moreover, interacting with suggested CQs produced no clear improvement in the ability to generate CQs, with only small gains observed among participants with higher education. These findings suggest critical questioning is an effective tool for argument evaluation, but learning to formulate such questions independently remains difficult. More broadly, our findings support the design of AI systems that guide rather than replace human judgment, an approach that may help foster reasoned discussion, improve fallacy detection, and increase resilience to misinformation.",
+   "authors": [
+    "Blanca Calvo Figueras",
+    "Ramon Ruiz-Dolz",
+    "Clara Seyfried",
+    "Rodrigo Agerri"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41090",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.41090v1/figures/design.png"
+  },
+  {
+   "id": "arxiv:2612.41290",
+   "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+   "abstract": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured, traceable information. The document inventory comprised 7,907 open-access PDFs focused primarily on carbon-based nanomaterials, yielding 1,044,201 unique paragraphs. After candidate preparation and range filtering, four LLM judges unanimously classified 64,280 of 81,472 properties (78.90%) as supported by the source text, yielding 65,595 numerical FTIR observations. For graphene oxide, 61.8% of sources near 1620 cm$^{-1}$ report C=C assignments, compared with 6.6% reporting adsorbed or absorbed water, while 35.3% of sources near 1220 cm$^{-1}$ report explicit epoxide assignments and none contain retained assignments explicitly referring to sulfates or organosulfates. An accompanying public web interface, together with the open-source code and dataset, allows researchers to compare experimental spectra with literature-derived assignments and retrieve supporting references. Rather than providing definitive peak identifications, Spectra-Expert provides a scalable foundation for evidence-based spectral interpretation and the critical assessment of spectroscopic knowledge in materials science.",
+   "authors": [
+    "Luiz Eduardo F. C. Lopes",
+    "Giovanni Micaroni",
+    "Pedro Henrique Machado Zanineli",
+    "Marcelo Archanjo"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41290",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.41290v1/fig-1.png"
+  },
+  {
+   "id": "arxiv:2612.41232",
+   "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+   "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides In2HgTe4 and Cd(Ga3Te5)2 (1.39 and 1.31 eV, 11.9 and 8.6 x AgGaS2) and the oxyfluoride Na3NbOF6 (6.07 eV, 1.2 x KDP).",
+   "authors": [
+    "Yomn Alkabakibi",
+    "Abudukadi Tudi",
+    "Artem R. Oganov"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41232",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41179",
+   "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
+   "abstract": "High resolution imaging of materials reactions in a gas environment is a powerful tool for understanding the atomic level details of processes ranging from catalysis and corrosion to semiconductor processing. Environmental scanning transmission electron microscopy (ESTEM) with secondary electron (SE) imaging tracks the evolution of surface features with precision, but operates only at low gas pressures. Here we describe and demonstrate a \"semi-open\" gas cell design that enables simultaneous SE and STEM imaging at pressures approaching atmospheric. By delivering gas close to a sample placed directly beneath a small aperture, we achieve an enhancement in pressure estimated at five orders of magnitude at the sample position compared to the far-field pressure in the microscope column, assessed through a combination of simulations and gas flow measurements. For hematite reduction in hydrogen and magnetite oxidation in oxygen, we observe phenomena that do not occur at lower pressures. We suggest that the extended pressure range reaches transformations that are inaccessible to conventional low-pressure ETEM, offering a detailed visualization of processes under environments that more closely replicate real-world conditions.",
+   "authors": [
+    "Hanglong Wu",
+    "Prabhat K. Jandhyala",
+    "Paul A. Miller",
+    "Andrzej Żak"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41179",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41031",
+   "title": "Bringing Back State to State-Space Models",
+   "abstract": "The state of linear diagonal state-space models (SSMs) is called an illusion because, with parallel training and a fixed depth, they cannot track the state of a non-solvable group. The Parallelized Hierarchical Connectome (PHC) framework gives any diagonal SSM a connectome in a Multi-Transmission Loop. With a synaptic delay, finitely many iterations make parallel training exactly equivalent to serial deployment of the same weights. In seven of eight architectures, PHC models with one layer learn the word problem of A5 and extrapolate to 2-32 times the training length, which multilayer base models and transformers do not. On local A5, the same models reach 64 times, where base models need several layers and transformers still fail. On real data every PHC model has a lower rotation error on quadrotor flight and a higher Matthews correlation coefficient in gene finding than its base model. Overall, the PHC framework brings state back to diagonal SSMs while keeping the parallel scan.",
+   "authors": [
+    "Po-Han Chiang"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41031",
+   "account": "q-bio.NC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.40896",
+   "title": "The geometry of behavioural invariance in representational alignment and drift",
+   "abstract": "Measures of representational alignment quantify how similarly two systems represent the same stimuli. Yet two representations can be perfectly aligned according to one of these measures and still give rise to different responses. To understand what alignment tells us about behaviour, we must consider how each system uses its representations to respond. Here, we establish which geometric relationships between representations allow two systems to produce identical probabilities for every response in an identification task, including both correct responses and confusions. We apply the same framework to an open question in neuroscience: how can behaviour remain stable when patterns of neural activity change over time? We treat representational drift as a problem of temporal alignment and describe how changes in representations redistribute response probabilities. Finally, we establish when a refitted readout can recover the original behaviour after a change in neural activity and when the original readout can compensate for the initial effects of drift. This distinction clarifies what successful refitting across sessions demonstrates: that the original behaviour can be recovered, not necessarily that it could have been maintained as drift began.",
+   "authors": [
+    "David Miralles"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40896",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.40120",
+   "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+   "abstract": "Oscillations are a ubiquitous feature of neural activity, present at rest and during cognitive tasks, even those devoid of overt periodic structure. Yet their functional meaning remains unclear. While much is known about the biophysical mechanisms that generate neural oscillations, less is known about why such oscillations manifest and what they contribute to neural computation. From a theoretical perspective, models with oscillatory priors can be trained to perform complex tasks, establishing a level of sufficiency for oscillation-based computation. But are such dynamics discovered in the absence of an oscillatory prior, and what do they provide that non-oscillatory dynamics cannot? Here, we interrogate these questions through top-down modeling and analysis of neural networks, in the domain of sequential working memory. We show that in this domain, oscillatory dynamics enable generalizable and scalable maintenance of memoranda. We do this by first establishing that networks trained on a complex, combinatorial working memory task overwhelmingly find such dynamics as a preferred solution. We then elucidate the mathematical principles by which such coding becomes effective. Interestingly, we further observe that such networks are significantly aided by the presence of transmission delays, such as those found in biological circuits. This indicates that these latencies may act as an important structural regularizer that steers the network toward these functionally favorable dynamics.",
+   "authors": [
+    "Songhan Zhang",
+    "ShiNung Ching"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40120",
+   "account": "q-bio.NC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.40120v1/task_figure_2col.png"
+  },
+  {
+   "id": "arxiv:2612.40733",
+   "title": "A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR",
+   "abstract": "We use solar occultation data from the Mid-InfraRed (MIR) channel of the Atmospheric Chemistry Suite (ACS) instrument onboard the ExoMars Trace Gas Orbiter (TGO) to monitor the properties of Martian water ice clouds as a function of altitude over more than four Martian years (MYs), from $L_s$=163° in MY 34 to $L_s$=285° in MY 38. Using a methodology previously developed on a smaller dataset at the beginning of the mission, we retrieve the effective radii of the water ice crystals of the clouds, as well as their extinction, with a vertical resolution of a few kilometers. We showed that the different MYs exhibit the same seasonal and latitudinal variations of the clouds' properties, with the maximum altitude for water ice varying sinusoidally between ~50 km at aphelion ($L_s$~90°) and ~80 km at perihelion ($L_s$~270°). The repeatability of the seasonal pattern highlights the unique impact of the Global Dust Storm (GDS) that occurred in MY 34, and which is the only time when ACS has detected clouds up to 100 km and above, i.e., 20 km higher than the maximum altitude during a regular year. Plus, we observed a variation in the altitude of the clouds over the day during the first half of the year, which depends on the hemisphere. Finally, we compare our results with the predictions of the latest version (6) of the Mars Planetary Climate Model (PCM), which shows a good agreement overall for the altitude of the clouds over MY 35 to MY 37.",
+   "authors": [
+    "Stcherbinine",
+    "Aurélien",
+    "Petzold",
+    "Guillaume"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40733",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.40685",
+   "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+   "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+   "authors": [
+    "Francesco Amadori",
+    "Paolo Giacobbe",
+    "Matteo Brogi",
+    "Patricio E. Cubillos"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40685",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.40685v1/figures/screen_analysis.png"
+  },
+  {
+   "id": "arxiv:2612.40497",
+   "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
+   "abstract": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b ($T_{\\rm eq} \\approx 2500$\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H$_2$O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by $\\sim$0.5\\,dex, whereas the less refractory Fe and Mg are not, suggestive of partial cold trapping. A retrieval incorporating equilibrium condensation favors cold trapping ($Δ\\ln Z = 2.5$) and places the cold trap below the dayside temperature--pressure profile, indicating that it lies on the nightside. Independently of cold trapping, C and O are depleted relative to R ([C/R] = $-0.64^{+0.13}_{-0.12}$ and [O/R] = $-0.67^{+0.09}_{-0.08}$), whereas C/O ($0.59^{+0.08}_{-0.08}$) is near-solar. Because the major rock-forming elements Mg, Si, and Fe are little affected by cold trapping, these ratios are insensitive to its correction ($\\lesssim$0.05\\,dex). The rock-like O/R ratio can be explained by accretion of dry, carbon-bearing solids and C- and O-depleted gas inside the H$_2$O snow line after the pebble flux declined. Together with other ultra-hot Jupiters, this suggests that formation inside the H$_2$O snow line may be common.",
+   "authors": [
+    "Yuya Hayashi",
+    "Stevanus Kristianto Nugroho",
+    "Kazumasa Ohno",
+    "Yui Kawashima"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40497",
+   "account": "astro-ph.EP",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
    "id": "arxiv:2612.41197",
    "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
    "abstract": "Whether politicians share the views of the people they represent is a founding question of the study of representation, but politicians and voters are rarely measured on the same scale. We build a digital twin of each politician and voter (a language model conditioned on their public posts) and measure their policy positions with one instrument, checking the measurements against recorded behaviour on identical choices. Swiss referendums make this possible: members of parliament cast recorded votes on each proposal months before the electorate decides it. The two sides supply two different pre-registered tests. For 146 members of the National Council, whose votes are individually recorded, the models correctly predicted 83 and 86 per cent of 1,371 votes on ten proposals, 12 to 15 percentage points better than the pre-registered benchmark. For 654 ordinary voters, whose ballots are secret, the models' answers were weighted to the electorate and deposited as forecasts the day before three national ballots; the two models that answered every question missed the official results by 5 to 8 percentage points, against 2 to 4 for published polls. Before the ballot, the forecasts pointed to the proposal with the largest gap between chamber and electorate.",
@@ -276,112 +458,6 @@
    "image": null
   },
   {
-   "id": "arxiv:2612.39477",
-   "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
-   "abstract": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation exercises. ArgueSpark engages students in structured argumentative dialogue by presenting opposing viewpoints, prompting counterarguments, and promoting reflection. Following a three-stage iterative user-centred design process, we conducted a controlled study comparing ArgueSpark groups with peer-only groups (N=41). We analysed critical-thinking acts and argumentative moves in participants' dialogues, changes in their written arguments, and subjective feedback. Compared to peer-only groups, ArgueSpark prompted more evaluative critical-thinking acts and more challenging, disagreeing, and asserting moves. It also supported greater uptake of opposing perspectives in written arguments. We discuss implications for LLM-powered argumentation agents to support critical-thinking practices to complement peer exercises.",
-   "authors": [
-    "Chenyang Wang",
-    "Filippo Forte",
-    "Léane Wettstein",
-    "Steven P. Dow"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39477",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39256",
-   "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
-   "abstract": "LLM personas are increasingly used in human-centered evaluation tasks, including user experience and accessibility evaluation, yet their effectiveness across tasks remains under-explored. There is especially strong concern when LLMs are used to represent people with different needs and lived experiences. We surveyed and analyzed 27 open datasets to investigate: (1) when to use persona-based prompting, (2) how to utilize a person's history, and (3) how to estimate a group's distribution of opinions. Our findings include: personas can help detect user-specific issues but may also increase false positives; an individual's rating history can improve prediction accuracy, but not item ranking alignment; prompting with multiple different personas on the same question provides little additional predictive value compared to prompting only once. We synthesize all our findings into 11 design guidelines. Although our experiments focus on structured tasks, they reveal strategies and risks that may inform more complex persona applications. An interactive version of the guidelines is available at https://llm-persona.github.io/ .",
-   "authors": [
-    "Mingyuan Zhong",
-    "James Fogarty",
-    "Jacob O. Wobbrock"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39256",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.39256v1/webfigures/selected-items-by-dataset.png"
-  },
-  {
-   "id": "arxiv:2612.39227",
-   "title": "Predicting Chess Puzzle Outcomes from Pre-Move EEG: Towards a Human Model of Multi-Step Problem Solving",
-   "abstract": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction. Chess provides a contained environment for investigating multi-step cognition, supported by prior theories of expertise and pattern recognition. Using pre-move EEG data from 21 participants completing 23 chess puzzles, our research extends previous chess expertise classification by developing an EEG-based model predicting individual puzzle outcomes, whilst incorporating intermediate-level players who blur separation boundaries, providing a more realistic analytical challenge. Two prediction models were developed: a Puzzle-agnostic model, achieving 70.7% accuracy, and a Puzzle-informed model incorporating encoded puzzle features, achieving 73.5%. The importance of specific EEG patterns was defined by the novel combination of minimum redundancy maximum relevance, generalized linear mixed models (GLMM), and SHAP contribution analysis. While GLMM identified F3 and F4 as individually significant, contribution-based analyses revealed a broader distribution of important features, with a strong preference for T7-alpha activity. Furthermore, our proposed Difference features, representing changes between resting and task states, consistently outperformed Task-only features. The identified EEG patterns were interpreted alongside established chess theories to create a two-stage human model of puzzle-solving success, providing the foundation for a generalisable human model of multi-step cognition. Thereby, supporting future adaptive human-computer interaction systems capable of anticipating errors, automatic skill assessment and neurofeedback-enhanced performance. Data and code are available at https://github.com/Vlversus/Predicting-Chess-Puzzle-Outcomes-from-Pre-Move-EEG",
-   "authors": [
-    "Vladislav Sukhorukov",
-    "Gang Li"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39227",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.39227v1/figures/Methods_boxplot.png"
-  },
-  {
-   "id": "arxiv:2612.39730",
-   "title": "Small polaron challenges in first-principles diagrammatic Monte Carlo",
-   "abstract": "Diagrammatic Monte Carlo for first-principles electron-phonon Hamiltonians (FEP-DMC), introduced by Luo et al., in principle gives access to numerically exact polaron ground states. Its efficiency depends on the reference state of the diagrammatic expansion and the sampled projection amplitude. Here, we derive a sum rule for the imaginary-time evolution of sampled projection amplitudes. For the connected projection amplitude sampled in conventional DMC and a reduced ensemble sampled in FEP-DMC, the rule prescribes that the estimator must pass below the ground-state energy before it can converge. We showcase this on strongly coupled hole polarons in LiF and NaCl. For the hole polaron in LiF the average sign in the bare frame expansion decays before this undershoot is fully resolved. We introduce D2-DMC, which expands around a displaced phonon vacuum and can absorb the classical lattice response into the reference. The method remains exact in the infinite imaginary-time limit and alleviates the sign problem for the strongly coupled systems studied here. D2-DMC yields a binding energy of $-1.94(1)$ eV for the hole polaron in LiF, agreeing with recent variational and perturbative results and $0.32$ eV above the published FEP-DMC energy. For the hole polaron in NaCl we find a binding energy of $-0.61(1)$ eV and, in the intermediate coupling regime, we find a binding energy of $-0.39(2)$ eV for the electron polaron in LiF, which is in agreement with the FEP-DMC value.",
-   "authors": [
-    "Moritz K. A. Baumgarten",
-    "Hamlin Wu",
-    "Joonho Lee"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39730",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39718",
-   "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
-   "abstract": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al., Phys. Rev. B 71, 054303 (2005)]. We show that this frequency difference is inherited from the phonon dispersions of the zinc-blende parents ZnSe and ZnS. The $A_1$ modes are folded zone-boundary phonons in which only the anions move: the $X_z$ mode in CA and the $W$ mode in CH. Ab initio calculations with the HSE06 hybrid functional, performed for the ternary compounds and their parents in identical supercells, reproduce the measured $A_1$ frequencies to within 5~cm$^{-1}$ and show that each $A_1$ mode projects 100\\% onto its parent mode. The parent thus sets the order of the two lines and the approximate size of their separation. By interpolating masses, force constants, and Raman tensors separately between parent and ternary compound, we show that the folded modes owe their large Raman intensity mainly to the change in the atomic Raman tensors of the anions. Calculations for CuGaSe$_2$ and CuGaS$_2$, the gallium end members of the Cu(In,Ga)(Se,S)$_2$ absorber alloys, confirm this picture and predict larger CH--CA separations of 16 and 26~cm$^{-1}$. An interactive viewer lets the reader follow the spectra from parent to ternary compound and from indium to gallium. The analysis can be extended to other ordered ternary semiconductors derived from zinc-blende or wurtzite parents.",
-   "authors": [
-    "Jorge Serrano",
-    "Sandeep Kumar",
-    "Andrés Hidalgo",
-    "Ludger Wirtz"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39718",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39711",
-   "title": "Surface spin currents and the magnetoelectric effect",
-   "abstract": "A generalization of the spin current model of the polarization formation due to the spin current is suggested. The generalization appears via account of additional relativistic effects. One term appears in addition to combination of two factors $P^μ =\\fracγ{c}\\varepsilon^{μαβ}J^{αβ}$, where $P^μ$ is the electric polarization vector, $J^{αβ}$ is the spin current second rank tensor, $γ$ is the gyromagnetic ratio, $\\varepsilon^{μαβ}$ is the Levi-Civita symbol, $c$ is the speed of light. Novel term is related to the concentration (particle number density) gradient of the magnetic ions. Additional contribution appears for two regimes: 1) near the surface or the large defects with absence of magnetic ions, for the static regime; and 2) in the volume at the longitudinal phonon propagation, for the dynamical regime. This mechanism can give the electric polarization or spin current. Hence, it forms surface spin currents or spin currents going on the circle mesoscopic defects.",
-   "authors": [
-    "Pavel A. Andreev",
-    "V. Khvoshchinskaya"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39711",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.39711v1/MFMmeeSCMcurrent0fig01.png"
-  },
-  {
-   "id": "arxiv:2612.38943",
-   "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
-   "abstract": "When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue, we evaluated the neural correlates of the J-space, a subframe of large language models (LLMs) which contains reportable contents. We tested the hypothesis that the J-space is analogous to the conscious Global Neuronal Workspace (GNW) thought to underlie conscious processing in humans. During fMRI, while participants heard or read naturalistic stories, J-space activity predicted activation in a broad associative cortical network including angular gyrus and intraparietal cortex, prefrontal cortex and precuneus, regions expected to be at the core of the GNW. J space activity captured unique variance, beyond other predictors for auditory, visual, phonological, lexical, syntactic and semantic operations. Across 24 recent models, greater expertise led to a larger J-space-to-brain correlation. Thus, recent LLMs incorporate a subframe analogous to the human GNW network.",
-   "authors": [
-    "Pierre Orhan",
-    "Laurent Bonnasse-Gahot",
-    "Lina Jeantin",
-    "Alexis Thual"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.38943",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
    "id": "openalex:W7253863952",
    "title": "Enhancing machine learning prediction of plant extract corrosion inhibition efficiency via KDE-based data augmentation",
    "abstract": "Purpose This study aims to investigate kernel density estimation-based virtual sample generation (KDE-VSG) for machine learning (ML) prediction of corrosion inhibition efficiency (CIE) using limited constituent-level data associated with plant extracts. Design/methodology/approach The reported analysis used 50 constituent records from 17 plant-extract groups and 11 predictors: ten quantum descriptors and inhibitor concentration. The reported workflow comprised an 80:20 group-based holdout, training-only KDE-VSG and comparison of 14 regressors with SHAP and descriptive diagnostics. Findings The original comparison reported lower errors for several augmented models, including KNN (RMSE = 0.210 CIE percentage points; R2 = 0.992). HOMO, energy gap and electron-transfer fraction were influential in the reported SHAP analysis. Originality/value This study examines KDE-based training-data augmentation through a comparison of 14 regression algorithms using constituent-level descriptors linked to extract-level CIE. Plant-extract-based partitioning, SHAP interpretation, and augmentation-size ablation provide the framework for this within-study comparison.",
@@ -407,78 +483,6 @@
    "date": "2026-12-22",
    "url": "https://doi.org/10.5281/zenodo.25519434",
    "account": "jaist"
-  },
-  {
-   "id": "arxiv:2612.37999",
-   "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
-   "abstract": "Whyte et al. offer a constructive and, in our view, rather appealing proposal on the adaptive nature of perception. Instead of building a theory around a favored experimental paradigm, they start from a normative framework that casts perception and action as approximate Bayesian inference in a generative model (active inference), and ask what account of conscious processing is already implicit in the models that have been built within it. The resulting synthesis has several features that we find attractive. Phenomena that are ordinarily studied by separate communities (the contents of perception, global brain states, and interoceptive and self-related processing) are treated within a single formalism, so that the same quantities can be compared across them. All of the models optimize the same two objective functions, and these decompose into a small set of interpretable terms (accuracy, complexity, risk, ambiguity, and novelty), which makes it possible to ask which term accounts for which effect. Importantly, the framework is accompanied by a process theory that maps certain normative accounts onto neuronal dynamics, so that the models yield quantitative predictions about measurable signals. Most notably, the account is anchored in the adaptive nature of the computations that brains perform, rather than in a taxonomy of phenomenological distinctions. Precisely because it stems from first principles, however, it also opens a number of novel questions worth asking. Here, we focus on one of them: the role played by the structure of the agent's internal model, and suggest that perceptual multistability, studied across species, offers a particularly suitable test bed for addressing it.",
-   "authors": [
-    "Shervin Safavi"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37999",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37634",
-   "title": "From Semblions to Language in the Motivated Emotional Mind Model",
-   "abstract": "We extend the Motivated Emotional Mind (MEM) model to describe cognitive and communicative development in embodied agents. Semblions, hierarchical associative memory structures, link sign forms to sensory content, context, needs and possible actions. The model addresses meaning acquisition, representational reconstruction, role binding, partner modelling and the transmission of conventions. We distinguish executive and representational closure and define thresholds for loss of stability, effective readout and sustained activation. Operator analysis and nonlinear examples specify conditions for transient amplification and bistability and clarify the role of the metric. We simulated three learning phases in a synthetic world using two independent sets of 30 learning histories. Tests included associative controls, ablations, Jacobian analysis and parameter sweeps. Comprehension accuracy was about 80 percent and depended mainly on the quality of learned associations. The agent used learned outcomes to select requests suited to its needs with 96 percent accuracy. Strong recurrence preserved content during gaps but hindered correction. Resetting the state or briefly weakening feedback while strengthening the corrective cue raised correction accuracy from about 13 percent to 77 percent. Without input, activation reflected training frequencies. For repeated cues, logit accumulation outperformed recurrence. We found no evidence that recurrence outperformed associative controls. These results suggest testing how humans, animals and embodied robots balance content retention and responsiveness to correction as the reliability of evidence varies. The MEM reproducibility package includes code, data, reference checks and tools for custom experiments. We simulated only simple communicative tasks. Consciousness, syntax and transmission between learners require separate tests.",
-   "authors": [
-    "Wieslaw L. Galus",
-    "Vladimir Veselov"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37634",
-   "account": "q-bio.NC",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37751",
-   "title": "Two Space Telescopes, Three Detection Methods, and a Pair of Transiting Brown Dwarfs on Eccentric 100-Day Orbits",
-   "abstract": "Transiting brown dwarfs on wide orbits offer opportunities to study substellar evolution without much interference from stellar irradiation and tidal dissipation. Although wider orbits make it harder to detect and confirm transiting companions, the task has been simplified by the synergy between the TESS and Gaia surveys. Here, we report the discovery of two transiting brown dwarfs based on TESS photometry, Gaia astrometry, and Gaia radial velocities (RVs). The new objects, TIC 393229954 b and TIC 155947147 b, have orbital periods of 108 and 86 days, masses of $59.0^{+8.0}_{-7.2}$ and $63.9^{+5.0}_{-4.7}\\,M_{\\rm Jup}$, respectively, and eccentricities near 0.68. For TIC 393229954 b, the Gaia astrometry singled out one of ten orbital periods that were consistent with two previously reported transits. For TIC 155947147 b, only a single transit has been observed, but the astrometry shows an 86-day periodicity and the combination of astrometry and RVs correctly predicts the transit time to within two days. These discoveries increase from three to five the number of known transiting brown dwarfs ($23-80\\,M_{\\rm Jup}$) orbiting AFGK stars with semimajor axes exceeding 80 stellar radii.",
-   "authors": [
-    "Juan I. Espinoza-Retamal",
-    "Caleb Lammers",
-    "Joshua N. Winn"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37751",
-   "account": "astro-ph.EP",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37751v1/tic393229954.png"
-  },
-  {
-   "id": "arxiv:2612.37733",
-   "title": "$\\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
-   "abstract": "We present $\\textit{Roman Space Telescope}$ observations of comet C/2024 R4 (PANSTARRS) with F146 ($λ_{\\mathrm{eff}}=1361$ nm) on 2026 November 3 at 5.27 au from the Sun. At R4's distance of 5.15 au from Roman, the $0.204^{\\prime\\prime}$ resolution corresponds to 760 km. At $3σ$, the mean coma width perpendicular to the tail is $17.3^{\\prime\\prime}$ (64,500 km). Using a Monte Carlo dust model, we infer a mean dust mass-loss rate of $237 \\pm 23$ kg s$^{-1}$ over the 150 days before the observations, assuming a dust grain density of 1 g cm$^{-3}$ and an effective dust albedo of 0.04 at a phase angle of $11^\\circ$. The area-weighted median grain radius and ejection speed were $107 \\pm 7$ $μ$m and $2.65 \\pm 0.04$ m s$^{-1}$. These three uncertainties are formal. Across the 11 dust models that fit within 5% of the adopted model, the mass-loss rate ranged from 217 to 286 kg s$^{-1}$, the median grain radius from 95 to 138 $μ$m, and the median ejection speed from 2.32 to 2.79 m s$^{-1}$. Most of the modeled outer tail flux comes from grains released at 7-9 au, where the inferred dust loss favors CO$_2$ or CO sublimation over water sublimation. Subtracting the modeled coma gives a nucleus radius upper limit of $6.8^{+0.6}_{-0.4}$ km for a geometric albedo of 0.04 at zero phase angle. We estimate that Roman could detect $\\sim 100$ comets beyond 5 au over five years, including future discoveries, and observe $\\sim 30$ of them on dates at least 30 days apart. Regular Roman monitoring of distant comets can test how volatile content shapes their activity as they approach the Sun.",
-   "authors": [
-    "Bryce T. Bolin",
-    "Argyro Sasli",
-    "Emma T. Chickles",
-    "Ashish A. Mahabal"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37733",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.37695",
-   "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
-   "abstract": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation. Surveys have discovered hundreds of giant planets orbiting Sun-like stars at distances from 1-10 au, a range spanning the water-ice line of protoplanetary disks. However, little is known about such planets orbiting intermediate-mass main-sequence stars. Gaia's fourth data release includes 178 astrometric planet candidates around stars with effective temperatures of 7000-8500 K. Confirming them with the Doppler method is challenging because of the stars' rapid rotation. Fortunately, the coherent pulsations of delta Scuti stars can serve as clocks, betraying the stars' line-of-sight motion through variations in light-travel time. We searched TESS photometry of 52 of these stars for pulsation timing variations. We confirmed one planet, ASOI-06624 b, with a mass of $12.4^{+1.7}_{-1.3}\\,M_\\mathrm{J}$. Although two orbital periods are compatible with the data (4.3 and 9.2 years), the inferred planet mass is nearly identical in the two solutions. We also identified five likely stellar binaries masquerading as planets, accounting for 9.6% of our timing sample. In 19 additional systems, the data favor a dark substellar companion over a stellar twin.",
-   "authors": [
-    "Caleb Lammers",
-    "Joshua N. Winn"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37695",
-   "account": "astro-ph.EP",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.37695v1/HR_diagram.png"
   }
  ]
 }
