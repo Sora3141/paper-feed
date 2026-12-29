@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T09:47:02+0900",
+ "updated": "2026-12-29T12:33:52+0900",
  "posts": [
   {
    "id": "openalex:W7253987046",
@@ -17,285 +17,343 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.41430",
-   "title": "A counterexample to Tuza's saturation conjecture",
-   "abstract": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a $3$-connected graph $H$ on $111$ vertices for which $\\text{sat}(n,H)/n$ does not converge, disproving the conjecture.",
+   "id": "arxiv:2612.42484",
+   "title": "The minimum size of maximal weakly independent crossing plane graphs",
+   "abstract": "A 1-plane graph is a graph with a fixed drawing in the plane in which each edge is crossed at most once. Following earlier work of Brandenburg et al., Huang et al. established a sharp lower bound for maximal 1-plane graphs, while Ding et al. obtained sharp lower bounds for maximal IC-plane and NIC-plane graphs. In this paper, we introduce weakly independent crossing (WIC)-plane graphs, namely 1- plane graphs in which any two distinct crossing pairs share at most two endpoints. We prove that every maximal WIC-plane graph on n >= 3 vertices has at least (11n-18)/5 edges. Equality is attainable if and only if n = 3 (mod 5), and we give explicit constructions for every such order. Together with the known results, this completes the determination of sharp linear lower bounds for the maximal members of all four drawing classes defined by crossing endpoint overlap.",
    "authors": [
-    "Mei Lu",
-    "Yilin Pan",
-    "Haixiang Zhang"
+    "Guiping Wang",
+    "Cheng Huang",
+    "Licheng Zhang"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41430",
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42484",
    "account": "math.CO",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41396",
-   "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
-   "abstract": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$ is maximum scattered. For $t=3$ we recover known scattered trinomials and construct further inequivalent examples for every $q>2$. For $q>2$ and odd $t\\ge5$ we construct scattered pentanomials whose graphs are not semilinearly equivalent to the graph of any polynomial with at most four terms. For $q>2$ and even $t\\ge4$ we construct scattered quadrinomials whose graphs are semilinearly inequivalent to those of all monomials and binomials. If $q$ is odd or $t\\equiv2\\pmod4$, we also prove inequivalence to the quadrinomials of Giannoni, Grimaldi, Longobardi and Timpanella. For every $h\\ge2$ we give explicit maximum $h$-scattered subspaces of $V(r,q^n)$ and the corresponding MRD codes whenever $n>h+1$, $(h+1)\\mid rn$ and $r$ is sufficiently large. For $n=(h+1)t$ we prove semilinear inequivalence to the construction of Bartoli, Giannoni and Marino whenever $(h+1)\\mid r$. If $\\gcd(h+1,t)=1$ and $t\\ge h+2$, our subspaces for $n=(h+1)t$ are indecomposable and hence inequivalent to any nontrivial direct sum.",
+   "id": "arxiv:2612.42474",
+   "title": "Uniqueness of the complex SIC in dimension four",
+   "abstract": "We prove that any two sets of sixteen distinct equiangular lines in $\\mathbb{C}^4$ are unitarily equivalent. In particular, every such set is a Weyl--Heisenberg orbit. If four lines admit unit representatives with all six inner products positive, the overlaps of the other twelve with these representatives encode one parity class of permutations of the roots of a quartic. A unitary interchanging two of the four lines exchanges the two completions. To find such a quartet, we compare Gram matrices of functions on ordered triples of lines with those of a fixed example. A finite certificate forces equality of the matrices. Multiplication by the three overlaps around a triangle then recovers a local constraint from these averages. The classification and the finite checks have been formalized in Lean 4.",
    "authors": [
-    "Alessandro Giannoni"
+    "Xuan Li"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41396",
-   "account": "math.CO",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41364",
-   "title": "The stability threshold for colouring reconfiguration",
-   "abstract": "The stability threshold of a graph $G$ is the least integer $k(G)$ such that the reconfiguration graph of proper $k$-colourings of $G$ has the same diameter for all $k\\ge k(G)$. For every $Δ\\ge 3$, we show that the largest stability threshold among graphs with maximum degree $Δ$ is precisely $2Δ-1$. This is asymptotically twice the threshold for rapid mixing of Glauber dynamics on proper $k$-colourings.",
-   "authors": [
-    "Wouter Cames van Batenburg"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41364",
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42474",
    "account": "math.CO",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.40175",
-   "title": "The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence",
-   "abstract": "We determine the minimum distance $d(N)$, in the maximum norm, of the first $N$ points of the two-dimensional Sobol' sequence, in radical-inverse order, for every $N\\ge2$. For $N=2^m$ this is a theorem of Suzuki. We deduce that $\\frac12N^{-1}<d(N)<2^{1/4}N^{-3/4}$ with best possible constants, and we prove Suzuki's conjecture on the pairs of points at which the minimum distance drops.",
+   "id": "arxiv:2612.42443",
+   "title": "Slicing Boolean Edges by Hypersurfaces of Bounded Degree",
+   "abstract": "We study how many hypersurfaces of degree at most $d$ are needed to slice every edge of the $n$-dimensional Boolean cube. We say that $\\{q=0\\}$ slices an edge if $q$ takes opposite signs at its endpoints where $q$ is a multilinear polynomial. For every fixed $d\\ge 1$, we prove a lower bound of order $n\\log\\log(4n)/\\log^3(2n)$. The coefficients of the polynomials are arbitrary. The proof replaces each polynomial value by a tensor product of two-dimensional vectors at geometric scales. A sign change for which at least one of the two endpoint values is sufficiently large forces a definite angle between the vectors associated with the two endpoints. The main work is to obtain simultaneous lower bounds on normalized polynomial values on a suitable subcube, for one common weighted probability measure. We explain in detail how restrictions, Fourier energy, deletion of tensor factors and a finite maximization accomplish this. The final estimate uses Hilbert space geometric estimates and Fourier side energy estimate together. Our previous paper treated the case when polynomials are of degree 2, and are random and independent. The answer is slightly better in the random case. Also the proof is much easier in the random case.",
    "authors": [
-    "Tianyu Huang"
+    "Chun-Kai Tseng",
+    "Alexander Volberg"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.40175",
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42443",
+   "account": "math.CO",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42503",
+   "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
+   "abstract": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust their car following to surrounding vehicles. Existing hybrid CF models do not attribute the influence of surrounding vehicles to each factor through an interpretable behavioral parameter, and they are trained with one simulated vehicle following a recorded leader, whereas in simulation vehicles follow simulated leaders. This paper proposes the Dynamic Perception Model (DPM), a hybrid CF model in which perceivable surrounding traffic factors adjust the desired time headway of the Intelligent Driver Model (IDM) with Shapley attribution to each factor, and the perceived gap and speed difference pass gradually to a new leader. DPM is trained in closed loop with whole lanes simulated. On NGSIM I-80 and US-101 data, the learned effects agree with empirical findings on the anticipation and relaxation around lane changes. In whole-lane simulations, DPM achieves the lowest NRMSE on both sites, 15% to 22% lower than that of the IDM and PERL, and 0.7% and 1.6% of the followers of recorded cut-ins brake harder than 3 m/s$^2$, against 4.5% to 11.0% for both baselines. This research offers a direction for microscopic traffic simulation and driving-behavior modeling in which learned models remain empirically verifiable and support reliable evaluations of traffic management and automated driving.",
+   "authors": [
+    "Yan Chen",
+    "Yunmei Liu"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42503",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42471",
+   "title": "Subgroup Rank-1 Lattices: Structured Quadrature with an $O(n\\log d)$ Feature Transform and Deterministic Guarantees in Korobov and Sobolev Spaces",
+   "abstract": "Worst-case integration error over the unit ball of an RKHS equals the maximum mean discrepancy between a point set and the uniform distribution. When $n$ points in $[0,1)^d$ also form a design matrix $X$ used through $Ψ(X)^\\top v$ or $Ψ(X)w$ with an elementwise nonlinearity $Ψ$, standard quasi-Monte Carlo sets cost $Θ(nd)$ time and memory. We study subgroup rank-1 lattices: Korobov lattices with prime $n$ whose generator $(1,t,\\dots,t^{d-1})$ uses a scalar $t$ of fixed multiplicative order $m$. A coset decomposition computes both maps exactly, for arbitrary $Ψ$, in $O(n\\log m)$ time and $O(n)$ memory. Since only $m-1$ generators are admissible for prime $m$, averaging over generators is unavailable; we instead bound the Zaremba figure of merit of the dual lattice through resultants with the cyclotomic polynomial $Φ_m$. For prime $m\\ge d+1$, every admissible generator and every $n$, the squared worst-case error in the Korobov space of smoothness $α$ is $O(n^{-α/(m-1)}(\\log n)^{d-1})$, and the exponent is attained at every prime $n=Φ_m(a)$. For all but an $\\varepsilon$-fraction of admissible primes, every generator achieves the optimal rate $n^{-α}$ up to logarithms. We also show how the choice of $m$ limits what a search over generators can gain. In weighted unanchored Sobolev spaces of non-periodic functions, the shift-averaged, tent-transformed and plain unshifted rules all have worst-case error $O((\\log n)^{d+1}/n)$ at generic primes for every generator, one logarithm from the classical rate of good lattice points. Numerical experiments support the theory: errors follow $n^{-1/(m-1)}$ at cyclotomic primes and about $(\\log n)^d/n$ at the others, suggesting that the extra logarithm is an artifact of the proof.",
+   "authors": [
+    "Yueming Lyu"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42471",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.42471v1/results/sharp_rates.png"
+  },
+  {
+   "id": "arxiv:2612.42444",
+   "title": "When Backtests Lie: Execution Assumptions in Learned Market Making",
+   "abstract": "Learned market-making policies are judged by replaying historical order books through a simulator, so their reported edge is only as reliable as that simulator's execution model. We study this on 95 sessions of order-by-order (MBO) data for E-mini S&P 500 futures (ES). We pair a learned market model with a simulator that tracks our exact position in each FIFO queue. A single data-feed convention can reverse a backtest's conclusion. The feed prints a fill record for an aggressing order at the trade price before removing it from its old resting price; a queue simulator that treats that record as a resting fill hands our orders phantom fills just as the market moves away. These rare fills (2-5%) are very favourable: a depth-ladder strategy goes from -\\$2.3k to +\\$4.8k per day, and its edge on a pre-registered holdout from +0.017 to +0.158 ticks per fill. Our simulator and the default L3 FIFO setup of the open-source HftBacktest make the same mistake; after the correction they agree on 99.94% of fills. Under correct execution, no passive ES strategy we tested has positive gross edge, even at 0.1 ms latency, and gradient-boosted trees add no predictive signal over a ridge baseline. A cross-market signal (ES leading Micro E-mini) gives a significant edge per order (+0.046 ticks) that disappears once the policy must hold inventory under a position limit. Across six strategies and four execution models, the execution model alone moves validation edge per fill by up to 0.41 ticks, more than any two strategies differ under one model. Assumptions forced by missing data matter as much as bugs: estimating queue position from L2 data, as any backtester without order IDs must, overstates edge per fill by up to 0.03 ticks on held-out days, as large as the phantom-fill effect. We propose cheap diagnostics for such errors and argue that execution realism, not model capacity, is the binding constraint.",
+   "authors": [
+    "Sunny Zhang",
+    "Katherine Shaw",
+    "Manas Kohli",
+    "Bosco Yu"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42444",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42512",
+   "title": "LLMs and Formal Grammar",
+   "abstract": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of an LLM is faithfully described as a finite automaton; internally, we argue, the Transformer is best understood as implementing a bounded parser for context-free grammars (CFGs). We defend this position by drawing together four methodologically independent lines of evidence: complexity-theoretic bounds on Transformers with and without Chain-of-Thought, formal learning theory for CFGs and multiple CFGs, a mechanistic account of CFG parsing via Rotary Position Embedding, and behavioral results---although not conclusive---on the limited generalization of Transformers to MCFG-recognizable languages. We then sketch the research program that the hypothesis defines: each aspect on which it is deliberately silent---the semantic and pragmatic computation that would accompany such parsing, the empirical verification of the parsing mechanism in production-scale LLMs, the possibility of raising the CFG ceiling to mildly context-sensitive grammars, and the asymmetry between comprehension and generation---opens a problem of its own.",
+   "authors": [
+    "Daisuke Bekki"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42512",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42461",
+   "title": "Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark",
+   "abstract": "Most detectors of text written by large language models (LLMs) use fine-tuned transformers or score text with a large language model, which needs a graphics processing unit (GPU). This paper compares five classifiers that run on a central processing unit (CPU): TF-IDF features with Logistic Regression, a Support Vector Machine (SVM), or XGBoost, and sentence embeddings with Logistic Regression or XGBoost. They are tested on five domains of the Human ChatGPT Comparison Corpus (HC3), with data split by question and forum templates removed from human Medicine answers. In-domain, TF-IDF+SVM has the highest mean F1-score (0.979 +/- 0.001 over five splits). When the test domain differs from the training domain, mean F1 of the TF-IDF models drops to 0.72 to 0.77, while mean AUC-ROC stays at 0.89 to 0.90. Re-tuning only the decision threshold on 20 labelled target-domain answers recovers 38% to 49% of the F1 gap, or 27% to 36% when the imbalanced Open QA test set is left out. Tuning the embedding classifier or using a larger embedding model does not close its gap to TF-IDF. Removing collection artifacts changes F1 by less than 0.03, but in Open QA much of the signal is answer length. TF-IDF+LR trains in under one second and classifies about 8,500 answers per second on a laptop CPU, about 100 times faster than the embedding models. All results come from one dataset and one generator, the original ChatGPT.",
+   "authors": [
+    "Kriti Faujdar",
+    "Spurthi Tallam",
+    "Smit Kadvani"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42461",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42458",
+   "title": "Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers",
+   "abstract": "Small classifiers are distilled from a large language model teacher's labels and made robust by adding training pairs that break a shortcut, a surface cue that often points to the right label but can mislead models that ignore meaning. The out-of-distribution gain of these added pairs is partly lost through the teacher's labels on them: over three sentence-pair tasks and five teachers, it is smaller than under human (gold) labels in 13 of 15 cases. The loss is tied to which pairs the teacher labels, not only how often it errs: gold labels on the added pairs restore the gain, gold labels on the original pairs (the base) do not, and equally many teacher errors cost more on the added pairs. For out-of-distribution accuracy, human labels should go to the added pairs, not where the teacher is least confident. This rule, Gold-on-Added (GoA), significantly beats plain distillation and the reverse allocation in all seven teacher-task combinations and is ahead of or equivalent to uncertainty allocation, which is more accurate in-distribution. If an auxiliary classifier labels the remaining pairs, an eighth of the gold labels, split over both sets, averages within .01 of all-gold in-distribution accuracy and exceeds its out-of-distribution accuracy.",
+   "authors": [
+    "Seunghui Jwa",
+    "Minsu Oh",
+    "Chanjun Park",
+    "Yeo-Chan Yoon"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42458",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42451",
+   "title": "SEEN: A Student-Directed System for Multipurpose Exploration of Longitudinal Peer Data",
+   "abstract": "College students judge themselves against partial impressions of peers, which can distort perceived norms and contribute to distress. Longitudinal student-life datasets offer a broader view but rarely reach students, and existing peer-data systems usually fix the group or purpose in advance. Informed by formative interviews with 11 students, we built SEEN, a system for contextualizing college experiences by exploring six years of behavioral, wellbeing, and academic data from 745 students. SEEN separates whom students compare with, a reference group they construct and revise, from why they compare, offering where-I-stand, role-model, and solidarity views of the same group. In an exploratory study with 18 students, participants revised questions and groups together as they explored. Seventeen felt better about their situation, and eleven judged their prior sense of where they stood somewhat inaccurate. Yet they wanted finer detail and questioned some inferred measures. We derive design implications for future peer-data systems.",
+   "authors": [
+    "Han Zhang",
+    "Dong Whi Yoo",
+    "Alex Kale",
+    "Mina Lee"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42451",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.42451v1/figures/teaser_concept_lettered.png"
+  },
+  {
+   "id": "arxiv:2612.42513",
+   "title": "Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper",
+   "abstract": "Breaking the strength-ductility trade-off remains a major challenge in the development of lightweight, high-strength aluminum alloys for the automotive and aerospace sectors. In this study, an Al-Cu system was used to achieve a good balance between strength (605 MPa with only 1 at% Cu) and ductility (5% uniform elongation). The strategy used is heterogeneous precipitation hardening, which is induced via high-pressure torsion (HPT) and solid-state reactive diffusion. Aluminum powder is mixed with 1 and 2 at% of copper by ultra-severe plastic deformation at room temperature under 6 GPa with up to 1000 HPT rotations. Microstructural characterizations via scanning electron microscopy, transmission electron microscopy and atom probe tomography reveal that various intermetallics (Al2Cu, AlCu and Al4Cu9) are formed in situ with a fast interdiffusion rate comparable to surface diffusion. At an intermediate deformation stage, HPT triggers the fragmentation of intermetallic layers into micro- to nano-scale particles, yielding a typical heterogeneous structure composed of intermetallic-dense \"hard zones\" and particle-free \"soft zones\". This structural design effectively activates a cooperative back-stress mechanism that preserves macroscopic ductility. With further deformation, the distribution of particles becomes more uniform, leading to a loss of ductility. In addition to intermetallic formation, ultrafine grains, dislocations, solute supersaturation and grain boundary segregation contribute to the mechanical properties of these alloys. While this strength-ductility synergy is achieved in Al - 1 % Cu, Al - 2% Cu with a larger fraction of intermetallics exhibits brittle behavior. These findings provide a pathway to regulate heterogeneous precipitates to manufacture high-performance lightweight structural materials.",
+   "authors": [
+    "Runchen Zhou",
+    "Zenji Horita",
+    "Yoji Mine",
+    "Isabelle Martin"
+   ],
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42513",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42195",
+   "title": "Euclidean Spanners with Near-Optimal Average Stretch",
+   "abstract": "Given a set $P \\subset \\mathbb{R}^d$ of $n$ points and a geometric graph $H$ on $P$, the \\emph{stretch} of a pair of distinct points is the ratio of their distance in $H$ to their Euclidean distance. The \\emph{average stretch} of $H$ is the arithmetic mean of these ratios over all $\\binom{n}{2}$ pairs of distinct points in $P$. Dujmović, Morin, and Smid [DMS15] showed that one can achieve average stretch $1+\\widetilde{O}(n^{-1/5})$ using $O(n)$ edges in $\\mathbb{R}^2$. More generally, they proved an average stretch bound of $1+\\widetilde{O}(n^{-1/(2d+1)})$ for a spanner with $O(n)$ edges in $\\mathbb{R}^d$. In addition, they showed a lower bound instance in $\\mathbb{R}^2$ where any spanner with $\\widetilde{O}(n)$ edges must have average stretch at least $1+\\widetildeΩ(1/\\sqrt{n})$. The best average stretch achievable with $\\widetilde{O}(n)$ edges remained open. In this paper, we show that every point set in the Euclidean plane admits a spanner with $\\widetilde{O}(n)$ edges and average stretch $1+\\widetilde{O}(1/\\sqrt{n})$, matching the aforementioned lower bound up to polylogarithmic factors. More generally, we extend this tradeoff to arbitrary fixed dimension $d$ and arbitrary number of edges $m$, showing that the average stretch is $1+\\widetilde{O}(m^{-1/(2d-2)})$ using $\\tilde{O}(m)$ edges in $\\mathbb{R}^d$. Finally, we extend the two-dimensional lower bound, showing that our upper bound is tight up to polylogarithmic factors in any dimension and for any number of edges. We also provide a near-linear time implementation of our construction.",
+   "authors": [
+    "Krishnendu Bhowmick",
+    "Lazar Milenković",
+    "Shay Solomon"
+   ],
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42195",
    "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41440",
-   "title": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
-   "abstract": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for near-minimum cuts. We can choose them so that entire families of related cuts share a common order, allowing us to recover cuts lost under contraction. Our approach yields deterministic linear-time algorithms for three classical cut problems. (i) Global minimum cuts. We find a global minimum cut and construct a labeled cactus representing all minimum cuts in linear time. (ii) Minimum 2-respecting cuts. When cuts are required to cross at most two edges of a given tree, a single cactus may no longer suffice. In linear time, we find a minimum cut under this constraint and represent all optimal cuts by a constant number of labeled cacti. In both (i) and (ii), our linear-time algorithms also count the distinct cuts in the represented family and build an index. Given any two vertices, the index reports in constant time how many of these cuts separate them. (iii) Vertex partitions. We compute in linear time both the partition induced by all near-minimum cuts and the Kawarabayashi--Thorup partition induced by the nontrivial ones. This improves on a randomized near-linear-time algorithm for a narrower range of cut weights. For either partition, we can identify a separating cut in constant time for any two vertices in different classes. The linear-time bounds for all three problems hold in two models of computation. For real edge weights, we assume that addition, subtraction and comparison take constant time. For binary integers and aligned fixed-point weights of arbitrary length, both time and space are linear in the number of input words. This running time is optimal even on paths.",
+   "id": "arxiv:2612.42422",
+   "title": "A four-thirds bound for short trail decompositions of half-integral TSP points",
+   "abstract": "We prove that the subtour LP integrality gap for metric TSP instances with an optimal half-integral square point is exactly $4/3$, improving the $10/7$ bound of Boyd and Sebő. In such a point the edges of value $1/2$ form vertex-disjoint four-cycles. More generally, let $x$ be a half-integral subtour LP point. If the edges of the four-regular multigraph $2x$ partition into closed trails of length at most four, there is a distribution over spanning Eulerian tours on the support of $x$ with expected multiplicities exactly $4x/3$. The two copies of an edge of value one may lie on different trails. Given the partition and metric costs $w$, one minimum-weight perfect matching suffices to find a Hamiltonian cycle of cost at most $4(w\\cdot x)/3$. The short-trail condition is incomparable with the cycle-cut condition of Jin, Klein and Williamson. For every $s\\ge 6$ we give a metric instance on $4s$ vertices whose unique LP optimum is a half-integral square point outside the cycle-cut class with $6s$ positive entries.",
    "authors": [
-    "Mu-Xia Sun"
+    "Rajat Bhattacharjee"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41440",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42422",
    "account": "cs.DS",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41375",
-   "title": "Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism",
-   "abstract": "Relocating overlapping intervals in place requires linear payload movement, but planning a parallel relocation need not incur a corresponding unit-by-unit dependency analysis. Direct traversal performs volume-proportional work and follows sequential dependency chains, whereas conventional pointer jumping exchanges these long chains for repeated parallel accesses to volume-sized metadata. We present a compressed planner for arbitrary lists of contiguous buffer relocations with overlapping source and destination layouts. It retains the minimum logical write amplification of 1.0 attained by classical cycle execution, while constructing an address-executable representation without enumerating individual transfer units. For R input moves of maximum length L, adapting accelerated interval-exchange induction gives a plan of size P = O(R^2 log(1+L)) in O(R log(1+R)+P) time. The plan supports access to any dependency-path position in O(R log(1+L)) time. Virtual edges allow the same representation to describe both open paths and closed cycles. Staging Q boundary values for V moved units gives amplification 1+Q/V. Given scratch and amplification limits, we determine the minimum possible maximum segment length in a one-round boundary-staging model in O(P log(1+C_*)) time, where C_* is the longest real component, and locate individual cut addresses without traversing the preceding edges. A threaded many-core memory model separates the work, span, and memory-transaction costs of the alternative planning methods, showing how compressed preparation removes volume-sized dependency metadata and its repeated accesses without eliminating the necessary payload movement.",
+   "id": "arxiv:2612.42316",
+   "title": "Planar Distance and Routing Labels with $\\tilde{O}(n^{1/3})$ Bits",
+   "abstract": "More than two decades ago, Gavoille, Peleg, Pérennes and Raz proved that exact distance labels for $n$-vertex unweighted planar graphs need $Ω(n^{1/3})$ bits, and asked for the right exponent. Independently of Alstrup and Jensen, we show that labels of $O(n^{1/3}\\log^{8}n)$ bits suffice. We also give exact shortest-path routing labels of $\\tilde{O}(n^{1/3})$ bits, optimal up to polylogarithmic factors by a lower bound of Abraham, Gavoille and Malkhi. To our knowledge these are the first routing labels below $\\sqrt n$. The core of both results is a labeling scheme for the minimum of two distance profiles along a shortest path of length $k$, using $\\tilde{O}(\\sqrt k)$ bits. All constructions are deterministic and take polynomial time.",
    "authors": [
-    "Naoki Shibata"
+    "Noy Rotbart",
+    "David Adjiashvili"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41375",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42316",
    "account": "cs.DS",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41261",
-   "title": "Improved Worst-Case Comparison Bounds for Deterministic Median Selection",
-   "abstract": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys. For more than two decades, the best known asymptotic bounds were a $(2+\\varepsilon)n$ lower bound and an upper bound below $2.95n$, with a refined construction achieving roughly $2.942n$. In this note, we prove that $$ 2.32\\,n \\ <\\ M(n)\\ \\le\\ 2.87520\\,n + O(1) $$ for all sufficiently large odd $n$. More precisely, the upper bound holds for every odd $n$, while the lower bound sharpens to $2.320004\\,n - O(\\sqrt{n}\\ln^2(2n))$. These bounds also apply to the problem of partitioning an even number of keys into two equal halves, and our upper bound follows from a uniform bound for selecting any prescribed rank $k$. For the lower bound, we maximize a penalized entropy over log-supermodular distributions on monotone binary labelings of the current partial order; a single trial inequality controls both active comparisons and the activation of small pending trees. Our lower bound is obtained by maximizing a penalized entropy over log-supermodular distributions on monotone binary labelings of partial orders; a single trial inequality jointly controls active comparisons and the activation of small pending trees. For the upper bound, we define an asymptotic single-center stage value, extract an additive supporting functional, and establish a strengthened recursive savings inequality that preserves forests of representatives. Both proofs reduce finite-case analyses to exact integer and rational inequalities, which are certified by accompanying verification scripts.",
+   "id": "arxiv:2612.42237",
+   "title": "Minimum Sum of Radii with Outliers: A PTAS in $n^{O(\\log(1/\\varepsilon))}$ Time",
+   "abstract": "In the minimum sum of radii (MSR) problem with outliers, we seek at most $k$ balls covering at least $n-m$ points of an $n$-point metric space. The objective is to minimize the sum of the ball radii. We give a randomized polynomial-time approximation scheme (PTAS) for MSR with outliers in general metrics that runs in $n^{O(\\min\\{k,\\log(1/\\varepsilon)\\})}$ time, improving upon the previous approximation ratio of $3+\\varepsilon$. A recent PTAS for MSR without outliers resolved a long-standing open problem and runs in $n^{2^{O(1/\\varepsilon)}}$ time. Our algorithm reduces the dependence of the exponent on $1/\\varepsilon$ from exponential to logarithmic. Under the randomized $k$-Orthogonal Vectors Hypothesis, we show that this logarithmic dependence is asymptotically optimal in the worst case over $k$. Our algorithm relies on a recursive partitioning scheme that allows multiple regions to share a ball while paying for it only once. We show that each subproblem in the dynamic program needs to track only $O(\\log(1/\\varepsilon))$ shared balls. By avoiding the enlargement of shared balls and reusing subproblems across scales, we obtain a randomized polynomial-time $2$-approximation for the minimum sum of diameters (MSD) problem with outliers. This factor is optimal unless $\\mathrm{NP}=\\mathrm{RP}$.",
    "authors": [
-    "Chaoyang Qin",
-    "Xiaoming Sun"
+    "Hao Feng",
+    "Xiyu Jin",
+    "Chenglin Fan",
+    "Zhize Li"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41261",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42237",
    "account": "cs.DS",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41432",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+   "id": "arxiv:2612.42395",
+   "title": "InkPulse: From Situated Observations to Scalable Analysis of Human-AI Co-writing",
+   "abstract": "Effective human-AI collaborative writing depends not only on AI design choices but also on the interaction strategies people employ. However, studying these interactions at scale is difficult. Qualitative analysis preserves context but is labor-intensive, while automatic analyses obscure fine-grained patterns. We present InkPulse, a visual analytics system that helps analysts turn situated observations of individual writing sessions into inspectable, revisable, and reusable pattern specifications. Specifically, analysts identify a promising fine-grained pattern in the visualization of human-AI interactions, explain its significance in natural language, and iteratively refine its specification to retrieve similar patterns across sessions and datasets. Retrieved results can then reveal the relationship between co-writing outcomes and particular fine-grained patterns. Across 15 case-derived patterns, InkPulse shows higher retrieval precision than LLM-only pattern search. Case studies and a user study with eight researchers show first-time users completing the workflow, operationalizing a described pattern, and independently discovering diverse fine-grained patterns, while revealing a tension between precise retrieval and serendipitous exploration.",
    "authors": [
-    "Abdelrahman Elsayed",
-    "Ahmed Heakl",
-    "Abdelrahman Shaker",
-    "Fahad Khan"
+    "Ruizi Wang",
+    "Yuxin Chen",
+    "Peilin Li",
+    "Qian Yang"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41432",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41421",
-   "title": "Learning to Trade Efficiently with Financial World Models",
-   "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
-   "authors": [
-    "Humzah Merchant",
-    "Bradford Levy",
-    "Randall Balestriero"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41421",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41400",
-   "title": "Improved Analysis of Stein Variational Gradient Descent",
-   "abstract": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, which directly analyzes the practical algorithm with finitely many interacting particles. Despite substantial recent progress, existing theories in both regimes typically rely on restrictive assumptions that significantly limit their applicability. For instance, available convergence guarantees for Mean-Field SVGD may fail to cover even commonly used target distributions such as Gaussian mixtures, while existing finite-particle analyses can impose conditions that exclude even Gaussian target distributions. In this work, we develop an improved convergence analysis of SVGD that addresses these limitations in both the mean-field and finite-particle settings. Our results establish convergence under weaker assumptions than those required in prior work, thereby covering a broader class of practically relevant target distributions. Moreover, our analysis yields improved convergence guarantees over existing results. Together, these results provide a more general and sharper theoretical understanding of SVGD and help narrow the gap between its theoretical guarantees and its practical applicability.",
-   "authors": [
-    "Zijian Liu",
-    "Soumyadip Ghosh",
-    "Yingdong Lu",
-    "Tomasz Nowicki"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41400",
-   "account": "cs.LG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41450",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
-   "authors": [
-    "Yuxuan Zhang",
-    "Haoxiang Cao",
-    "Weicheng Gu",
-    "Weichu Xie"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41450",
-   "account": "cs.CL",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41429",
-   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-   "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
-   "authors": [
-    "Wanqiong Deng",
-    "Zixiang Xu",
-    "Yue Zhao"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41429",
-   "account": "cs.CL",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41423",
-   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-   "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
-   "authors": [
-    "Mika Littor",
-    "Aakanksha Naik",
-    "Eric Horvitz",
-    "Tom Hope"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41423",
-   "account": "cs.CL",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41333",
-   "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
-   "abstract": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an important question is how to interpret the findings when subjective, behavioural and physiological measures of the same intervention show different results. Here, we report an exploratory pilot study ($n=24$, between-subject) on 10 Hz binaural beats embedded in classical music, compared with the same music alone and with no intervention, and examine how far the different measures agreed. Music with beats showed the largest reductions in self-reported anxiety (Profile of Mood States) and eye-blink rate, followed by music alone. However, only blink rate offered emerging evidence that beats add to music ($p=0.021$), whereas self-report did not ($p=0.317$), and reaction time and lip stretcher (AU20) intensity did not differ significantly between the groups. Three existing studies with a comparable design show a similar pattern, as the measure that best distinguished music with beats from music alone was different in each of them. We discuss what may have limited each measure in the pilot, possibly a floor effect in self-report, visual attention during the facial recordings, practice effects in reaction time, and very few lip stretcher movements. We then recommend that future studies report the agreement between measures, test the sensitivity of each measure beforehand, and have sufficient statistical power to compare music with and without beats. The raw data of the pilot are no longer available, and the findings should therefore be interpreted as exploratory. We aim to inform future research on scalable mental wellbeing interventions and more robust evaluation frameworks.",
-   "authors": [
-    "Sarah S. Jo",
-    "Yuxuan Liu",
-    "Youngjun Cho"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41333",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42395",
    "account": "cs.HC",
    "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.42395v1/teaser-recomposed.png"
+  },
+  {
+   "id": "arxiv:2612.42384",
+   "title": "QualSense: From Detecting Social Interactions to Sensing Social Experience Quality with Smartwatch Audio",
+   "abstract": "Audio models on phones and wearables can detect social interactions, but cannot discern their quality. Negative interactions can undermine wellbeing, lead people to avoid future interactions, and identify moments when support could help. We ask whether a smartwatch can sense negative interactions using the first in-the-wild dataset pairing smartwatch audio with self-report ratings from 38 participants across 120 combined days (total=1,241 interactions). Results indicate negative interactions are characterized by greater acoustic and contextual variability over time. Off-the-shelf sound and emotion models miss these characteristics, one even calling most negative windows happy. In contrast, our custom model uses acoustic and contextual features to distinguish negative experiences better than the baselines. These results establish the feasibility of sensing subjective social experience and open a path toward systems that could provide timely, lightweight support. We release data, models, and code to study not just when social interactions happen, but how people experience them.",
+   "authors": [
+    "Md Sabbir Ahmed",
+    "Indrajeet Ghosh",
+    "Kaitlyn Dorothy Petz",
+    "Alejandro Vistorte Salgado"
+   ],
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42384",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41115",
-   "title": "From trial to practice: a feasibility study on the sustainable implementation of a clinical decision support system for fall prevention in primary care",
-   "abstract": "Clinical decision support systems (CDSSs) can facilitate shared decision-making, but many effective CDSSs never reach clinical practice. This study aims to explore if and how the SNOWDROP CDSS can be sustainably implemented in general practice, and to derive a blueprint for similar innovative healthcare solutions. A two-part qualitative study examined implementation requirements (part one), and feasibility (part two). In part one, the TELOS framework guided interviews with ten stakeholders. In part two, we conducted ten interviews (seven GPs and four nurse specialists), plus seven interviews with the two main Dutch providers of clinical decision support for GPs. Interviews were transcribed verbatim and analyzed using ATLAS.ti. Participants considered integration into existing decision support systems feasible, but long-term maintenance of the prediction model and knowledge base was a central concern. One of the two providers had the in-house expertise to maintain both. This provider proposed phased regional implementation, supported by an implementation team and an advisory board. GPs and nurse specialists were receptive, provided the system could be fully integrated into their electronic medical record, requires little time to use, and provides concrete, actionable advice. Proactive screening was considered appropriate only when such advice is available, and reimbursement appeared most feasible within existing medication review structures. Effectiveness alone does not make a CDSS ready for implementation into routine clinical practice. Sustainable implementation depends on maintenance capacity, integration into existing systems and workflows, reimbursement, and regulation. Combining an early assessment of maintenance capacity with phased, actively supported implementation offers a plausible route to sustainable clinical use.",
+   "id": "arxiv:2612.42386",
+   "title": "TOSTADA: a unified toolkit for generating and characterising correlated disordered media",
+   "abstract": "Correlated disorder, ranging from stealthy hyperuniform point patterns to spinodal and phase-field morphologies, is produced by a variety of routes, such as geometric constructions, equilibrium sampling under a pair potential, inverse optimisation against reciprocal space features, and the integration of free-energy dynamics. However, these routes have little in common with each other. Each route usually comes with its own code and its own way of measuring the result, which makes structures from different routes hard to compare. We present TOSTADA (TOolkit for Spatially TAilored Disordered Arrangements), an open-source Python package that places four distinct routes behind two shared representations, point distributions and two-phase fields, and a single characterisation layer. Generators are organised by what the user prescribes, i.e., a geometric rule, an interaction, a target statistic or a dynamics. Point patterns can be converted to two-phase fields, and two-dimensional fields made of discrete features back to point patterns, so that structures of either origin are measured with the same descriptors, including the structure factor $\\tilde{S}(\\mathbf{q})$, the spectral density $\\tildeχ_V(\\mathbf{q})$, the hyperuniformity index, number and volume-fraction variances, Minkowski functionals and, in two dimensions, Minkowski structure metrics. We verify one generator per route against an exact result, in two and three dimensions, and use the common characterisation layer to compare structures from all four routes.",
    "authors": [
-    "Leonie Westerbeek",
-    "Stephanie Medlock",
-    "Annemiek J. Linn",
-    "Jeremy Casper"
+    "Prerak Dhawan",
+    "Elias Mende",
+    "Alexander Sprafke"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41115",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.41090",
-   "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
-   "abstract": "Artificial Intelligence (AI) systems increasingly support cognitive tasks, raising the challenge of designing systems that augment rather than replace human reasoning. We investigate this challenge by drawing on critical questions (CQs): cognitive tools from argumentation theory that support human reasoners by identifying potential weaknesses in arguments. Rather than producing judgments on users' behalf, our approach supports reflective reasoning by suggesting CQs while leaving the evaluation itself to the user. We report a three-phase experiment (N=201) examining whether suggesting CQs improves argument strength assessment and whether this improves participants' ability to formulate CQs independently. Results show that critical questioning significantly improves argument strength assessment, whether formulated by users or suggested by the system. However, participants struggled to formulate CQs on their own, with only 38.13% of their initial questions being critical. Moreover, interacting with suggested CQs produced no clear improvement in the ability to generate CQs, with only small gains observed among participants with higher education. These findings suggest critical questioning is an effective tool for argument evaluation, but learning to formulate such questions independently remains difficult. More broadly, our findings support the design of AI systems that guide rather than replace human judgment, an approach that may help foster reasoned discussion, improve fallacy detection, and increase resilience to misinformation.",
-   "authors": [
-    "Blanca Calvo Figueras",
-    "Ramon Ruiz-Dolz",
-    "Clara Seyfried",
-    "Rodrigo Agerri"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41090",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.41090v1/figures/design.png"
-  },
-  {
-   "id": "arxiv:2612.41290",
-   "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
-   "abstract": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured, traceable information. The document inventory comprised 7,907 open-access PDFs focused primarily on carbon-based nanomaterials, yielding 1,044,201 unique paragraphs. After candidate preparation and range filtering, four LLM judges unanimously classified 64,280 of 81,472 properties (78.90%) as supported by the source text, yielding 65,595 numerical FTIR observations. For graphene oxide, 61.8% of sources near 1620 cm$^{-1}$ report C=C assignments, compared with 6.6% reporting adsorbed or absorbed water, while 35.3% of sources near 1220 cm$^{-1}$ report explicit epoxide assignments and none contain retained assignments explicitly referring to sulfates or organosulfates. An accompanying public web interface, together with the open-source code and dataset, allows researchers to compare experimental spectra with literature-derived assignments and retrieve supporting references. Rather than providing definitive peak identifications, Spectra-Expert provides a scalable foundation for evidence-based spectral interpretation and the critical assessment of spectroscopic knowledge in materials science.",
-   "authors": [
-    "Luiz Eduardo F. C. Lopes",
-    "Giovanni Micaroni",
-    "Pedro Henrique Machado Zanineli",
-    "Marcelo Archanjo"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41290",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42386",
    "account": "cond-mat.mtrl-sci",
    "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.41290v1/fig-1.png"
+   "image": "https://arxiv.org/html/2612.42386v1/figure1.png"
   },
   {
-   "id": "arxiv:2612.41232",
-   "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
-   "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides In2HgTe4 and Cd(Ga3Te5)2 (1.39 and 1.31 eV, 11.9 and 8.6 x AgGaS2) and the oxyfluoride Na3NbOF6 (6.07 eV, 1.2 x KDP).",
+   "id": "arxiv:2612.42280",
+   "title": "Intrinsic \\textit{d}-wave altermagnetism in predicted square-lattice \\textit{M}F\\texorpdfstring{$_4$}{4} (\\textit{M} = V, Cr, Fe) monolayers",
+   "abstract": "Altermagnets, an emerging class of unconventional antiferromagnets, combine a vanishing net magnetization with a momentum-dependent spin splitting that is dictated by their crystallographic symmetry, which makes them promising for future spintronic applications. Their practical use, however, is limited by the small number of intrinsic altermagnetic monolayers identified so far, a scarcity that hinders the miniaturization and integration of altermagnet-based devices. In this work, using CALYPSO structure searches combined with symmetry analysis and first-principles calculations, we predict a series of previously unreported two-dimensional (2D) tetrafluorides, stable square-lattice \\textit{M}F$_4$ (\\textit{M} = V, Cr, Fe) monolayers, and identify them as a new family of intrinsic \\textit{d}-wave altermagnets. Ising-like CrF$_4$ exhibits a nonrelativistic spin splitting as large as 103.8 meV together with a sizable out-of-plane magnetic anisotropy energy of 0.54 meV per unit cell. Among the magnetic configurations examined, the altermagnetic order in all three monolayers survives the biaxial strains considered here, and their intrinsically broken inversion symmetry gives rise to a shear-type piezoelectric response. In particular, the XY-like VF$_4$ monolayer hosts a piezoelectric coefficient $|e_{36}|$ = 27.51 pC/m. These results establish square-lattice transition-metal tetrafluorides as a viable platform for intrinsic 2D altermagnetism and for low-dimensional spintronic devices.",
    "authors": [
-    "Yomn Alkabakibi",
-    "Abudukadi Tudi",
-    "Artem R. Oganov"
+    "Feilong Wang",
+    "Guowen Jiang",
+    "Hong-Gang Luo",
+    "Jize Zhao"
    ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41232",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42280",
    "account": "cond-mat.mtrl-sci",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.41179",
-   "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
-   "abstract": "High resolution imaging of materials reactions in a gas environment is a powerful tool for understanding the atomic level details of processes ranging from catalysis and corrosion to semiconductor processing. Environmental scanning transmission electron microscopy (ESTEM) with secondary electron (SE) imaging tracks the evolution of surface features with precision, but operates only at low gas pressures. Here we describe and demonstrate a \"semi-open\" gas cell design that enables simultaneous SE and STEM imaging at pressures approaching atmospheric. By delivering gas close to a sample placed directly beneath a small aperture, we achieve an enhancement in pressure estimated at five orders of magnitude at the sample position compared to the far-field pressure in the microscope column, assessed through a combination of simulations and gas flow measurements. For hematite reduction in hydrogen and magnetite oxidation in oxygen, we observe phenomena that do not occur at lower pressures. We suggest that the extended pressure range reaches transformations that are inaccessible to conventional low-pressure ETEM, offering a detailed visualization of processes under environments that more closely replicate real-world conditions.",
+   "id": "arxiv:2612.42151",
+   "title": "The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley",
+   "abstract": "Building a sample of planets with measured masses and radii is key to understanding the planetary population at the boundary between super-Earths and mini-Neptunes. Our goal is to constrain the masses of the two exoplanet candidates orbiting the M dwarf TOI-2285, which were previously validated using data from the TESS space mission. We obtained high-resolution spectroscopy with the CARMENES spectrograph, complemented by contemporaneous photometry from the Telescopi Joan Oró, for a total span of about 600 days of observations. Precise radial velocities and activity indicators were extracted, analysed, and combined with archival data using a correlated noise model in the Gaussian Processes framework. The radial velocity signals of TOI-2285 b and c, with orbital periods of 13.64 and 9.67 days and radii of 1.7 and 1.5 Re, are not significantly detected. However, the new measurements allow us to determine more precise system parameters and result in upper limits to the masses (<3.3 and <3.8 Me with 99.7 \\% confidence) and densities (<3.8 and <9.3 g/cm3 with 99.7 \\% confidence) of the planets. TOI-2285 b is located in the middle of the radius valley, has a density below Earth's, with a water content >45 \\%, and with a likely inflated radius due to water steam in its volatile layers. TOI-2285 c lies near the peak of the planet radius distribution for super-Earths.",
    "authors": [
-    "Hanglong Wu",
-    "Prabhat K. Jandhyala",
-    "Paul A. Miller",
-    "Andrzej Żak"
+    "M. Perger",
+    "A. Psaridi",
+    "S. Dreizler",
+    "G. Anglada-Escudé"
+   ],
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42151",
+   "account": "astro-ph.EP",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.42219",
+   "title": "From Black Box to Glass Box: Explaining and Verifying Policy Effects in a Computable General Equilibrium Model of Korea",
+   "abstract": "Computable general equilibrium (CGE) models are widely used in policy analysis but are often called \"black boxes.\" Prices, output, and income are determined jointly. This makes it difficult to see how data and assumptions shape policy effects. We propose a method that links the model's equations in the order of calculation. We then trace policy results back through this computation chain to coefficients and source data. Using Korean data for 2020, we build a social accounting matrix and a static national CGE model. In our simulation, the central government transfers 10 trillion won to households in the lowest income quintile without additional financing. Real investment in domestically produced goods falls by 8.755 trillion won. Both the central government and the recipient households save less, leaving fewer funds for investment. The model applies the recipients' negative average saving share in the benchmark year (-0.411) to additional income. Their net savings therefore fall even as their income rises. We examine two household saving rules, each with foreign savings either fixed or allowed to adjust. With the \"Other\" goods market equation omitted, each of the four models has exactly one economically admissible equilibrium for every transfer from 0 to 10 trillion won. In the base case, changing the omitted equation leaves the investment response unchanged within numerical tolerance. Yet the contribution assigned to the same transmission path changes sign. Turning the \"black box\" into a \"glass box\" helps us explain why results change with data and assumptions and test when these explanations hold.",
+   "authors": [
+    "Ji-Won Park",
+    "Woosung Kim"
+   ],
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42219",
+   "account": "econ.GN",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41564",
+   "title": "Exact Diameter in Arbitrary Disk Graphs",
+   "abstract": "We give a Las Vegas algorithm that computes the diameter of the intersection graph of $n$ disks with arbitrary radii in $O^*(n^{2-1/24})$ expected time. The running time is truly subquadratic, which answers an open question of Chan, Chang, Gao, Kisfaludi-Bak, Le and Zheng (FOCS'25). Their framework reduces the diameter problem to interval-cover queries. For unit-disk graphs they answer these queries with a method that relies on all radii being equal. For arbitrary squares they answer them through rainbow queries, which ask whether a query object intersects an object of every colour. We answer rainbow queries for arbitrary disks by point location in a farthest-colour subdivision built from Apollonius diagrams.",
+   "authors": [
+    "Joachim Gudmundsson",
+    "Sampson Wong"
    ],
    "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41179",
-   "account": "cond-mat.mtrl-sci",
+   "url": "https://arxiv.org/abs/2612.41564",
+   "account": "cs.CG",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.41489",
+   "title": "Minimum-Weight Planar Bichromatic Spanning Trees",
+   "abstract": "Let $P$ be a set of $n$ red and blue points in general position in the plane. A planar bichromatic spanning tree of $P$ is a straight-line spanning tree in which every edge joins points of different colors and no two edges cross (intersect). Our goal is to compute such a tree of minimum total edge length. Let $W(P)$ be the minimum weight of a bichromatic spanning tree when crossings are allowed. We give a deterministic $O(n^2)$-time algorithm that constructs a planar bichromatic spanning tree of weight at most $(3+2\\sqrt2)W(P)$. This significantly improves the $O(\\log n)$-approximation of Akitaya et al. (TALG 2025) and establishes that the ratio between the weights of a minimum planar bichromatic spanning tree and a minimum bichromatic spanning tree is bounded by a constant. On the hardness side, we show that, for every fixed $γ>0$, obtaining the approximation within a factor of $1+n^{-γ}$ is NP-hard, even for equally many red and blue points with polynomially bounded integer coordinates. If the smaller color class has $k$ points, we give an $n^{O(\\sqrt{k})}$-time exact algorithm, improving the $n^{O(k^5)}$ bound of Borgelt et al. (J. Discrete Algorithms, 2009). Our algorithm also finds a maximum-profit planar forest when the allowed edges have a small vertex cover. We use this extension to obtain a polynomial-time approximation scheme under a local matching bound and a condition on completing forests with short edges. Furthermore, we give another scheme for hierarchies of separated mixed clusters.",
+   "authors": [
+    "Sujoy Bhore",
+    "Joseph S. B. Mitchell"
+   ],
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41489",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
   {
@@ -371,22 +429,6 @@
    "image": "https://arxiv.org/html/2612.40685v1/figures/screen_analysis.png"
   },
   {
-   "id": "arxiv:2612.40497",
-   "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
-   "abstract": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b ($T_{\\rm eq} \\approx 2500$\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H$_2$O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by $\\sim$0.5\\,dex, whereas the less refractory Fe and Mg are not, suggestive of partial cold trapping. A retrieval incorporating equilibrium condensation favors cold trapping ($Δ\\ln Z = 2.5$) and places the cold trap below the dayside temperature--pressure profile, indicating that it lies on the nightside. Independently of cold trapping, C and O are depleted relative to R ([C/R] = $-0.64^{+0.13}_{-0.12}$ and [O/R] = $-0.67^{+0.09}_{-0.08}$), whereas C/O ($0.59^{+0.08}_{-0.08}$) is near-solar. Because the major rock-forming elements Mg, Si, and Fe are little affected by cold trapping, these ratios are insensitive to its correction ($\\lesssim$0.05\\,dex). The rock-like O/R ratio can be explained by accretion of dry, carbon-bearing solids and C- and O-depleted gas inside the H$_2$O snow line after the pebble flux declined. Together with other ultra-hot Jupiters, this suggests that formation inside the H$_2$O snow line may be common.",
-   "authors": [
-    "Yuya Hayashi",
-    "Stevanus Kristianto Nugroho",
-    "Kazumasa Ohno",
-    "Yui Kawashima"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.40497",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
    "id": "arxiv:2612.41197",
    "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
    "abstract": "Whether politicians share the views of the people they represent is a founding question of the study of representation, but politicians and voters are rarely measured on the same scale. We build a digital twin of each politician and voter (a language model conditioned on their public posts) and measure their policy positions with one instrument, checking the measurements against recorded behaviour on identical choices. Swiss referendums make this possible: members of parliament cast recorded votes on each proposal months before the electorate decides it. The two sides supply two different pre-registered tests. For 146 members of the National Council, whose votes are individually recorded, the models correctly predicted 83 and 86 per cent of 1,371 votes on ten proposals, 12 to 15 percentage points better than the pre-registered benchmark. For 654 ordinary voters, whose ballots are secret, the models' answers were weighted to the electorate and deposited as forecasts the day before three national ballots; the two models that answered every question missed the official results by 5 to 8 percentage points, against 2 to 4 for published polls. Before the ballot, the forecasts pointed to the proposal with the largest gap between chamber and electorate.",
@@ -412,49 +454,6 @@
    "url": "https://arxiv.org/abs/2612.40729",
    "account": "econ.GN",
    "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.40709",
-   "title": "Grant or Loan? Allocating Impact Capital under Scarcity",
-   "abstract": "A purpose-only foundation can finance a recipient with a grant, a subordinated loan, or both, while advancing the same amount of cash. We characterise the choice when a senior lender counts junior debt in a binding total-debt covenant. The resulting reduction in commercial borrowing competes with the mission value of future philanthropic loan recoveries. An exact grant condition distinguishes a binding covenant from unused borrowing headroom: absent a marginal capacity cost or another distortion, a small repayable component dominates a pure grant. Stricter counting reduces current scale at any fixed loan amount but may raise or lower the optimal loan principal, partly because it changes the cash available to repay the foundation. At an interior optimum, stricter counting cannot increase the foundation's maximised mission value even when loan principal increases; the result need not hold at contract boundaries. Executed social-finance agreements motivate the contractual distinction but do not identify a causal effect of junior debt on bank lending. The conclusions are conditional on the lender's underwriting rule, which is specified rather than endogenously derived.",
-   "authors": [
-    "Christian Jaag"
-   ],
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.40709",
-   "account": "econ.GN",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.39536",
-   "title": "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time",
-   "abstract": "A Euclidean minimum spanning tree (EMST) of a set of points is a minimum spanning tree of the complete graph on the points, with Euclidean distances as edge lengths; it is a classical object of computational geometry and the basis of single-linkage clustering. In three dimensions, the fastest exact algorithms take about $n^{4/3}$ time; the exponent $4/3$ comes from a reduction to range searching and has not been improved since 1991. We replace the range-searching queries by the endpoint test, a cheaper test that treats whole groups of points at once, and we show that it leaves only a near-linear amount of work. The proof rests on the five-pair lemma, which shows that pairs of points at almost equal distances cannot be combined freely in $\\mathbb{R}^3$. We obtain the first exact algorithm for the EMST in three dimensions whose running time is near-linear: a Las Vegas algorithm with $O(n \\operatorname{polylog} n)$ expected running time. Near-linear bounds follow for exact single-linkage clustering, for exact DBSCAN with a constant value of MinPts, and for the decision version of the bichromatic closest pair problem in three dimensions, for which a running time of $o(n^{4/3})$ was believed to be impossible. As a combinatorial consequence, among $n$ distinct red and blue points in $\\mathbb{R}^3$ only $O(n \\operatorname{polylog} n)$ red-blue pairs are at the smallest red-blue distance; the best previous bound was $O(n^{4/3})$.",
-   "authors": [
-    "Kangke Cheng",
-    "Guanlin Mo",
-    "Hu Ding"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39536",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.38618",
-   "title": "The Sharp Exponent in the Second Selection Lemma",
-   "abstract": "Fix $d\\ge2$ and choose an $\\varepsilon$-fraction of the $d$-simplices spanned by $n$ points in general position in $\\mathbb{R}^d$. We prove that $Ω_d(\\varepsilon^{d+1}n^{d+1})$ of the chosen simplices share an interior point. The exponent $d+1$ is sharp even when the points are in convex position and boundaries count.",
-   "authors": [
-    "Yang Cao",
-    "Haoran Qi",
-    "Hanzhi Wang"
-   ],
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.38618",
-   "account": "cs.CG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
