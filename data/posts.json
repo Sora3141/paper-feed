@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T10:52:17+0900",
+ "updated": "2027-01-02T10:54:57+0900",
  "posts": [
   {
    "id": "openalex:W7253987046",
@@ -17,420 +17,435 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.49094",
-   "title": "Convexity and Schur positivity",
-   "abstract": "We prove a Schur positive generalization of the four functions theorem of Halikias, Klartag and Slomka, for a family of operations on partitions indexed by contractions of $\\mathbb{Z}$. This gives a correlation inequality version of Speyer's inequality, formerly the conjecture of Lam, Postnikov and Pylyavskyy. As special cases, we give a new proof of the Ahlswede--Daykin--Schur inequality of Chan, Chen, Pak and Soskin and prove their conjectured Schur positive version of the Klartag--Lehec inequality. As an application, we prove that stable and dual stable Grothendieck polynomials are $L$-log-concave in the Schur order. The proof combines the scalar inequality of Halikias, Klartag and Slomka with Speyer's skeps for Littlewood--Richardson coefficients.",
+   "id": "arxiv:2612.51193",
+   "title": "Strong fixed points of random permutations",
+   "abstract": "Let $I_n$ count the strong fixed points of a uniformly chosen permutation of $[n]$. We give two approximations to the distribution of $I_n$. First we expand its probability generating polynomial in reciprocal falling factorials. Numbering the terms from zero, we show that the partial sum through index $J$ is itself a probability generating polynomial for $0\\le J<n$. The choice $J=\\lfloor n/2\\rfloor$ minimizes the total variation distance for $n\\ge8$ and the absolute error in the probability of having no strong fixed points for $n\\ge9$. The least term in the coefficient $\\ell^1$ norm has index $\\lceil n/2\\rceil$ for $n\\ge11$. All three bounds are sharp. We estimate the remainder by counting compositions with two parts nearly equal to half the sum. More generally, let $X=\\sum_{i\\ge1}f(i)z^i$, where $f(i)>0$ and $f(i+1)/f(i)\\sim bi^θ$ for some $b,θ>0$. For $G$ real analytic at zero we determine which partial sums of the expansion of $[z^M]G(X)$ give the least absolute error for all sufficiently large $M$. An integral for the factorial moments of $I_n$ leads to a second approximation, the number of points of a Poisson point process in a random interval. For each fixed $s$, both approximations give the expansion of $\\mathbb P(I_n=s)$ to all orders in $1/n$. Truncating at $\\lfloor n/2\\rfloor$ gives a total variation distance of order $2^{-n}n^{-1/2}$ for odd $n$ and $2^{-n}n^{-3/2}$ for even $n$. For the count in the random interval it is $(2π^2/3^{n+1})(1-18/n+O(n^{-2}))$.",
    "authors": [
-    "Jike Liu"
+    "Charles Burnette"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49094",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51193",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51152",
+   "title": "Local feasibility in Polyamorous Scheduling",
+   "abstract": "In Polyamorous Scheduling, each edge $e$ of a graph has a positive integer deadline $f_e$. A schedule is a sequence of matchings in which each edge $e$ occurs at least once in every $f_e$ consecutive days. A finite block of matchings is locally valid if the same condition holds for every window contained in the block. Suppose each edge can occur on the middle day of some locally valid block. Different edges may use different blocks. How long must these blocks be to guarantee a schedule? When the poly density is at most $5/6$, the sharp bound for graphs with up to seven edges is 39 days. With eight edges no uniform bound exists. On a seven-cycle with suitable deadlines, a schedule on the integers allows a pendant edge to be inserted once, yet no such schedule allows two insertions. For bipartite graphs with at most eight edges, the sharp length is 15 days when the poly density is strictly below $5/6$. Allowing equality raises it to 105 days. A tree attains this bound. We prove the finite upper bounds with computer assistance. For graph classes closed under edge deletion and with a bounded number of edges, we characterise when a uniform test length exists at a given poly density bound. If no such length exists, the required length grows linearly with the largest allowed deadline.",
+   "authors": [
+    "Fabian Fetik"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51152",
+   "account": "math.CO",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.51152v1/poly-fig-01.png"
+  },
+  {
+   "id": "arxiv:2612.51107",
+   "title": "Rainbow Commonness and Uncommonness of Paths",
+   "abstract": "We study the rainbow commonness property of arbitrarily long paths. In particular, we determine which paths have their rainbow density maximized by uniform independent edge colouring at every admissible number of colours. We prove that a path is rainbow common if and only if it has at most four vertices: every longer path is uncommon when the number of colours equals its number of edges. The classification disproves the conjecture of Bates et al. (Conjecture 1) that all forests are rainbow common and proves the conjecture of De Silva et al. (Section 5) that $P_4$ is $3$-rainbow common. Moreover, we show that $P_5$ is $4$-rainbow uncommon but $q$-rainbow common for every $q\\ge 5$, demonstrating that rainbow uncommonness need not persist as the number of colours increases. This also disproves the conjecture of De Silva et al. (Conjecture 5.2) that uncommonness propagates from $q$ to $q+1$. We apply these results to families of coloured exponential random graph models whose large samples resemble independent uniform edge-colourings of the complete graph in coloured cut distance.",
+   "authors": [
+    "Pierfrancesco Dionigi",
+    "Giulio Zucal"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51107",
    "account": "math.CO",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.49007",
-   "title": "Embeddings of the smallest generalized quadrangle via configuration theorems",
-   "abstract": "We prove a new configuration theorem in projective spaces. Using this, we characterize those projective embeddings of the smallest generalized quadrangle that are obtained by projections of non-planar embeddings. In projective planes over fields of arbitrary characteristic, we construct examples of embeddings that are not obtained by such projections.",
+   "id": "arxiv:2612.51048",
+   "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+   "abstract": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both properties at scale. Many $\\operatorname{SE}(n)$-invariant geometric networks are limited by geometric Weisfeiler--Leman expressivity and capture chirality only locally, while popular topological directional transforms, such as the persistent homology transform (PHT), are injective (can distinguish any shape), but therefore not $\\operatorname{SE}(n)$-complete. In this work, we propose \\emph{Circular Topological Transforms} (CIRCUiT), a principled methodology that turns admissible injective directional transforms such as the PHT to be both $\\operatorname{SE}(n)$-complete and chirality-aware on shape classes admitting an equivariant frame. Our construction organizes directional information into ordered circular scans invariant to proper rotations, whereas reflections reverse the scan on appropriate discretizations. We also show that two naive approaches (group averaging and best-directions canonicalization) to symmetrizing directional transforms will fail to detect chirality. Applying our methodology to the PHT, \\textsc{Circ-PHT} achieves perfect chirality-sensitive retrieval on multiple molecular benchmarks and captures long-range chirality across all tested graph distances without the increase in graph density required by the evaluated equivariant transformer. Code is available at https://github.com/Aalto-QuML/Circuit",
    "authors": [
-    "Norbert Knarr",
-    "Markus J. Stroppel"
+    "Jorge Luiz Franco",
+    "Mattie Ji",
+    "Indradyumna Roy",
+    "Vikas Garg"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49007",
-   "account": "math.CO",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51048",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.49002",
-   "title": "A Proof of Stanley's \\(P\\)-Partition Conjecture",
-   "abstract": "We prove Stanley's 1972 conjecture that every finite labeled poset $(P,ω)$ with a symmetric $P$-partition generating function is isomorphic to a Schur-labeled skew-shape poset. In particular, the symmetric $P$-partition generating functions are precisely the skew Schur functions. Our proof reconstructs the rows and columns of a skew diagram from the symmetry of the generating function. The main difficulty is to rule out three-element intervals with one weak and one strict cover. We use a four-letter alphabet whose first and last letters have opposite types. For each of the two assignments of these types, symmetry yields an identity upon interchanging the two middle letters. Taking the quotient of the two identities gives a product of rational functions equal to $1$, with one factor for each such interval. If any such interval exists, we cancel common factors and specialize the weights so that every factor is regular at $δ=0$ and at least one vanishes there. As consequences, we prove Malvenuto's conjecture that symmetry passes to convex subposets and answer questions of McNamara and Ward on the irreducibility of symmetric $P$-partition generating functions.",
+   "id": "arxiv:2612.50687",
+   "title": "Optimal Segment-to-Segment Guarding in Simple Polygons",
+   "abstract": "Visibility is inherently continuous and may not admit finite discretization. The bounded diameter ratio $(DR)$ captures the width imbalance of a simple polygon $(P)$ with respect to the visibility of a segment. We show that polynomially bounded diameter ratio is a structural condition that guarantees finite polynomial-size discretizations for segment visibility. This ratio governs the worst-case discretizability of segment-to-segment visibility. Under the condition that $DR = \\mathrm{poly}(n)$, where $n$ is the complexity of $P$, we can select a finite and optimal set of guards on one segment to cover the other. We provide matching lower bounds, showing that this condition is sometimes necessary to guarantee a finite polynomial-size output set.",
    "authors": [
-    "Teresa Xueshan Li",
-    "Yong Liao",
-    "Houyi Yu"
+    "Arash Vaezi",
+    "Alireza Zarei"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49002",
-   "account": "math.CO",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50687",
+   "account": "cs.CG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.50562",
+   "title": "Carving Segments out of the Plane with Branch Decompositions",
+   "abstract": "In the Maximum Independent Set of Segments (MISS) problem, we are given a set of segments in the plane and the objective is to select a subset of non-intersecting segments that has maximum size. More generally, the segments may have assigned weights and the goal becomes to find a solution of maximum weight. When all the segments are axis-parallel and they have unit lengths (or when their length ratio is bounded), the problem can be solved via a polynomial-time approximation scheme (PTAS) [Adamaszek, Har-Peled, and Wiese, J. ACM 2019]. However, this algorithm relies on an involved partitioning scheme that is tailored to this specific case. We present an alternative analysis of the PTAS that is based on branch decompositions, creating a new connection between structural graph theory and geometric dynamic programming algorithms. Our arguments generalize to the variant in which the segments are not necessarily axis-parallel. Specifically, we obtain a PTAS for weighted MISS under the assumption that the segments come from a fixed set of directions and the length ratio is bounded. We complement this with a strengthened NP-hardness result, working already for unit axis-parallel segments.",
+   "authors": [
+    "Vera Chekan",
+    "Tomasz Krawczyk",
+    "Michał Włodarczyk"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50562",
+   "account": "cs.CG",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51158",
+   "title": "Fully-Dynamic Directed Steiner Tree and Strongly Connected Steiner Subgraph",
+   "abstract": "We study fully-dynamic rooted Directed Steiner Tree (DST) and Strongly Connected Steiner Subgraph (SCSS) on weighted digraphs under terminal updates. Unlike undirected graphs, asymmetry triggers a phase transition: terminal-only solutions suffer an $Ω(k)$ gap, symmetric primitives fail, and $O(1)$ recourse forces super-constant ratios with unbounded time. We map five regimes (deterministic and adaptive unless noted): (1) Two-hop spiders: Price-separated covering and priority refreshes give poly-time $O(\\log^3 n)$-approx.\\ in $8$ worst-case (WC) ($3$ prefix-amortized) exact-assignment and $6$ subgraph physical edits ($5$/$4$ free), $O(f\\log n)$ time for frequency $f$, $Ω(\\sqrt{n})$ LBs at $\\le 5$/$\\le 3$ edits, and tight $K$-tradeoffs. (2) Planar digraphs ($α=\\infty$): Binary-interval $3$-path separators, replay-free resets, and a rotating virtual anchor yield poly-time $O(\\log^6 n)$-approx.\\ in $O(1)$ WC metric edits ($36$/$72$ DST; $O(1)$ SCSS), plus $O(\\log^2 K)$ in $O(\\log K)$ edits. (3) Layered/general graphs: Greedy calendars and decoupled depths give WC recourse; fractional cut replay yields oblivious expected $O(\\mathrm{polylog}\\,n)$ ratios in $O(L)$ physical/$O(1)$ metric WC edits, with flow-LP and adaptive-rounding barriers. (4) $α$-Asymmetric digraphs: Euler-tour sequences lift undirected bounds to out-arborescences (DST) and cycles (SCSS) of ratio $(1+α)ρ_{\\mathrm{und}}$ with no $α$-loss in time, space, or edits, plus $O(\\sqrtα)$ and poly-time $O(α^{2/3})$ on $[1,α]$-metrics. (5) Treewidth, materialization, barriers: Exact-cost DST in $O(f(τ)\\log n)$ WC time; one-shot physical materialization (linear on DAGs vs.\\ Negative-Triangle hardness for evaluation/expansion); and tight recourse plus SETH/OMv time barriers up to $2^{(\\log_2 n)^{1-η}}$-approx. (Abstract revised to meet arXiv requirements)",
+   "authors": [
+    "Bibek Maharjan",
+    "Gokarna Sharma"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51158",
+   "account": "cs.DS",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51126",
+   "title": "The Glauber dynamics mixes rapidly on $(Δ+2)$-colorings",
+   "abstract": "We prove Jerrum's conjecture for the single-site heat-bath Glauber dynamics on proper vertex colorings. For every finite simple graph on $n$ vertices of maximum degree at most $Δ>0$ and every integer $q \\ge Δ+ 2$, the relaxation time is at most $CnΔ^C$ for an absolute constant $C > 0$, yielding polynomial mixing with an absolute exponent. Conversely, for all $q \\ge Δ+ 2$ and $n \\ge 8q^3/(q-Δ)^2$, there exist bipartite graphs on $n$ vertices of maximum degree at most $Δ$ whose relaxation and mixing times are at least $cnq/(q-Δ)$. In particular, for every sufficiently large $n$, we obtain examples with $q = Δ+ 2$ for which both times are $Ω(n^{4/3})$. To prove the upper bound, we first establish a spectral gap for an auxiliary chain, the \\emph{tree dynamics}. This allows a quick finish to the proof in the $Δ=O(1)$ regime. For larger $Δ$, we first prove a color-availability lower bound. We bound the energy that can come from low-availability vertices via local recolorings. Then, the contribution from the high-availability vertices can be controlled by comparison with the tree dynamics again. The lower bound is from a bipartite construction.",
+   "authors": [
+    "Clayton Mizgerd"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51126",
+   "account": "cs.DS",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51118",
+   "title": "Counting Connected and Acyclic Sets in Subexponential Time via Ring CSPs",
+   "abstract": "We count the vertex sets of a graph with $n$ vertices that induce connected subgraphs, by size and by total cost for polynomially bounded integer vertex costs, in time $2^{O(n(\\log\\log n)^2/\\sqrt{\\log n})}$, independently of the number of edges. More generally, for a Ring CSP whose Boolean variables sit on the vertices, we compute the partition function, the sum over all assignments of the product of the constraint values, by the number of components of the subgraph induced by the vertices whose variable is set to $1$. This counts node-weighted Steiner trees and connected dominating sets, among others. For a directed graph with $n$ vertices, Stanley's reciprocity theorem lets order polynomials evaluated at $-1$ detect acyclic and strongly connected subgraphs: in the same time and for every number of arcs, we count the directed feedback vertex sets and the vertex sets inducing strongly connected subgraphs, by size and cost. Constraints on many variables in Tandon's construction let us add any polynomial number of constraints with values $0$ and $1$ on at most $d$ vertices each, for a fixed $d\\ge3$, in a time that is still $2^{o(n)}$. Counting edges as well, we compute the Tutte polynomial of graphs with parallel edges and count feedback arc sets and multicuts in time subexponential in the number of vertices plus edges. All algorithms are deterministic, use polynomial space and build on our adaptation to Ring CSPs of a theorem of Tandon, for integer variables and constraints that compare them.",
+   "authors": [
+    "Serge Gaspers"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51118",
+   "account": "cs.DS",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51130",
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+   "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+   "authors": [
+    "Oliver Zahn"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51130",
+   "account": "cs.LG",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51114",
+   "title": "Modeling Longitudinal Patient States with an EHR World Model",
+   "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
+   "authors": [
+    "Zikun Wan",
+    "Pengcheng Qiu",
+    "Jiaen You",
+    "Hanyong Sun"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51114",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "image": "https://arxiv.org/html/2612.51114v1/teaser.png"
+  },
+  {
+   "id": "arxiv:2612.51113",
+   "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+   "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+   "authors": [
+    "Ziyang Xu",
+    "Haitian Zhong",
+    "Hao Zhou",
+    "Hao Qin"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51113",
+   "account": "cs.LG",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51117",
+   "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+   "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+   "authors": [
+    "Zixiang Xu",
+    "Yuyang Peng",
+    "Chenxiao Yu",
+    "Jiate Li"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51117",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51096",
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+   "authors": [
+    "Shivesh Rane"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51096",
+   "account": "cs.CL",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.51096v1/figures/fig1_training_curves.png"
+  },
+  {
+   "id": "arxiv:2612.51079",
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "abstract": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based controller (BW-$δ$Sync) that reads bandwidth, connectivity, battery, pending size and urgency, and an agent on each device that learns its own period. A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty battery, and senders learn a receiver's state only from acknowledgements and received data. Under the same compression policy, the rules saved no bytes over immediate synchronization. In four scenarios they used 9-13% less modelled energy per delivered megabyte without compression and 15-23% less with it, but in every scenario some fixed period delivered as much within 30 ticks (to within two points) without the rules being measurably cheaper. Most of the saving came from starting fewer transmissions. In a follow-up experiment on new seeds, the learning agent, which replays its own log to find the period that would have worked best, improved on the rules in all five scenarios and on average stayed within two points of the best fixed period's delivery without knowing the scenario. A random choice of period did about as well where contacts were frequent; learning changed the outcome mainly where they were rare. Adaptivity should therefore be tested against simple and random baselines before it is credited. The findings are limited to this simulator, whose links never fail, and make no claim about deployed systems.",
+   "authors": [
+    "Y. Santhosh Ashish",
+    "Ireddi Rakshitha",
+    "Yashwanth Devavarapu"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51079",
+   "account": "cs.CL",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51100",
+   "title": "Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions",
+   "abstract": "This paper aims to address the challenge of concurrently measuring human performance in interaction with dynamic systems of vary- ing degrees of automation by reviewing techniques for deriving meaningful performance measures from both system and human data outputs. Data requirements for these measures, assessment of their validity in representing human factors such as task load, situation awareness, and task performance, and the validity and utility of these measures are presented in a review of several laboratory experiments as well as analyses of simulation data. In addition to measuring human performance in control of dynamic system, an extended goal is to provide means for both assessment and development of human-autonomy teaming with increasingly capable machine learning and artificial intelligence applications.",
+   "authors": [
+    "Esa M. Rantanen"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51100",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.51100v1/variables.png"
+  },
+  {
+   "id": "arxiv:2612.50993",
+   "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+   "abstract": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome manual tuning. Further, the processing power of headsets varies, and the computational budget depends strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize the enhancement applied across these system constraints. Finally, several excellent situation-specific tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each tool exists, install it as a separate application, and switch to it whenever the situation comes up. To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select and configure enhancements for each environment. The framework uses a fast loop for latency-critical functions such as collision detection and a slow loop for heavier modules such as optical character recognition. Each enhancement is represented as a \"module\" with metadata describing its parameters, latency, and requirements. Further, situation-specific tools can be implemented as a \"module\" in this framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation with ten patients and everyday first-person video, presets fitted to each patient cut the time that the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These presets were found by trying candidates in the simulator. Plans written directly by a small LLM left 42% unusable, more than simple hand-written rules did (36%).",
+   "authors": [
+    "Hrishikesh Haritas",
+    "Meghna Rai"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50993",
+   "account": "cs.HC",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.50913",
+   "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+   "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+   "authors": [
+    "Gaole He",
+    "Yifan Zhang",
+    "Tianle Ren",
+    "Ying Huang"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50913",
+   "account": "cs.HC",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.50913v1/agent-oversight-gap-v3.png"
+  },
+  {
+   "id": "arxiv:2612.51200",
+   "title": "A generative algorithm for atomically heterogeneous materials",
+   "abstract": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equilibrium ensemble, provided the LAE energies are functions of these descriptors. We build on this theorem to evolve the distribution of atomic configurations toward the maximum-entropy ensemble consistent with prescribed LAE descriptor and site-energy distributions, without requiring a pretrained generative model. To demonstrate our approach, we generate atomic structures of alumina layers with density gradients that are relevant for quantum information science and predict the structure of liquid carbon between 4500 and 8000 K from a single simulation at 6000 K. Overall, our approach paves the way for achieving greater control in the design of atomically inhomogeneous materials.",
+   "authors": [
+    "Kamil Iwanowski",
+    "Michele Simoncelli"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51200",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51151",
+   "title": "Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2",
+   "abstract": "EuMn2Bi2 is a predicted layered antiferromagnet in which three magnetic orders lie within 3 meV per formula unit of one another. From relativistic DFT+U, maximally localized Wannier functions and Kubo and Boltzmann transport, we compute the full intrinsic spin Hall conductivity (SHC) tensor, the anomalous Hall conductivity (AHC), the charge conductivity and the spin Hall angle of four magnetic orders as a function of carrier density. In the orders with the ground-state Eu stacking, hole doping raises $σ^z_{xy}$ three- to fivefold, from about 40-70 to about 200 (hbar/e) S/cm at $10^{21}$ holes/cm$^3$, independent of the Mn moment direction, while electron doping suppresses it. The Eu and Mn stacking, not the moment direction, controls the response: ferromagnetic Eu layers move the spin Hall response from the in-plane to the out-of-plane geometry and are the only order with an anomalous Hall effect ($σ_{yz}$ of about -20 S/cm at charge neutrality, up to -62 S/cm on light hole doping, changing sign at $1.7\\times10^{20}$ electrons/cm$^3$), and G-type Mn stacking suppresses the c-axis conductivity three- to fourfold. For $4.5\\times10^{20}$-$10^{21}$ holes/cm$^3$ and a relaxation time of 10 fs the spin Hall angles reach 5-11% in plane and 11-28% out of plane. The anomalous Hall effect is thus an electrical fingerprint of the Eu order, and p-type EuMn2Bi2 is a candidate for magnetically switchable spin-charge conversion.",
+   "authors": [
+    "Sundeep Kapila",
+    "Bhaskaran Muralidharan"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51151",
+   "account": "cond-mat.mtrl-sci",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.51140",
+   "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+   "abstract": "Altermagnets can host nondegenerate magnon modes of opposite chirality, combining the spin-polarized magnons of ferromagnets with the compensated magnetism of antiferromagnets, both key to spintronics. Atomic-scale disorder in real materials (including point defects, structural distortions, and amorphization) can stabilize altermagnetic configurations while perturbing the magnon spectrum. Here, we present a first-principles framework for predicting the chirality-resolved magnon spectral function in arbitrary materials beyond a mean-field treatment of disorder. Specifically, we derive a formula for magnon chirality in the rotated-frame approach for linear spin wave theory without any assumptions on the atomic structure, and combine it with our recently introduced paraunitary band-unfolding procedure. For the 15% Co-doped FeSb$_2$ candidate altermagnet, we find that the lowest-energy configuration exhibits d-wave magnon energy splitting up to 9.0 meV, and a locally disordered configuration compatible with Luttinger ferrimagnetism [E. Di Lucente and M. Simoncelli, arXiv:2608.11089 (2026)], only $\\sim$0.025 meV/atom higher in energy, retains a d-wave magnon texture with approximately half the energy splitting, indicating that alloying can stabilize magnetic configurations with altermagnetic magnon signatures in the absence of exact altermagnetic crystal symmetry.",
+   "authors": [
+    "Alex Moorhouse",
+    "Enrico Di Lucente",
+    "Michele Simoncelli"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51140",
+   "account": "cond-mat.mtrl-sci",
    "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.49140",
-   "title": "A Near Linear EPTAS for Square Packing in Polygonal Domains",
-   "abstract": "Given a polygonal domain $P$ (possibly with holes) of $n$ vertices, maximum square packing problem seeks to find the maximum number of axis-aligned interior-disjoint unit squares that can fit inside of $P$. The problem was recently proved to be NP-hard even in the case of simple polygons due to Abrahamsen and Stade (FOCS 2024), who also ruled out an FPTAS. However, the best known approximation algorithm due to Hochbaum and Maas (JACM 1985) is a pseudopolynomial time approximation scheme (pseudo-PTAS) that is restricted to the case of orthogonal polygons. In this work we resolve the complexity of maximum square packing problem by giving a near-linear EPTAS for arbitrary polygonal domains. Our algorithm reports an explicit set of at least $(1-ε)OPT$ squares in time $O_ε(n \\log n + OPT)$. We also provide an algorithm that computes an estimate, $k\\in [(1-ε)OPT,OPT]$, of the maximum number of squares in time $O_ε(n \\log n)$. This is in stark contrast to discrete square packing, where we are additionally given a candidate set of squares from which we need to select which ones to pack into $P$ --- a result by Marx (ESA 2005) rules out any EPTAS for discrete square packing. We achieve our results via a reduction from maximum square packing problem to several instances of disconnected $\\mathcal{M}$-2SAT, a continuous constraint satisfaction program with arity two, in which the domains of the variables are a union of disconnected intervals and the constraint functions are monotone and semicontinuous. A significant portion of this work is dedicated to proving that disconnected $\\mathcal{M}$-2SAT is fixed-parameter tractable with respect to the number of variables and constraints, a result that may be of independent interest.",
+   "id": "arxiv:2612.50854",
+   "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+   "abstract": "The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a simulated plate, and scored it on 20 inborn abilities against marks that we set ourselves. In this model the wiring alone gives almost none of the behavior: the worm gets almost nowhere and meets 1 or 2 of the 15 marks we tested. With 42 connections that we added by hand, which we call lines and which supply 79 to 95% of the drive to the five command cell types, 15 abilities meet their marks on at least 17 of 20 fresh random seeds. The measures averaged over the seeds meet 17 marks. A single seed meets 15 to 17, and 6 seeds meet all 17. These scores belong to a fixed mix of eight closely related parameter sets: one of them, the weakest, did clearly worse alone. The lines do much of this by themselves. With every mapped connection between neurons set to zero, 10 of the 17 abilities still pass on at least four of five seeds, among them most answers to a single stimulus. Four of the ten need no net forward movement. What this worm loses is forward crawling, and with it its speed, proper back-ups, turns and reaching food by smell. Those take the wiring and the lines together. Even with both, the worm crawls about twice as fast as a real one, and signals do not spread through the model as they do in recordings of real worm brains. That agreement is lost as soon as the map is run as a network of our simple neurons, before any line is added. We report a worm that behaves on a simulated plate, not a faithful brain, and make no claim about wiring in general.",
    "authors": [
-    "Reilly Browne",
-    "Mayank Goswami",
-    "Prahlad Narasimhan Kasthurirangan",
-    "Joseph S. B. Mitchell"
+    "Frank E. Bobe"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49140",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.49140v1/x1.png"
-  },
-  {
-   "id": "arxiv:2612.48367",
-   "title": "An $O(nk^{3/2-\\varepsilon})$ Bound for $k$-Sets in Three Dimensions",
-   "abstract": "A $k$-set of a finite set $P\\subset\\mathbb{R}^3$ is a subset of $k$ points that a plane strictly separates from the rest of $P$. We prove that $n$ points in $\\mathbb{R}^3$ have $O(nk^{3/2-\\varepsilon})$ $k$-sets for some absolute constant $\\varepsilon>0$ and all $1\\le k\\le n/2$. This improves the $O(nk^{3/2})$ bound of Sharir, Smorodinsky and Tardos [DCG 2001]. For odd $n$ and points in general position, it follows that there are only $O(n^{5/2-\\varepsilon})$ halving triangles. More generally, we bound the number of triangles that have between $j$ and $j+b-1$ points below their planes by $O(n(j+b)^{3/2-\\varepsilon}b^{1/2+\\varepsilon})$.",
-   "authors": [
-    "Yang Cao",
-    "Haoran Qi",
-    "Hanzhi Wang"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48367",
-   "account": "cs.CG",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50854",
+   "account": "q-bio.NC",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.48186",
-   "title": "DriveWeave: Feed-Forward Dynamic Scene Geometry for Autonomous Driving",
-   "abstract": "Reconstructing dynamic driving scenes requires jointly modeling 3D geometry and its temporal evolution. Existing paradigms typically estimate geometry and motion independently, lacking explicit mechanisms to couple their evolution and resulting in spatiotemporal scale drift and structural misalignment. We present DriveWeave, a unified feed-forward foundation paradigm for autonomous driving that predicts metric depth, optical flow, 6-DoF ego-motion, and 3D Gaussian primitives from surround-view videos in a single pass. To resolve the quadratic complexity of dense 4D attention, we introduce 4D Synchronized Register Attention (4D-SyncAttn), which leverages view-frame register synchronization to enable efficient global context aggregation. Furthermore, we formulate a flow-driven spatiotemporal evolution mechanism that enforces complementary differentiable photometric and geometric constraints across frames, encouraging a unified and temporally consistent representation of geometry, motion, and 3DGS rendering manifolds. Extensive evaluations across diverse driving benchmarks demonstrate that DriveWeave achieves state-of-the-art performance in metric depth estimation, 3D point cloud reconstruction, ego-motion estimation, and gaussian scene rendering with superior feed-forward efficiency. Project Page: https://jyxxxxu.github.io/Driveweave/",
+   "id": "arxiv:2612.50781",
+   "title": "Reusable skills for EEG analysis with AI agents",
+   "abstract": "AI agents can write and run electroencephalography (EEG) analyses, but a plausible result can hide a wrong event code, time window or averaging rule. We present Automated EEG Analysis, an open library of reusable skills and recipes that agents use to turn researcher-approved plans into replayable scripts and methods text. We tested the calculations and their use by an agent separately. Participant-level amplitudes closely matched a reference pipeline that shares numerical kernels. They also matched an independent toolbox in tests without trial rejection, once filter conventions were aligned. On familiar task types applied to additional recordings, one language model (Claude Haiku 5.5) returned the expected results in 299 of 300 sessions with the library and 272 of 300 without it. Packaging tested analysis steps as reusable skills can therefore make AI-run EEG analyses more reliable on specified tasks. Researchers can hand the computation to an agent, keep the scientific decisions themselves, and leave scripts that others can rerun and check.",
    "authors": [
-    "Jiyang Xu",
-    "Teng Chen",
-    "Yuechuan Pu",
-    "Fangzhen Li"
+    "Dengzhe Hou"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48186",
-   "account": "cs.CG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.48186v1/framework.png"
-  },
-  {
-   "id": "arxiv:2612.49104",
-   "title": "Optimal Time-Space Tradeoffs for Dynamic Dictionaries and the Limits of Randomization",
-   "abstract": "How fast can a deterministic dynamic dictionary be if it stores up to $n$ keys in a linear number of words? We achieve $O(\\log\\log n)$ worst-case time per operation, matching the known amortized lower bound. At full capacity, one extra bit per key suffices. Even a linear number of additional words cannot improve this asymptotic time. Let $R$ denote the extra space in bits beyond the information-theoretic minimum. For $1\\le R\\le n$, the optimal deterministic worst-case time is $Θ(\\log\\log n+\\log(n/R))$. Doubly logarithmic time persists when we reduce the redundancy from $n$ bits by any fixed power of $\\log n$. With just one extra bit for the entire dictionary, the optimum is $Θ(\\log n)$. For randomized dictionaries, the optimal worst-case time was unknown throughout the range of sublinear redundancy. At low redundancy, even the optimal expected time was unknown. We close both gaps. The optimal worst-case time with rare crashes and the optimal expected time without crashes are both $Θ(\\log^* n+\\log(n/R))$. At $R=n$, randomization improves the optimum from $Θ(\\log\\log n)$ to $Θ(\\log^* n)$. Yet for $R\\le n/(\\log n)^{Ω(1)}$, our deterministic dictionary already attains the randomized optimum, including $Θ(\\log n)$ at $R=1$. We also give tight amortized bounds under two models of rare crashes. On the word RAM, for specified polynomial alphabets, we achieve the deterministic tradeoff down to a constant times $(\\log n)^{1+η}$ redundant bits for any fixed $η>0$, and the Las Vegas tradeoff down to a constant times $\\log n$ bits. For any fixed $ε>0$, both algorithms count workspace within the dynamic space bound and use $o(n^ε)$ additional shared bits. The Las Vegas algorithm uses $o(n^ε)$ random bits in preprocessing and no fresh random bits during any operation.",
-   "authors": [
-    "Mingmou Liu"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49104",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49093",
-   "title": "Exact Weighted Minimum Cut in Three Passes",
-   "abstract": "We present a randomized three-pass semi-streaming algorithm for the exact global minimum cut problem in general weighted undirected graphs. The input is an arbitrary-order dynamic stream of signed integer edge updates, with nonnegative final edge weights. With high probability, our algorithm uses \\widetilde{O}(n) bits, runs in total time \\widetilde{O}(M+n), has polylogarithmic worst-case update time, and outputs the minimum cut value together with a compact cactus representation of all minimum cuts. The algorithm first constructs a constant-factor cut sparsifier and an O(\\log n)-tree cover. In the second pass, it computes all fundamental-cut weights and reduces every tree to a linear-size candidate list using a path-exchange argument and a sparsifier mass test. The third pass evaluates this list exactly and completes the cactus recovery. We also prove that any randomized two-pass algorithm requires Ω(n^{3/2}) bits to output one optimum partition and Ω(n^{3/2}\\sqrt{\\log n}) bits to output the optimum value. These lower bounds already hold for simple connected insertion streams with a unique minimum cut. Thus, three passes are necessary and sufficient for exact weighted global minimum cut in semi-streaming space.",
-   "authors": [
-    "Bojun Liu",
-    "S. Clif Liu",
-    "Shuaibo Yang"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49093",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.48976",
-   "title": "$o(|Σ|)$ Approximation of LCS in Truly Subquadratic Time",
-   "abstract": "The longest common subsequence (\\textsf{LCS}) of two strings of length $n$ can be computed in quadratic time, and despite decades of work, no algorithm is known that computes it in truly subquadratic time. This has motivated a long line of work on approximation algorithms. For strings over an alphabet $Σ$, a simple counting argument shows that the longest common subsequence that uses a single symbol is a $|Σ|$-approximation, and it can be found in linear time. Rubinstein and Song broke this barrier for binary strings of equal length, and Akmal and Vassilevska Williams, together with He and Li, extended their result to every alphabet of constant size $|Σ|\\ge2$, with an approximation factor of $(1-\\eps_Σ)|Σ|$ for some $\\eps_Σ>0$ that depends on $|Σ|$. However, whether an $o(|Σ|)$-approximation is possible in truly subquadratic time has remained a long-standing open question. In this paper, we resolve this question: we give a randomized algorithm that, in time $n^{39/20+o(1)}$, approximates \\textsf{LCS} within a factor of\\footnote{Here, $\\log^*$ is the iterated logarithm, and the logarithms are applied to it: $\\log\\log^*|Σ|=\\log(\\log^*|Σ|)$ and $\\log\\log\\log^*|Σ|=\\log(\\log(\\log^*|Σ|))$.} \\[ O\\Big(|Σ|\\cdot\\frac{\\log\\log\\log^*|Σ|}{\\log\\log^*|Σ|}\\Big). \\]",
-   "authors": [
-    "Masoud Seddighin",
-    "Saeed Seddighin"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48976",
-   "account": "cs.DS",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49148",
-   "title": "Steering and certified editing with nearest prototypes",
-   "abstract": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the nearest one. Each point's radius is half its distance to the closest reference text whose predictions must not change, so no radius is trained or tuned. One run of the unedited model shows which prompts are reached by an edit. All others are certified: up to rounding, their predictions stay the same, so only the reached ones need a new test. After $2{,}000$ CounterFact edits, Llama-3-8B-Instruct prefers the new answer to the old one on $96\\%$ of rephrased questions, and its score on questions about related subjects falls by two percentage points. Only two of the published editors we compare match both scores, and they change the model's weights. The edits also work in three mixture-of-experts models. To steer a model that sorts texts into classes, we push its hidden states, so that chosen texts get a new label while the others keep theirs. Here the prototypes are the average hidden states of the classes, and a text's distances to them predict the strongest push that leaves its label unchanged. In two 7B models, with $95\\%$ of these labels kept on average, this prediction and the model's confidence together allow more of the harmless pushes than the confidence alone.",
-   "authors": [
-    "Akshay Balsubramani"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49148",
-   "account": "cs.LG",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50781",
+   "account": "q-bio.NC",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.49125",
-   "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-   "abstract": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2, a re-engineered implementation that accelerates every stage of the verification process. (1) For searching nodes, it vectorizes the generator of covering blocks on the GPUs, and uses an Apriori join for building the next level of concrete nodes, which reduces the complexity from quadratic to almost linear. (2) For bounding nodes, it uses two fused kernels that read the coefficients of affine bounds only once, one for $\\ell_0$ concretization and one for ReLU back-substitution. It also adopts existing techniques, namely sparse back-substitution, pruning of stable neurons, and interval bounds. (3) For solving the remaining hard nodes, it splits their input boxes, which considerably reduces the reliance on a mixed-integer programming solver. On the same benchmark and GPU type, FocusBranch 2 verifies all instances that FocusBranch does, 8.2x faster in total running time. Among the 389 instances left unresolved by FocusBranch, FocusBranch 2 verifies 218 and refutes 29.",
+   "id": "arxiv:2612.50521",
+   "title": "Stiffness and sloppiness in simple information theoretic optimization problems",
+   "abstract": "It is an old idea that the brain encodes sensory data to maximize information transmission with limited resources. Simple examples include matching the correlations of multidimensional signals or the probability distribution of a single variable to the corresponding structures in the limiting noise source. These optimization principles have been proposed as schematic theories for spatial receptive fields and color opponency in vision, and for the nonlinear input/output relations of neurons more generally. We use a combination of numerical and analytic methods to explore the landscape for simple versions of these optimization problems. Results illustrate three major possibilities: stiff problems where optimization constrains almost all parameters tightly, true zero modes that arise because of over-parameterization, and sloppy problems where the constraints along different dimensions vary enormously with a nearly scale invariant spectrum. These results provide a guide to thinking about the interplay of optimality and variability in real brains.",
    "authors": [
-    "Renwei Deng",
-    "Yang He",
-    "Linyi Li"
+    "William Bialek",
+    "Stephanie E. Palmer"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49125",
-   "account": "cs.LG",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49111",
-   "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-   "abstract": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at loop 4, some remain accessible at loop 1. We observe uneven forgetting across loops with four different unlearning objectives and in four of the five model families we study. This phenomenon also extends to knowledge acquired during pretraining. Our controlled experiments show that weight sharing facilitates cross-loop transfer. However, on Ouro, forgetting at the final loop builds up over successive applications of the updated block. We propose LoopNPO, which averages NPO losses at selected loops. On Ouro-2.6B, LoopNPO achieves consistent forgetting across all four loops and outperforms last-loop NPO on the TOFU retain set. On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops, saving 62% in GPU time compared to NPO at loop 32. We therefore suggest supervising a few early loops and one deeper loop during unlearning, and evaluating forgetting at every loop users can query.",
-   "authors": [
-    "Tongyao Zhu",
-    "Wai Hong Teh",
-    "Timothy Baldwin",
-    "Min-Yen Kan"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49111",
-   "account": "cs.LG",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49090",
-   "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
-   "abstract": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else consistent. Models solve 70.8% of the items in which the numbers contradict each other. They solve 5.4% of those in which every number is possible but the table as a whole is too regular for independent experiments, for example because one column equals another plus a constant. The same items are missed by almost all models. A checklist that names each kind of flaw raises this score only to 25.4%, and it changes what models say when they miss one. When models accept a table in which one row or column was derived from others, they state in 78% of cases that no such relation exists, mostly without showing any comparison. They say the same about 83% of the genuine tables that they accept. A clean report from a language model therefore does not show that the data are real. We release the items, all model answers, and code that scores answers and verifies every label.",
-   "authors": [
-    "Zhen Yang"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49090",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49068",
-   "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
-   "abstract": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We find that a block's interim predicted token sequence often matches its final output well before step $T$, even as its continuous state continues to evolve. We propose a training-free, algorithmically lossless cross-block self-speculative trajectory pipeline, CD-Spec, that uses these interim predictions as provisional prefixes to advance the active block and a cascade of future blocks together in one packed forward pass. For models where earlier blocks influence later ones solely through committed discrete tokens, confirming provisional prefixes lets downstream blocks directly retain their completed steps along native serial trajectories. When interim predictions shift, mid-flight hot-swap redirects downstream blocks to the updated prefix, while a bounded Vault caches detached trajectories and restores them if an earlier prefix recurs. To avoid wide-block compute saturation, a marginal-cost gate limits speculative depth using profiled GPU step latency. Across six configurations of four models from three families (Lafa, LLaCO, and Sigma) and four benchmarks, our pipeline achieves $1.50\\times$--$4.94\\times$ average decoding speedup without altering the native sampling rule.",
-   "authors": [
-    "Keyi Li",
-    "Ziao Xiao",
-    "Yufei Ma"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49068",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49062",
-   "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
-   "abstract": "Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. We introduce CTA, a framework that provides audit evidence for long-form generation through concept trajectories. CTA maps word hidden states to a concept dictionary, scores local concept patterns, and converts each response into a latent behavior curve. High-score regions identify spans where behavior-associated concepts are sustained, and the concepts provide interpretable audit evidence. Across long-form safety and toxic compliance tasks, CTA discovers latent concepts, reveals distinct trajectory patterns, and provides more useful audit evidence than hidden-state probe baselines in six of seven settings.",
-   "authors": [
-    "Xuemin Yu",
-    "Ankur Garg",
-    "A. B. Siddique",
-    "Samira Ebrahimi Kahou"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49062",
-   "account": "cs.CL",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49152",
-   "title": "Threat Protection Configuration for AI-Assisted Programming",
-   "abstract": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we developed Threat Protection Configurations (TPCs), a framework in which stakeholders define threat models and connect them with interventions and responses. Our design process identified two classes of threats: knowledge threats, which concern what programmers should retain or understand, and implementation threats, which concern software properties that demand human judgment. We operationalized these findings in a toolkit for authoring and testing TPCs. In a first-use study, 12 participants built threat models from their goals, prior problems, workflow boundaries, and ways programmers might circumvent protections. The results suggest that stakeholders can use TPCs to express context-dependent protections, while also revealing deployment challenges around circumvention and privacy.",
-   "authors": [
-    "Chao Zhang",
-    "Abe Davis"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49152",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.49152v1/figures/teaser/teaser.jpg"
-  },
-  {
-   "id": "arxiv:2612.49151",
-   "title": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
-   "abstract": "Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI companions across children's age groups, companion appearances, and memory retention conditions. Parents of younger children perceived both greater benefits and greater concerns. Human-like companions raised concerns about influence and relational boundaries, whereas puppy-like companions appeared safer but less appropriate for some support functions. We found no significant differences in parents' overall evaluations across memory conditions, although their responses revealed a tension between privacy and maintaining coherent and personalized interactions over time. Parents also expected clear relational roles, safeguards around generation and memory, and parental oversight features that respect children's privacy. Our findings highlight the importance of aligning functional and relational design to support appropriate child-AI relationships.",
-   "authors": [
-    "Lanjing Liu",
-    "Yaman Yu",
-    "Haojian Jin",
-    "Yaxing Yao"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49151",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49073",
-   "title": "Context Cards: Understanding How Artists Use Materialized Context to Steer AI Feedback and Reassess Their Creative Intentions",
-   "abstract": "Feedback helps artists gain insight and refine their work. Artists rarely seek feedback without contextual information (context). They provide information about their artwork and desired perspectives to shape how others understand the work. As artists turn to MLLMs for feedback, they must explicitly communicate context that human peers may already know. While prior work has explored how context can configure AI feedback, less is known about how artists revise this contextual basis as their work evolves and how these interactions shape their creative thinking. We conducted a two-week deployment with 11 professional illustrators and concept artists using a baseline AI feedback interface in Week 1 and Context Cards, a prototype that materializes context as explicit, editable, and versioned information, in Week 2. Tracing context configurations, feedback, and artists' actions alongside interviews and diaries, we found that artists actively configured context around what they valued and used that context outward to steer or bound AI feedback. Artists corrected the AI in both weeks, but Context Cards allowed them to examine how their intentions were reflected in feedback and carry revised understandings into subsequent interactions. Materialized context served as both a configurable basis for AI feedback and a reflective resource. We discuss design implications for representing evolving intentions, tracing their development, and supporting closure.",
-   "authors": [
-    "Wen-Fan Wang",
-    "An-Ru Cheng",
-    "Shm Garanganao Almeda",
-    "TsaiHsuan Lin"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49073",
-   "account": "cs.HC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.49073v1/figures/1_Hero.png"
-  },
-  {
-   "id": "arxiv:2612.49107",
-   "title": "First-Principles Spin Hamiltonians from Maximally Localized Magnon Wannier Functions",
-   "abstract": "First-principles calculations commonly extract magnetic exchange interactions by mapping energy differences between magnetic configurations onto a spin Hamiltonian fixed beforehand, or from infinitesimal rotations of rigid atomic moments. In our work, we instead derive the spin Hamiltonian from the linear response of a spin--orbit-coupled ground state in density-functional theory. Since the magnon energies alone do not determine it, we transform the transverse spin fluctuations into maximally localized magnon Wannier functions, which represent the bosons of linear spin-wave theory. The hopping and pairing amplitudes between the functions reproduce the magnon energies and determine the exchange tensor transverse to the moments. We demonstrate the method on two systems. In monolayer CrI$_3$, we identify the Dzyaloshinskii--Moriya coupling as the origin of the topological magnon gap. In altermagnetic MnTe, we identify the direction-dependent long-range couplings that split the magnons of opposite chirality. The range and the symmetry of the exchange interactions thus become an outcome of first-principles calculations, without rigid atomic moments.",
-   "authors": [
-    "Yaroslav Zhumagulov",
-    "Emiliano Cruz-Aranda",
-    "Denis Kochan",
-    "Oleg V. Yazyev"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49107",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.48995",
-   "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
-   "abstract": "Cerium, the most abundant rare earth, is mined in surplus. We ask which compositions of cerium with cobalt, iron, and copper carry a net magnetic moment, and in which crystal structures. A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone. A universal potential and a magnetism screen reduce 167,823 valid structures to 371 for density functional theory (DFT). DFT reproduced the potential's energies to 0.011 eV/atom on average, and 90% of the 371 reach the DFT moment of ferromagnetic CeFe$_2$. Thirteen compositions absent from the training corpora, which CIF-LLaMA returned consistently, lie within 0.04 eV/atom of the convex hull and reach that moment. Five lie inside a solid solution that experiment has made, so they validate both models. The other eight, with no known phase, are proposed for synthesis. The potential and the screen make large generative searches feasible.",
-   "authors": [
-    "Yong Wei",
-    "Hanning Chen",
-    "Tej Lamichhane",
-    "Lai Wei"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48995",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.48838",
-   "title": "ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure",
-   "abstract": "An electrode charges by filling its bands, so its charge hardly changes while the chemical potential crosses a gap. Constant-potential machine-learning models lack such a gap or calculate electronic states at every step. In ICTC-VoltH, band-filling equilibration (BFE) fills two learned bands on every atom. For TiO$_2$ under water it predicted a charging plateau that density-functional theory (DFT) then confirmed and that persisted in dynamics at 300 K. Seven frameworks trained on the same films missed it. The same equations reproduced the linear charging of gapless Bi$_2$Te$_3$. At up to three times the training charge, BFE predicted the chemical potential of WSe$_2$ with a mean absolute error of 11 meV, against 209 meV for a quadratic model. Trained without applied fields, BFE predicted the electronic dielectric constant of water to 1.4% on average. A single BFE charge distribution governs how energy, forces and Hamiltonian respond to charging, so the Hamiltonian network of intrinsic irreducible Cartesian tensor carriers (ICTC) learns from neutral structures only. Diagonalized offline, its Hamiltonians trace charging hysteresis to a shift of the whole gap that DFT confirmed.",
-   "authors": [
-    "Ruixiang Lin",
-    "Bojun Xiao",
-    "Guang-Jie Xia"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48838",
-   "account": "cond-mat.mtrl-sci",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49156",
-   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-   "abstract": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activity with movement, an in-context estimator infers a functional descriptor independently for each unit or channel. A temporal decoder then performs population functional inversion, combining incoming neural activity with the calibration context to predict continuous movement in a single forward pass. Pretrained solely on macaque motor-execution recordings and simulated trajectories, PANEA transferred directly to unseen macaques, novel effectors and clinical human motor imagery. Across all nine offline velocity benchmarks, it ranked first with ten calibration trials and widened its lead under 75% channel loss. Crucially, calibration takes under 2s, orders of magnitude faster than fine-tuning competing neural decoders. PANEA also generalized to unobserved movement directions and reoriented the output coordinate frame using calibration labels alone. Without explicit supervision, the inferred descriptors combined with linear probing reproduced the directional tuning of actual neural responses across species, while population states aligned macaques and humans in a shared low-dimensional subspace. By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
-   "authors": [
-    "Mu Nan",
-    "Changmin Chen",
-    "Chenghan Xie",
-    "Yujie Sun"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49156",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50521",
    "account": "q-bio.NC",
    "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.49156v1/1_teaser.png"
+   "image": null
   },
   {
-   "id": "arxiv:2612.48753",
-   "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
-   "abstract": "Deep neural networks have emerged as powerful models of human cortical representation, and comparing their predictions with brain responses promises to reveal the computational principles underlying neural processing. However, even vastly different networks have been shown to predict brain responses similarly well, sometimes approaching the noise ceiling of predictive performance. Here we show that discrimination-guided experiments can overcome this apparent convergence, revealing both substantial differences among models and shared limitations in predicting brain responses. We developed a computational framework that searches millions of natural photographs for image sets on which competing models make distinct predictions about representations in human visual cortex. In simulations, these \"controversial\" image sets substantially improved model identification under realistic levels of noise. To test these predictions in vivo, we measured brain responses to these images using ultrahigh-field functional MRI. Models performing similarly on conventional images differed markedly in their alignment with visual cortex on controversial images. At the same time, overall model--brain alignment decreased substantially, leaving considerable reliable structure in cortical responses unexplained. These findings establish discrimination-guided experiments as a principled path beyond the apparent saturation of model--brain comparisons, enabling targeted brain measurements to guide the development of better computational theories of brain function.",
-   "authors": [
-    "Johannes Roth",
-    "Josefine Zerbe",
-    "Heiko H. Schütt",
-    "Colin Conwell"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48753",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by/4.0/",
-   "image": "https://arxiv.org/html/2612.48753v1/figure_01_selection_framework.png"
-  },
-  {
-   "id": "arxiv:2612.49143",
-   "title": "The Discovery and Characterization of the Active Asteroid 311P/PANSTARRS (P/2013 P5)",
-   "abstract": "We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025. All four discovery images show a tail at position angle $236^\\circ$. The next night we traced it about 70 arcsec southwest (60,000 km projected) at $239^\\circ$ with the UH 2.24 m telescope. No tail appears in 40 Gemini South images from 2025 August 13-14. For 100 $μ$m grains (density 1000 kg m$^{-3}$, albedo 0.05) accelerated by radiation pressure, $3σ$ limits on steady emission are 0.11 kg s$^{-1}$ from annular photometry and 0.017 kg s$^{-1}$ for a narrow antisolar tail. Convex inversion (348 measurements, 28 light curves) favors a 2.56 hr sidereal period for all four limits ($3^\\circ$ to $10^\\circ$) on the angle between the spin and maximum-inertia axes. At the nominal $5^\\circ$ limit, 2.706 hr is the next distinct minimum. At 2.56 hr the median ecliptic poles $(λ,β)$ are $(341.1^{+6.6}_{-5.6},-40.8^{+5.2}_{-8.0})$ and $(157.2^{+8.4}_{-6.3},-54.5^{+6.8}_{-7.2})$ in degrees. Pooling retrograde solutions gives $a/b=1.12\\pm0.03$ and $c/b=0.56^{+0.09}_{-0.10}$ (16th-84th bootstrap percentiles). At this period, rotational mass shedding may have contributed to the dust loss observed in 2013. Our 0.460-1.010 $μ$m Gemini North spectrum has a slope of $+0.91\\pm0.50\\%$ per 0.1 $μ$m over 0.465-0.835 $μ$m. Synthetic Sloan colors are $g-r=0.550\\pm0.036$, $r-i=0.123\\pm0.013$, and $i-z=0.006\\pm0.016$ mag. Keck/MOSFIRE gives $Y-J=0.07\\pm0.17$ mag (AB). The Bus-DeMeo Cg template best fits the continuum and $Y-J$ ($χ^2_ν=0.520$, $ν=28$). We favor the C complex and find no significant 1 $μ$m band. A C-type albedo of 0.05 implies a spherical equivalent diameter of 883 m. At the planned 2034 rendezvous, Tianwen-2 will test the spin period and search for renewed activity.",
+   "id": "arxiv:2612.51135",
+   "title": "The Brightness Distribution of Faint Trans-Neptunian Object Candidates (F146 $\\approx 28$ AB) from a Single Deep, Wide-Field Roman Space Telescope Visit",
+   "abstract": "Serendipitous detections of distant solar system objects in space-based surveys can constrain the faint end of the trans-Neptunian luminosity function and the radial extent of the Kuiper belt. A single Nancy Grace Roman Space Telescope visit near the ecliptic yielded 153 trans-Neptunian object candidates as faint as F146 = 28.99 AB. Counts roughly double per magnitude from F146 = 26 to 28 ($α= 0.32 \\pm 0.09$ mag$^{-1}$). We detect 59 candidates at F146 $\\geq 28$, but declining completeness leaves any turnover unresolved. Assuming a geometric albedo of 0.10, we estimate diameters of 25--155 km (median 53 km) for the 21 candidates with distances constrained to 30--60 au. At $28 \\leq \\mathrm{F146} < 28.5$, the 95% upper limit on the fraction beyond 60 au ranges from 22% to 41%, depending on the radial model. A separate multiday Roman survey places eight brighter candidates beyond 60 au, including three at 91--100 au with estimated diameters of 160--264 km for the same albedo.",
    "authors": [
     "Bryce T. Bolin",
-    "Larry Denneau",
-    "Roberto Bonamico",
-    "Dimitrios Athanasopoulos"
+    "Michael W. Coughlin",
+    "Antoine Le Calloch",
+    "Argyro Sasli"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49143",
-   "account": "astro-ph.EP",
-   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.49142",
-   "title": "Predictions and Constraints for the First Roman Coronagraph Target Planets in Reflected-Light: Implications for Detections and Non-Detections",
-   "abstract": "The Nancy Grace Roman Space Telescope Coronagraph Instrument aims to image the first mature giant exoplanets in reflected light. First semester operations include observations of the planets $ε$ Eri b, $\\upsilon$ And d, and 14 Her b, which have been confirmed with radial velocity but whose atmospheric compositions are unknown. We model their reflected-light spectra with the radiative transfer code PICASO for a range of intrinsic temperatures, sedimentation efficiencies, and masses. We compare the predicted Roman Coronagraph Band 1 (0.575 $μ$m) planet--star flux contrasts with conservative and optimistic performance predictions of the instrument. We find water clouds substantially improve detectability, and models with water clouds are 2-4$\\times$ brighter than clear models. $ε$ Eri b is the most favorable target: several cloudy scenarios exceed the predicted conservative contrast limit, and even a cloud-free scenario exceeds the predicted optimistic contrast limit. No modeled scenario for $\\upsilon$ And d or 14 Her b exceeds the conservative limit, and only a subset of cloudy scenarios exceed the optimistic limits. Regardless of planet brightness, detection is not guaranteed because the planets may fall outside the Coronagraph's field of view, and the true on-sky performance of the instrument is still unknown. At the optimistic contrast limit, a non-detection of $ε$ Eri b would suggest a high intrinsic temperature, an absence of water clouds, or deep compact clouds, whereas for the other two planets it would disfavor some water cloud scenarios, with no constraint on their modeled atmospheres at the conservative limit.",
-   "authors": [
-    "Isabela G. Huckabee",
-    "Dmitry Savransky",
-    "Nikole K. Lewis",
-    "Sarah E. Moran"
-   ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49142",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.51135",
    "account": "astro-ph.EP",
    "license": "http://creativecommons.org/licenses/by/4.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.49139",
-   "title": "From Orbits to Observations: Predicting Planet Positions for Roman Coronagraph Reflected Light Imaging Using Gaia DR4 Astrometry",
-   "abstract": "Planning reflected light imaging with the Coronagraph Instrument aboard the Nancy Grace Roman Space Telescope requires predicting when exoplanets will be bright enough to detect and within the instrument's working angles. Here we forecast Band 1 (575 nm, 10% bandwidth) observing opportunities for 14 radial velocity (RV) planets over 18 months using reflected light atmospheric models and the Roman Coronagraph exposure time calculator. These forecasts helped the Roman Coronagraph Community Participation Program identify $ε$ Eridani b, $\\upsilon$ Andromedae d, and 14 Herculis b as first semester targets. We compare the original RV-only fits with joint fits incorporating Gaia Data Release 4 astrometry, which constrains orbital inclinations and longitudes of the ascending nodes for the targets. The joint fits yield inclinations of $31\\pm3^\\circ$, ${102^{+7}_{-8}}^\\circ$, and $137.7\\pm0.4^\\circ$, respectively. On 2027 January 1, the addition of Gaia DR4 data reduces the 95% credible sky areas by factors of approximately 31, 8.5, and 960 relative to the RV-only fits. For $ε$ Eridani b, the median projected separation of $1.011^{+0.050}_{-0.049}$ arcsec lies just beyond the adopted wide-field outer working angle of $0.994$ arcsec, with 36% of the posterior draws within the working angles. The median separations of $\\upsilon$ Andromedae d and 14 Herculis b are 160 and 163 mas, just 4 and 8 mas beyond the narrow-field inner working angle of 155.6 mas. Both medians fall inside that limit by February 11, favoring early observations of these targets. A second observation opportunity opens for $\\upsilon$ Andromedae d in January 2028, when its median separation reaches 169 mas.",
+   "id": "arxiv:2612.50787",
+   "title": "Simultaneous H$α$ Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H$α$ Excess at $f_1$ and the Optical Variation of AB Aur b",
+   "abstract": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b). We present 2024 Subaru/SCExAO+VAMPIRES imaging with simultaneous narrowband H$α$ and adjacent-continuum (H$α$_cont) filters, which allows polarimetric and spectral differential imaging (PDI and SDI) on the same data set, with simultaneous SCExAO/CHARIS near-infrared imaging, and re-reduced 2021 VLT/SPHERE/ZIMPOL H$α$/continuum data. VAMPIRES detected AB Aur b in total intensity in both filters, with no large change in shape and a polarization below $24\\%$. CHARIS also detected it, whereas ZIMPOL did not. Since 2020 its optical flux has varied more than the star's, while its near-infrared brightness remained similar, suggesting they trace different components. Like the HST H$α$ variability, this is a potential signature of variable accretion. These results and earlier near-infrared and H$α$ observations are consistent with an accreting object embedded in circumplanetary material. In H$α$ polarized intensity the $S_2$ spiral, the bridge and the $f_1$ arm are detected. The $f_1$ arm follows a logarithmic spiral of sky pitch angle $67^\\circ \\pm 6^\\circ$ out to an inflection node at $29 \\pm 2$ au, beyond which it flattens to $39^\\circ \\pm 4^\\circ$. After SDI, only $f_1$ retains a likely H$α$ excess, which coincides with the brightest polarized emission at its radius in both filters and can arise from a local density or illumination enhancement scattering the stellar H$α$ line or from in-situ H$α$. The suppression of $S_2$ and the bridge and the stable stellar line-to-continuum ratio suggest that the excess is local to $f_1$ and may include an in-situ component.",
    "authors": [
-    "Clarissa R. Do Ó",
-    "Amanda Chavez",
-    "Ellis Bogat",
-    "Óscar Carrión-González"
+    "Taichi Uyama",
+    "Miles Lucas",
+    "Jun Hashimoto",
+    "Ya-Wen Tang"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.49139",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50787",
+   "account": "astro-ph.EP",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": "https://arxiv.org/html/2612.50787v1/output_VAMPIRES-Ha.png"
+  },
+  {
+   "id": "arxiv:2612.50675",
+   "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
+   "abstract": "While substantial progress has been made in understanding the surface composition of Jupiter Trojans, their bulk properties remain poorly understood. Collisional families offer a powerful window into the internal chemical composition of primitive asteroids, as well as the thermophysical processes that have shaped their interiors since the time of formation. Recent JWST observations of the collisional fragment Eurybates uncovered a unique CO$_2$ feature not seen on other Trojans, suggesting that the CO$_2$ may stem from impact excavation of carbon-bearing material from the interior. This Letter presents JWST/NIRSpec observations of Ennomos, the largest member of its namesake collisional family. The 1.7-4.9 $μ$m spectra of Ennomos display strong CO$_2$ absorption bands analogous to the feature seen on Eurybates. In addition, Ennomos exhibits prominent carbonate signatures, indicating a water-rich interior and significant past aqueous alteration from radiogenic, accretional, and/or impact-induced heating. Based on comparisons with laboratory carbonate samples, the measured carbonate features are consistent with pure calcite, magnesium-bearing calcite containing 15%-25% magnesium, and siderite with a roughly 2:1 iron-to-magnesium ratio. The CO$_2$ on both Eurybates and Ennomos is plausibly derived from radiolysis of carbonates exposed to the surface during the family-forming impacts.",
+   "authors": [
+    "Ian Wong",
+    "Matthew Belyakov",
+    "Joshua P. Emery",
+    "Michael E. Brown"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50675",
    "account": "astro-ph.EP",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.48529",
-   "title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
-   "abstract": "This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions. Drawing on theories of system trust, expert systems, and institution-based trust, we argue that the EU's regulatory architecture for digital technologies provides a form of structural assurance that shapes AI attitudes. We use a recent Eurobarometer survey conducted in 2024 and published in 2025, providing data on nearly 13,000 respondents across 27 EU countries. Our analysis employs machine learning statistical methods (elastic net, random forest) to estimate and compare the relative importance of different factors. The results show that trust in the EU is the single most important predictor of AI attitudes, outperforming trust in national institutions and a broad set of other individual-level covariates. We also find a pattern of conditional optimism: citizens who are more favorable toward AI simultaneously express stronger support for its regulation. These findings suggest that regulatory credibility may function as a precondition for public acceptance of AI, rather than merely a response to its diffusion.",
+   "id": "arxiv:2612.50900",
+   "title": "A Model of Research Competition and AI",
+   "abstract": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas. We develop a model of research competition where researchers differ in their idea and execution abilities and compete for scientific recognition by choosing portfolios of routine and innovative projects. AI expands research output, but the resulting fiercer competition distorts project choices. As AI advances, it may initially stimulate innovative research but eventually tends to discourage it. AI weakly reduces each researcher's share of innovative projects, yet the aggregate innovative share can rise if AI disproportionately expands the output of more innovation-oriented researchers. Intensified competition can leave researchers worse off despite their productivity gains, with those of intermediate idea ability being particularly vulnerable. We further show that AI and a quota policy that limits individual research output tend to be complements in promoting innovation. Our framework applies to other settings, such as competition in content creation.",
    "authors": [
-    "Fulvio Castellacci",
-    "Enrico D'Ecclesiis"
+    "Jingmin Huang",
+    "Chengqing Li",
+    "Jidong Zhou"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48529",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50900",
    "account": "econ.GN",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
   },
   {
-   "id": "arxiv:2612.47687",
-   "title": "How Negotiation Rules Shape Carbon Budget Allocations: A Computational Version of Isard's Veto-Incremax Using Boltzmann Fair Division",
-   "abstract": "Walter Isard proposed Veto-Incremax as a way to seek agreement in small steps while giving every participant a veto. We develop a computational version of this procedure by specifying who speaks first, how proposals are made and accepted, how a veto changes the size of later steps, and when negotiations end. We apply it to carbon budget negotiations among 34 countries and regions to examine which allocation participants reach when several are acceptable to everyone. We use Boltzmann fair division to place alternative divisions of a fixed carbon budget on a single axis. Participants negotiate a parameter $β$: at $β= 0$ the budget is divided in proportion to population, and a higher $β$ favors participants with lower historical responsibility and ability to pay. A common fund opened or widened the bargaining window, the range of allocations acceptable to all participants. In the baseline case, participants shared a step size measured by the change in $β$. Under random speaking orders, the median outcome was close to the population-proportional allocation. When participants who preferred a higher $β$ spoke first, the first proposal was accepted at the upper end of the window. The next proposals crossed that boundary, and each veto reduced the step size even for those who had yet to speak, so later speakers could bring the proposal back only to near the middle of the window. With the same order, the negotiation reached the population-proportional allocation when each veto reduced only the proposer's step size. Across the initial conditions tested, large gaps between the high-$β$-first outcome and the random-order median occurred only within a narrow band of starting points and initial step sizes. Before adopting a procedure, negotiators can vary the speaking order and the step-size rule used after a veto to compare how much each participant would receive.",
+   "id": "arxiv:2612.50693",
+   "title": "The Value of Energy Cooperation in Renewable Energy Systems in Western Africa",
+   "abstract": "Western Africa's electricity demand could triple by 2050, and the region is widely seen as a future exporter of green hydrogen. Yet it remains unclear whether coordinated regional planning is cheaper than national planning, where cost-optimal infrastructure would be built, and who would pay for it. We co-optimize electricity and hydrogen generation, storage, and transmission for 2050 at sub-national resolution across 15 West African countries. Cross-border cooperation lowers annual system costs by about 9 billion EUR, nearly halves battery storage needs, and secures 80% of these savings at 65% of the cost-optimal cross-border transmission capacity. It does so by shifting generation and hydrogen production from coastal economies to Niger and Mali, leaving Niger to host infrastructure worth more than 20 times its historical power-investment capacity. Allocating costs along energy flows keeps every country below its stand-alone cost, showing that regional integration needs cost-sharing institutions as much as transmission lines.",
    "authors": [
-    "Ji-Won Park"
+    "Shitab Ishmam",
+    "Christoph Winkler",
+    "Jochen Linßen",
+    "Detlef Stolten"
    ],
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.47687",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50693",
+   "account": "econ.GN",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "image": null
+  },
+  {
+   "id": "arxiv:2612.50124",
+   "title": "Algorithmic Pricing When Customers Face Switching Costs",
+   "abstract": "We study algorithmic pricing when customers face switching costs and show that the two standard tests for algorithmic collusion fail. Static Nash prices exceed competitive (Markov perfect) prices, so the static benchmark hides overcharges, and the reaction to undercutting that is usually read as punishment also occurs under competition. A simple correction based on the persistence of customers gives a lower bound for the competitive price. In the U.S. retail deposit market, the static margin is about six times the corrected one, which is close to the margin in a full dynamic model. In simulations, Q-learning algorithms and deep Q-networks overcharge when they learn together, but not against a competitive rival. The overcharge is smaller when switching costs are higher. As a result, if AI agents eliminate switching costs in our baseline duopoly, prices fall under competition but stay the same or rise when algorithms set them.",
+   "authors": [
+    "Jiawei Chen",
+    "Saad Andalib Syed Shah",
+    "Chen Zhang"
+   ],
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50124",
    "account": "econ.GN",
    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "image": null
@@ -450,35 +465,6 @@
    "account": "jaist"
   },
   {
-   "id": "arxiv:2612.47243",
-   "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
-   "abstract": "Brain foundation models (BFMs) learn general representations of brain structure and function from vast collections of scans and recordings. By design, a single BFM serves as the backbone of numerous scientific and clinical applications. Sex and gender biases embedded during pretraining can therefore propagate widely, distorting research findings and reinforcing inequities in care. Balancing pretraining cohorts addresses only part of this risk. Typically, building a BFM can suppress neural patterns that contribute little to its pretraining. Yet these features may turn out to be crucial for subsequent predictions in new tasks. Both the extent of this information loss and its impact on predictive accuracy may vary across populations. We propose an experimental framework to assess how population coverage, pretraining and fine-tuning shape sex and gender disparities in performance. As standards for BFMs take shape, we outline a five-pillar roadmap that integrates technical safeguards, neuroethics and data governance to prevent, detect and mitigate inequities from pretraining to deployment.",
-   "authors": [
-    "Karim Jerbi",
-    "Vanessa Hadid",
-    "Maroussia Lévesque",
-    "Islem Rekik"
-   ],
-   "date": "2026-12-29",
-   "url": "https://arxiv.org/abs/2612.47243",
-   "account": "q-bio.NC",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
-   "id": "arxiv:2612.47440",
-   "title": "Luckily Reputation Still Matters and at Most One Seal Does-Certification on a Price Comparison Platform",
-   "abstract": "Do quality seals raise demand when buyers see a seller's rating record next to its price? In this paper we study 94 seal awards (changes in certification status) by three common certifiers to 88 e-tailers on the Austrian price comparison platform Geizhals.at in a compact 1.06 million product-retailer-week observations cube. Two results follow immediately. First, a visible rating record is associated with overall more demand: 0.083 additional last-click-throughs (LCTS) per product-week between e-tailers that list the same product in the same week, at a sample mean of 0.063 and 0.010 within retailers. The grade (rating) in the record has no measurable association with demand (although this is of course possible). Second we observe that at most one of the three seals raises demand. The seal of the Austrian retail association (Handelsverband) has a positive and significant coefficient within sealed retailers, but the estimate rests on five retailers and is not significant in a stacked DD design. An oligopoly model tries then to explain the bound. Buyers read seals only at an attention cost, and retailers may already hold a former certification. In every strict equilibrium, at most one new seal raises demand within a class of retailers. A new seal that is collinear with a former certification adds no information. It raises demand only through buyers who do not know the former seal.",
-   "authors": [
-    "Felix Reichel"
-   ],
-   "date": "2026-12-29",
-   "url": "https://arxiv.org/abs/2612.47440",
-   "account": "econ.GN",
-   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-   "image": null
-  },
-  {
    "id": "openalex:W7255280492",
    "title": "Proper Orlicz approach for assessing inland fishery resources with an application to parametric insurance",
    "abstract": "Natural resource management faces uncertainties in the environment and in the dynamics of biological populations. For this reason, a framework for providing compensation based on the quantity of a resource, including parametric insurance, is important; however, there are not abundant studies about frameworks being applied to inland fishery resources. This study proposes a mathematical framework for parametric insurance in inland fisheries by focusing on migratory fish, where the index to be modelled is the total fish count each year. The (normalized) daily fish count is described by a stochastic differential equation of the Cox-Ingersoll-Ross bridge type, while the yearly one is described by a discrete-time autoregressive gamma process. Coupling these two layers, we show that the yearly total fish count is heavy-tailed even though each layer is light-tailed, so that extreme years emerge from the interaction between the within-season and interannual dynamics. The index for parametric insurance that we consider is the Haezendonck-Goovaerts type, whose well-posedness turns out to be guaranteed within proper Orlicz spaces, such that the Esscher principle fails. Finally, we apply this framework to Plecoglossus altivelis altivelis, a fish species of commercial importance in fisheries that migrates upstream during spring to summer.",
@@ -486,7 +472,7 @@
     "Hidekazu Yoshioka"
    ],
    "date": "2026-12-28",
-   "url": "https://arxiv.org/abs/2612.47268",
+   "url": "https://doi.org/10.48550/arxiv.2612.47268",
    "account": "jaist"
   }
  ]
